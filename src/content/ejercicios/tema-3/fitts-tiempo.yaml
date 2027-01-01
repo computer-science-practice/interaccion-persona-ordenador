@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- ley-de-fitts
+enunciado:
+  es: Con `T = 100 + 150 × log2(D / W + 1)`, en milisegundos, ¿cuánto se tarda en llegar a un botón de
+    20 px que está a 300 px? Escribe solo el número.
+  en: With `T = 100 + 150 × log2(D / W + 1)`, in milliseconds, how long does it take to reach a 20 px
+    button that is 300 px away? Write only the number.
+respuestas:
+  es:
+  - '700'
+  - 700 ms
+  en:
+  - '700'
+  - 700 ms
+pistas:
+- es: 300 / 20 + 1 = 16.
+  en: 300 / 20 + 1 = 16.
+explicacion:
+  es: '`log2(16) = 4`, y 100 + 150 × 4 = 700 ms. Es la [[ley-de-fitts|ley de Fitts]] con a = 100 y b =
+    150.'
+  en: '`log2(16) = 4`, and 100 + 150 × 4 = 700 ms. It is [[ley-de-fitts|Fitts''s law]] with a = 100 and
+    b = 150.'

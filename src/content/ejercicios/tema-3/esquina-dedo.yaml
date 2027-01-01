@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- consecuencias-de-fitts
+enunciado:
+  es: ¿Verdadero o falso? En un móvil grande cogido con una mano, la esquina de arriba es fácil de alcanzar,
+    porque el borde frena el dedo.
+  en: True or false? On a large phone held in one hand, the top corner is easy to reach, because the edge
+    stops the finger.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Frena algo el pulgar en el aire?
+  en: Does anything stop your thumb in the air?
+explicacion:
+  es: Al dedo no lo para el borde, y además el pulgar tiene que estirarse. Lo de los bordes solo vale
+    con [[consecuencias-de-fitts|puntero]].
+  en: The edge does not stop a finger, and the thumb also has to stretch. The edge rule only works with
+    a [[consecuencias-de-fitts|pointer]].

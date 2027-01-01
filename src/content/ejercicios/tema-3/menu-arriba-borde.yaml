@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- consecuencias-de-fitts
+enunciado:
+  es: En un ordenador, un programa pone el menú pegado al borde de arriba de la pantalla; otro, 30 px
+    más abajo, dentro de la ventana. Con ratón, ¿por qué se llega antes al primero?
+  en: On a computer, one program puts its menu right at the top edge of the screen; another, 30 px lower,
+    inside the window. With a mouse, why is the first reached sooner?
+opciones:
+- texto:
+    es: Está más cerca de todos los puntos de la pantalla que el otro
+    en: It is closer to every point on the screen than the other one
+  porque:
+    es: Está más lejos.
+    en: It is further away.
+- texto:
+    es: El borde frena el puntero y no hay que apuntar en vertical
+    en: The edge stops the pointer, so there is no need to aim vertically
+  correcta: true
+  porque:
+    es: Se puede subir de golpe.
+    en: You can move up in one go.
+- texto:
+    es: Los menús de arriba tienen siempre las letras más grandes
+    en: Menus at the top always have bigger letters
+  porque:
+    es: No por estar arriba.
+    en: Not because they are at the top.
+- texto:
+    es: El de abajo está tapado por la mano que mueve el ratón
+    en: The lower one is covered by the hand moving the mouse
+  porque:
+    es: La mano está en la mesa.
+    en: The hand is on the desk.
+pistas:
+- es: ¿Qué ocurre si te pasas hacia arriba?
+  en: What happens if you overshoot upwards?
+explicacion:
+  es: Estar 30 px más lejos no importa si el ancho, en la práctica, es infinito. Es la [[consecuencias-de-fitts|regla
+    de los bordes]].
+  en: Being 30 px further does not matter if the width is, in practice, infinite. That is the [[consecuencias-de-fitts|edge
+    rule]].

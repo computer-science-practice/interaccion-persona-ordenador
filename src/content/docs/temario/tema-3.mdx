@@ -1,0 +1,171 @@
+---
+title: 'Tema 3. Estilos de interacción y dispositivos'
+description: 'Las cinco formas clásicas de tratar con un programa, los aparatos para entrar y sacar información, y cuánto se tarda en llegar a un botón.'
+sidebar:
+  label: '3. Estilos de interacción y dispositivos'
+  order: 3
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Nieves puede buscar a un paciente de cinco maneras: escribir una orden, elegir en un menú, rellenar un formulario, pedirlo con una frase o tocar su nombre en la agenda. Las cinco llegan al mismo sitio, pero no cuestan lo mismo ni valen para las mismas personas.
+
+## Estilos de interacción
+
+<Explica concepto="estilos-de-interaccion">
+
+
+Un **estilo de interacción** es una forma de tratar con un programa. Hay cinco clásicos:
+
+| Estilo | Qué hace la persona | Va bien para |
+|---|---|---|
+| [[linea-de-ordenes\|Órdenes]] | Escribe instrucciones exactas | Personas expertas, tareas repetidas |
+| Menús | Elige entre opciones | Quien empieza o lo usa poco |
+| Formularios | Rellena huecos | Dar varios datos seguidos |
+| Lenguaje natural | Habla o escribe frases normales | Peticiones cortas, manos ocupadas |
+| [[manipulacion-directa\|Manipulación directa]] | Coge y mueve objetos | Lo que se ve: dibujos, mapas, horarios |
+
+Casi ningún programa usa uno solo. En la aplicación de citas hay un menú para entrar, un formulario para los datos y un calendario para tocar el día.
+
+
+</Explica>
+
+<Explica concepto="menus-de-seleccion">
+
+
+En un **menú de selección** la persona elige entre opciones que ve. No tiene que recordar nada ni escribir, y no puede pedir algo que no existe.
+
+Sus límites: si hay muchas opciones, cuesta encontrar la buena; y quien ya lo conoce tiene que pasar por los mismos pasos que el primer día. Se arregla en parte con **atajos**.
+
+
+</Explica>
+
+<Explica concepto="rellenar-formularios">
+
+
+Un **formulario** pide varios datos en huecos con su nombre. Casi todo el mundo los conoce del papel. Enseña qué hace falta y cuánto queda.
+
+Cansan si son largos y en cada hueco se puede fallar. El tema 11 trata de cómo hacerlos bien.
+
+
+</Explica>
+
+<Explica concepto="lenguaje-natural">
+
+
+Con el **lenguaje natural** se pide con las palabras de siempre: "cámbiame la cita del martes al jueves". No hay que aprender nada.
+
+Tiene tres problemas. Las frases son **ambiguas**: ¿qué jueves? No se ve qué sabe hacer el sistema. Y escribir una frase cuesta más que pulsar un botón. Por eso conviene que el sistema **repita lo que ha entendido** antes de hacerlo.
+
+
+</Explica>
+
+<Explica concepto="elegir-estilo">
+
+
+Para elegir estilo se mira a la persona y la tarea:
+
+- ¿La usa **todos los días** o una vez al año? A diario, órdenes y atajos. De vez en cuando, menús.
+- ¿La tarea es **sobre algo que se ve**? Manipulación directa.
+- ¿Hay que **dar muchos datos**? Formulario.
+- ¿Tiene **las manos o los ojos ocupados**? Voz.
+
+Ofrecer dos caminos suele ser mejor que acertar con uno.
+
+
+</Explica>
+
+## Entrar y sacar información
+
+<Explica concepto="dispositivos-de-entrada">
+
+
+Los **dispositivos de entrada** llevan información de la persona al sistema. Según lo que se hace con ellos:
+
+- **Escribir**: teclado, teclado en pantalla, dictado.
+- **Señalar**: ratón, panel táctil, dedo, lápiz.
+- **Captar**: cámara, micrófono, lector de huella, GPS, sensor de movimiento.
+
+Los últimos tienen algo especial: pueden ahorrarle trabajo a la persona. Una cámara que lee un código evita copiar 20 cifras.
+
+
+</Explica>
+
+<Explica concepto="entrada-directa-e-indirecta">
+
+
+Al señalar hay dos casos:
+
+- Entrada **directa**: se toca el propio objeto, como con el dedo en el móvil. Es inmediata, pero la mano tapa la pantalla.
+- Entrada **indirecta**: se mueve algo en un sitio y el puntero se mueve en otro, como con el ratón. Hay que aprenderla, pero es más precisa y cansa menos en sesiones largas, porque el brazo descansa.
+
+
+</Explica>
+
+<Explica concepto="dispositivos-de-salida">
+
+
+Los **dispositivos de salida** llevan información del sistema a la persona, por tres sentidos:
+
+| Sentido | Ejemplos | Bueno para | Malo para |
+|---|---|---|---|
+| Vista | Pantalla, luces | Mucha información a la vez | Si no se está mirando |
+| Oído | Altavoz, pitidos | Avisar sin que se mire | Sitios ruidosos o en silencio |
+| Tacto | Vibración, línea braille | Avisar en privado | Decir cosas complicadas |
+
+Una **línea braille** es un aparato con una fila de puntos que suben y bajan para leer el texto de la pantalla con los dedos.
+
+
+</Explica>
+
+<Explica concepto="interaccion-multimodal">
+
+
+Una interacción es **multimodal** cuando usa varios canales. El móvil de Rubén enseña el aviso, suena y vibra. Si uno falla, queda otro: en la calle no oye el pitido, pero nota la vibración.
+
+Dar la misma información por dos canales se llama **redundancia**, y aquí es buena. También ayuda a quien no puede usar uno de ellos.
+
+
+</Explica>
+
+## Cuánto se tarda en llegar a un botón
+
+<Explica concepto="ley-de-fitts">
+
+
+En 1954, Paul Fitts midió cuánto se tarda en llevar la mano hasta un objetivo. La **ley de Fitts** dice que depende de dos cosas: la **distancia** hasta él y su **tamaño**. Lejos y pequeño, se tarda más.
+
+En la forma más usada hoy, el tiempo es
+
+`T = a + b × log2(D / W + 1)`
+
+- `D` es la distancia hasta el centro del objetivo.
+- `W` es su ancho, en la dirección del movimiento.
+- `a` y `b` se miden para cada aparato y cada persona.
+
+El logaritmo en base 2 de un número es cuántas veces hay que multiplicar 2 por sí mismo para llegar a él: `log2(8) = 3`, porque 2 × 2 × 2 = 8. Ese valor se llama **índice de dificultad** y se mide en bits.
+
+**Ejemplo.** Un botón mide 20 px y está a 140 px. El índice es `log2(140 / 20 + 1) = log2(8) = 3`. Si el botón mide 140 px, `log2(140 / 140 + 1) = log2(2) = 1`. Con `a = 200` ms y `b = 100` ms, se pasa de 500 ms a 300 ms.
+
+
+</Explica>
+
+<Explica concepto="consecuencias-de-fitts">
+
+
+Lo que se saca de la ley:
+
+1. Lo que se usa mucho, **grande y cerca** de donde ya está la mano.
+2. Los botones que van seguidos, **juntos**.
+3. Con ratón, los **bordes y las esquinas** de la pantalla son muy fáciles de alcanzar: el puntero se para ahí aunque uno se pase. Es como si midieran infinito. Con el dedo esto no ocurre, porque nada lo frena.
+4. Lo peligroso, **lejos** de lo que se usa a menudo. Que cueste un poco llegar es bueno.
+
+Ojo con el límite: duplicar el tamaño de un botón que ya es grande apenas ahorra tiempo.
+
+
+</Explica>
+
+## Para practicar
+
+- Mira el mando de tu televisor. ¿Qué botones son grandes? ¿Son los que más usas?
+- Busca un programa que ofrezca dos estilos para lo mismo. ¿Cuándo usas cada uno?

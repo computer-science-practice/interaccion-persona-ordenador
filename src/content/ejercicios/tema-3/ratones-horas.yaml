@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- entrada-directa-e-indirecta
+enunciado:
+  es: Una persona retoca fotos ocho horas al día sobre una pantalla vertical. ¿Por qué le va mejor un
+    ratón que tocar la pantalla?
+  en: Someone retouches photos eight hours a day on an upright screen. Why does a mouse suit them better
+    than touching the screen?
+opciones:
+- texto:
+    es: El dedo no puede mover objetos en la pantalla
+    en: The finger cannot move objects on the screen
+  porque:
+    es: Sí puede.
+    en: It can.
+- texto:
+    es: El brazo descansa y es más preciso
+    en: The arm rests and it is more precise
+  correcta: true
+  porque:
+    es: Tocar una pantalla vertical cansa mucho.
+    en: Touching an upright screen is very tiring.
+- texto:
+    es: El ratón es entrada directa y por eso más rápida
+    en: The mouse is direct input and therefore faster
+  porque:
+    es: Es indirecta.
+    en: It is indirect.
+- texto:
+    es: El ratón no hay que aprenderlo y el dedo sí
+    en: The mouse needs no learning and the finger does
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+pistas:
+- es: Prueba a tener el brazo levantado cinco minutos.
+  en: Try holding your arm up for five minutes.
+explicacion:
+  es: La [[entrada-directa-e-indirecta|entrada indirecta]] gana en sesiones largas y trabajo fino.
+  en: '[[entrada-directa-e-indirecta|Indirect input]] wins in long sessions and fine work.'

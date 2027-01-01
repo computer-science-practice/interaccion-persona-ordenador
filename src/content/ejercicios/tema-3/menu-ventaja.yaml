@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- menus-de-seleccion
+enunciado:
+  es: ¿Qué error es imposible en un menú y fácil en una línea de órdenes?
+  en: Which mistake is impossible in a menu and easy on a command line?
+opciones:
+- texto:
+    es: Tardar demasiado en encontrar lo que se busca
+    en: Taking too long to find what you are looking for
+  porque:
+    es: Pasa en los menús largos.
+    en: It happens in long menus.
+- texto:
+    es: Elegir una opción que no era la que se quería
+    en: Choosing an option that was not the one you wanted
+  porque:
+    es: Pasa en los dos.
+    en: It happens in both.
+- texto:
+    es: No entender el nombre de una opción
+    en: Not understanding an option's name
+  porque:
+    es: Pasa en los dos.
+    en: It happens in both.
+- texto:
+    es: Pedir algo que no existe
+    en: Asking for something that does not exist
+  correcta: true
+  porque:
+    es: Solo se puede elegir lo que hay.
+    en: You can only choose what is there.
+pistas:
+- es: En un menú, ¿puedes escribir otra cosa?
+  en: In a menu, can you type something else?
+explicacion:
+  es: Un [[menus-de-seleccion|menú]] enseña lo que se puede hacer, y nada más.
+  en: A [[menus-de-seleccion|menu]] shows what can be done, and nothing else.

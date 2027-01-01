@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- entrada-directa-e-indirecta
+enunciado:
+  es: En un juego táctil, el personaje se mueve poniendo el dedo encima y arrastrando. Quien juega no
+    ve los enemigos pequeños que se le acercan. ¿Qué arreglo ataca la causa?
+  en: In a touch game, you move the character by putting your finger on it and dragging. Players do not
+    see the small enemies coming near. Which fix tackles the cause?
+opciones:
+- texto:
+    es: Hacer que los enemigos hagan un ruido más fuerte al llegar
+    en: Making the enemies make a louder noise on arrival
+  porque:
+    es: Ayuda, pero sigue sin verse.
+    en: It helps, but they still cannot be seen.
+- texto:
+    es: Explicar en la ayuda que hay que apartar el dedo
+    en: Explaining in the help that you have to move your finger away
+  porque:
+    es: Entonces no se mueve.
+    en: Then it does not move.
+- texto:
+    es: Poder arrastrar desde cualquier parte de la pantalla
+    en: Being able to drag from anywhere on the screen
+  correcta: true
+  porque:
+    es: El dedo deja de tapar al personaje.
+    en: The finger no longer covers the character.
+- texto:
+    es: Bajar la velocidad del juego para dar más tiempo
+    en: Slowing the game down to give more time
+  porque:
+    es: La mano sigue tapando.
+    en: The hand still covers.
+pistas:
+- es: ¿Qué hay entre los ojos y el personaje?
+  en: What is between the eyes and the character?
+explicacion:
+  es: 'Es el problema de la [[entrada-directa-e-indirecta|entrada directa]]: se señala y se tapa en el
+    mismo sitio.'
+  en: 'It is the problem of [[entrada-directa-e-indirecta|direct input]]: you point and cover in the same
+    place.'

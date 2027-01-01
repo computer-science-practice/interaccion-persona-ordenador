@@ -1,0 +1,60 @@
+tipo: test
+dificultad: media
+conceptos:
+- estilos-de-interaccion
+enunciado:
+  es: ¿Qué dos estilos se ven en esta pantalla?
+  en: Which two styles can be seen on this screen?
+figura:
+  diagrama:
+    tipo: pantalla
+    aparato: movil
+    nombre: Nueva cita|New appointment
+    atras: true
+    partes:
+    - tipo: campo
+      etiqueta: Nombre|Name
+      ejemplo: Como en la tarjeta|As on your card
+    - tipo: campo
+      etiqueta: Teléfono|Phone
+      ejemplo: 600 000 000
+    - tipo: titulo
+      texto: ¿Con quién?|Who with?
+      tam: 16.0
+    - tipo: lista
+      items:
+      - Medicina|Doctor
+      - Enfermería|Nursing
+      - Matrona|Midwife
+opciones:
+- texto:
+    es: Formulario y menú
+    en: Form and menu
+  correcta: true
+  porque:
+    es: Dos campos y una lista para elegir.
+    en: Two fields and a list to choose from.
+- texto:
+    es: Lenguaje natural y menú
+    en: Natural language and menu
+  porque:
+    es: No se escribe una frase.
+    en: You do not write a sentence.
+- texto:
+    es: Solo formulario
+    en: Form only
+  porque:
+    es: La lista es para elegir.
+    en: The list is for choosing.
+- texto:
+    es: Órdenes y manipulación directa
+    en: Commands and direct manipulation
+  porque:
+    es: Ni órdenes ni nada que arrastrar.
+    en: No commands and nothing to drag.
+pistas:
+- es: Mira los campos y después la lista.
+  en: Look at the fields and then at the list.
+explicacion:
+  es: Casi ninguna pantalla usa un solo [[estilos-de-interaccion|estilo]].
+  en: Hardly any screen uses a single [[estilos-de-interaccion|style]].

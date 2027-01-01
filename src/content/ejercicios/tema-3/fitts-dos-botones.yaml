@@ -1,0 +1,25 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- ley-de-fitts
+enunciado:
+  es: Con `T = 100 + 100 × log2(D / W + 1)`, en milisegundos, se comparan dos diseños. En uno, el botón
+    mide 10 px y está a 310 px. En el otro, mide 100 px y está a 300 px. ¿Cuántos milisegundos de diferencia
+    hay? Escribe solo el número.
+  en: With `T = 100 + 100 × log2(D / W + 1)`, in milliseconds, two designs are compared. In one, the button
+    is 10 px wide and 310 px away. In the other, it is 100 px wide and 300 px away. How many milliseconds
+    of difference are there? Write only the number.
+respuestas:
+  es:
+  - '300'
+  - 300 ms
+  en:
+  - '300'
+  - 300 ms
+pistas:
+- es: Los índices salen 5 y 2.
+  en: The indices come to 5 and 2.
+explicacion:
+  es: '100 + 500 = 600 ms y 100 + 200 = 300 ms. Están casi igual de lejos: la diferencia la hace el [[ley-de-fitts|tamaño]].'
+  en: '100 + 500 = 600 ms and 100 + 200 = 300 ms. They are almost equally far: the difference comes from
+    the [[ley-de-fitts|size]].'

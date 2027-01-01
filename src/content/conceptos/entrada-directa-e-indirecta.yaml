@@ -1,0 +1,6 @@
+nombre: { es: "Entrada directa e indirecta", en: "Direct and indirect input" }
+tipo: definicion
+definicion:
+  es: "Directa: se toca el objeto. Indirecta: se mueve algo en un sitio y el puntero se mueve en otro."
+  en: "Direct: you touch the object. Indirect: you move something in one place and the pointer moves in another."
+relacionados: [interfaz-tactil, dispositivos-de-entrada]

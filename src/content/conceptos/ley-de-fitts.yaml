@@ -1,0 +1,9 @@
+nombre: { es: "Ley de Fitts", en: "Fitts's law" }
+tipo: ley
+definicion:
+  es: "El tiempo para llegar a un objetivo crece con la distancia y baja con su tamaño."
+  en: "The time to reach a target grows with distance and falls with its size."
+ejemplo:
+  es: "`T = a + b × log2(D / W + 1)`. Con D = 140 y W = 20, el índice es 3 bits."
+  en: "`T = a + b × log2(D / W + 1)`. With D = 140 and W = 20, the index is 3 bits."
+relacionados: [consecuencias-de-fitts]

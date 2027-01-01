@@ -1,0 +1,6 @@
+nombre: { es: "Menú de selección", en: "Selection menu" }
+tipo: definicion
+definicion:
+  es: "Estilo en el que la persona elige entre opciones que ve."
+  en: "A style in which the person chooses between options they can see."
+relacionados: [estilos-de-interaccion, wimp]

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ley-de-fitts
+- consecuencias-de-fitts
+enunciado:
+  es: Un objetivo está a 200 px. Duplicar su ancho de 20 a 40 px baja el índice de 3,46 a 2,58. Duplicarlo
+    de 200 a 400 px lo baja de 1 a 0,58. ¿Qué enseña esto?
+  en: A target is 200 px away. Doubling its width from 20 to 40 px lowers the index from 3.46 to 2.58.
+    Doubling it from 200 to 400 px lowers it from 1 to 0.58. What does this show?
+opciones:
+- texto:
+    es: Agrandar lo pequeño ahorra más que agrandar lo grande
+    en: Enlarging small things saves more than enlarging big ones
+  correcta: true
+  porque:
+    es: 0,88 frente a 0,42.
+    en: 0.88 against 0.42.
+- texto:
+    es: Cuanto más grande es un botón, más se gana al doblarlo
+    en: The bigger a button is, the more you gain by doubling it
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: Doblar el ancho siempre ahorra lo mismo
+    en: Doubling the width always saves the same
+  porque:
+    es: 0,88 no es 0,42.
+    en: 0.88 is not 0.42.
+- texto:
+    es: El ancho no influye, solo la distancia importa de verdad
+    en: Width has no effect, only distance really matters
+  porque:
+    es: En los dos casos baja.
+    en: It falls in both cases.
+pistas:
+- es: Resta en cada caso.
+  en: Subtract in each case.
+explicacion:
+  es: Por eso compensa arreglar los botones diminutos antes que hacer enormes los que ya van bien. Es
+    el límite de las [[consecuencias-de-fitts|consecuencias de Fitts]].
+  en: That is why it pays to fix tiny buttons before making huge those that already work. It is the limit
+    of the [[consecuencias-de-fitts|consequences of Fitts's law]].

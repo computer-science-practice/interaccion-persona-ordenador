@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- ley-de-fitts
+enunciado:
+  es: Un botón mide 50 px y está a 150 px. ¿Cuánto vale el índice de dificultad, `log2(D / W + 1)`? Escribe
+    solo el número.
+  en: A button is 50 px wide and 150 px away. What is the index of difficulty, `log2(D / W + 1)`? Write
+    only the number.
+respuestas:
+  es:
+  - '2'
+  en:
+  - '2'
+pistas:
+- es: Primero `D / W + 1`; después, cuántas veces se multiplica 2.
+  en: First `D / W + 1`; then, how many times 2 is multiplied.
+explicacion:
+  es: 150 / 50 + 1 = 4, y `log2(4) = 2`, porque 2 × 2 = 4. Así se calcula la [[ley-de-fitts|dificultad]].
+  en: 150 / 50 + 1 = 4, and `log2(4) = 2`, because 2 × 2 = 4. That is how [[ley-de-fitts|difficulty]]
+    is worked out.

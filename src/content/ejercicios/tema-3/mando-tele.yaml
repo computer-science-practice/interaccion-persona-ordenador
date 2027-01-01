@@ -1,0 +1,34 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- consecuencias-de-fitts
+enunciado:
+  es: Mira un mando a distancia (o recuérdalo) y di un botón bien colocado y otro mal colocado, según
+    la ley de Fitts.
+  en: Look at a remote control (or remember one) and name one well-placed button and one badly placed
+    one, according to Fitts's law.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 60
+criterios:
+- es: Nombra dos botones concretos
+  en: Names two specific buttons
+- es: Usa el tamaño o la distancia para razonar
+  en: Uses size or distance in the reasoning
+- es: Dice cuánto se usa cada uno
+  en: Says how often each is used
+ejemplo:
+  es: 'El del volumen está bien: es grande, queda bajo el pulgar y lo uso a todas horas. El de cambiar
+    de entrada está pegado al de apagar y es igual de pequeño, así que más de una vez he apagado la tele
+    sin querer.'
+  en: 'The volume one is fine: it is big, sits under my thumb and I use it all the time. The one for changing
+    input is right next to the power button and just as small, so more than once I have switched the TV
+    off by accident.'
+pistas:
+- es: ¿Cuál pulsas sin mirar?
+  en: Which one do you press without looking?
+explicacion:
+  es: 'Une cada juicio a un dato: tamaño, distancia y uso.'
+  en: 'It ties each judgement to a fact: size, distance and use.'

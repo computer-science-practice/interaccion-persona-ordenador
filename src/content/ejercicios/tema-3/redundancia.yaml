@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- interaccion-multimodal
+enunciado:
+  es: Un semáforo se pone verde y a la vez pita. ¿Qué ganan con eso las personas?
+  en: A pedestrian light turns green and beeps at the same time. What do people gain from that?
+opciones:
+- texto:
+    es: 'Nada: la misma información dos veces confunde'
+    en: 'Nothing: the same information twice is confusing'
+  porque:
+    es: Aquí refuerza.
+    en: Here it reinforces.
+- texto:
+    es: Que cada canal dice una cosa distinta
+    en: Each channel says something different
+  porque:
+    es: Dicen lo mismo.
+    en: They say the same.
+- texto:
+    es: Se ahorra electricidad al usar dos señales
+    en: Two signals save electricity
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: Quien no lo ve puede oírlo
+    en: Those who cannot see it can hear it
+  correcta: true
+  porque:
+    es: El mismo aviso por dos canales.
+    en: The same notice through two channels.
+pistas:
+- es: ¿Y si alguien mira el móvil al cruzar?
+  en: What if someone is looking at their phone?
+explicacion:
+  es: Es redundancia, y en la interacción [[interaccion-multimodal|multimodal]] es una virtud.
+  en: That is redundancy, and in [[interaccion-multimodal|multimodal]] interaction it is a virtue.

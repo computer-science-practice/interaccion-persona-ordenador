@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- elegir-estilo
+enunciado:
+  es: Una mecánica tiene las manos llenas de grasa y los ojos en el motor. Necesita saber la siguiente
+    pieza que toca cambiar. ¿Qué le conviene?
+  en: A mechanic has her hands covered in grease and her eyes on the engine. She needs to know the next
+    part to change. What suits her?
+opciones:
+- texto:
+    es: Un formulario con el número de la pieza
+    en: A form with the part number
+  porque:
+    es: No lo sabe, y hay que escribir.
+    en: She does not know it, and would have to type.
+- texto:
+    es: Un menú en una pantalla táctil junto al motor
+    en: A menu on a touch screen next to the engine
+  porque:
+    es: La llenaría de grasa.
+    en: It would get covered in grease.
+- texto:
+    es: Preguntarlo por voz y oír la respuesta
+    en: Asking by voice and hearing the answer
+  correcta: true
+  porque:
+    es: Ni manos ni ojos.
+    en: No hands, no eyes.
+- texto:
+    es: Una línea de órdenes con un teclado pequeño
+    en: A command line with a small keyboard
+  porque:
+    es: Hacen falta manos limpias.
+    en: It needs clean hands.
+pistas:
+- es: ¿Qué sentidos tiene libres?
+  en: Which senses are free?
+explicacion:
+  es: El contexto manda al [[elegir-estilo|elegir el estilo]].
+  en: Context rules when [[elegir-estilo|choosing the style]].

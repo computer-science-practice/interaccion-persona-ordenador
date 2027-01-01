@@ -1,0 +1,66 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- elegir-estilo
+enunciado:
+  es: ¿Qué estilo conviene a cada caso?
+  en: Which style suits each case?
+grupos:
+- id: me
+  nombre:
+    es: Menú
+    en: Menu
+- id: fo
+  nombre:
+    es: Formulario
+    en: Form
+- id: ma
+  nombre:
+    es: Manipulación directa
+    en: Direct manipulation
+- id: or
+  nombre:
+    es: Órdenes o atajos
+    en: Commands or shortcuts
+elementos:
+- texto:
+    es: Colocar los muebles en el plano de un salón
+    en: Placing furniture on a living room plan
+  grupo: ma
+  porque:
+    es: Objetos que se ven y se mueven.
+    en: Objects you see and move.
+- texto:
+    es: Quien corrige textos ocho horas al día aplica el mismo cambio
+    en: Someone editing texts eight hours a day applies the same change
+  grupo: or
+  porque:
+    es: Experta y repetitivo.
+    en: An expert, and repetitive.
+- texto:
+    es: Recortar una foto
+    en: Cropping a photo
+  grupo: ma
+  porque:
+    es: Se mueven los bordes sobre la foto.
+    en: You move the edges on the photo.
+- texto:
+    es: Inscribirse en un campamento, con doce datos
+    en: Signing up for a camp, with twelve pieces of data
+  grupo: fo
+  porque:
+    es: Muchos datos seguidos.
+    en: A lot of data in a row.
+- texto:
+    es: Alguien saca la entrada del zoo por primera vez
+    en: Someone gets a zoo ticket for the first time
+  grupo: me
+  porque:
+    es: Ve las opciones y elige.
+    en: They see the options and choose.
+pistas:
+- es: Frecuencia, datos y si hay algo que se ve.
+  en: Frequency, data and whether there is something to see.
+explicacion:
+  es: Son las preguntas para [[elegir-estilo|elegir estilo]].
+  en: Those are the questions for [[elegir-estilo|choosing a style]].

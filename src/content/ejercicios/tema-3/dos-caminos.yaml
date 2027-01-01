@@ -1,0 +1,32 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- elegir-estilo
+enunciado:
+  es: Piensa en un programa que ofrezca dos formas de hacer lo mismo. ¿Quién usa cada una y por qué?
+  en: Think of a program that offers two ways of doing the same thing. Who uses each and why?
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 60
+criterios:
+- es: Las dos formas hacen lo mismo
+  en: Both ways do the same thing
+- es: Son de estilos distintos
+  en: They are of different styles
+- es: Dice a qué tipo de persona le va cada una
+  en: Says what kind of person each suits
+ejemplo:
+  es: En el editor de textos puedo copiar desde el menú o con Ctrl y C. Mi padre usa el menú, porque lo
+    ve escrito y escribe poco. Yo uso el teclado, porque copio cosas cada minuto y no quiero soltar las
+    manos.
+  en: In the text editor I can copy from the menu or with Ctrl and C. My father uses the menu, because
+    he sees it written there and he writes little. I use the keyboard, because I copy things every minute
+    and do not want to move my hands.
+pistas:
+- es: Menú y atajo es la pareja más común.
+  en: Menu and shortcut is the most common pair.
+explicacion:
+  es: Explica la diferencia por cuánto lo usa cada uno.
+  en: It explains the difference by how often each uses it.

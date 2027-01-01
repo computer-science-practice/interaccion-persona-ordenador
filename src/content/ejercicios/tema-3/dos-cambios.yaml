@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- elegir-estilo
+- consecuencias-de-fitts
+enunciado:
+  es: En un almacén se cuentan cajas con una tableta, de pie y con guantes. Ahora hay que escribir el
+    número con un teclado en pantalla de teclas pequeñas. ¿Qué cambio ataca las dos dificultades, los
+    guantes y el teclear?
+  en: In a warehouse, boxes are counted with a tablet, standing and with gloves on. Right now the number
+    is typed on an on-screen keyboard with small keys. Which change tackles both difficulties, the gloves
+    and the typing?
+opciones:
+- texto:
+    es: El mismo teclado, con las teclas de colores distintos
+    en: The same keyboard, with keys in different colours
+  porque:
+    es: Siguen siendo pequeñas.
+    en: They are still small.
+- texto:
+    es: Un menú con todos los números del 0 al 500 para elegir
+    en: A menu with every number from 0 to 500 to choose from
+  porque:
+    es: Es peor que teclear.
+    en: It is worse than typing.
+- texto:
+    es: Dos botones enormes, + y −, desde la cantidad esperada
+    en: Two huge buttons, + and −, starting from the expected amount
+  correcta: true
+  porque:
+    es: Casi nunca hay que teclear, y se aciertan con guantes.
+    en: Typing is hardly ever needed, and they can be hit with gloves on.
+- texto:
+    es: Un formulario con más datos, para aprovechar el viaje
+    en: A form with more data, to make the most of the trip
+  porque:
+    es: Más teclear.
+    en: More typing.
+pistas:
+- es: Grande y sin escribir.
+  en: Big and without typing.
+explicacion:
+  es: Lo mejor es que el caso normal no necesite hacer nada, y que lo demás sea [[consecuencias-de-fitts|grande]].
+  en: Ideally the normal case needs no action, and everything else is [[consecuencias-de-fitts|big]].

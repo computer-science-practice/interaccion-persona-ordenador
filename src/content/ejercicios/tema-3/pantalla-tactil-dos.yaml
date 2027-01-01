@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- dispositivos-de-entrada
+- dispositivos-de-salida
+enunciado:
+  es: Una pantalla táctil es un dispositivo…
+  en: A touch screen is a device for…
+opciones:
+- texto:
+    es: Solo de entrada, porque se toca con el dedo
+    en: Input only, because you touch it with your finger
+  porque:
+    es: También enseña.
+    en: It shows things too.
+- texto:
+    es: Solo de salida, porque enseña imágenes
+    en: Output only, because it shows images
+  porque:
+    es: También recibe.
+    en: It receives too.
+- texto:
+    es: Ni de entrada ni de salida
+    en: Neither input nor output
+  porque:
+    es: Hace las dos cosas.
+    en: It does both.
+- texto:
+    es: De entrada y de salida
+    en: Both input and output
+  correcta: true
+  porque:
+    es: Enseña y recibe toques.
+    en: It shows things and receives touches.
+pistas:
+- es: ¿Qué hace cuando la miras? ¿Y cuando la tocas?
+  en: What does it do when you look at it? And when you touch it?
+explicacion:
+  es: Junta las dos cosas en el mismo sitio, y por eso la entrada es [[entrada-directa-e-indirecta|directa]].
+  en: It brings both together in the same place, and that is why the input is [[entrada-directa-e-indirecta|direct]].

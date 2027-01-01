@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estilos-de-interaccion
+enunciado:
+  es: 'Para dar de alta un libro se rellenan huecos con su nombre: título, autor, año. ¿Qué estilo es?'
+  en: 'To add a book you fill in named gaps: title, author, year. Which style is it?'
+opciones:
+- texto:
+    es: Menú de selección
+    en: Selection menu
+  porque:
+    es: No se elige entre opciones.
+    en: You do not choose between options.
+- texto:
+    es: Formulario
+    en: Form
+  correcta: true
+  porque:
+    es: Varios datos en huecos.
+    en: Several pieces of data in gaps.
+- texto:
+    es: Lenguaje natural
+    en: Natural language
+  porque:
+    es: No se escribe una frase.
+    en: You do not write a sentence.
+- texto:
+    es: Manipulación directa
+    en: Direct manipulation
+  porque:
+    es: No se coge nada.
+    en: Nothing is picked up.
+pistas:
+- es: Se parece a un impreso de papel.
+  en: It looks like a paper form.
+explicacion:
+  es: El [[rellenar-formularios|formulario]] enseña qué datos hacen falta.
+  en: The [[rellenar-formularios|form]] shows which data is needed.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lenguaje-natural
+enunciado:
+  es: 'Alguien escribe a un asistente: "Cámbiame la cita a la semana que viene". ¿Cuál es el problema?'
+  en: 'Someone writes to an assistant: "Move my appointment to next week". What is the problem?'
+opciones:
+- texto:
+    es: Debería escribirse en mayúsculas
+    en: It should be written in capitals
+  porque:
+    es: Da igual.
+    en: It makes no difference.
+- texto:
+    es: 'Ninguno: no hace falta saber nada más'
+    en: 'None: nothing else is needed'
+  porque:
+    es: Falta el día.
+    en: The day is missing.
+- texto:
+    es: 'Es ambiguo: falta el día'
+    en: 'It is ambiguous: the day is missing'
+  correcta: true
+  porque:
+    es: La semana tiene varios.
+    en: A week has several.
+- texto:
+    es: Es demasiado largo para que un programa lo lea
+    en: It is too long for a program to read
+  porque:
+    es: Es una frase corta.
+    en: It is a short sentence.
+pistas:
+- es: ¿Podrías hacerlo tú con ese dato?
+  en: Could you do it yourself with that information?
+explicacion:
+  es: El [[lenguaje-natural|lenguaje natural]] es cómodo, pero deja huecos. Hay que preguntar o repetir
+    lo entendido.
+  en: '[[lenguaje-natural|Natural language]] is convenient, but it leaves gaps. You have to ask or repeat
+    what was understood.'

@@ -1,0 +1,9 @@
+nombre: { es: "Consecuencias de la ley de Fitts", en: "Consequences of Fitts's law" }
+tipo: regla
+definicion:
+  es: "Lo frecuente, grande y cerca; lo que va seguido, junto; con ratón, los bordes se alcanzan fácil; lo peligroso, lejos."
+  en: "Frequent things, big and close; consecutive things, together; with a mouse, edges are easy to reach; dangerous things, far away."
+relacionados: [ley-de-fitts]
+errores:
+  - es: "Aplicar lo de los bordes al dedo: en una pantalla táctil nada lo frena."
+    en: "Applying the edge rule to fingers: on a touch screen nothing stops them."

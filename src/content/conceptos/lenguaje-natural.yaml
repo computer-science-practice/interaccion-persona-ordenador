@@ -1,0 +1,9 @@
+nombre: { es: "Lenguaje natural", en: "Natural language" }
+tipo: definicion
+definicion:
+  es: "Estilo en el que se pide con frases normales, escritas o habladas."
+  en: "A style in which you ask in ordinary sentences, typed or spoken."
+relacionados: [interfaz-de-voz, estilos-de-interaccion]
+errores:
+  - es: "Hacer lo que se ha entendido sin repetirlo antes, aunque la frase sea ambigua."
+    en: "Acting on what was understood without repeating it first, even if the sentence is ambiguous."

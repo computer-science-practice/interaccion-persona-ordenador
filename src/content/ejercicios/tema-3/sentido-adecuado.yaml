@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- dispositivos-de-salida
+enunciado:
+  es: En una biblioteca en silencio, el móvil quiere avisar a su dueña de que es la hora, sin molestar.
+    ¿Qué salida es mejor?
+  en: In a silent library, a phone wants to tell its owner that it is time, without disturbing anyone.
+    Which output is best?
+opciones:
+- texto:
+    es: Una vibración corta
+    en: A short vibration
+  correcta: true
+  porque:
+    es: Solo la nota ella.
+    en: Only she feels it.
+- texto:
+    es: Un pitido, aunque sea flojo
+    en: A beep, even a quiet one
+  porque:
+    es: Lo oyen los demás.
+    en: Others hear it.
+- texto:
+    es: Una voz que lee la hora
+    en: A voice reading the time
+  porque:
+    es: Molesta.
+    en: It disturbs people.
+- texto:
+    es: Un mensaje en la pantalla, que está boca abajo
+    en: A message on the screen, which is face down
+  porque:
+    es: No lo ve.
+    en: She does not see it.
+pistas:
+- es: ¿Qué sentido es privado?
+  en: Which sense is private?
+explicacion:
+  es: 'Cada [[dispositivos-de-salida|salida]] falla en un contexto distinto: el sonido, en el silencio.'
+  en: 'Each [[dispositivos-de-salida|output]] fails in a different context: sound fails in silence.'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- interaccion-multimodal
+- dispositivos-de-salida
+enunciado:
+  es: Se diseña el aviso de que a una persona le toca pasar a consulta, en una sala con gente mayor, alguna
+    sorda y alguna ciega. ¿Qué dos canales cubren juntos a todas?
+  en: A notice is being designed to tell people it is their turn, in a waiting room with older people,
+    some deaf and some blind. Which two channels together cover everyone?
+opciones:
+- texto:
+    es: Pantalla con letra grande y voz que dice el turno
+    en: A screen with large type and a voice calling the number
+  correcta: true
+  porque:
+    es: Quien no ve, oye; quien no oye, ve.
+    en: Those who cannot see, hear; those who cannot hear, see.
+- texto:
+    es: Una voz que dice el turno y una campana antes de hablar
+    en: A voice calling the number and a bell before it speaks
+  porque:
+    es: Los dos son para el oído.
+    en: Both are for hearing.
+- texto:
+    es: Dos pantallas, una a cada lado de la sala
+    en: Two screens, one on each side of the room
+  porque:
+    es: Las dos son para la vista.
+    en: Both are for sight.
+- texto:
+    es: Pantalla con letra grande y una luz que parpadea al cambiar
+    en: A screen with large type and a light that flashes on each change
+  porque:
+    es: Los dos son para la vista.
+    en: Both are for sight.
+pistas:
+- es: Tienen que ser de sentidos distintos.
+  en: They have to use different senses.
+explicacion:
+  es: Dos [[dispositivos-de-salida|salidas]] del mismo sentido no se cubren una a otra.
+  en: Two [[dispositivos-de-salida|outputs]] for the same sense do not cover for each other.

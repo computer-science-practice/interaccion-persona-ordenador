@@ -1,0 +1,6 @@
+nombre: { es: "Dispositivos de entrada", en: "Input devices" }
+tipo: definicion
+definicion:
+  es: "Aparatos que llevan información de la persona al sistema: para escribir, para señalar o para captar."
+  en: "Devices that take information from the person to the system: for typing, pointing or sensing."
+relacionados: [dispositivos-de-salida, entrada-directa-e-indirecta]

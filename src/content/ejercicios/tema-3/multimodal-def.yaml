@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- interaccion-multimodal
+enunciado:
+  es: El aviso de una lavadora suena y además enciende una luz. ¿Cómo se llama una interacción que usa
+    varios canales?
+  en: A washing machine's alert beeps and also turns on a light. What do you call an interaction that
+    uses several channels?
+respuestas:
+  es:
+  - multimodal
+  - interacción multimodal
+  en:
+  - multimodal
+  - multimodal interaction
+pistas:
+- es: '"Multi" y "modo".'
+  en: '"Multi" and "mode".'
+explicacion:
+  es: En una interacción [[interaccion-multimodal|multimodal]], si no se oye, se ve.
+  en: In a [[interaccion-multimodal|multimodal]] interaction, if you cannot hear it, you can see it.

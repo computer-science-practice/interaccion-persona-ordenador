@@ -1,0 +1,63 @@
+tipo: test
+dificultad: media
+conceptos:
+- consecuencias-de-fitts
+enunciado:
+  es: En esta pantalla, Rubén pulsa "Seguir" con el pulgar de la mano que sujeta el móvil. ¿Qué cambio
+    reduce más el tiempo de llegar?
+  en: On this screen, Rubén presses "Continue" with the thumb of the hand holding the phone. Which change
+    cuts the time to reach it most?
+figura:
+  diagrama:
+    tipo: pantalla
+    aparato: movil
+    nombre: Pedir cita|Book
+    partes:
+    - tipo: fila
+      alinea: derecha
+      partes:
+      - tipo: boton
+        texto: Seguir|Go on
+        alto: 24.0
+        tam: 12.0
+    - tipo: titulo
+      texto: Elige la hora|Choose the time
+    - tipo: lista
+      items:
+      - '9:00'
+      - '9:20'
+      - '9:40'
+      - '10:00'
+      activa: 1.0
+opciones:
+- texto:
+    es: Ponerlo debajo de la lista y a todo lo ancho
+    en: Putting it below the list and full width
+  correcta: true
+  porque:
+    es: Más cerca del pulgar y más grande.
+    en: Closer to the thumb and bigger.
+- texto:
+    es: Escribir "CONTINUAR" en mayúsculas
+    en: Writing "CONTINUE" in capitals
+  porque:
+    es: El tamaño apenas cambia.
+    en: The size hardly changes.
+- texto:
+    es: Pasarlo a la esquina de arriba a la izquierda
+    en: Moving it to the top left corner
+  porque:
+    es: Está más lejos todavía.
+    en: It is even further.
+- texto:
+    es: Ponerle un color más vivo y una sombra debajo
+    en: Giving it a brighter colour and a shadow underneath
+  porque:
+    es: Se ve mejor, pero está igual de lejos.
+    en: It is easier to see, but just as far.
+pistas:
+- es: Cerca y grande.
+  en: Close and big.
+explicacion:
+  es: Distancia y ancho son lo que cuenta en la [[consecuencias-de-fitts|ley de Fitts]].
+  en: Distance and width are what counts in [[consecuencias-de-fitts|Fitts's law]].

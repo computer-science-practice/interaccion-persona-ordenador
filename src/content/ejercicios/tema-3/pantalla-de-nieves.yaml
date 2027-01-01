@@ -1,0 +1,46 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- elegir-estilo
+- consecuencias-de-fitts
+enunciado:
+  es: Nieves gestiona 200 citas al día con esta pantalla. Propón tres cambios para que tarde menos, cada
+    uno con su razón.
+  en: Nieves handles 200 appointments a day with this screen. Suggest three changes to make her faster,
+    each with its reason.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 80
+  max: 160
+criterios:
+- es: Los tres cambios son concretos y se ven en la pantalla
+  en: The three changes are specific and refer to the screen
+- es: Al menos uno usa la ley de Fitts
+  en: At least one uses Fitts's law
+- es: Al menos uno es un atajo u otro estilo para quien ya sabe
+  en: At least one is a shortcut or another style for experts
+- es: Cada uno lleva su razón, ligada a que se repite 200 veces
+  en: Each has its reason, tied to being repeated 200 times
+ejemplo:
+  es: 'Primero, juntaría "Guardar" y "Siguiente", que van siempre seguidos y están en lados opuestos:
+    mejor aún, un solo botón "Guardar y siguiente". Segundo, pondría un atajo de teclado para ese botón.
+    Nieves ya tiene las manos en el teclado al escribir el apellido, y soltar el teclado para coger el
+    ratón 200 veces es lo que más tiempo le quita. Tercero, dejaría puesto el último día usado y, en vez
+    de un desplegable, enseñaría una fila con los próximos días para pulsarlos, porque casi todas las
+    citas son de esa semana. No agrandaría todo: la pantalla es para una experta, y lo que le sobra son
+    viajes, no falta de tamaño.'
+  en: 'First, I would put "Save" and "Next" together, since they are always pressed in sequence and are
+    on opposite sides: even better, a single "Save and next" button. Second, I would add a keyboard shortcut
+    for that button. Nieves already has her hands on the keyboard when typing the surname, and letting
+    go of it to take the mouse 200 times is what costs her most. Third, I would keep the last day used
+    and, instead of a drop-down, show a row with the next few days to press, because almost all appointments
+    are for that week. I would not enlarge everything: the screen is for an expert, and what she has too
+    much of is trips, not small sizes.'
+pistas:
+- es: Cuenta los viajes entre el teclado y el ratón.
+  en: Count the trips between keyboard and mouse.
+explicacion:
+  es: 'Ataca lo que se repite: la distancia, el cambio de aparato y lo que se vuelve a elegir cada vez.'
+  en: 'It tackles what is repeated: distance, switching device and choosing the same thing again each
+    time.'

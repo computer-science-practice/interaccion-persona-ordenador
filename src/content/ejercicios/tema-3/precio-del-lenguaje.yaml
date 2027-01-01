@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- lenguaje-natural
+- elegir-estilo
+enunciado:
+  es: En una tienda de café, un asistente permite pedir escribiendo una frase. La clientela habitual pide
+    siempre lo mismo y lo encuentra lento. ¿Por qué?
+  en: In a coffee shop, an assistant lets you order by writing a sentence. Regular customers always order
+    the same thing and find it slow. Why?
+opciones:
+- texto:
+    es: El lenguaje natural obliga a aprender órdenes exactas
+    en: Natural language forces you to learn exact commands
+  porque:
+    es: Es lo contrario.
+    en: It is the opposite.
+- texto:
+    es: La voz no funciona en sitios con ruido
+    en: Voice does not work in noisy places
+  porque:
+    es: Se escribe, no se habla.
+    en: They write, they do not talk.
+- texto:
+    es: El asistente no entiende las frases de la clientela
+    en: The assistant does not understand the customers' sentences
+  porque:
+    es: No se dice que falle.
+    en: Nothing says it fails.
+- texto:
+    es: Escribir la frase cuesta más que pulsar "Lo de siempre"
+    en: Writing the sentence takes longer than pressing "The usual"
+  correcta: true
+  porque:
+    es: Para lo repetido, un botón gana.
+    en: For repeated things, a button wins.
+pistas:
+- es: Cuenta las pulsaciones en cada caso.
+  en: Count the key presses in each case.
+explicacion:
+  es: El [[lenguaje-natural|lenguaje natural]] no exige aprender, pero no siempre es el camino más corto.
+  en: '[[lenguaje-natural|Natural language]] needs no learning, but it is not always the shortest path.'

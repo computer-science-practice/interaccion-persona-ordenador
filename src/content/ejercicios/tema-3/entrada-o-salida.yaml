@@ -1,0 +1,68 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- dispositivos-de-entrada
+- dispositivos-de-salida
+enunciado:
+  es: ¿Cada cosa es de entrada o de salida?
+  en: Is each thing for input or output?
+grupos:
+- id: en
+  nombre:
+    es: Entrada
+    en: Input
+- id: sa
+  nombre:
+    es: Salida
+    en: Output
+elementos:
+- texto:
+    es: Lector de huella
+    en: Fingerprint reader
+  grupo: en
+  porque:
+    es: Recoge un dato de la persona.
+    en: It collects a piece of data from the person.
+- texto:
+    es: Micrófono
+    en: Microphone
+  grupo: en
+  porque:
+    es: La persona habla y el sistema recibe.
+    en: The person talks and the system receives.
+- texto:
+    es: Motor de vibración
+    en: Vibration motor
+  grupo: sa
+  porque:
+    es: El sistema avisa por el tacto.
+    en: The system gives notice through touch.
+- texto:
+    es: Línea braille
+    en: Braille display
+  grupo: sa
+  porque:
+    es: Enseña el texto con puntos.
+    en: It shows the text with dots.
+- texto:
+    es: Altavoz
+    en: Speaker
+  grupo: sa
+  porque:
+    es: El sistema suena y la persona oye.
+    en: The system sounds and the person hears.
+- texto:
+    es: Cámara que lee un código
+    en: Camera that reads a code
+  grupo: en
+  porque:
+    es: Mete información.
+    en: It puts information in.
+pistas:
+- es: ¿Hacia dónde va la información?
+  en: Which way does the information go?
+explicacion:
+  es: '[[dispositivos-de-entrada|Entrada]]: de la persona al sistema. [[dispositivos-de-salida|Salida]]:
+    al revés.'
+  en: '[[dispositivos-de-entrada|Input]]: from the person to the system. [[dispositivos-de-salida|Output]]:
+    the other way round.'

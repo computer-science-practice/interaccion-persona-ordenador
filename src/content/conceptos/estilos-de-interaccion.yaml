@@ -1,0 +1,6 @@
+nombre: { es: "Estilos de interacción", en: "Interaction styles" }
+tipo: definicion
+definicion:
+  es: "Las formas de tratar con un programa: órdenes, menús, formularios, lenguaje natural y manipulación directa."
+  en: "The ways of dealing with a program: commands, menus, forms, natural language and direct manipulation."
+relacionados: [linea-de-ordenes, menus-de-seleccion, rellenar-formularios, lenguaje-natural, manipulacion-directa]

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- entrada-directa-e-indirecta
+enunciado:
+  es: ¿Cuál es un ejemplo de entrada indirecta?
+  en: Which is an example of indirect input?
+opciones:
+- texto:
+    es: Ampliar un mapa con dos dedos
+    en: Zooming a map with two fingers
+  porque:
+    es: Se toca el mapa.
+    en: You touch the map.
+- texto:
+    es: Firmar con un lápiz sobre la pantalla de una tableta
+    en: Signing with a stylus on a tablet's screen
+  porque:
+    es: Se escribe en el propio sitio.
+    en: You write on the very spot.
+- texto:
+    es: Pulsar un botón dibujado en el móvil
+    en: Pressing a button drawn on the phone
+  porque:
+    es: Se toca el botón.
+    en: You touch the button.
+- texto:
+    es: Mover el puntero con un ratón
+    en: Moving the pointer with a mouse
+  correcta: true
+  porque:
+    es: La mano va por la mesa y el puntero, por la pantalla.
+    en: The hand moves on the desk and the pointer on the screen.
+pistas:
+- es: ¿En cuál la mano y el objeto están en sitios distintos?
+  en: In which one are the hand and the object in different places?
+explicacion:
+  es: La [[entrada-directa-e-indirecta|indirecta]] se aprende, pero no tapa lo que se señala.
+  en: '[[entrada-directa-e-indirecta|Indirect]] input has to be learnt, but it does not cover what you
+    point at.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- dispositivos-de-entrada
+enunciado:
+  es: Para dar de alta un medicamento hay que copiar 13 cifras de la caja. ¿Qué entrada ahorra más trabajo
+    y errores?
+  en: To register a medicine you have to copy 13 digits from the box. Which input saves the most work
+    and mistakes?
+opciones:
+- texto:
+    es: Elegir cada cifra en un menú
+    en: Choosing each digit from a menu
+  porque:
+    es: 13 menús.
+    en: 13 menus.
+- texto:
+    es: Dictar las 13 cifras una a una en voz alta
+    en: Dictating the 13 digits one by one
+  porque:
+    es: Se puede entender mal.
+    en: They can be misheard.
+- texto:
+    es: Leer el código de barras con la cámara
+    en: Reading the barcode with the camera
+  correcta: true
+  porque:
+    es: No se copia nada.
+    en: Nothing is copied.
+- texto:
+    es: Un teclado con las teclas más grandes
+    en: A keyboard with bigger keys
+  porque:
+    es: Hay que copiar igual.
+    en: You still have to copy.
+pistas:
+- es: La cifra ya está escrita en la caja.
+  en: The number is already written on the box.
+explicacion:
+  es: Los dispositivos que [[dispositivos-de-entrada|captan]] evitan teclear lo que ya existe.
+  en: Devices that [[dispositivos-de-entrada|sense]] save typing what already exists.

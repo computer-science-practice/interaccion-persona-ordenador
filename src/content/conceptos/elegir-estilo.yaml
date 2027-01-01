@@ -1,0 +1,6 @@
+nombre: { es: "Elegir el estilo", en: "Choosing the style" }
+tipo: metodo
+definicion:
+  es: "Mirar cuánto se usa, si la tarea es sobre algo que se ve, cuántos datos pide y si hay manos y ojos libres."
+  en: "Look at how often it is used, whether the task is about something visible, how much data it needs and whether hands and eyes are free."
+relacionados: [estilos-de-interaccion, contexto-de-uso]

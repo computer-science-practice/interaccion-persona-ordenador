@@ -1,0 +1,43 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- estilos-de-interaccion
+- dispositivos-de-salida
+enunciado:
+  es: 'Diseña cómo se trata con una máquina de billetes de tren: qué estilo o estilos usaría y qué salidas,
+    aparte de la pantalla. Justifícalo.'
+  en: 'Design how people deal with a train ticket machine: which style or styles it would use and which
+    outputs, besides the screen. Justify it.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 60
+  max: 120
+criterios:
+- es: Elige estilos del tema y dice para qué parte sirve cada uno
+  en: Chooses styles from the topic and says which part each is for
+- es: 'Piensa en quién la usa: prisa, primera vez, distintas capacidades'
+  en: 'Thinks about who uses it: hurry, first time, different abilities'
+- es: Añade una salida que no sea la vista y dice para qué
+  en: Adds an output other than sight and says what for
+- es: Las razones salen del contexto
+  en: The reasons come from the context
+ejemplo:
+  es: 'Usaría menús grandes para lo habitual: los cinco destinos más pedidos, ida o vuelta, cuántas personas.
+    Mucha gente la usa por primera vez y con prisa, y un menú no obliga a saber nada. Para los demás destinos,
+    un campo que propone nombres desde las primeras letras. Añadiría una toma de auriculares con voz,
+    para que una persona ciega pueda comprar sin que los demás la oigan, y teclas físicas, porque una
+    pantalla lisa no se puede palpar. Al salir el billete, un pitido corto: la gente se va mirando el
+    reloj y se lo deja.'
+  en: 'I would use large menus for the usual things: the five most requested destinations, single or return,
+    how many people. Many people use it for the first time and in a hurry, and a menu does not require
+    any knowledge. For the other destinations, a field that suggests names from the first letters. I would
+    add a headphone socket with voice, so that a blind person can buy without others hearing, and physical
+    keys, because a flat screen cannot be felt. When the ticket comes out, a short beep: people leave
+    looking at the clock and forget it.'
+pistas:
+- es: Empieza por quién está delante y cuánto tiempo tiene.
+  en: Start with who is standing there and how much time they have.
+explicacion:
+  es: Cada estilo resuelve una parte, y la salida sonora responde a dos personas distintas.
+  en: Each style solves one part, and the sound output answers two different people.

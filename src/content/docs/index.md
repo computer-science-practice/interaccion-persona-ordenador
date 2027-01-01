@@ -30,7 +30,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 1. [Interacción, usabilidad y experiencia de usuario](temario/tema-1/) · [resumen](resumen/tema-1/) · [ejercicios](ejercicios/tema-1/) · [examen](ejercicios/tema-1/examen/)
 2. [De las órdenes escritas a la voz: un poco de historia](temario/tema-2/) · [resumen](resumen/tema-2/) · [ejercicios](ejercicios/tema-2/) · [examen](ejercicios/tema-2/examen/)
-3. Estilos de interacción y dispositivos
+3. [Estilos de interacción y dispositivos](temario/tema-3/) · [resumen](resumen/tema-3/) · [ejercicios](ejercicios/tema-3/) · [examen](ejercicios/tema-3/examen/)
 
 ### Las personas
 

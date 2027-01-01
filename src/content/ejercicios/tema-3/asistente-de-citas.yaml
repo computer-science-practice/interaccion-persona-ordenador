@@ -1,0 +1,96 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- lenguaje-natural
+enunciado:
+  es: Escribe el diálogo entre Rubén, que dicta con una mano libre, y un asistente que le cambia una cita.
+    Tiene que haber una frase ambigua y el asistente tiene que resolverla bien. Después explica en una
+    o dos frases qué has hecho.
+  en: Write the dialogue between Rubén, who dictates with one hand free, and an assistant that changes
+    his appointment. There must be an ambiguous sentence, and the assistant must handle it well. Then
+    explain in one or two sentences what you did.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 90
+  max: 180
+criterios:
+- es: Una frase de Rubén es ambigua de verdad
+  en: One of Rubén's sentences is really ambiguous
+- es: El asistente pregunta con opciones cortas, no adivina
+  en: The assistant asks with short options and does not guess
+- es: Repite lo que ha entendido antes de cambiar nada
+  en: It repeats what it understood before changing anything
+- es: Al final dice cómo queda la cita
+  en: At the end it says what the appointment is now
+- es: Las frases del asistente se entienden de oído
+  en: The assistant's sentences make sense by ear
+ejemplo:
+  es: 'Rubén: Cámbiame la cita del martes a la semana que viene.
+
+    Asistente: La semana que viene hay hueco el lunes a las 9 y el jueves a las 12. ¿Cuál prefieres?
+
+    Rubén: El jueves.
+
+    Asistente: Entonces, cambio la cita de Leo con enfermería, del martes 14 al jueves 23, a las 12. ¿Lo
+    hago?
+
+    Rubén: Sí.
+
+    Asistente: Hecho. La cita de Leo es el jueves 23 a las 12. Si te equivocas, di "deshacer".
+
+    Lo ambiguo era "la semana que viene", que no dice qué día. El asistente ofrece solo dos huecos, porque
+    de oído no se recuerdan más, y repite el cambio entero antes de hacerlo, para que un malentendido
+    no cueste una cita.'
+  en: 'Rubén: Move my Tuesday appointment to next week.
+
+    Assistant: Next week there is room on Monday at 9 and on Thursday at 12. Which do you prefer?
+
+    Rubén: Thursday.
+
+    Assistant: So I am moving Leo''s appointment with nursing from Tuesday the 14th to Thursday the 23rd,
+    at 12. Shall I do it?
+
+    Rubén: Yes.
+
+    Assistant: Done. Leo''s appointment is on Thursday the 23rd at 12. If you change your mind, say "undo".
+
+    The ambiguous part was "next week", which does not say which day. The assistant offers only two times,
+    because by ear people do not remember more, and it repeats the whole change before making it, so that
+    a misunderstanding does not cost an appointment.'
+pistas:
+- es: '"La semana que viene", "por la tarde", "la otra": hay muchas frases ambiguas.'
+  en: '"Next week", "in the afternoon", "the other one": there are many ambiguous phrases.'
+explicacion:
+  es: Preguntar, repetir y permitir deshacer son las tres defensas contra un malentendido.
+  en: Asking, repeating and allowing undo are the three defences against a misunderstanding.
+figura:
+  diagrama:
+    tipo: pantalla
+    aparato: ordenador
+    nombre: Cita|Appointment
+    partes:
+    - tipo: menu
+      items:
+      - Archivo|File
+      - Citas|Visits
+      - Ayuda|Help
+    - tipo: fila
+      partes:
+      - tipo: campo
+        etiqueta: Apellidos|Surname
+      - tipo: desplegable
+        etiqueta: Día|Day
+        valor: Martes 14|Tue 14
+        ancho: 140.0
+    - tipo: fila
+      alinea: extremos
+      partes:
+      - tipo: boton
+        texto: Guardar|Save
+        alto: 24.0
+        tam: 12.0
+      - tipo: boton
+        texto: Siguiente|Next
+        alto: 24.0
+        tam: 12.0

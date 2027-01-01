@@ -1,0 +1,37 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- ley-de-fitts
+- consecuencias-de-fitts
+enunciado:
+  es: 'Alguien propone: "Según la ley de Fitts, hagamos enormes todos los botones". Contesta con razones.'
+  en: 'Someone suggests: "According to Fitts''s law, let''s make all the buttons huge". Reply with reasons.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 50
+  max: 110
+criterios:
+- es: Reconoce qué tiene de cierto
+  en: Admits what is true in it
+- es: Da al menos dos motivos en contra
+  en: Gives at least two reasons against
+- es: Propone un criterio para decidir el tamaño
+  en: Proposes a criterion for deciding the size
+ejemplo:
+  es: 'Es verdad que a lo grande se llega antes. Pero si todos son enormes, no caben: habrá que desplazarse
+    o pasar de pantalla, y lo que ganamos en puntería lo perdemos en camino. Además, a partir de cierto
+    tamaño apenas se gana nada. Y algunos conviene que cuesten un poco, como "Borrar". Propongo que nadie
+    baje del tamaño que se acierta con el dedo, y que solo sea grande lo que más se usa. Así, además,
+    el tamaño dice qué es importante.'
+  en: 'It is true that big things are reached sooner. But if they are all huge, they do not fit: people
+    will have to scroll or change screens, and what we gain in aim we lose on the way. Besides, beyond
+    a certain size hardly anything is gained. And some of them should take a little effort, such as "Delete".
+    I suggest that none goes below the size a finger can hit, and that only the most used ones are big.
+    That way, size also tells you what is important.'
+pistas:
+- es: ¿Caben? ¿Y los peligrosos?
+  en: Do they fit? And the dangerous ones?
+explicacion:
+  es: 'Usa la propia ley: la distancia crece si no caben, y el ahorro se acaba.'
+  en: 'It uses the law itself: distance grows if they do not fit, and the savings run out.'

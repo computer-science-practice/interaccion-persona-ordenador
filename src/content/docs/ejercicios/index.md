@@ -16,3 +16,4 @@ En los exámenes salen dos, al final, y tampoco cuentan.
 
 1. [Interacción, usabilidad y experiencia de usuario](tema-1/) · [examen](tema-1/examen/)
 2. [De las órdenes escritas a la voz: un poco de historia](tema-2/) · [examen](tema-2/examen/)
+3. [Estilos de interacción y dispositivos](tema-3/) · [examen](tema-3/examen/)

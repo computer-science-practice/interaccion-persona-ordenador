@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- dispositivos-de-salida
+enunciado:
+  es: ¿Qué canal falla en cada situación?
+  en: Which channel fails in each situation?
+grupos:
+- id: vi
+  nombre:
+    es: Vista
+    en: Sight
+- id: oi
+  nombre:
+    es: Oído
+    en: Hearing
+- id: ta
+  nombre:
+    es: Tacto
+    en: Touch
+elementos:
+- texto:
+    es: El móvil vibra dentro de una mochila
+    en: The phone vibrates inside a backpack
+  grupo: ta
+  porque:
+    es: No toca el cuerpo.
+    en: It is not touching the body.
+- texto:
+    es: En un examen, la alarma tiene que estar en silencio
+    en: In an exam, the alarm has to be muted
+  grupo: oi
+  porque:
+    es: No se permite el sonido.
+    en: Sound is not allowed.
+- texto:
+    es: Conduciendo, hay un texto largo en la pantalla del coche
+    en: While driving, there is a long text on the car's screen
+  grupo: vi
+  porque:
+    es: Los ojos están en la carretera.
+    en: The eyes are on the road.
+- texto:
+    es: El aviso sale en un monitor que está en otra habitación
+    en: The alert appears on a monitor in another room
+  grupo: vi
+  porque:
+    es: Nadie lo mira.
+    en: Nobody is looking at it.
+- texto:
+    es: En una obra, el móvil pita
+    en: On a building site, the phone beeps
+  grupo: oi
+  porque:
+    es: El ruido lo tapa.
+    en: The noise drowns it.
+pistas:
+- es: ¿Con qué sentido tendría que llegar el aviso?
+  en: Through which sense would the notice have to arrive?
+explicacion:
+  es: Por eso se combinan las [[dispositivos-de-salida|salidas]].
+  en: That is why [[dispositivos-de-salida|outputs]] are combined.

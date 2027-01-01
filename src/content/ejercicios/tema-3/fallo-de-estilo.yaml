@@ -1,0 +1,65 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- elegir-estilo
+enunciado:
+  es: ¿Qué decisión encaja con quién lo usa y para qué?
+  en: Which decision fits who uses it and what for?
+grupos:
+- id: bi
+  nombre:
+    es: Encaja
+    en: Fits
+- id: 'no'
+  nombre:
+    es: No encaja
+    en: Does not fit
+elementos:
+- texto:
+    es: Un menú de ocho dibujos grandes en una guardería
+    en: A menu with eight big pictures at a nursery
+  grupo: bi
+  porque:
+    es: Aún no leen.
+    en: They cannot read yet.
+- texto:
+    es: Un campo para escribir el color, entre los cuatro que hay
+    en: A field for typing the colour, out of the four available
+  grupo: 'no'
+  porque:
+    es: Con cuatro, mejor un menú.
+    en: With four, a menu is better.
+- texto:
+    es: Un plano para tocar el asiento en un cine
+    en: A seating plan to touch your seat at a cinema
+  grupo: bi
+  porque:
+    es: Es algo que se ve.
+    en: It is something you see.
+- texto:
+    es: Solo voz en la taquilla de un estadio lleno
+    en: Voice only at the ticket office of a full stadium
+  grupo: 'no'
+  porque:
+    es: Hay mucho ruido.
+    en: It is very noisy.
+- texto:
+    es: Órdenes escritas para sacar el tique del aparcamiento
+    en: Typed commands to get a parking ticket
+  grupo: 'no'
+  porque:
+    es: Nadie las sabe.
+    en: Nobody knows them.
+- texto:
+    es: Atajos en el programa de una central de emergencias
+    en: Shortcuts in an emergency call centre's program
+  grupo: bi
+  porque:
+    es: Uso diario y con prisa.
+    en: Daily use, in a hurry.
+pistas:
+- es: Persona, tarea y contexto.
+  en: Person, task and context.
+explicacion:
+  es: Ningún [[elegir-estilo|estilo]] es bueno o malo por sí solo.
+  en: No [[elegir-estilo|style]] is good or bad in itself.

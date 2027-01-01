@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ley-de-fitts
+enunciado:
+  es: Dos botones están a la misma distancia. Uno mide el doble que el otro. ¿A cuál se llega antes?
+  en: Two buttons are at the same distance. One is twice as big as the other. Which is reached sooner?
+opciones:
+- texto:
+    es: Depende del color que tenga cada uno
+    en: It depends on the colour of each
+  porque:
+    es: La ley no habla de color.
+    en: The law does not mention colour.
+- texto:
+    es: A los dos igual
+    en: Both the same
+  porque:
+    es: El tamaño cuenta.
+    en: Size matters.
+- texto:
+    es: Al grande
+    en: The big one
+  correcta: true
+  porque:
+    es: Exige menos puntería.
+    en: It needs less aim.
+- texto:
+    es: Al pequeño
+    en: The small one
+  porque:
+    es: Hay que afinar más.
+    en: You have to be more careful.
+pistas:
+- es: 'La distancia es la misma: queda el tamaño.'
+  en: 'The distance is the same: that leaves the size.'
+explicacion:
+  es: Más ancho, menos índice de dificultad en la [[ley-de-fitts|ley de Fitts]].
+  en: Wider means a lower index of difficulty in [[ley-de-fitts|Fitts's law]].

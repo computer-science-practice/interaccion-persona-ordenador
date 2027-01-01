@@ -1,0 +1,66 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- estilos-de-interaccion
+enunciado:
+  es: ¿De qué estilo es típico cada problema?
+  en: Which style is each problem typical of?
+grupos:
+- id: or
+  nombre:
+    es: Órdenes
+    en: Commands
+- id: me
+  nombre:
+    es: Menús
+    en: Menus
+- id: fo
+  nombre:
+    es: Formularios
+    en: Forms
+- id: ln
+  nombre:
+    es: Lenguaje natural
+    en: Natural language
+elementos:
+- texto:
+    es: No sé cómo se llama lo que quiero hacer
+    en: I do not know the name of what I want to do
+  grupo: or
+  porque:
+    es: Hay que recordarlo.
+    en: You have to remember it.
+- texto:
+    es: Me ha entendido otra cosa
+    en: It understood something else
+  grupo: ln
+  porque:
+    es: Las frases son ambiguas.
+    en: Sentences are ambiguous.
+- texto:
+    es: Hay 60 opciones y no veo la mía
+    en: There are 60 options and I cannot see mine
+  grupo: me
+  porque:
+    es: Demasiado que recorrer.
+    en: Too much to go through.
+- texto:
+    es: Me piden 25 datos y solo quería preguntar una cosa
+    en: I am asked for 25 pieces of data and only wanted to ask one thing
+  grupo: fo
+  porque:
+    es: Demasiados huecos.
+    en: Too many gaps.
+- texto:
+    es: Ya sé lo que quiero y tengo que pasar por cuatro pantallas
+    en: I know what I want and have to go through four screens
+  grupo: me
+  porque:
+    es: No hay atajo.
+    en: There is no shortcut.
+pistas:
+- es: Recordar, buscar, rellenar o explicar.
+  en: Remember, search, fill in or explain.
+explicacion:
+  es: Conocer el punto débil de cada [[estilos-de-interaccion|estilo]] ayuda a compensarlo.
+  en: Knowing the weak point of each [[estilos-de-interaccion|style]] helps make up for it.

@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- consecuencias-de-fitts
+enunciado:
+  es: ¿Verdadero o falso? Con ratón, la esquina de la pantalla es uno de los sitios más fáciles de alcanzar.
+  en: True or false? With a mouse, the corner of the screen is one of the easiest places to reach.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Qué pasa con el puntero si te pasas?
+  en: What happens to the pointer if you overshoot?
+explicacion:
+  es: 'El borde frena el puntero: no hace falta puntería. Es una de las [[consecuencias-de-fitts|consecuencias
+    de Fitts]].'
+  en: 'The edge stops the pointer: no aim is needed. It is one of the [[consecuencias-de-fitts|consequences
+    of Fitts''s law]].'

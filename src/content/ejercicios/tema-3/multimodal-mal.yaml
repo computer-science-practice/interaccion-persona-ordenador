@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- interaccion-multimodal
+enunciado:
+  es: Un cajero dice en voz alta la cantidad que se saca, además de mostrarla. ¿Es una buena redundancia?
+  en: A cash machine says out loud the amount being withdrawn, as well as showing it. Is this good redundancy?
+opciones:
+- texto:
+    es: Sí, si se dice muy deprisa para que no se entienda
+    en: Yes, if it is said very fast so that nobody understands
+  porque:
+    es: Entonces no sirve.
+    en: Then it is useless.
+- texto:
+    es: 'No por el altavoz: lo oye quien está detrás. Con auriculares, sí'
+    en: 'Not through the speaker: those behind hear it. With headphones, yes'
+  correcta: true
+  porque:
+    es: El segundo canal tiene que encajar con el contexto.
+    en: The second channel has to fit the context.
+- texto:
+    es: 'Sí: cuantos más canales se usen, mejor es siempre la interfaz'
+    en: 'Yes: the more channels used, the better the interface always is'
+  porque:
+    es: Depende de dónde y qué se dice.
+    en: It depends on where and what is said.
+- texto:
+    es: 'No: dar la misma información dos veces está mal siempre'
+    en: 'No: giving the same information twice is always wrong'
+  porque:
+    es: En un semáforo es útil.
+    en: At a traffic light it is useful.
+pistas:
+- es: ¿Quién más está delante del cajero?
+  en: Who else is near the cash machine?
+explicacion:
+  es: La [[interaccion-multimodal|redundancia]] ayuda, y aquí hace falta para quien no ve; lo que falla
+    es que sea pública.
+  en: '[[interaccion-multimodal|Redundancy]] helps, and here those who cannot see need it; what fails
+    is that it is public.'

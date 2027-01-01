@@ -1,0 +1,6 @@
+nombre: { es: "Dispositivos de salida", en: "Output devices" }
+tipo: definicion
+definicion:
+  es: "Aparatos que llevan información del sistema a la persona, por la vista, el oído o el tacto."
+  en: "Devices that take information from the system to the person, through sight, hearing or touch."
+relacionados: [dispositivos-de-entrada, interaccion-multimodal]

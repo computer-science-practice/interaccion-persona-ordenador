@@ -1,0 +1,69 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- estilos-de-interaccion
+enunciado:
+  es: ¿Qué estilo de interacción es cada acción?
+  en: Which interaction style is each action?
+grupos:
+- id: me
+  nombre:
+    es: Menú
+    en: Menu
+- id: ma
+  nombre:
+    es: Manipulación directa
+    en: Direct manipulation
+- id: ln
+  nombre:
+    es: Lenguaje natural
+    en: Natural language
+elementos:
+- texto:
+    es: Mover una foto a otro álbum arrastrándola
+    en: Moving a photo to another album by dragging it
+  grupo: ma
+  porque:
+    es: Se coge el objeto.
+    en: You pick up the object.
+- texto:
+    es: Estirar una cita en la agenda para que dure más
+    en: Stretching an appointment in the calendar so that it lasts longer
+  grupo: ma
+  porque:
+    es: Se actúa sobre la cita.
+    en: You act on the appointment.
+- texto:
+    es: Pulsar 1 para entradas o 2 para visitas en un cajero de museo
+    en: Pressing 1 for tickets or 2 for tours on a museum machine
+  grupo: me
+  porque:
+    es: Se elige entre dos.
+    en: You choose between two.
+- texto:
+    es: Elegir "Español" en una lista de idiomas
+    en: Choosing "Spanish" from a list of languages
+  grupo: me
+  porque:
+    es: Opciones a la vista.
+    en: Options in view.
+- texto:
+    es: Escribir "¿qué tiempo hará el sábado en Soria?"
+    en: Writing "what will the weather be like in Soria on Saturday?"
+  grupo: ln
+  porque:
+    es: Una frase normal.
+    en: An ordinary sentence.
+- texto:
+    es: Decirle a un altavoz "apaga la luz del pasillo"
+    en: Telling a speaker "turn off the hall light"
+  grupo: ln
+  porque:
+    es: También es una frase, hablada.
+    en: It is a sentence too, spoken.
+pistas:
+- es: Elegir, coger o decir.
+  en: Choose, pick up or say.
+explicacion:
+  es: Un mismo programa suele mezclar varios [[estilos-de-interaccion|estilos]].
+  en: A single program usually mixes several [[estilos-de-interaccion|styles]].

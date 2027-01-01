@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- consecuencias-de-fitts
+enunciado:
+  es: En una pantalla de ordenador, "Enviar a las 3000 personas" está pegado a "Guardar borrador", los
+    dos grandes. Ya se ha enviado dos veces sin querer. ¿Qué cambio usa bien la ley de Fitts?
+  en: On a computer screen, "Send to all 3,000 people" is right next to "Save draft", both big. It has
+    already been sent twice by accident. Which change uses Fitts's law well?
+opciones:
+- texto:
+    es: Alejar "Enviar" de lo que se pulsa a menudo
+    en: Moving "Send" away from what is pressed often
+  correcta: true
+  porque:
+    es: Llegar sin querer se vuelve raro.
+    en: Getting there by accident becomes rare.
+- texto:
+    es: Juntarlos todavía más para que se vean de un vistazo
+    en: Putting them even closer so they are seen at a glance
+  porque:
+    es: Aumenta el problema.
+    en: It makes the problem worse.
+- texto:
+    es: Hacer "Guardar borrador" más pequeño y dejar "Enviar" donde está
+    en: Making "Save draft" smaller and leaving "Send" where it is
+  porque:
+    es: Apuntar a uno pequeño junto al otro da más errores.
+    en: Aiming at a small one next to the other causes more mistakes.
+- texto:
+    es: Llevar "Enviar" a la esquina de la pantalla
+    en: Moving "Send" to the corner of the screen
+  porque:
+    es: Con ratón, es lo más fácil de alcanzar.
+    en: With a mouse, that is the easiest to reach.
+pistas:
+- es: Lo peligroso debería costar un poco.
+  en: Dangerous things should take a little effort.
+explicacion:
+  es: 'Distancia como protección: la otra cara de las [[consecuencias-de-fitts|consecuencias de Fitts]].'
+  en: 'Distance as protection: the other side of the [[consecuencias-de-fitts|consequences of Fitts''s
+    law]].'

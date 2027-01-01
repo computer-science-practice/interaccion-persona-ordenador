@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- menus-de-seleccion
+- elegir-estilo
+enunciado:
+  es: 'Quien lleva años con un programa se queja: cada vez tiene que abrir tres menús para lo mismo. ¿Qué
+    se añade sin perjudicar a quien empieza?'
+  en: 'Someone who has used a program for years complains: they have to open three menus each time for
+    the same thing. What can be added without harming beginners?'
+opciones:
+- texto:
+    es: Un curso de una hora sobre cómo usar los menús
+    en: An hour's course on how to use the menus
+  porque:
+    es: Ya los conoce.
+    en: They already know them.
+- texto:
+    es: Una pantalla de bienvenida que explique los tres menús
+    en: A welcome screen that explains the three menus
+  porque:
+    es: Un paso más.
+    en: One more step.
+- texto:
+    es: Quitar los menús y dejar solo órdenes
+    en: Removing the menus and leaving only commands
+  porque:
+    es: Perjudica a quien empieza.
+    en: It harms beginners.
+- texto:
+    es: Un atajo de teclado, escrito al lado de la opción
+    en: A keyboard shortcut, shown next to the option
+  correcta: true
+  porque:
+    es: Lo usa quien quiere y se aprende al verlo.
+    en: Those who want it use it, and you learn it by seeing it.
+pistas:
+- es: Dos caminos para lo mismo.
+  en: Two paths to the same thing.
+explicacion:
+  es: Los atajos resuelven el punto débil de los [[menus-de-seleccion|menús]].
+  en: Shortcuts solve the weak point of [[menus-de-seleccion|menus]].

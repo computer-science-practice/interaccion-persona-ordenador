@@ -12,7 +12,7 @@ A full explanation of each topic in the subject.
 
 1. [Interaction, usability and user experience](tema-1/)
 2. [From typed commands to voice: a little history](tema-2/)
-3. Interaction styles and devices
+3. [Interaction styles and devices](tema-3/)
 
 ## People
 

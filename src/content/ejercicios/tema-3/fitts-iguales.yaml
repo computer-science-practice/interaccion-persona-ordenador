@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ley-de-fitts
+enunciado:
+  es: Un botón A mide 100 px y está a 300 px. Otro, B, mide 20 px y está a 60 px. Según la ley de Fitts,
+    con el mismo aparato, ¿a cuál se llega antes?
+  en: Button A is 100 px wide and 300 px away. Button B is 20 px wide and 60 px away. According to Fitts's
+    law, with the same device, which is reached sooner?
+opciones:
+- texto:
+    es: A los dos a la vez
+    en: Both take the same
+  correcta: true
+  porque:
+    es: 300 / 100 y 60 / 20 dan 3.
+    en: 300 / 100 and 60 / 20 both give 3.
+- texto:
+    es: A B, porque está cinco veces más cerca
+    en: B, because it is five times closer
+  porque:
+    es: También es cinco veces más pequeño.
+    en: It is also five times smaller.
+- texto:
+    es: A A, porque es cinco veces más grande
+    en: A, because it is five times bigger
+  porque:
+    es: También está cinco veces más lejos.
+    en: It is also five times further.
+- texto:
+    es: No se puede saber sin conocer a y b
+    en: It cannot be known without a and b
+  porque:
+    es: Son los mismos para los dos.
+    en: They are the same for both.
+pistas:
+- es: Calcula `D / W` en cada uno.
+  en: Work out `D / W` for each.
+explicacion:
+  es: Lo que cuenta en la [[ley-de-fitts|ley]] es el cociente entre distancia y ancho.
+  en: What counts in the [[ley-de-fitts|law]] is the ratio of distance to width.

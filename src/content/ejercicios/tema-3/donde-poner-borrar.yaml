@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- consecuencias-de-fitts
+enunciado:
+  es: En una lista de contactos se pulsa "Llamar" muchas veces al día y "Borrar" casi nunca. ¿Dónde conviene
+    poner "Borrar"?
+  en: In a contact list, "Call" is pressed many times a day and "Delete" hardly ever. Where is the best
+    place for "Delete"?
+opciones:
+- texto:
+    es: Dentro de la ficha, lejos de "Llamar"
+    en: Inside the contact's page, far from "Call"
+  correcta: true
+  porque:
+    es: Cuesta un poco llegar, y es bueno.
+    en: It is a little hard to reach, and that is good.
+- texto:
+    es: En el centro de la pantalla y más grande que "Llamar"
+    en: In the centre of the screen and bigger than "Call"
+  porque:
+    es: Es el sitio de lo frecuente.
+    en: That is the place for frequent things.
+- texto:
+    es: Pegado a "Llamar" y del mismo tamaño
+    en: Right next to "Call" and the same size
+  porque:
+    es: Se pulsaría sin querer.
+    en: It would be pressed by accident.
+- texto:
+    es: En los dos sitios, para que se encuentre antes
+    en: In both places, so that it is found sooner
+  porque:
+    es: Duplica el riesgo.
+    en: It doubles the risk.
+pistas:
+- es: Lo peligroso no tiene que ser rápido.
+  en: Dangerous things do not need to be fast.
+explicacion:
+  es: La [[consecuencias-de-fitts|ley de Fitts]] también sirve para hacer difícil lo que conviene pensar.
+  en: '[[consecuencias-de-fitts|Fitts''s law]] is also useful for making hard what deserves a second thought.'

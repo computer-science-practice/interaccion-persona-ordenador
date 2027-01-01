@@ -1,0 +1,25 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- ley-de-fitts
+- consecuencias-de-fitts
+enunciado:
+  es: Con `T = 100 + 150 × log2(D / W + 1)`, en milisegundos, un botón de 20 px pasa de estar a 300 px
+    a estar a 60 px. El tiempo era de 700 ms. ¿Cuántos milisegundos se ahorran? Escribe solo el número.
+  en: With `T = 100 + 150 × log2(D / W + 1)`, in milliseconds, a 20 px button goes from being 300 px away
+    to 60 px away. The time was 700 ms. How many milliseconds are saved? Write only the number.
+respuestas:
+  es:
+  - '300'
+  - 300 ms
+  en:
+  - '300'
+  - 300 ms
+pistas:
+- es: 'Calcula el tiempo nuevo: 60 / 20 + 1 = 4.'
+  en: 'Work out the new time: 60 / 20 + 1 = 4.'
+explicacion:
+  es: 'El nuevo es 100 + 150 × 2 = 400 ms: 300 menos. [[consecuencias-de-fitts|Acercar]] lo que se usa
+    seguido ahorra tiempo.'
+  en: 'The new one is 100 + 150 × 2 = 400 ms: 300 less. Bringing [[consecuencias-de-fitts|closer]] what
+    is used in sequence saves time.'

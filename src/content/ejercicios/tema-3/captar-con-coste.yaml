@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dispositivos-de-entrada
+enunciado:
+  es: Una aplicación de recetas pide usar el GPS "para ahorrarte trabajo". La persona solo quiere ver
+    una receta. ¿Qué es lo correcto?
+  en: A recipe app asks to use the GPS "to save you work". The person only wants to see a recipe. What
+    is right?
+opciones:
+- texto:
+    es: Usarlo sin decir nada, para no interrumpir a la persona
+    en: Using it without saying so, to avoid interrupting
+  porque:
+    es: Es peor todavía.
+    en: That is even worse.
+- texto:
+    es: 'No pedirlo: aquí no ahorra nada'
+    en: 'Not asking for it: it saves nothing here'
+  correcta: true
+  porque:
+    es: Captar por captar molesta y quita intimidad.
+    en: Sensing for its own sake is a nuisance and invades privacy.
+- texto:
+    es: Pedirlo tres veces, por si la persona no lo ha visto
+    en: Asking three times, in case the person missed it
+  porque:
+    es: Es insistir en algo inútil.
+    en: That is insisting on something useless.
+- texto:
+    es: 'Pedirlo siempre: captar datos es mejor que preguntarlos'
+    en: 'Always asking: sensing data is better than asking for it'
+  porque:
+    es: Solo si hace falta el dato.
+    en: Only if the data is needed.
+pistas:
+- es: ¿Qué dato evita escribir?
+  en: Which piece of data does it save typing?
+explicacion:
+  es: Un dispositivo que [[dispositivos-de-entrada|capta]] ayuda cuando sustituye algo que la persona
+    tendría que hacer.
+  en: A device that [[dispositivos-de-entrada|senses]] helps when it replaces something the person would
+    have to do.

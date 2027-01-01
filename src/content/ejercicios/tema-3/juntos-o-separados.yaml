@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- consecuencias-de-fitts
+enunciado:
+  es: Nieves pulsa siempre "Guardar" y, justo después, "Siguiente paciente". Ahora están en lados opuestos
+    de la pantalla. ¿Qué conviene?
+  en: Nieves always presses "Save" and, right after, "Next patient". They are now on opposite sides of
+    the screen. What is best?
+opciones:
+- texto:
+    es: Hacer "Guardar" más pequeño que "Siguiente paciente"
+    en: Making "Save" smaller than "Next patient"
+  porque:
+    es: Tardaría más.
+    en: It would take longer.
+- texto:
+    es: Dejarlos lejos para que no se equivoque nunca
+    en: Leaving them far apart so that she never goes wrong
+  porque:
+    es: No hay nada peligroso.
+    en: Nothing is dangerous here.
+- texto:
+    es: Cambiarlos de sitio cada día para que no se aburra
+    en: Moving them every day so that she does not get bored
+  porque:
+    es: Tendría que buscarlos.
+    en: She would have to look for them.
+- texto:
+    es: Ponerlos juntos
+    en: Putting them together
+  correcta: true
+  porque:
+    es: Menos distancia entre uno y otro.
+    en: Less distance from one to the other.
+pistas:
+- es: Van seguidos 200 veces al día.
+  en: They are pressed in sequence 200 times a day.
+explicacion:
+  es: 'Lo que va seguido, junto: una [[consecuencias-de-fitts|consecuencia]] directa de la distancia.'
+  en: 'Consecutive things go together: a direct [[consecuencias-de-fitts|consequence]] of distance.'

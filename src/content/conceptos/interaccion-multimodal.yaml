@@ -1,0 +1,9 @@
+nombre: { es: "Interacción multimodal", en: "Multimodal interaction" }
+tipo: definicion
+definicion:
+  es: "La que usa varios canales, a la vez o a elegir."
+  en: "Interaction that uses several channels, at once or to choose from."
+ejemplo:
+  es: "Un aviso que se ve, suena y vibra."
+  en: "A notice that is seen, rings and vibrates."
+relacionados: [dispositivos-de-salida]

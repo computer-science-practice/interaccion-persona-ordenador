@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ley-de-fitts
+enunciado:
+  es: Según la ley de Fitts, ¿de qué depende el tiempo en llegar a un botón?
+  en: According to Fitts's law, what does the time to reach a button depend on?
+opciones:
+- texto:
+    es: De cuántos botones más hay en toda la pantalla
+    en: On how many more buttons there are on the whole screen
+  porque:
+    es: Eso influye en elegir.
+    en: That affects choosing.
+- texto:
+    es: De su color y del texto que lleva escrito dentro
+    en: On its colour and the text written inside it
+  porque:
+    es: Influyen en verlo, no en llegar.
+    en: They affect seeing it, not reaching it.
+- texto:
+    es: De lo lejos que está y de lo grande que es
+    en: On how far it is and how big it is
+  correcta: true
+  porque:
+    es: Distancia y tamaño.
+    en: Distance and size.
+- texto:
+    es: De la edad del programa
+    en: On the age of the program
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+pistas:
+- es: Piensa en lanzar una bola a una canasta.
+  en: Think of throwing a ball into a basket.
+explicacion:
+  es: 'Cerca y grande, rápido: es la [[ley-de-fitts|ley de Fitts]].'
+  en: 'Close and big is quick: that is [[ley-de-fitts|Fitts''s law]].'

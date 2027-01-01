@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dispositivos-de-salida
+- interaccion-multimodal
+enunciado:
+  es: Iria usa un lector de pantalla con voz y, a veces, una línea braille. ¿En cuál de estos casos la
+    línea braille le da algo que la voz no?
+  en: Iria uses a screen reader with voice and sometimes a braille display. In which of these cases does
+    the braille display give her something the voice does not?
+opciones:
+- texto:
+    es: En una reunión, para leer sin que se oiga
+    en: In a meeting, to read without being heard
+  correcta: true
+  porque:
+    es: Es una salida privada y silenciosa.
+    en: It is a private, silent output.
+- texto:
+    es: Para escribir más deprisa que con el teclado
+    en: To type faster than with the keyboard
+  porque:
+    es: Es una salida.
+    en: It is an output.
+- texto:
+    es: Para usar botones que no tienen nombre
+    en: To use buttons that have no name
+  porque:
+    es: Tampoco los dice.
+    en: It does not say them either.
+- texto:
+    es: Para ver las fotos de una noticia con todos sus colores
+    en: To see the photos in a news story in full colour
+  porque:
+    es: La línea solo da texto.
+    en: The display only gives text.
+pistas:
+- es: ¿En qué contexto falla el sonido?
+  en: In which context does sound fail?
+explicacion:
+  es: Cada [[dispositivos-de-salida|salida]] vale en un contexto; tener dos permite elegir.
+  en: Each [[dispositivos-de-salida|output]] works in one context; having two lets you choose.

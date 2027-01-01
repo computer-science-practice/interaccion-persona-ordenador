@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- ley-de-fitts
+enunciado:
+  es: Un enlace mide 10 px y está a 310 px. ¿Cuánto vale el índice de dificultad, `log2(D / W + 1)`? Escribe
+    solo el número.
+  en: A link is 10 px wide and 310 px away. What is the index of difficulty, `log2(D / W + 1)`? Write
+    only the number.
+respuestas:
+  es:
+  - '5'
+  en:
+  - '5'
+pistas:
+- es: 2 × 2 × 2 × 2 × 2 = 32.
+  en: 2 × 2 × 2 × 2 × 2 = 32.
+explicacion:
+  es: '310 / 10 + 1 = 32, y `log2(32) = 5`. Lejos y pequeño: [[ley-de-fitts|difícil]].'
+  en: '310 / 10 + 1 = 32, and `log2(32) = 5`. Far and small: [[ley-de-fitts|difficult]].'

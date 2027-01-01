@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- lenguaje-natural
+enunciado:
+  es: 'Un asistente recibe: "Anula lo del jueves". Hay dos citas el jueves. ¿Qué respuesta es mejor?'
+  en: 'An assistant gets: "Cancel the Thursday one". There are two appointments on Thursday. Which answer
+    is best?'
+opciones:
+- texto:
+    es: '"El jueves tienes dos: 9:00 y 12:30. ¿Cuál anulo?"'
+    en: '"You have two on Thursday: 9:00 and 12:30. Which one shall I cancel?"'
+  correcta: true
+  porque:
+    es: Dice lo que ve y deja elegir.
+    en: It says what it sees and lets them choose.
+- texto:
+    es: '"Hecho: he anulado la primera cita que tenías el jueves"'
+    en: '"Done: I have cancelled your first appointment on Thursday"'
+  porque:
+    es: Ha elegido sin preguntar.
+    en: It chose without asking.
+- texto:
+    es: '"No te he entendido. Inténtalo de nuevo más tarde"'
+    en: '"I did not understand. Please try again later"'
+  porque:
+    es: No dice qué falta.
+    en: It does not say what is missing.
+- texto:
+    es: '"He anulado las dos, por si acaso"'
+    en: '"I have cancelled both, just in case"'
+  porque:
+    es: Hace más daño.
+    en: It does more harm.
+pistas:
+- es: La frase vale para dos citas.
+  en: The sentence fits two appointments.
+explicacion:
+  es: Cuando una frase es ambigua, el [[lenguaje-natural|sistema]] pregunta con las opciones a la vista.
+  en: When a sentence is ambiguous, the [[lenguaje-natural|system]] asks, showing the options.

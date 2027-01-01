@@ -1,0 +1,6 @@
+nombre: { es: "Formulario", en: "Form" }
+tipo: definicion
+definicion:
+  es: "Estilo en el que la persona da varios datos en huecos con su nombre."
+  en: "A style in which the person gives several pieces of data in named gaps."
+relacionados: [estilos-de-interaccion]

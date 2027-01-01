@@ -1,0 +1,171 @@
+---
+title: 'Topic 3. Interaction styles and devices'
+description: 'The five classic ways of dealing with a program, the devices for getting information in and out, and how long it takes to reach a button.'
+sidebar:
+  label: '3. Interaction styles and devices'
+  order: 3
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Nieves can look up a patient in five ways: typing a command, choosing from a menu, filling in a form, asking for it in a sentence or touching their name in the schedule. All five get to the same place, but they do not cost the same, nor do they suit the same people.
+
+## Interaction styles
+
+<Explica concepto="estilos-de-interaccion">
+
+
+An **interaction style** is a way of dealing with a program. There are five classic ones:
+
+| Style | What the person does | Good for |
+|---|---|---|
+| [[linea-de-ordenes\|Commands]] | Types exact instructions | Experts, repeated tasks |
+| Menus | Chooses between options | Beginners or occasional users |
+| Forms | Fills in gaps | Giving several pieces of data in a row |
+| Natural language | Speaks or writes ordinary sentences | Short requests, busy hands |
+| [[manipulacion-directa\|Direct manipulation]] | Picks up and moves objects | Things you see: drawings, maps, timetables |
+
+Hardly any program uses just one. The appointment app has a menu to start with, a form for the details and a calendar for touching the day.
+
+
+</Explica>
+
+<Explica concepto="menus-de-seleccion">
+
+
+In a **selection menu** the person chooses between options they can see. They do not have to remember or type anything, and they cannot ask for something that does not exist.
+
+Its limits: if there are many options, finding the right one is hard; and those who already know it have to go through the same steps as on the first day. **Shortcuts** partly fix this.
+
+
+</Explica>
+
+<Explica concepto="rellenar-formularios">
+
+
+A **form** asks for several pieces of data in named gaps. Almost everyone knows them from paper. It shows what is needed and how much is left.
+
+Long ones are tiring, and a mistake can be made in each gap. Topic 11 is about making them well.
+
+
+</Explica>
+
+<Explica concepto="lenguaje-natural">
+
+
+With **natural language** you ask in your usual words: "move my Tuesday appointment to Thursday". There is nothing to learn.
+
+It has three problems. Sentences are **ambiguous**: which Thursday? You cannot see what the system can do. And writing a sentence takes longer than pressing a button. So the system should **repeat what it has understood** before doing it.
+
+
+</Explica>
+
+<Explica concepto="elegir-estilo">
+
+
+To choose a style, look at the person and the task:
+
+- Do they use it **every day** or once a year? Every day, commands and shortcuts. Now and then, menus.
+- Is the task **about something you can see**? Direct manipulation.
+- Is there **a lot of data to give**? A form.
+- Are their **hands or eyes busy**? Voice.
+
+Offering two paths is usually better than guessing the right one.
+
+
+</Explica>
+
+## Getting information in and out
+
+<Explica concepto="dispositivos-de-entrada">
+
+
+**Input devices** take information from the person to the system. By what you do with them:
+
+- **Typing**: keyboard, on-screen keyboard, dictation.
+- **Pointing**: mouse, touchpad, finger, stylus.
+- **Sensing**: camera, microphone, fingerprint reader, GPS, motion sensor.
+
+The last ones have something special: they can save the person work. A camera that reads a code saves copying 20 digits.
+
+
+</Explica>
+
+<Explica concepto="entrada-directa-e-indirecta">
+
+
+When pointing there are two cases:
+
+- **Direct** input: you touch the object itself, as with a finger on a phone. It is immediate, but your hand covers the screen.
+- **Indirect** input: you move something in one place and the pointer moves in another, as with a mouse. It has to be learnt, but it is more precise and less tiring in long sessions, because the arm rests.
+
+
+</Explica>
+
+<Explica concepto="dispositivos-de-salida">
+
+
+**Output devices** take information from the system to the person, through three senses:
+
+| Sense | Examples | Good for | Bad for |
+|---|---|---|---|
+| Sight | Screen, lights | A lot of information at once | When nobody is looking |
+| Hearing | Speaker, beeps | Giving notice without looking | Noisy or silent places |
+| Touch | Vibration, braille display | Giving notice in private | Saying complicated things |
+
+A **braille display** is a device with a row of dots that go up and down for reading the text on the screen with your fingers.
+
+
+</Explica>
+
+<Explica concepto="interaccion-multimodal">
+
+
+An interaction is **multimodal** when it uses several channels. Rubén's phone shows the notice, rings and vibrates. If one fails, another remains: in the street he does not hear the beep, but he feels the vibration.
+
+Giving the same information through two channels is called **redundancy**, and here it is a good thing. It also helps those who cannot use one of them.
+
+
+</Explica>
+
+## How long it takes to reach a button
+
+<Explica concepto="ley-de-fitts">
+
+
+In 1954, Paul Fitts measured how long it takes to move the hand to a target. **Fitts's law** says it depends on two things: the **distance** to it and its **size**. Far and small takes longer.
+
+In the form most used today, the time is
+
+`T = a + b × log2(D / W + 1)`
+
+- `D` is the distance to the centre of the target.
+- `W` is its width, in the direction of the movement.
+- `a` and `b` are measured for each device and each person.
+
+The base-2 logarithm of a number is how many times you must multiply 2 by itself to reach it: `log2(8) = 3`, because 2 × 2 × 2 = 8. That value is called the **index of difficulty** and is measured in bits.
+
+**Example.** A button is 20 px wide and 140 px away. The index is `log2(140 / 20 + 1) = log2(8) = 3`. If the button is 140 px wide, `log2(140 / 140 + 1) = log2(2) = 1`. With `a = 200` ms and `b = 100` ms, it goes from 500 ms to 300 ms.
+
+
+</Explica>
+
+<Explica concepto="consecuencias-de-fitts">
+
+
+What follows from the law:
+
+1. Things used a lot should be **big and close** to where the hand already is.
+2. Buttons pressed one after another should be **together**.
+3. With a mouse, the **edges and corners** of the screen are very easy to reach: the pointer stops there even if you overshoot. It is as if they were infinitely big. With a finger this does not happen, because nothing stops it.
+4. Dangerous things should be **far** from what is used often. Being a little hard to reach is good.
+
+Mind the limit: doubling the size of a button that is already big hardly saves any time.
+
+
+</Explica>
+
+## Practice
+
+- Look at your television remote. Which buttons are big? Are they the ones you use most?
+- Find a program that offers two styles for the same thing. When do you use each one?
