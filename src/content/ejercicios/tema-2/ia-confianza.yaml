@@ -15,8 +15,8 @@ opciones:
     es: No la hace más cierta.
     en: That does not make it truer.
 - texto:
-    es: Escribir la respuesta en letra más grande
-    en: Write the answer in larger type
+    es: Escribir la respuesta en letra más grande y con color
+    en: Write the answer in larger type and in colour
   porque:
     es: Seguiría siendo falsa.
     en: It would still be false.

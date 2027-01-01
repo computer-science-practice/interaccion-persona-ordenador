@@ -11,15 +11,15 @@ pasos:
   en: 'Heading: "Your pizza"'
 - es: Elegir el tamaño
   en: Choosing the size
-- es: Elegir los ingredientes
-  en: Choosing the toppings
+- es: 'Elegir los ingredientes: dos en la pequeña, cuatro en la grande'
+  en: 'Choosing the toppings: two on a small one, four on a large one'
 - es: El total, calculado con lo elegido
   en: The total, worked out from the choices
 - es: Botón "Pedir"
   en: '"Order" button'
 pistas:
-- es: El total depende de lo anterior y el botón cierra.
-  en: The total depends on the previous steps and the button closes.
+- es: Cuántos ingredientes caben depende del tamaño, y el total, de todo lo anterior.
+  en: How many toppings fit depends on the size, and the total on everything before it.
 explicacion:
   es: El [[orden-de-lectura|orden]] sigue la tarea, y la acción principal está donde acaba la lectura.
   en: The [[orden-de-lectura|order]] follows the task, and the main action is where reading ends.

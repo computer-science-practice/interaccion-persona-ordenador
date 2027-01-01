@@ -21,8 +21,8 @@ opciones:
     es: Hay que saberlo o adivinarlo.
     en: You have to know it or guess it.
 - texto:
-    es: En que los dos necesitan pantalla
-    en: Both need a screen
+    es: En que los dos necesitan una pantalla para contestar
+    en: Both need a screen in order to answer
   porque:
     es: El altavoz, no.
     en: The speaker does not.

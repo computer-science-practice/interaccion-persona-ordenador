@@ -20,8 +20,8 @@ opciones:
     es: El tirador pide tirar.
     en: The handle asks to be pulled.
 - texto:
-    es: Las puertas siempre deberían abrirse tirando
-    en: Doors should always open by pulling
+    es: Todas las puertas del mundo deberían abrirse tirando
+    en: All the doors in the world should open by pulling
   porque:
     es: Pueden abrirse de las dos maneras.
     en: They can open either way.

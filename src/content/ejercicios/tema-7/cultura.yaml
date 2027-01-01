@@ -29,8 +29,8 @@ opciones:
     es: Depende de por dónde se empieza a leer.
     en: It depends on where reading starts.
 - texto:
-    es: Que el dedo tape lo que toca
-    en: That the finger covers what it touches
+    es: Que el dedo tape una parte de la pantalla cuando la toca
+    en: That the finger covers part of the screen when it touches it
   porque:
     es: Es físico.
     en: That is physical.

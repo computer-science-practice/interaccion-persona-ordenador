@@ -27,12 +27,12 @@ grupos:
     en: Understanding
 elementos:
 - texto:
-    es: Que el formulario no caduque a los dos minutos
-    en: The form not expiring after two minutes
+    es: Poder usar la web entera solo con el teclado
+    en: Being able to use the whole site with only the keyboard
   grupo: mv
   porque:
-    es: Quien escribe despacio llega.
-    en: Slow typists make it.
+    es: No hace falta el ratón.
+    en: No mouse needed.
 - texto:
     es: Un botón "Subir" además de arrastrar
     en: A "Move up" button as well as dragging
@@ -65,6 +65,7 @@ pistas:
 - es: ¿Qué ya no hace falta poder hacer?
   en: What is it no longer necessary to be able to do?
 explicacion:
-  es: El último ayuda también a la [[comprension|comprensión]], pero quien más lo nota es quien escribe
-    con un pulsador.
-  en: The last also helps [[comprension|understanding]], but those who write with a switch notice it most.
+  es: 'Muchas veces un arreglo ayuda a más gente: el texto claro también le viene bien a quien lee en
+    una lengua que no es la suya.'
+  en: 'A fix often helps more people: clear text also suits someone reading in a language that is not
+    their own.'

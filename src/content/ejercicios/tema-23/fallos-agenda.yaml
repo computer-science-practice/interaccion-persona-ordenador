@@ -24,12 +24,11 @@ pantalla:
     etiqueta: Nº de historia (míralo en la otra lista)|Record no. (see the other list)
   - tipo: boton
     id: dar
-    texto: Dar de baja|Terminate
+    texto: Dar de baja la cita|Terminate appointment
     estilo: secundario
-  - tipo: boton
+  - tipo: texto
     id: anu
-    texto: Anular cita|Cancel appointment
-    estilo: secundario
+    texto: Para anular una cita, elígela|To cancel an appointment, select it
   - tipo: texto
     id: ata
     texto: Sin atajos de teclado|No keyboard shortcuts
@@ -47,8 +46,8 @@ problemas:
     en: 6, it forces you to remember
 - id: distinto
   texto:
-    es: 4, dos nombres para lo mismo
-    en: 4, two names for the same thing
+    es: 4, otro nombre para lo mismo
+    en: 4, another name for the same thing
 - id: lento
   texto:
     es: 7, quien lo usa mucho no puede ir deprisa
@@ -67,8 +66,8 @@ elementos:
 - id: dar
   problema: distinto
   porque:
-    es: Hace lo mismo que "Anular cita", que es como lo dice la gente.
-    en: It does the same as "Cancel appointment", which is how people say it.
+    es: 'Encima pone "anular": es lo mismo, con dos nombres.'
+    en: 'Above it says "cancel": it is the same thing with two names.'
 - id: ata
   problema: lento
   porque:
@@ -80,15 +79,15 @@ elementos:
     en: It says the day and how many are left.
 - id: anu
   porque:
-    es: Es el nombre claro de los dos.
-    en: It is the clearer name of the two.
+    es: Dice qué hay que hacer, con la palabra que usa la gente.
+    en: It says what to do, with the word people use.
 - id: nue
   porque:
     es: Lo más frecuente, claro.
     en: The most frequent thing, clear.
 pistas:
-- es: De dos botones que hacen lo mismo, sobra el que nadie diría.
-  en: Of two buttons doing the same, the one nobody would say is unnecessary.
+- es: Si algo tiene dos nombres, falla el que nadie diría.
+  en: If something has two names, the faulty one is the one nobody would say.
 explicacion:
   es: La misma lista encuentra problemas distintos según [[heuristicas-6-10|quién y cuánto]] lo usa.
   en: The same list finds different problems depending on [[heuristicas-6-10|who uses it and how much]].

@@ -26,8 +26,8 @@ opciones:
     es: Cree que cada pulsación empuja un poco.
     en: They think each press pushes a little.
 - texto:
-    es: La memoria de trabajo
-    en: Their working memory
+    es: Su memoria de trabajo, que está llena
+    en: Their working memory, which is full
   porque:
     es: No tiene que recordar nada.
     en: There is nothing to remember.

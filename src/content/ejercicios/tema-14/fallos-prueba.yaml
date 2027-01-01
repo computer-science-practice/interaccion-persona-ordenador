@@ -34,9 +34,7 @@ pantalla:
     ancho: 268.0
   - tipo: texto
     id: peq
-    texto: Al pulsar contratas la suscripción|By pressing you take out the subscription
-    color: '#aaaaaa'
-    tam: 10.0
+    texto: Recetas nuevas cada lunes|New recipes every Monday
 problemas:
 - id: salida
   texto:
@@ -75,8 +73,8 @@ elementos:
     en: It warns before charging.
 - id: peq
   porque:
-    es: 'Dice la verdad, aunque casi no se ve: el arreglo es que lo diga el botón.'
-    en: 'It tells the truth, although it can hardly be seen: the fix is for the button to say it.'
+    es: Cuenta lo que se ofrece.
+    en: It says what is on offer.
 pistas:
 - es: Fíjate en lo que promete cada cosa y en lo que hace.
   en: Look at what each thing promises and what it does.

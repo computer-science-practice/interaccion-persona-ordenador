@@ -24,8 +24,8 @@ opciones:
     es: La señal sale donde se mira y cuando hace falta.
     en: The sign appears where they look and when it is needed.
 - texto:
-    es: 'Nada: si se puede pulsar, ya tiene la posibilidad de uso'
-    en: 'Nothing: if it can be pressed, it already has the affordance'
+    es: 'Nada: si se puede pulsar, ya tiene esa posibilidad de uso y basta'
+    en: 'Nothing: if it can be pressed, it already has that affordance and that is enough'
   porque:
     es: Sin señal no se descubre.
     en: Without a sign it is not discovered.

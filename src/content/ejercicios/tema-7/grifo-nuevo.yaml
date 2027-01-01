@@ -16,8 +16,8 @@ opciones:
     es: Es una señal falsa.
     en: It is a false sign.
 - texto:
-    es: Un cartel en la puerta con las instrucciones
-    en: A sign on the door with the instructions
+    es: Un cartel en la puerta de entrada con las instrucciones
+    en: A sign on the entrance door with the instructions
   porque:
     es: Lejos y antes de necesitarlo.
     en: Far away and before it is needed.

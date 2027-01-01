@@ -7,8 +7,8 @@ enunciado:
   en: A page takes 4 seconds to bring photos and 0.5 to bring the text. What makes the wait feel shorter?
 opciones:
 - texto:
-    es: Esperar a tenerlo todo y enseñarlo de golpe
-    en: Waiting for everything and showing it at once
+    es: Esperar a tenerlo todo y enseñarlo de golpe, ya bien colocado
+    en: Waiting for everything and showing it at once, all in place
   porque:
     es: Son 4 segundos de nada.
     en: That is 4 seconds of nothing.

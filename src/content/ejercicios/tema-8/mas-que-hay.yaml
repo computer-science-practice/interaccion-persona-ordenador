@@ -27,8 +27,8 @@ opciones:
     es: Los dos casos en que no se debe esconder.
     en: The two cases when things should not be hidden.
 - texto:
-    es: Ocupa mucho sitio y cuesta acertar
-    en: It takes up a lot of space and is hard to hit
+    es: Ocupa mucho sitio en la pantalla y cuesta acertar con el dedo
+    en: It takes up a lot of room on the screen and is hard to hit with a finger
   porque:
     es: Un botón así es pequeño, pero ese no es el problema principal.
     en: Such a button is small, but that is not the main problem.

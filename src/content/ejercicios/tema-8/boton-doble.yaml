@@ -21,8 +21,8 @@ opciones:
     es: Muchos tienen el sonido apagado.
     en: Many have the sound off.
 - texto:
-    es: 'Sale una ventana: "¿Seguro que quiere pagar?"'
-    en: 'A window appears: "Are you sure you want to pay?"'
+    es: 'Sale una ventana que pregunta: "¿Seguro que quiere pagar 30 €?"'
+    en: 'A window appears that asks: "Are you sure you want to pay €30?"'
   porque:
     es: No dice que esté trabajando.
     en: It does not say it is working.

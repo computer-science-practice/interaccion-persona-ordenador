@@ -27,8 +27,8 @@ opciones:
     es: 'Eso esconde: hay que rellenarlos igual.'
     en: 'That hides: they still have to be filled in.'
 - texto:
-    es: Agruparlos por tipo, con un título
-    en: Grouping them by type, with a heading
+    es: Agruparlos por tipo, cada grupo con su título y su color
+    en: Grouping them by type, each group with its heading and colour
   porque:
     es: Eso organiza.
     en: That organises.

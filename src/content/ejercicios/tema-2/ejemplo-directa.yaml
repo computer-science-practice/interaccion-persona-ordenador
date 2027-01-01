@@ -14,8 +14,8 @@ opciones:
     es: Se actúa sobre el objeto y se ve el resultado.
     en: You act on the object and see the result.
 - texto:
-    es: Rellenar un impreso de cambio de cita
-    en: Filling in a change-of-appointment form
+    es: Rellenar un impreso de cambio de cita con el día nuevo
+    en: Filling in a change-of-appointment form with the new day
   porque:
     es: Es un formulario.
     en: That is a form.

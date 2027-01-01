@@ -9,14 +9,14 @@ enunciado:
 pasos:
 - es: '"Anular" está en la misma página que los datos de la suscripción'
   en: '"Cancel" is on the same page as the subscription details'
-- es: Se dice hasta cuándo se puede usar y qué se pierde
-  en: It says until when it can be used and what is lost
-- es: Un botón "Anular la suscripción"
-  en: A button, "End my subscription"
+- es: Al entrar, se dice hasta cuándo se puede usar y qué se pierde
+  en: On entering, it says until when it can be used and what is lost
+- es: Con eso leído, se pulsa "Anular la suscripción"
+  en: Having read that, the person presses "End my subscription"
 - es: Se confirma en la pantalla y por correo
   en: It is confirmed on the screen and by email
-- es: 'Una pregunta opcional: "¿Por qué te vas?"'
-  en: 'One optional question: "Why are you leaving?"'
+- es: 'Ya dada de baja, una pregunta opcional: "¿Por qué te has ido?"'
+  en: 'Once it has ended, one optional question: "Why did you leave?"'
 pistas:
 - es: La pregunta va después, cuando ya está hecha la baja.
   en: The question comes afterwards, once it has been cancelled.

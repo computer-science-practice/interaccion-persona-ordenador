@@ -26,8 +26,8 @@ opciones:
     es: No dice cuánto.
     en: It does not say how long.
 - texto:
-    es: Una pantalla en blanco
-    en: A blank screen
+    es: Una pantalla en blanco, sin nada que distraiga la vista
+    en: A blank screen, with nothing to distract the eye
   porque:
     es: No se sabe ni si funciona.
     en: You do not even know if it works.

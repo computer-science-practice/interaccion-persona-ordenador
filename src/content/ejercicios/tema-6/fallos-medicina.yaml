@@ -6,9 +6,9 @@ conceptos:
 - prevenir-errores
 enunciado:
   es: Una pantalla para poner dosis puede estar en "mg" o en "µg" (mil veces menos). Ahora está en "µg".
-    Señala los dos elementos con un fallo.
+    Señala los tres elementos con un fallo.
   en: A screen for setting doses can be in "mg" or "µg" (a thousand times less). It is now in "µg". Mark
-    the two elements with a fault.
+    the three elements with a fault.
 pantalla:
   tipo: pantalla
   aparato: ordenador
@@ -62,14 +62,15 @@ elementos:
   porque:
     es: '"Dar 5" puede ser 5 mg o 5 µg.'
     en: '"Give 5" may be 5 mg or 5 µg.'
+- id: dosis
+  problema: sinunidad
+  porque:
+    es: 'Un 5 suelto: no dice si son mg o µg.'
+    en: 'A bare 5: it does not say whether it is mg or µg.'
 - id: pac
   porque:
     es: Nombre y cama.
     en: Name and bed.
-- id: dosis
-  porque:
-    es: El número se lee bien; lo que falta está en el botón y en el modo.
-    en: The number is clear; what is missing is on the button and in the mode.
 - id: hora
   porque:
     es: Sin ambigüedad.

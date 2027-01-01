@@ -15,8 +15,8 @@ opciones:
     es: Es verdad y se entiende la pausa.
     en: It is true and the pause makes sense.
 - texto:
-    es: Que avance al azar para que parezca que trabaja
-    en: Having it advance at random so that it seems to be working
+    es: Que avance un poco al azar para que parezca que sigue trabajando
+    en: Having it advance a little at random so that it seems to be still working
   porque:
     es: Engaña, y se nota.
     en: It misleads, and it shows.

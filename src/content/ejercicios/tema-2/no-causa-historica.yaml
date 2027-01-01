@@ -8,8 +8,8 @@ enunciado:
   en: Which of these sentences about history is correct?
 opciones:
 - texto:
-    es: Mosaic fue el primer navegador
-    en: Mosaic was the first browser
+    es: Mosaic fue el primer navegador que existió, antes que la web
+    en: Mosaic was the first browser to exist, before the web itself
   porque:
     es: Fue el que la hizo popular.
     en: It was the one that made the web popular.

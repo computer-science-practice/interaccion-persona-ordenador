@@ -26,8 +26,8 @@ opciones:
     es: Cambia el objeto.
     en: The object changes.
 - texto:
-    es: Un cartel se lee peor de noche
-    en: A sign is harder to read at night
+    es: Un cartel de letras pequeñas se lee peor de noche que a plena luz del día
+    en: A sign with small letters is harder to read at night than in full daylight
   porque:
     es: Cambia la luz.
     en: The light changes.
