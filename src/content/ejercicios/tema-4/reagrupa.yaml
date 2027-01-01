@@ -42,3 +42,23 @@ pistas:
 explicacion:
   es: Agrupa por lo que va junto en la cabeza de la persona, no por tipo de control.
   en: It groups by what goes together in the person's mind, not by type of control.
+figura:
+  diagrama:
+    tipo: pantalla
+    aparato: movil
+    nombre: Coche de alquiler|Car hire
+    partes:
+    - tipo: boton
+      texto: Pagar 84 €|Pay €84
+    - tipo: campo
+      etiqueta: Fecha de vuelta|Return date
+    - tipo: texto
+      texto: Seguro incluido|Insurance included
+    - tipo: campo
+      etiqueta: Correo|Email
+    - tipo: campo
+      etiqueta: Fecha de ida|Pick-up date
+    - tipo: boton
+      texto: Ver fotos|See photos
+    - tipo: campo
+      etiqueta: Nombre|Name

@@ -42,23 +42,3 @@ pistas:
 explicacion:
   es: Cambia el sitio y el destinatario, no el color del recuadro.
   en: It changes the place and the recipient, not the colour of the box.
-figura:
-  diagrama:
-    tipo: pantalla
-    aparato: movil
-    nombre: Coche de alquiler|Car hire
-    partes:
-    - tipo: boton
-      texto: Pagar 84 €|Pay €84
-    - tipo: campo
-      etiqueta: Fecha de vuelta|Return date
-    - tipo: texto
-      texto: Seguro incluido|Insurance included
-    - tipo: campo
-      etiqueta: Correo|Email
-    - tipo: campo
-      etiqueta: Fecha de ida|Pick-up date
-    - tipo: boton
-      texto: Ver fotos|See photos
-    - tipo: campo
-      etiqueta: Nombre|Name

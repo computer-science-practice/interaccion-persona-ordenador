@@ -64,33 +64,3 @@ pistas:
 explicacion:
   es: Preguntar, repetir y permitir deshacer son las tres defensas contra un malentendido.
   en: Asking, repeating and allowing undo are the three defences against a misunderstanding.
-figura:
-  diagrama:
-    tipo: pantalla
-    aparato: ordenador
-    nombre: Cita|Appointment
-    partes:
-    - tipo: menu
-      items:
-      - Archivo|File
-      - Citas|Visits
-      - Ayuda|Help
-    - tipo: fila
-      partes:
-      - tipo: campo
-        etiqueta: Apellidos|Surname
-      - tipo: desplegable
-        etiqueta: Día|Day
-        valor: Martes 14|Tue 14
-        ancho: 140.0
-    - tipo: fila
-      alinea: extremos
-      partes:
-      - tipo: boton
-        texto: Guardar|Save
-        alto: 24.0
-        tam: 12.0
-      - tipo: boton
-        texto: Siguiente|Next
-        alto: 24.0
-        tam: 12.0
