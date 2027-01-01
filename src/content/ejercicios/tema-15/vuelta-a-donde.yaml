@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- cuatro-actividades
+- iterar
+enunciado:
+  es: 'Al probar una aplicación para reservar pistas, todo el mundo la entiende, pero nadie la usaría:
+    se reserva por un grupo de mensajes entre amigos. ¿A qué actividad hay que volver?'
+  en: 'On testing an app for booking courts, everybody understands it, but nobody would use it: bookings
+    are made in a group chat among friends. Which activity should you go back to?'
+opciones:
+- texto:
+    es: A entender el contexto
+    en: Understanding the context
+  correcta: true
+  porque:
+    es: El problema era otro.
+    en: The problem was a different one.
+- texto:
+    es: A evaluar con más personas
+    en: Evaluating with more people
+  porque:
+    es: Dirían lo mismo.
+    en: They would say the same.
+- texto:
+    es: A crear otra solución, con botones más claros
+    en: Creating another solution, with clearer buttons
+  porque:
+    es: Ya se entiende.
+    en: It is already understood.
+- texto:
+    es: 'A ninguna: se entiende, así que está bien'
+    en: 'None: it is understood, so it is fine'
+  porque:
+    es: Se entiende y no sirve.
+    en: It is understood and of no use.
+pistas:
+- es: ¿Falla el dibujo o falla la idea?
+  en: Is it the drawing or the idea that fails?
+explicacion:
+  es: Lo que se descubre al [[cuatro-actividades|evaluar]] dice a dónde volver.
+  en: What you find on [[cuatro-actividades|evaluating]] tells you where to go back to.

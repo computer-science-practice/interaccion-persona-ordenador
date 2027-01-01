@@ -1,0 +1,7 @@
+nombre: { es: "Dicen o hacen", en: "Say or do" }
+tipo: definicion
+definicion:
+  es: "Un método recoge lo que se dice o lo que se hace, y da motivos (cualitativo) o cantidades (cuantitativo)."
+  en: "A method collects what is said or what is done, and gives reasons (qualitative) or quantities (quantitative)."
+alias: { es: ["cualitativo y cuantitativo"], en: ["qualitative and quantitative"] }
+relacionados: [metodo-para-cada-duda]

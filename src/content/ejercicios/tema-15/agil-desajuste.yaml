@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- con-equipos-agiles
+- iterar
+enunciado:
+  es: Un equipo diseña y programa cada función en la misma quincena. Las pruebas con gente llegan cuando
+    ya está todo hecho, y nadie quiere rehacer. ¿Cuál es la causa?
+  en: A team designs and programs each feature in the same fortnight. Testing with people comes when everything
+    is done, and nobody wants to redo it. What is the cause?
+opciones:
+- texto:
+    es: Las pruebas con gente sobran
+    en: Testing with people is unnecessary
+  porque:
+    es: Llegan tarde, no sobran.
+    en: It is late, not unnecessary.
+- texto:
+    es: El equipo no sabe programar
+    en: The team cannot program
+  porque:
+    es: No se dice.
+    en: That is not stated.
+- texto:
+    es: Las quincenas son demasiado cortas para cualquier cosa
+    en: Fortnights are too short for anything
+  porque:
+    es: Con el diseño por delante bastan.
+    en: With design ahead they are enough.
+- texto:
+    es: El diseño va a la vez que la programación, no delante
+    en: Design goes at the same time as programming, not ahead
+  correcta: true
+  porque:
+    es: No queda tiempo de corregir en papel.
+    en: There is no time left to correct on paper.
+pistas:
+- es: ¿Cuándo se podría haber corregido casi gratis?
+  en: When could it have been corrected almost for free?
+explicacion:
+  es: Una quincena [[con-equipos-agiles|de ventaja]] cambia rehacer por redibujar.
+  en: A fortnight's [[con-equipos-agiles|head start]] turns redoing into redrawing.

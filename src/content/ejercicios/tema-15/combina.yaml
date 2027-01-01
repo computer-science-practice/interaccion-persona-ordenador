@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dicen-o-hacen
+- metodo-para-cada-duda
+enunciado:
+  es: Hay una semana para saber por qué se abandonan las reservas de una casa rural. ¿Qué plan responde
+    mejor?
+  en: There is a week to find out why bookings at a country house are abandoned. Which plan answers best?
+opciones:
+- texto:
+    es: Mirar solo el registro, pero de tres años
+    en: Look only at the log, but for three years
+  porque:
+    es: Dice dónde, no por qué.
+    en: It says where, not why.
+- texto:
+    es: Ver en el registro dónde se van y probar ese paso con cinco personas
+    en: See in the log where they leave and test that step with five people
+  correcta: true
+  porque:
+    es: Dónde y por qué.
+    en: Where and why.
+- texto:
+    es: Mandar una encuesta con cuarenta preguntas a todos los clientes que sí reservaron
+    en: Send a forty-question survey to all the customers who did book
+  porque:
+    es: Los que se fueron no están.
+    en: Those who left are not there.
+- texto:
+    es: Preguntar a la dueña por qué cree que se van
+    en: Ask the owner why she thinks they leave
+  porque:
+    es: Es su opinión.
+    en: That is her opinion.
+pistas:
+- es: Hacen falta las dos clases de datos.
+  en: Both kinds of data are needed.
+explicacion:
+  es: Una [[dicen-o-hacen|cantidad]] para saber dónde mirar y un motivo para saber qué cambiar.
+  en: A [[dicen-o-hacen|quantity]] to know where to look and a reason to know what to change.

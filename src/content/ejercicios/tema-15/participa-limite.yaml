@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- disenar-con-ellas
+- abrir-y-cerrar
+enunciado:
+  es: En un taller, las personas mayores dibujan un mando a distancia con 40 botones "para tenerlo todo".
+    ¿Qué hace el equipo con el dibujo?
+  en: In a workshop, older people draw a remote control with 40 buttons "to have everything". What does
+    the team do with the drawing?
+opciones:
+- texto:
+    es: Reducirlo a tres botones sin decir nada
+    en: Cut it to three buttons without saying anything
+  porque:
+    es: Se pierde su parte.
+    en: Their part is lost.
+- texto:
+    es: Tirarlo, porque no cumple los principios de un buen diseño
+    en: Throw it away, because it breaks the principles of good design
+  porque:
+    es: Contiene lo que han venido a contar.
+    en: It holds what they came to share.
+- texto:
+    es: Preguntar qué querían poder hacer con cada uno
+    en: Ask what they wanted to be able to do with each
+  correcta: true
+  porque:
+    es: Detrás de cada botón hay una necesidad.
+    en: Behind each button there is a need.
+- texto:
+    es: Fabricarlo, porque lo han diseñado ellas
+    en: Make it, because they designed it
+  porque:
+    es: El dibujo no es el encargo.
+    en: The drawing is not the order.
+pistas:
+- es: El dibujo es una manera de hablar.
+  en: The drawing is a way of speaking.
+explicacion:
+  es: En el [[disenar-con-ellas|diseño participativo]], lo dibujado abre la conversación, no la cierra.
+  en: In [[disenar-con-ellas|participatory design]], the drawing opens the conversation, it does not close
+    it.

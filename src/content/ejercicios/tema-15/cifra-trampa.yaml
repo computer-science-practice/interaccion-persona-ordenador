@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dicen-o-hacen
+enunciado:
+  es: 'Cinco de cinco personas eligieron el diseño azul en una prueba. Alguien escribe: "El 100% de la
+    población prefiere el azul". ¿Qué falla?'
+  en: 'Five out of five people chose the blue design in a test. Someone writes: "100% of the population
+    prefers blue". What is wrong?'
+opciones:
+- texto:
+    es: Cinco personas dan motivos, no porcentajes de la población
+    en: Five people give reasons, not percentages of the population
+  correcta: true
+  porque:
+    es: Para contar hacen falta muchas más.
+    en: Counting needs many more.
+- texto:
+    es: 'Nada: cinco de cinco es el 100%'
+    en: 'Nothing: five out of five is 100%'
+  porque:
+    es: De esas cinco.
+    en: Of those five.
+- texto:
+    es: Que había que haber preguntado a siete
+    en: Seven should have been asked
+  porque:
+    es: Tampoco bastan.
+    en: That is not enough either.
+- texto:
+    es: Que el azul no es un diseño, es solo un color más
+    en: Blue is not a design, it is just another colour
+  porque:
+    es: No va de eso.
+    en: That is not the point.
+pistas:
+- es: ¿Y si la sexta elige el verde?
+  en: What if the sixth chooses green?
+explicacion:
+  es: 'Lo cualitativo se cuenta con [[dicen-o-hacen|motivos]]: "las cinco dijeron que se leía mejor".'
+  en: 'Qualitative results are reported with [[dicen-o-hacen|reasons]]: "all five said it was easier to
+    read".'

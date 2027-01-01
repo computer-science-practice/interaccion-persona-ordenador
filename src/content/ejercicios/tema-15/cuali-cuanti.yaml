@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- dicen-o-hacen
+enunciado:
+  es: ¿El dato es cualitativo o cuantitativo?
+  en: Is the data qualitative or quantitative?
+grupos:
+- id: cl
+  nombre:
+    es: Cualitativo
+    en: Qualitative
+- id: cn
+  nombre:
+    es: Cuantitativo
+    en: Quantitative
+elementos:
+- texto:
+    es: Tardan 48 segundos de media
+    en: They take 48 seconds on average
+  grupo: cn
+  porque:
+    es: Una cantidad.
+    en: A quantity.
+- texto:
+    es: '"No sabía si ya había pagado"'
+    en: '"I didn''t know whether I had already paid"'
+  grupo: cl
+  porque:
+    es: Un motivo.
+    en: A reason.
+- texto:
+    es: Apuntan el número en un papel porque no se fían
+    en: They write the number on paper because they do not trust it
+  grupo: cl
+  porque:
+    es: Explica qué pasa.
+    en: It explains what happens.
+- texto:
+    es: El 30% no termina
+    en: 30% do not finish
+  grupo: cn
+  porque:
+    es: Una cantidad.
+    en: A quantity.
+pistas:
+- es: ¿Dice cuánto o dice por qué?
+  en: Does it say how much or why?
+explicacion:
+  es: Se necesitan los [[dicen-o-hacen|dos]].
+  en: You need [[dicen-o-hacen|both]].

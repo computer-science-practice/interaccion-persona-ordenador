@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- iterar
+- empezar-con-poco
+enunciado:
+  es: Un equipo se gasta todo el presupuesto de pruebas en una sola, con 30 personas, al final. Otro hace
+    cinco, con 6 cada una, desde el primer boceto. ¿Por qué suele ir mejor el segundo?
+  en: One team spends its whole testing budget on a single test, with 30 people, at the end. Another does
+    five, with 6 each, from the first sketch on. Why does the second usually do better?
+opciones:
+- texto:
+    es: Corrige después de cada una y cuando es barato
+    en: It corrects after each one, and when it is cheap
+  correcta: true
+  porque:
+    es: Cinco oportunidades de mejorar.
+    en: Five chances to improve.
+- texto:
+    es: Porque prueba con más gente
+    en: Because it tests with more people
+  porque:
+    es: '5 × 6 = 30: la misma.'
+    en: '5 × 6 = 30: the same.'
+- texto:
+    es: Porque 6 personas opinan mejor que 30
+    en: Because 6 people give better opinions than 30
+  porque:
+    es: Son las mismas en total.
+    en: They are the same in total.
+- texto:
+    es: Porque al final de un proyecto las personas ya están cansadas de probar
+    en: Because at the end of a project people are tired of testing
+  porque:
+    es: Son personas nuevas.
+    en: They are new people.
+pistas:
+- es: ¿Qué puede hacer el primero con lo que descubra?
+  en: What can the first do with what it finds?
+explicacion:
+  es: 'Las mismas personas, mejor repartidas: eso es [[iterar|iterar]].'
+  en: 'The same people, better spread: that is [[iterar|iterating]].'

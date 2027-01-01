@@ -1,0 +1,6 @@
+nombre: { es: "Un método para cada duda", en: "A method for each question" }
+tipo: metodo
+definicion:
+  es: "Se elige el método según lo que no se sabe."
+  en: "The method is chosen according to what is not known."
+relacionados: [dicen-o-hacen]

@@ -1,0 +1,49 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- partes-interesadas
+enunciado:
+  es: Haz la lista de partes interesadas de una aplicación para avisar de que un niño falta al colegio.
+    Di qué le importa a cada una y un choque entre dos.
+  en: List the stakeholders of an app for reporting that a child is missing school. Say what matters to
+    each and one clash between two of them.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 60
+  max: 140
+criterios:
+- es: Nombra al menos cuatro
+  en: Names at least four
+- es: Dice qué le importa a cada una
+  en: Says what matters to each
+- es: Distingue quién la usa
+  en: Distinguishes who uses it
+- es: Explica un choque
+  en: Explains a clash
+ejemplo:
+  es: 'La usan dos: las familias, que quieren avisar en diez segundos desde la calle, y el profesorado,
+    que quiere verlo antes de pasar lista.
+
+    Otras partes: la secretaría, que necesita que quede guardado para las becas de comedor; la dirección,
+    que paga y quiere menos llamadas; quien vigila la protección de datos, que no quiere motivos médicos
+    escritos por ahí; y el niño, que no la usa, pero puede que no quiera que se sepa por qué falta.
+
+    Choque: la secretaría quiere el motivo exacto en cada falta; protección de datos, no. Lo resolvería
+    con cuatro motivos generales y un "prefiero no decirlo", y el justificante solo cuando lo pida la
+    norma.'
+  en: 'Two use it: families, who want to report it in ten seconds from the street, and teachers, who want
+    to see it before taking the register.
+
+    Other parties: the office, which needs it to be stored for canteen grants; management, which pays
+    and wants fewer calls; whoever oversees data protection, who does not want medical reasons written
+    all over the place; and the child, who does not use it, but may not want the reason to be known.
+
+    Clash: the office wants the exact reason for each absence; data protection does not. I would solve
+    it with four general reasons and "I would rather not say", and proof only when the rules require it.'
+pistas:
+- es: ¿A quién le llega el aviso después?
+  en: Who receives the report afterwards?
+explicacion:
+  es: Incluye a quien no toca la aplicación, pero vive con sus consecuencias.
+  en: It includes someone who does not touch the app, but lives with its consequences.

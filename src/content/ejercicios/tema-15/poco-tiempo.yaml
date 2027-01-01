@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- empezar-con-poco
+enunciado:
+  es: Hay dos días y nada de dinero. ¿Qué sirve más?
+  en: There are two days and no money. What is most useful?
+opciones:
+- texto:
+    es: Una encuesta a 5000 personas
+    en: A survey of 5,000 people
+  porque:
+    es: No da tiempo.
+    en: There is no time.
+- texto:
+    es: Copiar la aplicación de otra empresa y esperar que sirva
+    en: Copying another company's app and hoping it works
+  porque:
+    es: Puede que a ellos tampoco les sirva.
+    en: It may not work for them either.
+- texto:
+    es: No hacer nada, porque no se puede hacer bien
+    en: Doing nothing, because it cannot be done properly
+  porque:
+    es: Poco es mejor que nada.
+    en: A little is better than nothing.
+- texto:
+    es: Probar un boceto con cinco personas
+    en: Testing a sketch with five people
+  correcta: true
+  porque:
+    es: Cabe y enseña mucho.
+    en: It fits and teaches a lot.
+pistas:
+- es: ¿Qué cabe en dos días?
+  en: What fits in two days?
+explicacion:
+  es: '[[empezar-con-poco|Poco y pronto]].'
+  en: '[[empezar-con-poco|A little, early]].'

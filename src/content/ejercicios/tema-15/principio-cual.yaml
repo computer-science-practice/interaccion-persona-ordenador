@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- seis-principios
+enunciado:
+  es: ¿Qué principio se ha olvidado en cada caso?
+  en: Which principle was forgotten in each case?
+grupos:
+- id: co
+  nombre:
+    es: Conocer a las personas
+    en: Knowing people
+- id: re
+  nombre:
+    es: Repetir
+    en: Repeating
+- id: to
+  nombre:
+    es: Toda la experiencia
+    en: The whole experience
+elementos:
+- texto:
+    es: La pantalla para la fábrica exige quitarse los guantes
+    en: The factory screen requires taking gloves off
+  grupo: co
+  porque:
+    es: No se miró el entorno.
+    en: Nobody looked at the environment.
+- texto:
+    es: Se probó, salieron doce problemas y se publicó igual
+    en: It was tested, twelve problems came up and it was published anyway
+  grupo: re
+  porque:
+    es: No hubo otra vuelta.
+    en: There was no other round.
+- texto:
+    es: Se compra la entrada en un minuto y se hace cola una hora
+    en: The ticket is bought in a minute and people queue for an hour
+  grupo: to
+  porque:
+    es: La visita empieza en la web y sigue en la puerta.
+    en: The visit starts on the website and goes on at the door.
+- texto:
+    es: La web de la tienda es perfecta, pero el paquete llega sin factura
+    en: The shop's website is perfect, but the parcel arrives without an invoice
+  grupo: to
+  porque:
+    es: No todo es la pantalla.
+    en: The screen is not everything.
+- texto:
+    es: Se diseñó para jóvenes y quien lo usa son sus abuelos
+    en: It was designed for the young and their grandparents use it
+  grupo: co
+  porque:
+    es: No se sabía quién lo usa.
+    en: Nobody knew who uses it.
+pistas:
+- es: ¿No miraron antes, no corrigieron después o miraron solo la pantalla?
+  en: Did they not look before, not correct after, or look only at the screen?
+explicacion:
+  es: Los [[seis-principios|principios]] sirven también para encontrar qué falló.
+  en: The [[seis-principios|principles]] are also useful for finding what went wrong.

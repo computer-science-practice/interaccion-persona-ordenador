@@ -1,0 +1,27 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- cuatro-actividades
+- metodo-para-cada-duda
+enunciado:
+  es: 'Ordena este proyecto: una máquina nueva para sacar el billete del autobús.'
+  en: 'Put this project in order: a new machine for buying bus tickets.'
+pasos:
+- es: Mirar a la gente en las máquinas de ahora
+  en: Watch people at the current machines
+- es: Escribir qué tiene que cumplir la nueva
+  en: Write what the new one must achieve
+- es: Dibujar varias pantallas en papel
+  en: Draw several screens on paper
+- es: Probarlas con viajeros en la parada
+  en: Test them with travellers at the stop
+- es: Corregir y probar otra vez
+  en: Correct and test again
+- es: Programarla
+  en: Program it
+pistas:
+- es: Programar es lo más caro.
+  en: Programming is the most expensive part.
+explicacion:
+  es: Lo caro, [[iterar|al final]], cuando ya se sabe que se entiende.
+  en: What is expensive, [[iterar|last]], once you know it is understood.

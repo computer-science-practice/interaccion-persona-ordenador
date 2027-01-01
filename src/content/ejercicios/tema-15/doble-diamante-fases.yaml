@@ -1,0 +1,22 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- otros-procesos
+enunciado:
+  es: Ordena las fases del doble diamante.
+  en: Put the phases of the Double Diamond in order.
+pasos:
+- es: Descubrir
+  en: Discover
+- es: Definir
+  en: Define
+- es: Desarrollar
+  en: Develop
+- es: Entregar
+  en: Deliver
+pistas:
+- es: En español y en inglés, las cuatro empiezan por D menos una.
+  en: All four start with D in English.
+explicacion:
+  es: Las dos primeras buscan el problema; las otras dos, la [[otros-procesos|solución]].
+  en: The first two look for the problem; the other two, for the [[otros-procesos|solution]].

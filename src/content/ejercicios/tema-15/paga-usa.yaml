@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- partes-interesadas
+enunciado:
+  es: Un colegio compra un programa para pasar lista. ¿Quién lo va a usar cada día?
+  en: A school buys a program for taking the register. Who will use it every day?
+opciones:
+- texto:
+    es: Quien lleva las compras
+    en: Whoever handles purchasing
+  porque:
+    es: Lo paga.
+    en: They pay for it.
+- texto:
+    es: La empresa que lo vende
+    en: The company that sells it
+  porque:
+    es: Lo mantiene.
+    en: It maintains it.
+- texto:
+    es: La dirección del colegio, que es quien decide qué se compra
+    en: The school's management, who decide what to buy
+  porque:
+    es: Decide, pero no pasa lista.
+    en: They decide, but do not take the register.
+- texto:
+    es: El profesorado
+    en: The teachers
+  correcta: true
+  porque:
+    es: Pasa lista.
+    en: They take the register.
+pistas:
+- es: No siempre es quien firma.
+  en: It is not always the one who signs.
+explicacion:
+  es: Todas son [[partes-interesadas|partes interesadas]], pero solo una lo usa a diario.
+  en: All are [[partes-interesadas|stakeholders]], but only one uses it daily.

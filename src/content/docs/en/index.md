@@ -51,7 +51,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 ### Designing with people
 
-15. User-centred design
+15. [User-centred design](temario/tema-15/) · [summary](resumen/tema-15/) · [exercises](ejercicios/tema-15/) · [exam](ejercicios/tema-15/examen/)
 16. Research: interviews, surveys and observation
 17. Personas, scenarios and journeys
 18. Tasks and flows

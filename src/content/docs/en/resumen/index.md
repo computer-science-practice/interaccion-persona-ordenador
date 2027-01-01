@@ -33,7 +33,7 @@ A condensed version of each topic, for revision.
 
 ## Designing with people
 
-15. User-centred design
+15. [User-centred design](tema-15/)
 16. Research: interviews, surveys and observation
 17. Personas, scenarios and journeys
 18. Tasks and flows

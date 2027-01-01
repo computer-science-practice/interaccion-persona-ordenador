@@ -1,0 +1,66 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- cuatro-actividades
+enunciado:
+  es: ¿A qué actividad pertenece cada tarea?
+  en: Which activity does each task belong to?
+grupos:
+- id: en
+  nombre:
+    es: Entender
+    en: Understand
+- id: re
+  nombre:
+    es: Concretar requisitos
+    en: Specify requirements
+- id: cr
+  nombre:
+    es: Crear soluciones
+    en: Create solutions
+- id: ev
+  nombre:
+    es: Evaluar
+    en: Evaluate
+elementos:
+- texto:
+    es: Preguntar qué pasa cuando hay cola
+    en: Asking what happens when there is a queue
+  grupo: en
+  porque:
+    es: Se conoce la situación.
+    en: You get to know the situation.
+- texto:
+    es: Dibujar tres pantallas distintas para cobrar
+    en: Drawing three different payment screens
+  grupo: cr
+  porque:
+    es: Son propuestas.
+    en: They are proposals.
+- texto:
+    es: Ver a cuatro dependientes usar el boceto
+    en: Watching four shop assistants use the sketch
+  grupo: ev
+  porque:
+    es: Se comprueba.
+    en: It is being checked.
+- texto:
+    es: Escribir "se cobra en menos de 20 segundos"
+    en: Writing "payment takes under 20 seconds"
+  grupo: re
+  porque:
+    es: Dice qué tiene que cumplir.
+    en: It says what it must meet.
+- texto:
+    es: Pasar una mañana en una panadería mirando cómo se cobra
+    en: Spending a morning at a bakery watching how people pay
+  grupo: en
+  porque:
+    es: Se aprende del contexto.
+    en: You learn from the context.
+pistas:
+- es: ¿Se aprende, se fija, se propone o se comprueba?
+  en: Is it learning, setting, proposing or checking?
+explicacion:
+  es: Cada tarea tiene su momento en el [[cuatro-actividades|ciclo]].
+  en: Each task has its moment in the [[cuatro-actividades|cycle]].

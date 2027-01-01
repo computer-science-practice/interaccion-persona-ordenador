@@ -1,0 +1,7 @@
+nombre: { es: "Diseño participativo", en: "Participatory design" }
+tipo: definicion
+definicion:
+  es: "Las personas que lo usarán diseñan con el equipo."
+  en: "The people who will use it design with the team."
+alias: { es: ["codiseño"], en: ["co-design"] }
+relacionados: [diseno-centrado-en-el-usuario]

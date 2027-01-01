@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diseno-centrado-en-el-usuario
+enunciado:
+  es: ¿Qué define el diseño centrado en el usuario?
+  en: What defines user-centred design?
+opciones:
+- texto:
+    es: Se hace exactamente lo que piden
+    en: Exactly what they ask for is done
+  porque:
+    es: Cuentan su problema; la solución la busca el equipo.
+    en: They tell their problem; the team finds the solution.
+- texto:
+    es: Se les enseña el producto terminado para que lo aprueben
+    en: They are shown the finished product for approval
+  porque:
+    es: Sería tarde.
+    en: That would be too late.
+- texto:
+    es: Cada persona diseña su propia pantalla
+    en: Each person designs their own screen
+  porque:
+    es: No es eso.
+    en: That is not it.
+- texto:
+    es: Las personas cuentan en todas las fases
+    en: People count in every phase
+  correcta: true
+  porque:
+    es: No solo al final.
+    en: Not just at the end.
+pistas:
+- es: ¿Cuándo aparecen las personas en el trabajo?
+  en: When do people appear in the work?
+explicacion:
+  es: Aprender, diseñar, probar y corregir [[diseno-centrado-en-el-usuario|con ellas]].
+  en: Learning, designing, testing and correcting [[diseno-centrado-en-el-usuario|with them]].

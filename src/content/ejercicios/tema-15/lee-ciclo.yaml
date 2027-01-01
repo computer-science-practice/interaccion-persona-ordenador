@@ -1,0 +1,79 @@
+tipo: test
+dificultad: media
+conceptos:
+- cuatro-actividades
+enunciado:
+  es: En este ciclo falta una actividad. ¿Cuál va en el hueco?
+  en: One activity is missing from this cycle. Which goes in the gap?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      entender:
+        tipo: modulo
+        nombre: Entender|Understand
+        en:
+        - 0.9
+        - 0.0
+      hueco:
+        tipo: modulo
+        nombre: ¿?|¿?
+        en:
+        - 2.0
+        - 1.0
+      disenar:
+        tipo: modulo
+        nombre: Crear soluciones|Create solutions
+        en:
+        - 0.9
+        - 2.0
+      evaluar:
+        tipo: modulo
+        nombre: Evaluar|Evaluate
+        en:
+        - -0.2
+        - 1.0
+    llamadas:
+    - de: entender
+      a: hueco
+    - de: hueco
+      a: disenar
+    - de: disenar
+      a: evaluar
+    - de: evaluar
+      a: entender
+    descripcion: Un ciclo de cuatro actividades con un hueco entre entender y crear soluciones|A cycle
+      of four activities with a gap between understanding and creating solutions
+    leyenda: false
+opciones:
+- texto:
+    es: Volver a entender
+    en: Understanding again
+  porque:
+    es: Ya está hecha.
+    en: That one is already there.
+- texto:
+    es: Concretar los requisitos
+    en: Specifying the requirements
+  correcta: true
+  porque:
+    es: Qué tiene que cumplir la solución.
+    en: What the solution must meet.
+- texto:
+    es: Vender el producto
+    en: Selling the product
+  porque:
+    es: No es una de las cuatro.
+    en: It is not one of the four.
+- texto:
+    es: Programar
+    en: Programming
+  porque:
+    es: Antes hay que saber qué y probarlo.
+    en: First you need to know what and test it.
+pistas:
+- es: ¿Con qué se compara después, al evaluar?
+  en: What is it compared against later, on evaluating?
+explicacion:
+  es: Sin [[cuatro-actividades|requisitos]], evaluar no tiene con qué comparar.
+  en: Without [[cuatro-actividades|requirements]], evaluating has nothing to compare against.

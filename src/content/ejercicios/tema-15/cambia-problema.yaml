@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- otros-procesos
+- diseno-centrado-en-el-usuario
+enunciado:
+  es: Unos grandes almacenes quieren un ascensor más rápido porque hay quejas de la espera. Se pone un
+    espejo al lado y las quejas casi desaparecen. ¿Qué enseña la historia?
+  en: A department store wants a faster lift because people complain about the wait. A mirror is put next
+    to it and the complaints almost vanish. What does the story teach?
+opciones:
+- texto:
+    es: Que no hay que hacer caso de las quejas de la gente
+    en: That people's complaints should be ignored
+  porque:
+    es: 'Eran verdad: se hacía largo.'
+    en: 'They were true: it felt long.'
+- texto:
+    es: Que el problema era aburrirse, no la velocidad
+    en: That the problem was boredom, not speed
+  correcta: true
+  porque:
+    es: Otra definición, otra solución.
+    en: Another definition, another solution.
+- texto:
+    es: Que siempre hay que buscar lo más barato
+    en: That you should always look for the cheapest option
+  porque:
+    es: Salió barato por mirar bien el problema.
+    en: It was cheap because the problem was examined well.
+- texto:
+    es: Que los espejos hacen más rápidos los ascensores
+    en: That mirrors make lifts faster
+  porque:
+    es: El ascensor no ha cambiado.
+    en: The lift has not changed.
+pistas:
+- es: ¿Qué sentía la gente mientras esperaba?
+  en: What did people feel while waiting?
+explicacion:
+  es: 'Es el primer [[otros-procesos|diamante]]: definir bien el problema antes de resolverlo.'
+  en: 'That is the first [[otros-procesos|diamond]]: defining the problem well before solving it.'

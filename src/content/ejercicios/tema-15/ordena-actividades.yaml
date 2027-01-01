@@ -1,0 +1,22 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- cuatro-actividades
+enunciado:
+  es: Ordena las cuatro actividades del diseño centrado en el usuario.
+  en: Put the four activities of user-centred design in order.
+pasos:
+- es: Entender el contexto de uso
+  en: Understand the context of use
+- es: Concretar los requisitos
+  en: Specify the requirements
+- es: Crear soluciones
+  en: Create solutions
+- es: Evaluar
+  en: Evaluate
+pistas:
+- es: No se dibuja antes de entender.
+  en: You do not draw before understanding.
+explicacion:
+  es: Y desde la última se [[cuatro-actividades|vuelve]] a la que haga falta.
+  en: And from the last you [[cuatro-actividades|go back]] to whichever is needed.

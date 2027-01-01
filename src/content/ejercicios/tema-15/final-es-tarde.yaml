@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diseno-centrado-en-el-usuario
+enunciado:
+  es: ¿Verdadero o falso? Enseñar el producto a las personas cuando está terminado es diseño centrado
+    en el usuario.
+  en: True or false? Showing the product to people once it is finished is user-centred design.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué se puede cambiar ya?
+  en: What can still be changed?
+explicacion:
+  es: Cuentan en [[diseno-centrado-en-el-usuario|todas las fases]], y al final casi nada se puede cambiar.
+  en: They count in [[diseno-centrado-en-el-usuario|every phase]], and at the end hardly anything can
+    be changed.

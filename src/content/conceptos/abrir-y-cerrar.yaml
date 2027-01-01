@@ -1,0 +1,7 @@
+nombre: { es: "Abrir y cerrar", en: "Opening and closing" }
+tipo: definicion
+definicion:
+  es: "Buscar muchas opciones sin juzgar y después elegir."
+  en: "Looking for many options without judging and then choosing."
+alias: { es: ["pensamiento divergente y convergente"], en: ["divergent and convergent thinking"] }
+relacionados: [otros-procesos]

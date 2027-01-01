@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- empezar-con-poco
+- metodo-para-cada-duda
+enunciado:
+  es: Una asociación con tres días y sin dinero quiere mejorar su web de donaciones. ¿Qué orden de trabajo
+    tiene más sentido?
+  en: A charity with three days and no money wants to improve its donations website. Which order of work
+    makes most sense?
+opciones:
+- texto:
+    es: Copiar la web de una asociación más grande
+    en: Copy a larger charity's website
+  porque:
+    es: Sus donantes son otros.
+    en: Its donors are different.
+- texto:
+    es: Leer las quejas, ver donar a cinco personas, arreglar lo peor
+    en: Read the complaints, watch five people donate, fix the worst
+  correcta: true
+  porque:
+    es: Dato, motivo y cambio.
+    en: Data, reason and change.
+- texto:
+    es: Rehacer toda la web en tres días, con los colores nuevos
+    en: Redo the whole website in three days, with the new colours
+  porque:
+    es: Sin saber qué falla.
+    en: Without knowing what is wrong.
+- texto:
+    es: Encargar un estudio de mercado para el año que viene
+    en: Commission a market study for next year
+  porque:
+    es: No hay dinero ni tiempo.
+    en: There is neither money nor time.
+pistas:
+- es: Aprovecha lo que ya se tiene.
+  en: Make use of what is already there.
+explicacion:
+  es: Tres días bastan para una [[empezar-con-poco|vuelta entera]].
+  en: Three days are enough for a [[empezar-con-poco|full round]].

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- seis-principios
+- no-eres-el-usuario
+enunciado:
+  es: Una empresa contrata a una gran diseñadora, que trabaja sola y entrega un diseño precioso sin ver
+    a nadie. ¿Qué dos principios de la norma faltan seguro?
+  en: A company hires a great designer, who works alone and delivers a beautiful design without seeing
+    anyone. Which two principles of the standard are definitely missing?
+opciones:
+- texto:
+    es: Que se repita muchas veces y que sea por lo menos en tres idiomas
+    en: That it is repeated many times and is in at least three languages
+  porque:
+    es: Los idiomas no están.
+    en: Languages are not there.
+- texto:
+    es: Ninguno, si la diseñadora es buena
+    en: None, if the designer is good
+  porque:
+    es: El talento no sustituye a conocer.
+    en: Talent does not replace knowing.
+- texto:
+    es: Que las personas participen y que haya oficios distintos
+    en: People taking part and different trades
+  correcta: true
+  porque:
+    es: Sola y sin ver a nadie.
+    en: Alone and without seeing anyone.
+- texto:
+    es: Que sea bonito y que sea barato
+    en: That it is beautiful and that it is cheap
+  porque:
+    es: No son principios de la norma.
+    en: They are not principles of the standard.
+pistas:
+- es: Relee los seis y piensa en "sola" y en "sin ver a nadie".
+  en: Reread the six and think of "alone" and "without seeing anyone".
+explicacion:
+  es: El [[seis-principios|proceso]] protege también a quien tiene mucho talento.
+  en: The [[seis-principios|process]] also protects those with great talent.

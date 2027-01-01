@@ -1,0 +1,6 @@
+nombre: { es: "Cuatro actividades", en: "Four activities" }
+tipo: metodo
+definicion:
+  es: "Entender el contexto de uso, concretar los requisitos, crear soluciones y evaluar."
+  en: "Understand the context of use, specify the requirements, create solutions and evaluate."
+relacionados: [contexto-de-uso, iterar, { id: ingenieria-software/requisito, nombre: { es: "Requisito", en: "Requirement" } }]

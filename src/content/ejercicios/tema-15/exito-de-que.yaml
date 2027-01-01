@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- diseno-centrado-en-el-usuario
+- cuatro-actividades
+enunciado:
+  es: 'Una aplicación para dejar de fumar se usa muchísimo: 40 minutos al día por persona. ¿Es un éxito?'
+  en: 'An app for giving up smoking is used a great deal: 40 minutes a day per person. Is it a success?'
+opciones:
+- texto:
+    es: 'No: 40 minutos siempre son demasiados'
+    en: 'No: 40 minutes is always too much'
+  porque:
+    es: Depende de si sirve.
+    en: It depends on whether it works.
+- texto:
+    es: Sí, si además tiene muy buenas notas en la tienda de aplicaciones
+    en: Yes, if it also has very good ratings in the app store
+  porque:
+    es: Las notas tampoco lo dicen.
+    en: Ratings do not tell either.
+- texto:
+    es: 'No se sabe: hay que mirar si dejan de fumar'
+    en: 'Unknown: you have to see whether they give up smoking'
+  correcta: true
+  porque:
+    es: Es para lo que la usan.
+    en: That is what they use it for.
+- texto:
+    es: 'Sí: cuanto más se usa, mejor'
+    en: 'Yes: the more it is used, the better'
+  porque:
+    es: Quizá engancha y no ayuda.
+    en: Perhaps it hooks and does not help.
+pistas:
+- es: ¿Qué querían conseguir quienes la instalaron?
+  en: What did those who installed it want to achieve?
+explicacion:
+  es: Se evalúa contra lo que necesitaban las [[cuatro-actividades|personas]], no contra lo fácil de contar.
+  en: You evaluate against what [[cuatro-actividades|people]] needed, not against what is easy to count.

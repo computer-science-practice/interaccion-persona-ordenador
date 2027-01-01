@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- no-eres-el-usuario
+- partes-interesadas
+enunciado:
+  es: 'La directora prueba la aplicación y dice: "A mí el menú me lía". ¿Qué hace el equipo con ese comentario?'
+  en: 'The director tries the app and says: "I find the menu confusing". What does the team do with that
+    comment?'
+opciones:
+- texto:
+    es: Cambiar el menú ese mismo día, porque es la directora
+    en: Change the menu that same day, because she is the director
+  porque:
+    es: Su puesto no la hace usuaria.
+    en: Her position does not make her a user.
+- texto:
+    es: Explicarle cómo se usa, para que lo entienda
+    en: Explain to her how it is used, so that she understands it
+  porque:
+    es: A los demás no se lo explicará nadie.
+    en: Nobody will explain it to the others.
+- texto:
+    es: No hacerle caso, porque no es usuaria
+    en: Ignore it, because she is not a user
+  porque:
+    es: Se pierde una pista.
+    en: A clue is lost.
+- texto:
+    es: Tomarlo como una pista y comprobarlo con quien la usa
+    en: Take it as a clue and check it with those who use it
+  correcta: true
+  porque:
+    es: Puede que tenga razón, o puede que no.
+    en: She may be right, or may not.
+pistas:
+- es: Ni orden ni ruido.
+  en: Neither an order nor noise.
+explicacion:
+  es: 'Las opiniones de dentro son [[no-eres-el-usuario|hipótesis]]: se comprueban.'
+  en: 'Opinions from inside are [[no-eres-el-usuario|hypotheses]]: they are checked.'

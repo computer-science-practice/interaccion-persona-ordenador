@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- iterar
+enunciado:
+  es: ¿Cómo se llama repetir el ciclo mejorando en cada vuelta?
+  en: What is repeating the cycle, improving each time round, called?
+respuestas:
+  es:
+  - iterar
+  - iteración
+  - iterar el diseño
+  - la iteración
+  en:
+  - iterating
+  - iterate
+  - iteration
+  - to iterate
+pistas:
+- es: Empieza por "iter".
+  en: It starts with "iter".
+explicacion:
+  es: '[[iterar|Iterar]]: las primeras vueltas, en papel.'
+  en: '[[iterar|Iterating]]: the first rounds, on paper.'

@@ -1,0 +1,186 @@
+---
+title: 'Tema 15. El diseño centrado en el usuario'
+description: 'Un proceso que empieza por las personas, da vueltas y se corrige pronto: las actividades del diseño centrado en el usuario, cómo encaja con los equipos ágiles y qué método usar para cada duda.'
+sidebar:
+  label: '15. El diseño centrado en el usuario'
+  order: 15
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+El centro de salud de Valdeloma ya tuvo una aplicación de citas. La hizo un equipo muy bueno, en seis meses, sin hablar con nadie del centro. El primer día, Nieves pidió volver a la libreta. No fallaba el programa: resolvía un problema que nadie tenía.
+
+Hasta ahora has visto **cómo** es una buena interfaz. Este bloque va de **cómo se llega** a ella.
+
+## Las personas, en el centro
+
+<Explica concepto="diseno-centrado-en-el-usuario">
+
+
+El **diseño centrado en el usuario** es una manera de trabajar en la que las personas que usarán el producto cuentan **en todas las fases**, no solo al final. Se aprende de ellas, se diseña, se prueba con ellas y se corrige.
+
+No es hacer lo que piden. Las personas conocen su problema mejor que nadie; encontrar la solución es el trabajo de quien diseña.
+
+
+</Explica>
+
+<Explica concepto="no-eres-el-usuario">
+
+
+**No eres quien lo va a usar.** Quien diseña sabe demasiado: conoce los nombres, sabe dónde está todo y usa el ordenador a diario. Tampoco vale preguntar solo a compañeros de la oficina, o a una jefa que "conoce bien a los clientes". Hay que ver a las personas de verdad.
+
+
+</Explica>
+
+<Explica concepto="seis-principios">
+
+
+La norma ISO 9241-210 da seis principios:
+
+1. El diseño parte de **conocer** a las personas, sus tareas y su entorno.
+2. Las personas **participan** durante todo el desarrollo.
+3. Se avanza y se corrige **evaluando con ellas**.
+4. El proceso **se repite**.
+5. Se tiene en cuenta **toda la experiencia**, no solo la pantalla.
+6. El equipo reúne **oficios distintos**.
+
+
+</Explica>
+
+## El proceso
+
+<Explica concepto="cuatro-actividades">
+
+
+La misma norma ordena el trabajo en cuatro actividades:
+
+<Diagrama nombre="tema-15/ciclo" />
+
+1. **Entender** el [[contexto-de-uso|contexto de uso]]: quién, para qué y dónde.
+2. **Concretar los requisitos**: qué tiene que poder hacer y cómo sabremos que va bien. Cómo se escriben está en [Ingeniería del Software](https://computer-science-practice.github.io/ingenieria-software/temario/tema-6/).
+3. **Crear soluciones**: de bocetos a algo que se pueda probar.
+4. **Evaluar** si cumple lo que se pedía.
+
+Al evaluar no siempre se vuelve al principio. Si el diseño no se entiende, se rediseña. Si se descubre que el problema era otro, se vuelve a entender.
+
+
+</Explica>
+
+<Explica concepto="iterar">
+
+
+**Iterar** es repetir el ciclo y mejorar en cada vuelta. Las primeras vueltas son baratas: papel y cinco personas. Un mismo error cuesta un rato en un boceto y semanas cuando ya está programado y en uso.
+
+Se para cuando se cumple lo que se fijó al principio, no cuando alguien se cansa. Por eso hay que fijarlo.
+
+
+</Explica>
+
+<Explica concepto="abrir-y-cerrar">
+
+
+En cada vuelta se alternan dos formas de pensar:
+
+- **Abrir**: buscar muchas ideas o muchos datos, sin juzgar.
+- **Cerrar**: elegir y descartar.
+
+Mezclarlas estropea las dos: si se critica cada idea al nacer, solo salen las seguras.
+
+
+</Explica>
+
+<Explica concepto="otros-procesos">
+
+
+Hay procesos con otros nombres que cuentan lo mismo:
+
+| Proceso | Fases |
+|---|---|
+| **Doble diamante** (Design Council, 2005) | Descubrir, definir, desarrollar, entregar |
+| **Pensamiento de diseño** ("design thinking") | Empatizar, definir, idear, hacer un prototipo, probar |
+| **IDEO** | Inspiración, ideación, implementación |
+
+El doble diamante es abrir y cerrar **dos veces**: primero para encontrar el **problema**, después para encontrar la **solución**. Mucha gente se salta el primero.
+
+
+</Explica>
+
+## Elegir el método
+
+<Explica concepto="metodo-para-cada-duda">
+
+
+No se usan todos los métodos: se elige según **lo que no se sabe**.
+
+| Duda | Método | Tema |
+|---|---|---|
+| ¿Quiénes son y qué les pasa? | Entrevistas, observación, encuestas | 16 |
+| ¿Para quién y en qué situación diseñamos? | Personas, escenarios, recorridos | 17 |
+| ¿Qué pasos siguen? | Análisis de tareas | 18 |
+| ¿Se entiende esta idea? | Prototipos y pruebas | 19 y 24 |
+| ¿Tiene fallos conocidos? | Evaluación con expertos | 23 |
+| ¿Cuál va mejor? | Medir y comparar | 25 |
+
+
+</Explica>
+
+<Explica concepto="dicen-o-hacen">
+
+
+Dos maneras de mirar cualquier método:
+
+- ¿Recoge lo que la gente **dice** o lo que **hace**? No siempre coincide.
+- ¿Da **motivos** o da **cantidades**? Lo **cualitativo** explica por qué, con pocas personas. Lo **cuantitativo** dice cuántas, y necesita muchas.
+
+Se combinan: el registro dice que el 30% se va en el segundo paso; cinco pruebas enseñan por qué.
+
+
+</Explica>
+
+## En la vida real
+
+<Explica concepto="partes-interesadas">
+
+
+Además de quien lo usa hay otras **partes interesadas**: quien lo paga, quien lo mantiene, quien atiende las quejas, quien hace cumplir la ley. Se habla con todas al principio. Si no, su "no" llega al final.
+
+Quien paga y quien usa a menudo son personas distintas. El centro compra la aplicación; la usan Amparo y Nieves.
+
+
+</Explica>
+
+<Explica concepto="disenar-con-ellas">
+
+
+En el **diseño participativo** las personas no solo opinan: **diseñan** con el equipo, en un taller con papel y tijeras. Salen ideas que a nadie de fuera se le ocurrirían. Su parte es contar lo que saben; la del equipo, convertirlo en algo que funcione.
+
+
+</Explica>
+
+<Explica concepto="con-equipos-agiles">
+
+
+Un equipo ágil trabaja en vueltas cortas y entrega a menudo. Encaja bien, porque también se repite y se corrige. El riesgo es que no quede hueco para investigar. Solución habitual: el diseño va **un paso por delante**. Mientras se programa lo de esta vuelta, se investiga y se prueba lo de la siguiente.
+
+
+</Explica>
+
+<Explica concepto="empezar-con-poco">
+
+
+"No hay tiempo ni dinero." Siempre se puede hacer algo:
+
+- Media mañana en el mostrador, mirando.
+- Leer las quejas del último mes.
+- Cinco pruebas con un boceto en papel.
+
+Poco y pronto vale más que mucho y tarde.
+
+
+</Explica>
+
+## Para practicar
+
+- Piensa en algo mal hecho de tu entorno. ¿Qué actividad se saltaron?
+- De un proyecto tuyo, escribe tres cosas que das por hechas sobre quien lo usa. ¿Cómo lo comprobarías?

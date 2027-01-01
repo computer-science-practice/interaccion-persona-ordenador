@@ -1,0 +1,6 @@
+nombre: { es: "Seis principios", en: "Six principles" }
+tipo: ley
+definicion:
+  es: "ISO 9241-210: conocer, participar, evaluar con personas, repetir, toda la experiencia y oficios distintos."
+  en: "ISO 9241-210: know, take part, evaluate with people, repeat, the whole experience and different trades."
+relacionados: [diseno-centrado-en-el-usuario]

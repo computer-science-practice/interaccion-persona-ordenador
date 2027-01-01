@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- dicen-o-hacen
+- metodo-para-cada-duda
+enunciado:
+  es: El registro dice que el 45% abandona en la pantalla del pago. El equipo quiere saber por qué. ¿Qué
+    método ayuda?
+  en: The log says 45% leave on the payment screen. The team wants to know why. Which method helps?
+opciones:
+- texto:
+    es: Mirar el mismo registro durante otro mes
+    en: Looking at the same log for another month
+  porque:
+    es: Dirá otra vez cuántas.
+    en: It will say how many again.
+- texto:
+    es: Contar cuántas personas entran desde el móvil
+    en: Counting how many people come from phones
+  porque:
+    es: Otra cantidad.
+    en: Another quantity.
+- texto:
+    es: Ver a cinco personas intentar pagar
+    en: Watching five people try to pay
+  correcta: true
+  porque:
+    es: Se ve dónde dudan.
+    en: You see where they hesitate.
+- texto:
+    es: Cambiar el color del botón y esperar a ver qué pasa
+    en: Changing the button's colour and waiting to see
+  porque:
+    es: Es probar a ciegas.
+    en: That is trying blindly.
+pistas:
+- es: Ya se sabe cuántas. Falta el motivo.
+  en: How many is known. The reason is missing.
+explicacion:
+  es: Lo cuantitativo señala [[dicen-o-hacen|dónde mirar]]; lo cualitativo explica.
+  en: Quantitative data shows [[dicen-o-hacen|where to look]]; qualitative data explains.

@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- cuatro-actividades
+- otros-procesos
+enunciado:
+  es: Ordena los momentos en que este equipo fue descubriendo su error, del primero al último.
+  en: Put in order the moments when this team gradually discovered its mistake, from first to last.
+pasos:
+- es: 'Reciben el encargo: "haced una aplicación para aparcar"'
+  en: 'They receive the order: "make a parking app"'
+- es: La dibujan y la programan sin salir de la oficina
+  en: They draw and program it without leaving the office
+- es: La prueban y todo el mundo la entiende
+  en: They test it and everyone understands it
+- es: La publican y casi nadie la usa
+  en: They publish it and hardly anyone uses it
+- es: 'Salen a la calle: la gente no busca aparcamiento, busca el precio'
+  en: 'They go out: people are not looking for a space, but for the price'
+pistas:
+- es: Mirar fue lo último, y tenía que ser lo primero.
+  en: Looking came last, and should have come first.
+explicacion:
+  es: Hicieron bien la segunda mitad y se saltaron la [[otros-procesos|primera]].
+  en: They did the second half well and skipped the [[otros-procesos|first]].

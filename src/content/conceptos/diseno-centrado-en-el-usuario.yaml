@@ -1,0 +1,10 @@
+nombre: { es: "Diseño centrado en el usuario", en: "User-centred design" }
+tipo: definicion
+definicion:
+  es: "Manera de trabajar en la que las personas que usarán el producto cuentan en todas las fases."
+  en: "A way of working in which the people who will use the product count in every phase."
+alias: { es: ["DCU", "diseño centrado en las personas"], en: ["UCD", "human-centred design"] }
+relacionados: [cuatro-actividades, iterar]
+errores:
+  - es: "Creer que es hacer lo que la gente pide: cuentan su problema, no la solución."
+    en: "Thinking it means doing what people ask for: they tell you their problem, not the solution."

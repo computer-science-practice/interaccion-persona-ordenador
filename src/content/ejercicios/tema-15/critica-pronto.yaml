@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- abrir-y-cerrar
+enunciado:
+  es: En una reunión para buscar ideas, a cada propuesta alguien contesta "eso no se puede". A los diez
+    minutos nadie habla. ¿Qué se hizo mal?
+  en: In a meeting to look for ideas, someone answers "that can't be done" to each proposal. After ten
+    minutes nobody speaks. What was done wrong?
+opciones:
+- texto:
+    es: Faltaba la persona que manda
+    en: The boss was missing
+  porque:
+    es: Podría haber sido peor.
+    en: That might have been worse.
+- texto:
+    es: Se cerró mientras se estaba abriendo
+    en: They were closing while opening
+  correcta: true
+  porque:
+    es: Las críticas, después.
+    en: Criticism comes later.
+- texto:
+    es: Hacía falta una reunión más larga, de tres horas por lo menos
+    en: A longer meeting was needed, at least three hours
+  porque:
+    es: No por más tiempo habrá más ideas.
+    en: More time would not bring more ideas.
+- texto:
+    es: Había demasiadas ideas
+    en: There were too many ideas
+  porque:
+    es: Hubo muy pocas.
+    en: There were very few.
+pistas:
+- es: ¿Cuándo toca juzgar?
+  en: When is the time to judge?
+explicacion:
+  es: Primero [[abrir-y-cerrar|abrir]]; un rato después, con calma, cerrar.
+  en: First [[abrir-y-cerrar|open]]; a while later, calmly, close.

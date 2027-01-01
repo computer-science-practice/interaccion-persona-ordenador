@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- con-equipos-agiles
+enunciado:
+  es: En un equipo ágil, ¿cuándo se investiga lo que se programará en la próxima vuelta?
+  en: In an agile team, when is the work for the next round researched?
+opciones:
+- texto:
+    es: 'Nunca: en ágil no se investiga'
+    en: 'Never: agile teams do no research'
+  porque:
+    es: Sí se hace.
+    en: They do.
+- texto:
+    es: Un año antes, con todo el producto de una vez
+    en: A year before, for the whole product at once
+  porque:
+    es: Se pierde la ventaja de repetir.
+    en: The advantage of repeating is lost.
+- texto:
+    es: En esta
+    en: In this one
+  correcta: true
+  porque:
+    es: Un paso por delante.
+    en: One step ahead.
+- texto:
+    es: Cuando ya esté programado
+    en: Once it is programmed
+  porque:
+    es: Tarde.
+    en: Too late.
+pistas:
+- es: Ni a la vez ni después.
+  en: Neither at the same time nor afterwards.
+explicacion:
+  es: El diseño va [[con-equipos-agiles|un paso por delante]].
+  en: Design goes [[con-equipos-agiles|one step ahead]].

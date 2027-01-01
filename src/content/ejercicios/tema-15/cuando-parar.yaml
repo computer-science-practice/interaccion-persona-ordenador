@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- iterar
+enunciado:
+  es: ¿Cuándo se deja de iterar?
+  en: When do you stop iterating?
+opciones:
+- texto:
+    es: Nunca, aunque funcione perfectamente para todo el mundo
+    en: Never, even if it works perfectly for everyone
+  porque:
+    es: En algún momento hay que entregar.
+    en: At some point it has to be delivered.
+- texto:
+    es: Cuando se cumple lo que se fijó al principio
+    en: When what was set at the start is met
+  correcta: true
+  porque:
+    es: Por eso se fija.
+    en: That is why it is set.
+- texto:
+    es: Siempre a la tercera vuelta
+    en: Always on the third round
+  porque:
+    es: No hay un número fijo.
+    en: There is no fixed number.
+- texto:
+    es: Cuando a la dirección le gusta
+    en: When management likes it
+  porque:
+    es: No es quien lo usa.
+    en: They are not the ones who use it.
+pistas:
+- es: '"Nueve de cada diez piden cita sin ayuda."'
+  en: '"Nine out of ten book without help."'
+explicacion:
+  es: Sin una meta escrita no se sabe si se ha [[iterar|llegado]].
+  en: Without a written goal you cannot tell if you have [[iterar|got there]].

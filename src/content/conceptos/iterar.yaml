@@ -1,0 +1,6 @@
+nombre: { es: "Iterar", en: "Iterating" }
+tipo: definicion
+definicion:
+  es: "Repetir el ciclo mejorando en cada vuelta hasta cumplir lo que se fijó."
+  en: "Repeating the cycle, improving each time, until what was set is met."
+relacionados: [cuatro-actividades]

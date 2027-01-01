@@ -1,0 +1,31 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- no-eres-el-usuario
+enunciado:
+  es: Di una cosa que tú sabes hacer con el móvil y una persona que conoces no. ¿Qué tendría que cambiar
+    quien diseñó eso?
+  en: Name something you can do on a phone and someone you know cannot. What should its designer change?
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 60
+criterios:
+- es: Nombra algo concreto
+  en: Names something specific
+- es: Explica por qué le cuesta
+  en: Explains why they find it hard
+- es: Propone un cambio
+  en: Suggests a change
+ejemplo:
+  es: Yo mantengo pulsada una foto para compartirla. Mi tío no lo sabe, porque nada en la pantalla lo
+    dice. Pondría un botón "Compartir" debajo de cada foto, aunque el gesto siguiera funcionando.
+  en: I hold my finger on a photo to share it. My uncle does not know that, because nothing on the screen
+    says so. I would put a "Share" button under each photo, even if the gesture kept working.
+pistas:
+- es: Piensa en la última vez que alguien te pidió ayuda.
+  en: Think of the last time someone asked you for help.
+explicacion:
+  es: Parte de una persona de verdad.
+  en: It starts from a real person.

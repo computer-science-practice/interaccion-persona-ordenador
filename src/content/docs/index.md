@@ -51,7 +51,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 ### Diseñar con las personas
 
-15. El diseño centrado en el usuario
+15. [El diseño centrado en el usuario](temario/tema-15/) · [resumen](resumen/tema-15/) · [ejercicios](ejercicios/tema-15/) · [examen](ejercicios/tema-15/examen/)
 16. Investigar: entrevistas, encuestas y observación
 17. Personas, escenarios y recorridos
 18. Tareas y flujos

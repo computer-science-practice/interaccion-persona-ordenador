@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- abrir-y-cerrar
+enunciado:
+  es: ¿Es abrir o cerrar?
+  en: Is it opening or closing?
+grupos:
+- id: ab
+  nombre:
+    es: Abrir
+    en: Opening
+- id: ce
+  nombre:
+    es: Cerrar
+    en: Closing
+elementos:
+- texto:
+    es: Escribir en una frase cuál es el problema
+    en: Writing in one sentence what the problem is
+  grupo: ce
+  porque:
+    es: Se decide.
+    en: You decide.
+- texto:
+    es: '"¿Y si no hiciera falta pedir cita?"'
+    en: '"What if no appointment were needed?"'
+  grupo: ab
+  porque:
+    es: Otra posibilidad.
+    en: Another possibility.
+- texto:
+    es: Elegir las dos que se van a probar
+    en: Choosing the two to be tested
+  grupo: ce
+  porque:
+    es: Se descarta.
+    en: You discard.
+- texto:
+    es: Hablar con doce personas de sitios distintos
+    en: Talking to twelve people from different places
+  grupo: ab
+  porque:
+    es: Se recogen datos.
+    en: You gather data.
+- texto:
+    es: Escribir treinta ideas en diez minutos
+    en: Writing thirty ideas in ten minutes
+  grupo: ab
+  porque:
+    es: Muchas y sin juzgar.
+    en: Many, without judging.
+pistas:
+- es: ¿Hay más opciones al acabar, o menos?
+  en: Are there more options at the end, or fewer?
+explicacion:
+  es: Se [[abrir-y-cerrar|alternan]], no se mezclan.
+  en: They [[abrir-y-cerrar|alternate]], they do not mix.

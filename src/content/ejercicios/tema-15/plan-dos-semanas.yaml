@@ -1,0 +1,56 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- cuatro-actividades
+- empezar-con-poco
+- metodo-para-cada-duda
+enunciado:
+  es: Una biblioteca quiere mejorar la máquina para devolver libros, que casi nadie usa. Tienes dos semanas.
+    Di qué harías en cada una de las cuatro actividades.
+  en: A library wants to improve its book return machine, which hardly anyone uses. You have two weeks.
+    Say what you would do in each of the four activities.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 150
+criterios:
+- es: Recorre las cuatro actividades
+  en: Covers all four activities
+- es: Elige métodos que caben en dos semanas
+  en: Chooses methods that fit in two weeks
+- es: Fija algo que se pueda comprobar
+  en: Sets something that can be checked
+- es: Cuenta con volver atrás
+  en: Allows for going back
+ejemplo:
+  es: 'Entender, tres días: dos tardes sentado cerca de la máquina, apuntando qué hace la gente, y diez
+    preguntas cortas a quien pasa de largo.
+
+    Requisitos, un día: escribir, por ejemplo, "8 de cada 10 personas devuelven un libro sin ayuda en
+    menos de un minuto", con lo que se haya visto.
+
+    Crear, dos días: tres versiones de la pantalla y del cartel, en papel, pegadas encima de la máquina.
+
+    Evaluar, tres días: cinco personas con cada versión. Si se entiende y aun así nadie la usa, vuelvo
+    a mirar: quizá el problema es que no da un recibo y no se fían.
+
+    El último día, corregir y contarlo. No tocaría el programa hasta que el papel funcione.'
+  en: 'Understand, three days: two afternoons sitting near the machine, noting what people do, and ten
+    short questions to those who walk past.
+
+    Requirements, one day: write, for example, "8 out of 10 people return a book without help in under
+    a minute", based on what was seen.
+
+    Create, two days: three versions of the screen and the sign, on paper, stuck over the machine.
+
+    Evaluate, three days: five people with each version. If it is understood and still nobody uses it,
+    I look again: perhaps the problem is that it gives no receipt and people do not trust it.
+
+    The last day, correct and report. I would not touch the program until the paper works.'
+pistas:
+- es: '"Casi nadie la usa" no dice por qué.'
+  en: '"Hardly anyone uses it" does not say why.'
+explicacion:
+  es: Gasta casi todo el tiempo en mirar y probar, y lo caro lo deja para después.
+  en: It spends almost all the time watching and testing, and leaves the expensive part for later.

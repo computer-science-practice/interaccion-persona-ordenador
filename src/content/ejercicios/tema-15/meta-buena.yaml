@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- iterar
+- cuatro-actividades
+enunciado:
+  es: ¿Qué meta sirve mejor para saber cuándo parar?
+  en: Which goal is best for knowing when to stop?
+opciones:
+- texto:
+    es: '"Que guste más que la anterior"'
+    en: '"It should be liked more than the previous one"'
+  porque:
+    es: ¿A quién? ¿Cuánto más?
+    en: By whom? How much more?
+- texto:
+    es: '"Hacer seis vueltas"'
+    en: '"Do six rounds"'
+  porque:
+    es: Mide el trabajo, no el resultado.
+    en: It measures the work, not the result.
+- texto:
+    es: '"Que sea muy fácil de usar para todo el mundo"'
+    en: '"It should be very easy to use for everyone"'
+  porque:
+    es: No se puede comprobar.
+    en: It cannot be checked.
+- texto:
+    es: '"8 de cada 10 personas mayores anulan una cita sin ayuda"'
+    en: '"8 out of 10 older people cancel an appointment without help"'
+  correcta: true
+  porque:
+    es: Quién, qué y cuántas.
+    en: Who, what and how many.
+pistas:
+- es: ¿Dos personas distintas llegarían a la misma respuesta?
+  en: Would two different people reach the same answer?
+explicacion:
+  es: Una meta que se puede [[iterar|comprobar]] evita discutir al final.
+  en: A goal that can be [[iterar|checked]] avoids arguments at the end.

@@ -34,3 +34,7 @@ En los exámenes salen dos, al final, y tampoco cuentan.
 12. [Menús, navegación y búsqueda](tema-12/) · [examen](tema-12/examen/)
 13. [Diseñar para móvil y para cualquier pantalla](tema-13/) · [examen](tema-13/examen/)
 14. [Diseño honesto: los patrones engañosos](tema-14/) · [examen](tema-14/examen/)
+
+## Diseñar con las personas
+
+15. [El diseño centrado en el usuario](tema-15/) · [examen](tema-15/examen/)

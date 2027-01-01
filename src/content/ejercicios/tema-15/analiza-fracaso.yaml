@@ -1,0 +1,63 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- cuatro-actividades
+- seis-principios
+- partes-interesadas
+enunciado:
+  es: 'Lee otra vez el caso del principio: un buen equipo, seis meses, sin hablar con nadie, y Nieves
+    pidiendo la libreta. Explica qué salió mal, actividad por actividad, y qué tiene la libreta que la
+    aplicación no tenía.'
+  en: 'Read again the case at the start: a good team, six months, without talking to anyone, and Nieves
+    asking for her notebook. Explain what went wrong, activity by activity, and what the notebook has
+    that the app did not.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 110
+  max: 220
+criterios:
+- es: Recorre las cuatro actividades
+  en: Covers the four activities
+- es: Dice qué se podría haber descubierto en cada una
+  en: Says what could have been discovered in each
+- es: Saca necesidades de la libreta
+  en: Draws needs out of the notebook
+- es: Propone por dónde empezar ahora
+  en: Suggests where to start now
+- es: No echa la culpa a las personas
+  en: Does not blame the people
+ejemplo:
+  es: 'No se saltaron la parte difícil, sino la barata. Entender: no fueron al mostrador. Habrían visto
+    a Nieves con el teléfono en el hombro, una cola delante y la libreta abierta, apuntando con la mano
+    libre. Requisitos: los escribieron con lo que imaginaban, así que pidieron "gestionar citas" y no
+    "apuntar una cita en diez segundos sin dejar de hablar". Crear: hicieron una sola solución, y cuanto
+    más trabajo llevaba, más difícil era cambiarla. Evaluar: la primera prueba fue el día del estreno.
+
+    La libreta tiene cosas que no son papel. Se ve el día entero de un vistazo. Se puede escribir "viene
+    con su hija" o una flecha. Se tacha sin pedir permiso. No se cuelga. Y cualquiera que se siente ahí
+    la entiende.
+
+    Empezaría por ahí: una mañana al lado de Nieves y unas fotos de cuatro páginas, sin nombres. De cada
+    garabato saldría una necesidad. Después, un dibujo de la pantalla del día y probarlo con ella mientras
+    atiende de mentira. El equipo que lo hizo sabe programar muy bien; solo le faltó esa mañana.'
+  en: 'They did not skip the hard part, but the cheap one. Understand: they did not go to the counter.
+    They would have seen Nieves with the phone on her shoulder, a queue in front and the notebook open,
+    writing with her free hand. Requirements: they wrote them from imagination, so they asked for "managing
+    appointments" and not "writing down an appointment in ten seconds while still talking". Create: they
+    made a single solution, and the more work went into it, the harder it was to change. Evaluate: the
+    first test was launch day.
+
+    The notebook has things that are not about paper. The whole day is visible at a glance. You can write
+    "coming with her daughter" or draw an arrow. You cross out without asking for permission. It does
+    not crash. And anyone who sits there understands it.
+
+    I would start there: a morning next to Nieves and photos of four pages, without names. Each scribble
+    would yield a need. Then, a drawing of the day screen, tested with her while she pretends to attend
+    people. The team that made it programs very well; all it lacked was that morning.'
+pistas:
+- es: ¿Qué le da la libreta a alguien con 200 citas al día?
+  en: What does a notebook give someone with 200 appointments a day?
+explicacion:
+  es: La libreta es la competencia, y se estudia como tal.
+  en: The notebook is the competitor, and is studied as such.

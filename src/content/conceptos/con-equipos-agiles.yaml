@@ -1,0 +1,6 @@
+nombre: { es: "Diseño con equipos ágiles", en: "Design with agile teams" }
+tipo: regla
+definicion:
+  es: "El diseño investiga y prueba lo de la vuelta siguiente mientras se programa la actual."
+  en: "Design researches and tests the next round's work while the current one is being programmed."
+relacionados: [iterar]

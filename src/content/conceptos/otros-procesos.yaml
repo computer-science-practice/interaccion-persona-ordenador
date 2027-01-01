@@ -1,0 +1,7 @@
+nombre: { es: "Otros procesos de diseño", en: "Other design processes" }
+tipo: definicion
+definicion:
+  es: "Doble diamante, pensamiento de diseño e IDEO: las mismas ideas con otros nombres."
+  en: "Double Diamond, design thinking and IDEO: the same ideas under other names."
+alias: { es: ["doble diamante", "design thinking"], en: ["Double Diamond", "design thinking"] }
+relacionados: [abrir-y-cerrar, cuatro-actividades]

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- seis-principios
+enunciado:
+  es: ¿Cuál es uno de los seis principios de la norma ISO 9241-210?
+  en: Which is one of the six principles of the ISO 9241-210 standard?
+opciones:
+- texto:
+    es: El equipo reúne oficios distintos
+    en: The team brings together different trades
+  correcta: true
+  porque:
+    es: Es uno de los seis.
+    en: It is one of the six.
+- texto:
+    es: Decide siempre quien paga
+    en: Whoever pays always decides
+  porque:
+    es: No.
+    en: No.
+- texto:
+    es: El proceso se hace una sola vez y de un tirón
+    en: The process is done once, in one go
+  porque:
+    es: 'Dice lo contrario: se repite.'
+    en: 'It says the opposite: it is repeated.'
+- texto:
+    es: El producto tiene que ser gratis
+    en: The product has to be free
+  porque:
+    es: No dice nada de precios.
+    en: It says nothing about prices.
+pistas:
+- es: Piensa en quién hace falta para mirar un problema desde varios lados.
+  en: Think about who is needed to look at a problem from several sides.
+explicacion:
+  es: 'Los otros [[seis-principios|cinco]]: conocer, participar, evaluar, repetir y toda la experiencia.'
+  en: 'The other [[seis-principios|five]]: know, take part, evaluate, repeat and the whole experience.'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- dicen-o-hacen
+enunciado:
+  es: En una encuesta, el 90% dice que lee las condiciones antes de aceptar. El registro dice que la mitad
+    acepta en menos de 3 segundos. ¿Qué se concluye?
+  en: In a survey, 90% say they read the terms before accepting. The log says half accept in under 3 seconds.
+    What do you conclude?
+opciones:
+- texto:
+    es: Lo que se dice no es lo que se hace
+    en: What is said is not what is done
+  correcta: true
+  porque:
+    es: En 3 segundos no se leen.
+    en: They cannot be read in 3 seconds.
+- texto:
+    es: El registro está mal, porque la encuesta es más grande
+    en: The log is wrong, because the survey is larger
+  porque:
+    es: No se dice, y el registro mide lo hecho.
+    en: That is not stated, and the log measures what was done.
+- texto:
+    es: No se puede saber nada
+    en: Nothing can be known
+  porque:
+    es: Se sabe bastante.
+    en: Quite a lot is known.
+- texto:
+    es: La gente lee muy deprisa
+    en: People read very fast
+  porque:
+    es: Nadie lee unas condiciones en 3 segundos.
+    en: Nobody reads terms in 3 seconds.
+pistas:
+- es: ¿Cuál de los dos datos recoge lo que pasó?
+  en: Which of the two records what happened?
+explicacion:
+  es: 'La gente no miente: contesta lo que cree o lo que queda bien. Por eso se mira también lo que [[dicen-o-hacen|hace]].'
+  en: 'People do not lie: they answer what they believe or what sounds good. That is why you also look
+    at what they [[dicen-o-hacen|do]].'

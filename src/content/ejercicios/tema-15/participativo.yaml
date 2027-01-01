@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- disenar-con-ellas
+enunciado:
+  es: En un taller, vecinas y vecinos recortan y pegan cómo quieren la parada del autobús. ¿Qué es?
+  en: In a workshop, neighbours cut and paste how they want the bus stop to be. What is it?
+opciones:
+- texto:
+    es: Una encuesta
+    en: A survey
+  porque:
+    es: Hacen algo más que contestar.
+    en: They do more than answer.
+- texto:
+    es: Una evaluación con expertos
+    en: An expert evaluation
+  porque:
+    es: No están evaluando.
+    en: They are not evaluating.
+- texto:
+    es: Una prueba de árbol
+    en: A tree test
+  porque:
+    es: No buscan nada en una lista.
+    en: They are not searching a list.
+- texto:
+    es: Diseño participativo
+    en: Participatory design
+  correcta: true
+  porque:
+    es: Diseñan con el equipo.
+    en: They design with the team.
+pistas:
+- es: ¿Opinan o dibujan?
+  en: Do they give opinions or draw?
+explicacion:
+  es: '[[disenar-con-ellas|Diseñar con ellas]], no solo para ellas.'
+  en: '[[disenar-con-ellas|Designing with people]], not just for them.'

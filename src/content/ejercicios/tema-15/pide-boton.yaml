@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- diseno-centrado-en-el-usuario
+enunciado:
+  es: Un taxista pide "un botón para imprimir la ruta". Al preguntarle, cuenta que se queda sin batería.
+    ¿Qué haría el diseño centrado en el usuario?
+  en: A taxi driver asks for "a button to print the route". When asked, they explain that they run out
+    of battery. What would user-centred design do?
+opciones:
+- texto:
+    es: Poner el botón, pero escondido, para que no moleste a los demás
+    en: Add the button, but hidden, so as not to bother others
+  porque:
+    es: Ni una cosa ni la otra.
+    en: Neither one thing nor the other.
+- texto:
+    es: Buscar cómo gastar menos batería, entre otras ideas
+    en: Look for ways to use less battery, among other ideas
+  correcta: true
+  porque:
+    es: Ese es el problema.
+    en: That is the problem.
+- texto:
+    es: Poner el botón, porque lo ha pedido
+    en: Add the button, because they asked for it
+  porque:
+    es: Imprimir en un taxi no resuelve mucho.
+    en: Printing in a taxi does not solve much.
+- texto:
+    es: No hacerle caso, porque no sabe de diseño
+    en: Ignore them, because they know nothing about design
+  porque:
+    es: Sabe mucho de su problema.
+    en: They know a lot about their problem.
+pistas:
+- es: Separa lo que pide de lo que le pasa.
+  en: Separate what they ask for from what happens to them.
+explicacion:
+  es: Se escucha [[diseno-centrado-en-el-usuario|el problema]], no el encargo al pie de la letra.
+  en: You listen to [[diseno-centrado-en-el-usuario|the problem]], not to the literal order.

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- con-equipos-agiles
+- empezar-con-poco
+enunciado:
+  es: Un equipo ágil entrega cada dos semanas y "nunca hay hueco para investigar". ¿Qué cambio es más
+    realista?
+  en: An agile team delivers every two weeks and "there is never room for research". Which change is most
+    realistic?
+opciones:
+- texto:
+    es: Dejar de ser ágiles
+    en: Giving up agile
+  porque:
+    es: No hace falta.
+    en: There is no need.
+- texto:
+    es: Dejar la investigación para cuando el producto esté acabado
+    en: Leaving research until the product is finished
+  porque:
+    es: Tarde.
+    en: Too late.
+- texto:
+    es: Parar tres meses para investigar todo
+    en: Stopping for three months to research everything
+  porque:
+    es: Nadie lo va a aprobar.
+    en: Nobody will approve it.
+- texto:
+    es: Probar algo con pocas personas en cada vuelta
+    en: Testing something with a few people in each round
+  correcta: true
+  porque:
+    es: Poco, pero siempre.
+    en: A little, but always.
+pistas:
+- es: Una costumbre pequeña frente a un gran parón.
+  en: A small habit against a big halt.
+explicacion:
+  es: Un día fijo cada dos semanas, con gente y un boceto, y el diseño [[con-equipos-agiles|un paso por
+    delante]].
+  en: A fixed day every two weeks, with people and a sketch, and design [[con-equipos-agiles|one step
+    ahead]].

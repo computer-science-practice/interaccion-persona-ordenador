@@ -1,0 +1,62 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- empezar-con-poco
+- iterar
+- diseno-centrado-en-el-usuario
+enunciado:
+  es: '"No vamos a investigar: ya conocemos a nuestros clientes y hay que salir en dos meses." Contesta
+    a tu responsable, con un plan que quepa en el plazo.'
+  en: '"We are not doing research: we already know our customers and have to launch in two months." Answer
+    your manager, with a plan that fits the deadline.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 110
+  max: 210
+criterios:
+- es: Acepta el plazo
+  en: Accepts the deadline
+- es: Explica el riesgo con un caso o un coste
+  en: Explains the risk with a case or a cost
+- es: Propone un plan con fechas
+  en: Proposes a plan with dates
+- es: Usa lo que ya saben de sus clientes
+  en: Uses what they already know about their customers
+- es: Dice qué se decidirá con los resultados
+  en: Says what will be decided with the results
+ejemplo:
+  es: 'De acuerdo con los dos meses. No propongo retrasar nada, sino gastar cinco días repartidos.
+
+    Lo que sabéis de los clientes es mucho, y quiero empezar por ahí: una hora con las dos personas que
+    más los tratan, para escribir lo que damos por seguro. Seguramente acertamos en casi todo. El peligro
+    es lo que falte. El año pasado el filtro por marcas costó tres semanas y lo usa el 2%. Con un dibujo
+    lo habríamos sabido en una tarde.
+
+    Plan. Semana 1: esa reunión y una mañana en la tienda, mirando. Semana 2: bocetos en papel y cinco
+    clientes. Semana 4: cinco más, con la primera versión que se pueda tocar. Semana 7: otras cinco, antes
+    de salir. El resto del equipo no se para, porque empieza por la parte que no depende de esto.
+
+    Con cada prueba decidimos una sola cosa: qué quitamos, qué cambiamos y qué se queda. Si en la semana
+    2 los cinco lo entienden todo a la primera, me habré equivocado y habremos perdido dos días. Si no,
+    habremos ganado el mes que cuesta rehacerlo.'
+  en: 'Agreed on the two months. I do not propose delaying anything, just spending five days, spread out.
+
+    What you know about customers is a lot, and I want to start there: an hour with the two people who
+    deal with them most, to write down what we take for granted. We are probably right about almost everything.
+    The danger is what is missing. Last year the filter by brand took three weeks and 2% use it. With
+    a drawing we would have known in an afternoon.
+
+    Plan. Week 1: that meeting and a morning in the shop, watching. Week 2: paper sketches and five customers.
+    Week 4: five more, with the first version that can be touched. Week 7: another five, before launch.
+    The rest of the team does not stop, because it starts with the part that does not depend on this.
+
+    With each test we decide one single thing: what goes, what changes and what stays. If in week 2 all
+    five understand everything first time, I will have been wrong and we will have lost two days. If not,
+    we will have gained the month it costs to redo it.'
+pistas:
+- es: 'Su miedo es el plazo: empieza por ahí.'
+  en: 'Their fear is the deadline: start there.'
+explicacion:
+  es: Convierte "investigar" en cinco días con fecha y dice qué pasaría si se equivoca.
+  en: It turns "research" into five days with dates and says what would happen if it is wrong.

@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- metodo-para-cada-duda
+- dicen-o-hacen
+enunciado:
+  es: ¿El método contesta a la duda?
+  en: Does the method answer the question?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: 'Duda: ¿encuentran el botón? Método: pedir que lo usen y mirar'
+    en: 'Question: do they find the button? Method: asking them to use it and watching'
+  grupo: si
+  porque:
+    es: Se ve.
+    en: You see it.
+- texto:
+    es: 'Duda: ¿encuentran el botón? Método: preguntar "¿le parece fácil encontrarlo?"'
+    en: 'Question: do they find the button? Method: asking "do you think it is easy to find?"'
+  grupo: 'no'
+  porque:
+    es: Recoge lo que dicen, no si lo encuentran.
+    en: It collects what they say, not whether they find it.
+- texto:
+    es: 'Duda: ¿qué necesitan? Método: comparar dos colores de botón'
+    en: 'Question: what do they need? Method: comparing two button colours'
+  grupo: 'no'
+  porque:
+    es: Compara soluciones, no busca el problema.
+    en: It compares solutions, it does not look for the problem.
+- texto:
+    es: 'Duda: ¿por qué guardan el recibo? Método: entrevistar a seis personas'
+    en: 'Question: why do they keep the receipt? Method: interviewing six people'
+  grupo: si
+  porque:
+    es: Un motivo.
+    en: A reason.
+- texto:
+    es: 'Duda: ¿cuánta gente lo usa de noche? Método: entrevistar a tres personas'
+    en: 'Question: how many people use it at night? Method: interviewing three people'
+  grupo: 'no'
+  porque:
+    es: Tres no dan una cantidad.
+    en: Three do not give a quantity.
+pistas:
+- es: ¿Cuánto o por qué? ¿Dicen o hacen?
+  en: How much or why? Say or do?
+explicacion:
+  es: Un [[metodo-para-cada-duda|método]] bueno para otra duda da respuestas que no sirven.
+  en: A [[metodo-para-cada-duda|method]] good for another question gives useless answers.

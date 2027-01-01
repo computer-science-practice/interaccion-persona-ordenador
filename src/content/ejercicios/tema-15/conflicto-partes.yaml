@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- partes-interesadas
+- principios-en-conflicto
+enunciado:
+  es: Dirección quiere que la cita pida el correo para mandar publicidad. Amparo quiere pedirla sin dar
+    nada. La ley pide solo los datos necesarios. ¿Qué es lo mejor?
+  en: Management wants booking to ask for an email address to send adverts. Amparo wants to book without
+    giving anything. The law asks for only the necessary data. What is best?
+opciones:
+- texto:
+    es: No pedir nunca el correo, tampoco a quien quiera recibir la confirmación
+    en: Never ask for the email, not even from those who want a confirmation
+  porque:
+    es: Hay quien lo quiere dar.
+    en: Some people want to give it.
+- texto:
+    es: Correo opcional, y la publicidad con su propio sí
+    en: Optional email, and adverts with their own yes
+  correcta: true
+  porque:
+    es: Cumple la ley y nadie pierde la cita.
+    en: It obeys the law and nobody loses the appointment.
+- texto:
+    es: Votar entre las tres partes
+    en: Vote among the three parties
+  porque:
+    es: La ley no se vota.
+    en: The law is not put to a vote.
+- texto:
+    es: Obligatorio, porque paga la dirección
+    en: Required, because management pays
+  porque:
+    es: Se pide un dato que no hace falta.
+    en: It asks for unnecessary data.
+pistas:
+- es: Una de las tres partes no se puede negociar.
+  en: One of the three parties cannot be negotiated with.
+explicacion:
+  es: 'Las [[partes-interesadas|partes]] no pesan igual en todo: la ley es un límite.'
+  en: 'The [[partes-interesadas|parties]] do not weigh the same in everything: the law is a limit.'

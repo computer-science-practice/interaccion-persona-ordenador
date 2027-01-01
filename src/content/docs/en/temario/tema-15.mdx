@@ -1,0 +1,186 @@
+---
+title: 'Topic 15. User-centred design'
+description: 'A process that starts with people, goes round and is corrected early: the activities of user-centred design, how it fits agile teams and which method to use for each question.'
+sidebar:
+  label: '15. User-centred design'
+  order: 15
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Valdeloma health centre already had an appointments app. It was made by a very good team, in six months, without talking to anyone at the centre. On the first day, Nieves asked to go back to her notebook. The program did not fail: it solved a problem nobody had.
+
+So far you have seen **what** a good interface is like. This part is about **how you get there**.
+
+## People at the centre
+
+<Explica concepto="diseno-centrado-en-el-usuario">
+
+
+**User-centred design** is a way of working in which the people who will use the product count **in every phase**, not just at the end. You learn from them, design, test with them and correct.
+
+It does not mean doing what they ask for. People know their problem better than anyone; finding the solution is the designer's job.
+
+
+</Explica>
+
+<Explica concepto="no-eres-el-usuario">
+
+
+**You are not the one who will use it.** Designers know too much: they know the names, they know where everything is and they use computers daily. Nor is it enough to ask only colleagues in the office, or a manager who "knows the customers well". You have to see the real people.
+
+
+</Explica>
+
+<Explica concepto="seis-principios">
+
+
+The ISO 9241-210 standard gives six principles:
+
+1. Design starts from **knowing** people, their tasks and their environment.
+2. People **take part** throughout development.
+3. It moves forward and is corrected by **evaluating with them**.
+4. The process **is repeated**.
+5. **The whole experience** is taken into account, not just the screen.
+6. The team brings together **different trades**.
+
+
+</Explica>
+
+## The process
+
+<Explica concepto="cuatro-actividades">
+
+
+The same standard organises the work into four activities:
+
+<Diagrama nombre="tema-15/ciclo" />
+
+1. **Understand** the [[contexto-de-uso|context of use]]: who, what for and where.
+2. **Specify the requirements**: what it must allow and how we will know it is going well. How to write them is in [Software Engineering](https://computer-science-practice.github.io/ingenieria-software/en/temario/tema-6/).
+3. **Create solutions**: from sketches to something that can be tested.
+4. **Evaluate** whether it meets what was asked for.
+
+On evaluating you do not always go back to the start. If the design is not understood, it is redesigned. If it turns out that the problem was a different one, you go back to understanding.
+
+
+</Explica>
+
+<Explica concepto="iterar">
+
+
+**Iterating** is repeating the cycle and improving each time round. The first rounds are cheap: paper and five people. The same error costs a short while in a sketch and weeks once it is programmed and in use.
+
+You stop when what was set at the start is met, not when someone gets tired. That is why it has to be set.
+
+
+</Explica>
+
+<Explica concepto="abrir-y-cerrar">
+
+
+Each round alternates two ways of thinking:
+
+- **Opening**: looking for many ideas or plenty of data, without judging.
+- **Closing**: choosing and discarding.
+
+Mixing them spoils both: if every idea is criticised at birth, only the safe ones come out.
+
+
+</Explica>
+
+<Explica concepto="otros-procesos">
+
+
+There are processes with other names that say the same:
+
+| Process | Phases |
+|---|---|
+| **Double Diamond** (Design Council, 2005) | Discover, define, develop, deliver |
+| **Design thinking** | Empathise, define, ideate, prototype, test |
+| **IDEO** | Inspiration, ideation, implementation |
+
+The Double Diamond is opening and closing **twice**: first to find the **problem**, then to find the **solution**. Many people skip the first.
+
+
+</Explica>
+
+## Choosing the method
+
+<Explica concepto="metodo-para-cada-duda">
+
+
+You do not use every method: you choose according to **what you do not know**.
+
+| Question | Method | Topic |
+|---|---|---|
+| Who are they and what happens to them? | Interviews, observation, surveys | 16 |
+| Whom and what situation are we designing for? | Personas, scenarios, journeys | 17 |
+| What steps do they follow? | Task analysis | 18 |
+| Is this idea understood? | Prototypes and tests | 19 and 24 |
+| Does it have known faults? | Expert evaluation | 23 |
+| Which works better? | Measuring and comparing | 25 |
+
+
+</Explica>
+
+<Explica concepto="dicen-o-hacen">
+
+
+Two ways of looking at any method:
+
+- Does it collect what people **say** or what they **do**? They do not always match.
+- Does it give **reasons** or **quantities**? **Qualitative** data explains why, with few people. **Quantitative** data says how many, and needs many.
+
+They are combined: the log says 30% leave at the second step; five tests show why.
+
+
+</Explica>
+
+## In real life
+
+<Explica concepto="partes-interesadas">
+
+
+Besides the people who use it there are other **stakeholders**: those who pay for it, those who maintain it, those who deal with complaints, those who enforce the law. You talk to them all at the start. Otherwise, their "no" arrives at the end.
+
+Those who pay and those who use are often different people. The centre buys the app; Amparo and Nieves use it.
+
+
+</Explica>
+
+<Explica concepto="disenar-con-ellas">
+
+
+In **participatory design** people do not just give opinions: they **design** with the team, in a workshop with paper and scissors. Ideas come up that would not occur to any outsider. Their part is to share what they know; the team's, to turn it into something that works.
+
+
+</Explica>
+
+<Explica concepto="con-equipos-agiles">
+
+
+An agile team works in short rounds and delivers often. It fits well, because it is also repeated and corrected. The risk is that no room is left for research. The usual solution: design goes **one step ahead**. While this round's work is being programmed, the next round's is researched and tested.
+
+
+</Explica>
+
+<Explica concepto="empezar-con-poco">
+
+
+"There is no time or money." Something can always be done:
+
+- Half a morning at the counter, watching.
+- Reading last month's complaints.
+- Five tests with a paper sketch.
+
+A little, early, is worth more than a lot, late.
+
+
+</Explica>
+
+## Practice
+
+- Think of something badly made around you. Which activity was skipped?
+- For a project of yours, write down three things you take for granted about the people who use it. How would you check them?

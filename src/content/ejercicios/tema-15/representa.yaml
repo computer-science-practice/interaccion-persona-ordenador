@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- no-eres-el-usuario
+enunciado:
+  es: Para conocer a los conductores de camión, el equipo entrevista a los jefes de la empresa de transportes,
+    "que los conocen de toda la vida". ¿Qué riesgo hay?
+  en: To learn about lorry drivers, the team interviews the haulage company's managers, "who have known
+    them forever". What is the risk?
+opciones:
+- texto:
+    es: Que los jefes se aburran
+    en: The managers may get bored
+  porque:
+    es: Es lo de menos.
+    en: That is the least of it.
+- texto:
+    es: Que las entrevistas salgan más largas de lo previsto
+    en: The interviews may run longer than planned
+  porque:
+    es: No es el problema.
+    en: That is not the problem.
+- texto:
+    es: 'Ninguno: saben más que ellos'
+    en: 'None: they know more than the drivers'
+  porque:
+    es: De la cabina, no.
+    en: Not about the cab.
+- texto:
+    es: Cuentan cómo creen que trabajan, no cómo trabajan
+    en: They tell how they think the drivers work, not how they do
+  correcta: true
+  porque:
+    es: Habla otra persona por ellos.
+    en: Someone else speaks for them.
+pistas:
+- es: ¿Quién conduce?
+  en: Who drives?
+explicacion:
+  es: Los jefes son parte interesada, pero no [[no-eres-el-usuario|sustituyen]] a quien conduce.
+  en: The managers are stakeholders, but do not [[no-eres-el-usuario|replace]] those who drive.

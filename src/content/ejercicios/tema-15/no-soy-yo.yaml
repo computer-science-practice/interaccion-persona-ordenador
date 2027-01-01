@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- no-eres-el-usuario
+enunciado:
+  es: '"Yo la uso todos los días y me parece fácil", dice quien diseñó una aplicación. ¿Por qué no basta?'
+  en: '"I use it every day and find it easy", says the person who designed an app. Why is that not enough?'
+opciones:
+- texto:
+    es: Porque sabe demasiado sobre ella
+    en: Because they know too much about it
+  correcta: true
+  porque:
+    es: Conoce cada nombre y cada sitio.
+    en: They know every name and place.
+- texto:
+    es: Porque quien diseña nunca usa aplicaciones
+    en: Because designers never use apps
+  porque:
+    es: Esta persona sí la usa.
+    en: This one does.
+- texto:
+    es: Porque las aplicaciones fáciles son malas
+    en: Because easy apps are bad
+  porque:
+    es: No.
+    en: No.
+- texto:
+    es: Porque le falta usarla más horas al día para conocerla bien
+    en: Because they need to use it more hours a day to know it well
+  porque:
+    es: La conocería aún más.
+    en: They would know it even better.
+pistas:
+- es: ¿Qué sabe esta persona que una nueva no sabe?
+  en: What does this person know that a newcomer does not?
+explicacion:
+  es: '[[no-eres-el-usuario|No eres]] quien la va a usar.'
+  en: '[[no-eres-el-usuario|You are not]] the one who will use it.'

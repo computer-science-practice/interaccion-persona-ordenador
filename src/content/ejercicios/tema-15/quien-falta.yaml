@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- partes-interesadas
+enunciado:
+  es: Se rediseña la hoja de pedidos de un hospital con enfermeras y médicos. El día del estreno, la farmacia
+    dice que faltan datos que la ley obliga a guardar. ¿Qué se olvidó?
+  en: A hospital's order form is redesigned with nurses and doctors. On launch day, the pharmacy says
+    that data required by law is missing. What was forgotten?
+opciones:
+- texto:
+    es: Preguntar a más enfermeras
+    en: Asking more nurses
+  porque:
+    es: No sabían de esa norma.
+    en: They did not know that rule.
+- texto:
+    es: Hablar al principio con todas las partes interesadas
+    en: Talking to all the stakeholders at the start
+  correcta: true
+  porque:
+    es: La farmacia recibe los pedidos.
+    en: The pharmacy receives the orders.
+- texto:
+    es: Hacer la hoja más corta
+    en: Making the form shorter
+  porque:
+    es: Le faltan datos.
+    en: Data is missing from it.
+- texto:
+    es: Probar la hoja en papel, con letra más grande
+    en: Testing the form on paper, in larger type
+  porque:
+    es: No habría salido la ley.
+    en: The law would not have come up.
+pistas:
+- es: ¿Quién toca la hoja después?
+  en: Who handles the form afterwards?
+explicacion:
+  es: Las [[partes-interesadas|partes interesadas]] no son solo quien rellena.
+  en: '[[partes-interesadas|Stakeholders]] are not just those who fill it in.'

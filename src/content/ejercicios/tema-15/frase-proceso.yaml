@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- diseno-centrado-en-el-usuario
+- iterar
+- seis-principios
+enunciado:
+  es: ¿Qué frases describen bien el diseño centrado en el usuario?
+  en: Which sentences describe user-centred design well?
+grupos:
+- id: si
+  nombre:
+    es: La describe
+    en: They do
+- id: 'no'
+  nombre:
+    es: No la describe
+    en: They do not
+elementos:
+- texto:
+    es: '"Aún no sabemos si funciona: vamos a verlo con gente"'
+    en: '"We don''t yet know if it works: let''s see it with people"'
+  grupo: si
+  porque:
+    es: Evaluar con ellas.
+    en: Evaluating with them.
+- texto:
+    es: '"Ya preguntamos hace cuatro años"'
+    en: '"We already asked four years ago"'
+  grupo: 'no'
+  porque:
+    es: Las personas y su entorno cambian.
+    en: People and their environment change.
+- texto:
+    es: '"Lo probamos cuando esté perfecto"'
+    en: '"We''ll test it when it is perfect"'
+  grupo: 'no'
+  porque:
+    es: Entonces ya no se corrige.
+    en: By then it is not corrected.
+- texto:
+    es: '"El cliente siempre tiene razón"'
+    en: '"The customer is always right"'
+  grupo: 'no'
+  porque:
+    es: Tiene razón en su problema, no siempre en la solución.
+    en: Right about their problem, not always about the solution.
+- texto:
+    es: '"El problema no es el formulario, es que no tienen el papel"'
+    en: '"The problem is not the form, it is that they don''t have the document"'
+  grupo: si
+  porque:
+    es: Mira toda la experiencia.
+    en: It looks at the whole experience.
+pistas:
+- es: ¿Cuenta con las personas, pronto y más de una vez?
+  en: Does it involve people, early and more than once?
+explicacion:
+  es: Se reconoce en lo que se dice en las [[diseno-centrado-en-el-usuario|reuniones]].
+  en: You can recognise it in what is said at [[diseno-centrado-en-el-usuario|meetings]].

@@ -33,7 +33,7 @@ Explicación completa de cada tema de la asignatura.
 
 ## Diseñar con las personas
 
-15. El diseño centrado en el usuario
+15. [El diseño centrado en el usuario](tema-15/)
 16. Investigar: entrevistas, encuestas y observación
 17. Personas, escenarios y recorridos
 18. Tareas y flujos

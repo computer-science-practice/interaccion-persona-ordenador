@@ -1,0 +1,7 @@
+nombre: { es: "Partes interesadas", en: "Stakeholders" }
+tipo: definicion
+definicion:
+  es: "Quien usa, paga, mantiene, atiende o regula el producto."
+  en: "Those who use, pay for, maintain, support or regulate the product."
+alias: { es: ["stakeholders"], en: ["stakeholders"] }
+relacionados: [diseno-centrado-en-el-usuario]

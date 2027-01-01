@@ -1,0 +1,6 @@
+nombre: { es: "Empezar con poco", en: "Starting small" }
+tipo: regla
+definicion:
+  es: "Con poco tiempo siempre se puede mirar, leer quejas o probar un boceto con cinco personas."
+  en: "With little time you can always watch, read complaints or test a sketch with five people."
+relacionados: [metodo-para-cada-duda]

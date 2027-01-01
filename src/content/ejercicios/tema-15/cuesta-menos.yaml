@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- iterar
+enunciado:
+  es: ¿Cuándo sale más barato descubrir que un botón no se entiende?
+  en: When is it cheapest to find out that a button is not understood?
+opciones:
+- texto:
+    es: Cuando ya está programado
+    en: Once it is programmed
+  porque:
+    es: Hay que rehacerlo.
+    en: It has to be redone.
+- texto:
+    es: Al año de usarse, porque entonces ya se conocen todos los fallos
+    en: After a year in use, because by then all the faults are known
+  porque:
+    es: Ya ha molestado a mucha gente.
+    en: By then it has bothered many people.
+- texto:
+    es: El día que se publica
+    en: The day it is published
+  porque:
+    es: Lo ve todo el mundo.
+    en: Everybody sees it.
+- texto:
+    es: Cuando solo es un dibujo
+    en: When it is only a drawing
+  correcta: true
+  porque:
+    es: Se borra y se dibuja otro.
+    en: You erase it and draw another.
+pistas:
+- es: ¿Cuánto trabajo se tira en cada caso?
+  en: How much work is thrown away in each case?
+explicacion:
+  es: Cuanto antes, [[iterar|más barato]].
+  en: The sooner, the [[iterar|cheaper]].

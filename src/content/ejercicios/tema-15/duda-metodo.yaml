@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- metodo-para-cada-duda
+enunciado:
+  es: ¿Qué conviene para cada duda?
+  en: What suits each question?
+grupos:
+- id: mi
+  nombre:
+    es: Mirar y preguntar
+    en: Watch and ask
+- id: pr
+  nombre:
+    es: Probar un prototipo
+    en: Test a prototype
+- id: me
+  nombre:
+    es: Medir y comparar
+    en: Measure and compare
+elementos:
+- texto:
+    es: ¿Se tarda menos que el año pasado?
+    en: Does it take less time than last year?
+  grupo: me
+  porque:
+    es: Se compara.
+    en: You compare.
+- texto:
+    es: ¿Por qué apuntan las alergias en la pared?
+    en: Why do they write allergies on the wall?
+  grupo: mi
+  porque:
+    es: Un motivo que está en el sitio.
+    en: A reason found on the spot.
+- texto:
+    es: De las dos versiones publicadas, ¿con cuál se acaban más pedidos?
+    en: Of the two published versions, which gets more orders finished?
+  grupo: me
+  porque:
+    es: Una cantidad.
+    en: A quantity.
+- texto:
+    es: ¿Se entiende esta manera nueva de elegir menú?
+    en: Is this new way of choosing a menu understood?
+  grupo: pr
+  porque:
+    es: Hay una idea que comprobar.
+    en: There is an idea to check.
+- texto:
+    es: ¿Cómo se organizan ahora en la cocina de un comedor?
+    en: How do they organise themselves now in a canteen kitchen?
+  grupo: mi
+  porque:
+    es: Aún no se sabe nada.
+    en: Nothing is known yet.
+pistas:
+- es: ¿No se sabe nada, hay una idea o hay algo funcionando?
+  en: Is nothing known, is there an idea or is something running?
+explicacion:
+  es: '[[metodo-para-cada-duda|Primero la duda]], después el método.'
+  en: '[[metodo-para-cada-duda|First the question]], then the method.'

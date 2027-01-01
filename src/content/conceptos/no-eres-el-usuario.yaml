@@ -1,0 +1,6 @@
+nombre: { es: "No eres el usuario", en: "You are not the user" }
+tipo: regla
+definicion:
+  es: "Quien diseña sabe demasiado para juzgar por sí mismo si se entiende."
+  en: "Designers know too much to judge by themselves whether it is understood."
+relacionados: [modelo-mental, tres-modelos]

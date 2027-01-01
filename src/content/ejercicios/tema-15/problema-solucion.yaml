@@ -1,0 +1,34 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- diseno-centrado-en-el-usuario
+enunciado:
+  es: En un comedor escolar piden "una aplicación para elegir el menú". Escribe dos preguntas que harías
+    antes de diseñar nada y por qué.
+  en: A school canteen asks for "an app to choose the menu". Write two questions you would ask before
+    designing anything, and why.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 60
+criterios:
+- es: Son dos preguntas
+  en: There are two questions
+- es: Buscan el problema, no la solución
+  en: They look for the problem, not the solution
+- es: Explica para qué sirven
+  en: Explains what they are for
+ejemplo:
+  es: '"¿Qué pasa ahora cuando un niño no quiere lo que hay?", para saber qué problema quieren resolver.
+    Y "¿Quién elegiría: el niño, la familia o el comedor?", porque la aplicación sería distinta para cada
+    uno.'
+  en: '"What happens now when a child does not want what is on offer?", to find out which problem they
+    want to solve. And "Who would choose: the child, the family or the canteen?", because the app would
+    be different for each.'
+pistas:
+- es: ¿Qué les ha hecho pedir esa aplicación?
+  en: What made them ask for that app?
+explicacion:
+  es: Las dos podrían acabar en algo que no sea una aplicación.
+  en: Both could lead to something other than an app.

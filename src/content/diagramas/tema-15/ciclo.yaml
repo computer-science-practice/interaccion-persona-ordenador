@@ -1,0 +1,39 @@
+tipo: arquitectura
+piezas:
+  entender:
+    tipo: modulo
+    nombre: Entender el contexto|Understand the context
+    en:
+    - 0.9
+    - 0.0
+  requisitos:
+    tipo: modulo
+    nombre: Concretar los requisitos|Specify the requirements
+    en:
+    - 2.0
+    - 1.0
+  disenar:
+    tipo: modulo
+    nombre: Crear soluciones|Create solutions
+    en:
+    - 0.9
+    - 2.0
+  evaluar:
+    tipo: modulo
+    nombre: Evaluar|Evaluate
+    en:
+    - -0.2
+    - 1.0
+llamadas:
+- de: entender
+  a: requisitos
+- de: requisitos
+  a: disenar
+- de: disenar
+  a: evaluar
+- de: evaluar
+  a: entender
+  texto: si no basta|if not enough
+descripcion: Cuatro actividades en círculo; al evaluar se vuelve a la que haga falta|Four activities in
+  a circle; on evaluating you go back to whichever is needed
+leyenda: false

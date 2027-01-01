@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- otros-procesos
+- abrir-y-cerrar
+enunciado:
+  es: Un museo encarga "una aplicación con realidad aumentada". El equipo empieza a dibujarla el mismo
+    día. ¿Qué parte del doble diamante se ha saltado?
+  en: A museum orders "an augmented reality app". The team starts drawing it the same day. Which part
+    of the Double Diamond was skipped?
+opciones:
+- texto:
+    es: 'La primera: encontrar el problema'
+    en: 'The first: finding the problem'
+  correcta: true
+  porque:
+    es: No se sabe qué les pasa a los visitantes.
+    en: Nobody knows what visitors need.
+- texto:
+    es: La entrega, porque todavía no han publicado nada
+    en: Delivery, because they have not published anything yet
+  porque:
+    es: Ya llegará.
+    en: That will come.
+- texto:
+    es: Ninguna
+    en: None
+  porque:
+    es: Falta medio proceso.
+    en: Half the process is missing.
+- texto:
+    es: 'La segunda: buscar soluciones'
+    en: 'The second: looking for solutions'
+  porque:
+    es: Es lo único que están haciendo.
+    en: It is the only thing they are doing.
+pistas:
+- es: ¿Qué pregunta no ha hecho nadie?
+  en: Which question has nobody asked?
+explicacion:
+  es: El encargo ya traía la solución; nadie ha [[otros-procesos|mirado el problema]].
+  en: The order already came with the solution; nobody has [[otros-procesos|looked at the problem]].
