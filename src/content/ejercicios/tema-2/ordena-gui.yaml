@@ -1,0 +1,27 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- interfaz-grafica
+- pioneros-de-la-interfaz
+enunciado:
+  es: Ordena de antes a después.
+  en: Put in order, from earliest to latest.
+pasos:
+- es: Sketchpad, para dibujar en pantalla
+  en: Sketchpad, for drawing on screen
+- es: La demostración de Engelbart
+  en: Engelbart's demonstration
+- es: Xerox Alto
+  en: Xerox Alto
+- es: Apple Macintosh
+  en: Apple Macintosh
+- es: Windows
+  en: Windows
+pistas:
+- es: 1963, 1968, años 70, 1984 y 1985.
+  en: 1963, 1968, 1970s, 1984 and 1985.
+explicacion:
+  es: 'Primero la idea, después el laboratorio y al final las casas: así avanzó la [[interfaz-grafica|interfaz
+    gráfica]].'
+  en: 'First the idea, then the laboratory and finally people''s homes: that is how the [[interfaz-grafica|graphical
+    interface]] moved forward.'

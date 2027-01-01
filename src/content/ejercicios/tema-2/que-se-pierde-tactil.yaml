@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- interfaz-tactil
+enunciado:
+  es: Una web enseña la explicación de cada icono al pasar el ratón por encima. En el móvil, nadie ve
+    las explicaciones. ¿Por qué?
+  en: A website shows the explanation of each icon when the mouse hovers over it. On phones, nobody sees
+    the explanations. Why?
+opciones:
+- texto:
+    es: Porque en el móvil no hay iconos
+    en: Because there are no icons on phones
+  porque:
+    es: Los hay.
+    en: There are.
+- texto:
+    es: Porque el dedo no puede pasar por encima sin pulsar
+    en: Because a finger cannot hover without pressing
+  correcta: true
+  porque:
+    es: O toca o no toca.
+    en: It either touches or it does not.
+- texto:
+    es: Porque el móvil tiene menos memoria
+    en: Because the phone has less memory
+  porque:
+    es: No tiene que ver.
+    en: It has nothing to do with it.
+- texto:
+    es: Porque la letra es más pequeña
+    en: Because the letters are smaller
+  porque:
+    es: Es que no llegan a salir.
+    en: They do not even come up.
+pistas:
+- es: ¿Qué hace el ratón antes de pulsar?
+  en: What does the mouse do before clicking?
+explicacion:
+  es: Al pasar a [[interfaz-tactil|táctil]], lo importante no puede depender de "pasar por encima".
+  en: When moving to [[interfaz-tactil|touch]], nothing important can depend on "hovering".

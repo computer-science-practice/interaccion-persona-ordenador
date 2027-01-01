@@ -1,0 +1,65 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- manipulacion-directa
+enunciado:
+  es: ¿Cumple cada acción los tres rasgos de la manipulación directa?
+  en: Does each action meet the three features of direct manipulation?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Escribir "90" en un campo para girar la foto
+    en: Typing "90" in a field to rotate the photo
+  grupo: 'no'
+  porque:
+    es: Se describe la acción en vez de hacerla.
+    en: The action is described rather than done.
+- texto:
+    es: Ordenar una lista arrastrando sus filas
+    en: Sorting a list by dragging its rows
+  grupo: si
+  porque:
+    es: Se ve el orden nuevo al soltar.
+    en: The new order is seen on release.
+- texto:
+    es: Girar una foto con dos dedos y ver cómo gira
+    en: Rotating a photo with two fingers and seeing it turn
+  grupo: si
+  porque:
+    es: Objeto a la vista, gesto y resultado.
+    en: Visible object, gesture and result.
+- texto:
+    es: Pedir por voz que se ordene la lista
+    en: Asking by voice for the list to be sorted
+  grupo: 'no'
+  porque:
+    es: No se toca nada.
+    en: Nothing is touched.
+- texto:
+    es: Elegir "Mover a…" en un menú y escribir la carpeta
+    en: Choosing "Move to…" in a menu and typing the folder
+  grupo: 'no'
+  porque:
+    es: No se coge el objeto.
+    en: The object is not picked up.
+- texto:
+    es: Estirar la esquina de una ventana
+    en: Stretching the corner of a window
+  grupo: si
+  porque:
+    es: Se ve crecer.
+    en: You see it grow.
+pistas:
+- es: ¿Se coge la cosa o se explica qué hacer con ella?
+  en: Is the thing picked up, or is it explained what to do with it?
+explicacion:
+  es: '[[manipulacion-directa|Manipulación directa]]: verlo, cogerlo y ver el resultado.'
+  en: '[[manipulacion-directa|Direct manipulation]]: seeing it, picking it up and seeing the result.'

@@ -1,0 +1,7 @@
+nombre: { es: "Línea de órdenes", en: "Command line" }
+tipo: definicion
+definicion:
+  es: "Interfaz en la que se escriben órdenes y el sistema contesta con texto."
+  en: "An interface in which you type commands and the system answers with text."
+alias: { es: ["línea de comandos", "CLI"], en: ["CLI"] }
+relacionados: [proceso-por-lotes, wimp, { id: sistemas-operativos/shell, nombre: { es: "La shell", en: "The shell" } }]

@@ -15,3 +15,4 @@ Exams include two of them, at the end, and they do not count either.
 ## What it is
 
 1. [Interaction, usability and user experience](tema-1/) · [exam](tema-1/examen/)
+2. [From typed commands to voice: a little history](tema-2/) · [exam](tema-2/examen/)

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- interfaz-de-voz
+enunciado:
+  es: Un asistente con inteligencia artificial contesta con una frase muy segura, pero equivocada. ¿Qué
+    puede hacer la interfaz para ayudar?
+  en: An artificial intelligence assistant answers with a very confident but wrong sentence. What can
+    the interface do to help?
+opciones:
+- texto:
+    es: Contestar más rápido
+    en: Answer faster
+  porque:
+    es: No la hace más cierta.
+    en: That does not make it truer.
+- texto:
+    es: Escribir la respuesta en letra más grande
+    en: Write the answer in larger type
+  porque:
+    es: Seguiría siendo falsa.
+    en: It would still be false.
+- texto:
+    es: Quitar el cuadro para preguntar
+    en: Remove the box for asking
+  porque:
+    es: Entonces no sirve.
+    en: Then it is useless.
+- texto:
+    es: Enseñar de dónde sale el dato, para comprobarlo
+    en: Show where the fact comes from, so it can be checked
+  correcta: true
+  porque:
+    es: Permite verificar.
+    en: It allows checking.
+pistas:
+- es: La persona necesita poder dudar.
+  en: The person needs to be able to doubt.
+explicacion:
+  es: Hablar con frases normales es cómodo; a cambio, hay que ayudar a [[interfaz-de-voz|comprobar]] lo
+    que se recibe.
+  en: Talking in ordinary sentences is convenient; in return, people need help to [[interfaz-de-voz|check]]
+    what they get.

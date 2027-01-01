@@ -1,0 +1,72 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- linea-de-ordenes
+- interfaz-grafica
+- la-web
+- interfaz-tactil
+enunciado:
+  es: ¿Qué paso de la historia trajo cada cosa al gran público?
+  en: Which step in history brought each thing to the general public?
+grupos:
+- id: gr
+  nombre:
+    es: Interfaz gráfica
+    en: Graphical interface
+- id: we
+  nombre:
+    es: Web
+    en: Web
+- id: ta
+  nombre:
+    es: Táctil
+    en: Touch
+elementos:
+- texto:
+    es: Saltar de un documento a otro con un enlace
+    en: Jumping from one document to another through a link
+  grupo: we
+  porque:
+    es: Documentos enlazados.
+    en: Linked documents.
+- texto:
+    es: Pellizcar una foto para ampliarla
+    en: Pinching a photo to enlarge it
+  grupo: ta
+  porque:
+    es: Hacen falta dos dedos en la pantalla.
+    en: It takes two fingers on the screen.
+- texto:
+    es: Elegir "Imprimir" en un menú
+    en: Choosing "Print" from a menu
+  grupo: gr
+  porque:
+    es: Los menús son la M de WIMP.
+    en: Menus are the M in WIMP.
+- texto:
+    es: Usar el programa andando por la calle
+    en: Using the program while walking in the street
+  grupo: ta
+  porque:
+    es: El ordenador cabe en el bolsillo.
+    en: The computer fits in your pocket.
+- texto:
+    es: Arrastrar un documento a una carpeta
+    en: Dragging a document to a folder
+  grupo: gr
+  porque:
+    es: Llegó con el escritorio.
+    en: It came with the desktop.
+- texto:
+    es: Probar un servicio sin comprarlo antes
+    en: Trying a service without buying it first
+  grupo: we
+  porque:
+    es: Basta con abrir la página.
+    en: You just open the page.
+pistas:
+- es: Escritorio, enlaces, dedos.
+  en: Desktop, links, fingers.
+explicacion:
+  es: 'Las tres siguen juntas: en el móvil tocas menús de una página [[la-web|web]].'
+  en: 'All three still live together: on your phone you tap menus on a [[la-web|web]] page.'

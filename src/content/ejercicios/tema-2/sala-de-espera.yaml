@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- interfaz-de-voz
+enunciado:
+  es: Un centro de salud quiere que la gente diga en voz alta su motivo de consulta a una máquina, en
+    la sala de espera. ¿Cuál es el principal problema?
+  en: A health centre wants people to say the reason for their visit out loud to a machine, in the waiting
+    room. What is the main problem?
+opciones:
+- texto:
+    es: Que obliga a leer mucho
+    en: It forces people to read a lot
+  porque:
+    es: No se lee nada.
+    en: Nothing is read.
+- texto:
+    es: Que la voz es más antigua que el ratón
+    en: Voice is older than the mouse
+  porque:
+    es: Ni es cierto como interfaz ni importa.
+    en: It is not true as an interface, nor does it matter.
+- texto:
+    es: Que todo el mundo lo oye
+    en: Everyone can hear it
+  correcta: true
+  porque:
+    es: El contexto es público y el dato, privado.
+    en: The context is public and the information is private.
+- texto:
+    es: Que la voz necesita las dos manos
+    en: Voice needs both hands
+  porque:
+    es: No necesita ninguna.
+    en: It needs none.
+pistas:
+- es: Mira el contexto de uso, no la tecnología.
+  en: Look at the context of use, not at the technology.
+explicacion:
+  es: Lo más moderno no siempre encaja. La [[interfaz-de-voz|voz]] falla donde hay ruido o falta intimidad.
+  en: The most modern option does not always fit. [[interfaz-de-voz|Voice]] fails where there is noise
+    or a lack of privacy.

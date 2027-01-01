@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- interfaz-grafica
+enunciado:
+  es: ¿Qué aportó de verdad el Macintosh en 1984?
+  en: What did the Macintosh really contribute in 1984?
+opciones:
+- texto:
+    es: Inventar las ventanas
+    en: Inventing windows
+  porque:
+    es: Ya estaban en Xerox.
+    en: Xerox already had them.
+- texto:
+    es: Inventar el menú táctil
+    en: Inventing the touch menu
+  porque:
+    es: No tenía pantalla táctil.
+    en: It had no touch screen.
+- texto:
+    es: Llevar la interfaz gráfica a mucha gente
+    en: Bringing the graphical interface to many people
+  correcta: true
+  porque:
+    es: Las ideas ya existían.
+    en: The ideas already existed.
+- texto:
+    es: Inventar el ratón
+    en: Inventing the mouse
+  porque:
+    es: Es de los años sesenta.
+    en: It is from the sixties.
+pistas:
+- es: Distingue inventar de popularizar.
+  en: Tell inventing apart from making popular.
+explicacion:
+  es: Entre un invento y que lo use todo el mundo suelen pasar muchos años. Con la [[interfaz-grafica|interfaz
+    gráfica]] fueron más de diez.
+  en: Between an invention and everyone using it, many years usually go by. With the [[interfaz-grafica|graphical
+    interface]] it was more than ten.

@@ -1,0 +1,29 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- linea-de-ordenes
+- interfaz-grafica
+- interfaz-tactil
+- interfaz-de-voz
+enunciado:
+  es: Ordena estas formas de tratar con un ordenador, de la más antigua a la más reciente entre el gran
+    público.
+  en: Put these ways of dealing with a computer in order, from the oldest to the most recent among the
+    general public.
+pasos:
+- es: Tarjetas perforadas
+  en: Punched cards
+- es: Órdenes escritas con el teclado
+  en: Commands typed on a keyboard
+- es: Ventanas y ratón
+  en: Windows and mouse
+- es: Pantalla con varios dedos
+  en: Multi-finger screen
+- es: Altavoces que contestan
+  en: Speakers that answer
+pistas:
+- es: Años 50, 60, 80, 2007 y 2014.
+  en: 1950s, 1960s, 1980s, 2007 and 2014.
+explicacion:
+  es: 'Cada paso se suma a los anteriores: la [[linea-de-ordenes|línea de órdenes]] sigue usándose.'
+  en: 'Each step is added to the previous ones: the [[linea-de-ordenes|command line]] is still used.'

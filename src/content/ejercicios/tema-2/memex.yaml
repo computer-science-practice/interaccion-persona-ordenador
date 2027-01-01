@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- pioneros-de-la-interfaz
+enunciado:
+  es: ¿Verdadero o falso? El memex de Vannevar Bush (1945) se vendió mucho en los años cincuenta.
+  en: True or false? Vannevar Bush's memex (1945) sold well in the fifties.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Se llegó a construir?
+  en: Was it ever built?
+explicacion:
+  es: Era una idea escrita en un artículo. Nunca se construyó, pero inspiró a los [[pioneros-de-la-interfaz|pioneros]]
+    que vinieron después.
+  en: It was an idea in an article. It was never built, but it inspired the [[pioneros-de-la-interfaz|pioneers]]
+    who came later.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- interfaz-grafica
+enunciado:
+  es: ¿Dónde se juntaron por primera vez, en los años setenta, el ratón, las ventanas y la pantalla de
+    puntos en un ordenador?
+  en: Where did the mouse, windows and a screen made of dots first come together in one computer, in the
+    seventies?
+opciones:
+- texto:
+    es: En Microsoft, en Windows
+    en: At Microsoft, in Windows
+  porque:
+    es: Es de 1985.
+    en: It is from 1985.
+- texto:
+    es: En el CERN, en la web
+    en: At CERN, on the web
+  porque:
+    es: Es de 1989.
+    en: It is from 1989.
+- texto:
+    es: En Apple, en el Macintosh
+    en: At Apple, in the Macintosh
+  porque:
+    es: Es de 1984.
+    en: It is from 1984.
+- texto:
+    es: En Xerox PARC, en el Alto
+    en: At Xerox PARC, in the Alto
+  correcta: true
+  porque:
+    es: Después llegaron el Star, el Lisa y el Macintosh.
+    en: The Star, the Lisa and the Macintosh came later.
+pistas:
+- es: El laboratorio de una empresa de fotocopiadoras.
+  en: The laboratory of a photocopier company.
+explicacion:
+  es: 'Apple no inventó la [[interfaz-grafica|interfaz gráfica]]: la llevó a mucha gente.'
+  en: 'Apple did not invent the [[interfaz-grafica|graphical interface]]: it brought it to many people.'

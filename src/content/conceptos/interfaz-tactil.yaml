@@ -1,0 +1,9 @@
+nombre: { es: "Interfaz táctil", en: "Touch interface" }
+tipo: definicion
+definicion:
+  es: "Interfaz que se maneja con uno o varios dedos sobre la pantalla."
+  en: "An interface handled with one or more fingers on the screen."
+relacionados: [manipulacion-directa]
+errores:
+  - es: "Diseñarla como si el dedo fuera un puntero: es más grueso, tapa y no puede pasar por encima sin pulsar."
+    en: "Designing it as if the finger were a pointer: it is thicker, it covers things and it cannot hover without pressing."

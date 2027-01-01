@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- wimp
+- linea-de-ordenes
+enunciado:
+  es: ¿Cuál fue la gran ventaja de los menús sobre la línea de órdenes?
+  en: What was the big advantage of menus over the command line?
+opciones:
+- texto:
+    es: No necesitan pantalla
+    en: They need no screen
+  porque:
+    es: La necesitan.
+    en: They do.
+- texto:
+    es: Son más rápidos para quien ya sabe
+    en: They are faster for those who already know
+  porque:
+    es: Suele ser al revés.
+    en: It is usually the other way round.
+- texto:
+    es: Permiten hacer más cosas
+    en: They allow more things to be done
+  porque:
+    es: La línea de órdenes suele poder más.
+    en: The command line can usually do more.
+- texto:
+    es: No hay que recordar cómo se llama cada orden
+    en: You do not have to remember each command's name
+  correcta: true
+  porque:
+    es: Está escrita en el menú.
+    en: It is written in the menu.
+pistas:
+- es: Recordar o reconocer.
+  en: Remembering or recognising.
+explicacion:
+  es: 'Reconocer cuesta menos que recordar: esa es la idea detrás de los [[wimp|menús]].'
+  en: 'Recognising is easier than remembering: that is the idea behind [[wimp|menus]].'

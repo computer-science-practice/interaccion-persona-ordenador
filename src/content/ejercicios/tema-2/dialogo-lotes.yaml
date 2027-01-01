@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- proceso-por-lotes
+- linea-de-ordenes
+enunciado:
+  es: ¿Cuál es la diferencia esencial entre el proceso por lotes y la línea de órdenes?
+  en: What is the essential difference between batch processing and the command line?
+opciones:
+- texto:
+    es: La línea de órdenes solo la puede usar una persona a la vez
+    en: Only one person at a time can use the command line
+  porque:
+    es: Nació justo para compartir el ordenador.
+    en: It was born precisely for sharing the computer.
+- texto:
+    es: En la línea de órdenes, cada respuesta permite decidir lo siguiente
+    en: On the command line, each answer lets you decide what is next
+  correcta: true
+  porque:
+    es: Hay diálogo.
+    en: There is a dialogue.
+- texto:
+    es: La línea de órdenes usa dibujos y el proceso por lotes, texto
+    en: The command line uses drawings and batch processing uses text
+  porque:
+    es: Las dos usan texto.
+    en: Both use text.
+- texto:
+    es: El proceso por lotes es más lento calculando cada operación
+    en: Batch processing is slower at calculating each operation
+  porque:
+    es: No es una cuestión de cálculo.
+    en: It is not about calculation.
+pistas:
+- es: Recuerda qué es la interacción.
+  en: Remember what interaction is.
+explicacion:
+  es: 'Con la [[linea-de-ordenes|línea de órdenes]] empezó la interacción: acción, respuesta y una decisión.'
+  en: 'Interaction began with the [[linea-de-ordenes|command line]]: action, response and a decision.'

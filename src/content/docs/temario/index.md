@@ -11,7 +11,7 @@ Explicación completa de cada tema de la asignatura.
 ## Qué es
 
 1. [Interacción, usabilidad y experiencia de usuario](tema-1/)
-2. De las órdenes escritas a la voz: un poco de historia
+2. [De las órdenes escritas a la voz: un poco de historia](tema-2/)
 3. Estilos de interacción y dispositivos
 
 ## Las personas

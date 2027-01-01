@@ -1,0 +1,28 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- manipulacion-directa
+enunciado:
+  es: Cambias una foto de carpeta arrastrándola y te equivocas. Ordena lo que pasa si el programa cumple
+    los tres rasgos de la manipulación directa.
+  en: You move a photo to another folder by dragging it and get it wrong. Put in order what happens if
+    the program meets the three features of direct manipulation.
+pasos:
+- es: Ves la foto y las carpetas
+  en: You see the photo and the folders
+- es: Arrastras la foto hasta una carpeta
+  en: You drag the photo to a folder
+- es: La foto aparece al momento en esa carpeta
+  en: The photo appears in that folder at once
+- es: Te das cuenta de que no era esa
+  en: You realise it was not that one
+- es: Deshaces y la foto vuelve a su sitio
+  en: You undo and the photo goes back to its place
+pistas:
+- es: Ver, actuar, ver el resultado, deshacer.
+  en: See, act, see the result, undo.
+explicacion:
+  es: Como el resultado se ve enseguida, el error también. Y como se puede deshacer, no importa. Es la
+    fuerza de la [[manipulacion-directa|manipulación directa]].
+  en: Since the result is seen at once, so is the mistake. And since it can be undone, it does not matter.
+    That is the strength of [[manipulacion-directa|direct manipulation]].

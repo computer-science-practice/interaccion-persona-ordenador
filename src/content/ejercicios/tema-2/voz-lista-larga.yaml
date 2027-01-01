@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- interfaz-de-voz
+enunciado:
+  es: Una compañía de autobuses pasa su buscador de horarios a un altavoz. Al preguntar por los autobuses
+    a la costa, lee los 34 del día. ¿Cuál es la mejor solución?
+  en: A bus company moves its timetable search to a speaker. When asked about buses to the coast, it reads
+    out all 34 of the day. What is the best solution?
+opciones:
+- texto:
+    es: Leerlos dos veces
+    en: Read them twice
+  porque:
+    es: El doble de tiempo y nadie los recuerda.
+    en: Twice as long, and nobody remembers them.
+- texto:
+    es: Decir los dos próximos y preguntar si se quieren otros
+    en: Say the next two and ask whether others are wanted
+  correcta: true
+  porque:
+    es: Cabe en la memoria y deja seguir.
+    en: It fits in memory and lets you go on.
+- texto:
+    es: Leerlos más deprisa
+    en: Read them faster
+  porque:
+    es: Seguirían siendo 34.
+    en: There would still be 34.
+- texto:
+    es: Contestar que se mire en la web
+    en: Answer that they should look at the website
+  porque:
+    es: No resuelve lo que se pregunta.
+    en: It does not solve what was asked.
+pistas:
+- es: Una lista larga se mira bien, pero ¿se escucha bien?
+  en: A long list is easy to look at, but is it easy to listen to?
+explicacion:
+  es: Lo que en pantalla es un vistazo, por [[interfaz-de-voz|voz]] es una espera. No se puede copiar
+    una interfaz en otra.
+  en: What is a glance on screen is a wait by [[interfaz-de-voz|voice]]. You cannot copy one interface
+    into another.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- manipulacion-directa
+enunciado:
+  es: ¿Cuál es un ejemplo de manipulación directa?
+  en: Which is an example of direct manipulation?
+opciones:
+- texto:
+    es: Mover una cita arrastrándola de un día a otro
+    en: Moving an appointment by dragging it from one day to another
+  correcta: true
+  porque:
+    es: Se actúa sobre el objeto y se ve el resultado.
+    en: You act on the object and see the result.
+- texto:
+    es: Rellenar un impreso de cambio de cita
+    en: Filling in a change-of-appointment form
+  porque:
+    es: Es un formulario.
+    en: That is a form.
+- texto:
+    es: Pedirle a un altavoz que la cambie
+    en: Asking a speaker to change it
+  porque:
+    es: Es voz.
+    en: That is voice.
+- texto:
+    es: Escribir "mover cita 14 al 16"
+    en: Typing "move appointment 14 to 16"
+  porque:
+    es: Es una orden escrita.
+    en: That is a typed command.
+pistas:
+- es: ¿En cuál se coge la cita y se lleva?
+  en: In which one do you pick up the appointment and take it?
+explicacion:
+  es: En la [[manipulacion-directa|manipulación directa]] se coge el objeto, no se describe lo que se
+    quiere hacer con él.
+  en: In [[manipulacion-directa|direct manipulation]] you pick up the object, rather than describing what
+    you want to do with it.

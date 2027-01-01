@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- la-web
+- interfaz-tactil
+- interfaz-de-voz
+enunciado:
+  es: Ordena de antes a después.
+  en: Put in order, from earliest to latest.
+pasos:
+- es: Propuesta de la web en el CERN
+  en: Proposal of the web at CERN
+- es: Navegador Mosaic
+  en: Mosaic browser
+- es: Primeras normas de accesibilidad web
+  en: First web accessibility standards
+- es: iPhone
+  en: iPhone
+- es: Amazon Echo
+  en: Amazon Echo
+pistas:
+- es: 1989, 1993, 1999, 2007 y 2014.
+  en: 1989, 1993, 1999, 2007 and 2014.
+explicacion:
+  es: De la [[la-web|web]] a la [[interfaz-de-voz|voz]] pasan unos 25 años.
+  en: From the [[la-web|web]] to [[interfaz-de-voz|voice]] there are some 25 years.

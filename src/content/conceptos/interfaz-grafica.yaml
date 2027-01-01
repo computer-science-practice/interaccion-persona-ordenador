@@ -1,0 +1,10 @@
+nombre: { es: "Interfaz gráfica de usuario", en: "Graphical user interface" }
+tipo: definicion
+definicion:
+  es: "Interfaz en la que los objetos y las acciones se ven en la pantalla y se eligen con un puntero o con el dedo."
+  en: "An interface in which objects and actions are seen on the screen and chosen with a pointer or a finger."
+alias: { es: ["GUI"], en: ["GUI"] }
+relacionados: [wimp, manipulacion-directa]
+errores:
+  - es: "Creer que la inventó Apple: nació en Xerox PARC en los años setenta."
+    en: "Believing Apple invented it: it was born at Xerox PARC in the seventies."

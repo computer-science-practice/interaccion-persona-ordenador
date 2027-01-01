@@ -1,0 +1,6 @@
+nombre: { es: "WIMP", en: "WIMP" }
+tipo: definicion
+definicion:
+  es: "Ventanas, iconos, menús y puntero: las piezas de las interfaces gráficas clásicas."
+  en: "Windows, icons, menus and pointer: the pieces of classic graphical interfaces."
+relacionados: [interfaz-grafica]

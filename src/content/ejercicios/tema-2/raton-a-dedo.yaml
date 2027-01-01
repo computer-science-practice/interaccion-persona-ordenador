@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- interfaz-tactil
+enunciado:
+  es: Un programa de contabilidad hecho para ratón se lleva tal cual a una tableta. ¿Qué problemas salen
+    de cambiar el puntero por el dedo?
+  en: An accounting program made for the mouse is moved as it is to a tablet. Which problems come from
+    swapping the pointer for a finger?
+grupos:
+- id: de
+  nombre:
+    es: Viene del dedo
+    en: Comes from the finger
+- id: ot
+  nombre:
+    es: No viene del dedo
+    en: Does not come from the finger
+elementos:
+- texto:
+    es: Se pulsa la fila de al lado
+    en: The row next to it gets pressed
+  grupo: de
+  porque:
+    es: Las filas son finas y el dedo, grueso.
+    en: The rows are thin and the finger is thick.
+- texto:
+    es: Las cuentas salen mal redondeadas
+    en: The accounts are rounded wrongly
+  grupo: ot
+  porque:
+    es: Es un error de cálculo.
+    en: That is a calculation error.
+- texto:
+    es: La mano tapa la cifra que se corrige
+    en: The hand covers the figure being corrected
+  grupo: de
+  porque:
+    es: El dedo está sobre la pantalla.
+    en: The finger is over the screen.
+- texto:
+    es: Nadie ve las ayudas que salían al pasar por encima
+    en: Nobody sees the help that came up on hovering
+  grupo: de
+  porque:
+    es: El dedo no pasa por encima.
+    en: Fingers do not hover.
+- texto:
+    es: El nombre "Asiento de regularización" no se entiende
+    en: The name "Adjustment entry" is not understood
+  grupo: ot
+  porque:
+    es: Tampoco se entendía con ratón.
+    en: It was not understood with the mouse either.
+pistas:
+- es: ¿Pasaba ya con el ratón?
+  en: Did it already happen with the mouse?
+explicacion:
+  es: Pasar de ratón a [[interfaz-tactil|dedo]] obliga a repensar tamaños, separaciones y ayudas.
+  en: Moving from mouse to [[interfaz-tactil|finger]] means rethinking sizes, gaps and help.

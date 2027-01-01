@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- computacion-ubicua
+enunciado:
+  es: ¿Qué idea tenía Mark Weiser en 1991?
+  en: What was Mark Weiser's idea in 1991?
+opciones:
+- texto:
+    es: Ordenadores con pantallas cada vez más grandes
+    en: Computers with ever bigger screens
+  porque:
+    es: Quería que desaparecieran de la vista.
+    en: He wanted them to disappear from view.
+- texto:
+    es: Ordenadores por todas partes que no se noten
+    en: Computers everywhere that go unnoticed
+  correcta: true
+  porque:
+    es: La llamó computación ubicua.
+    en: He called it ubiquitous computing.
+- texto:
+    es: Un solo ordenador enorme para todo el mundo
+    en: A single huge computer for everyone
+  porque:
+    es: Es lo contrario.
+    en: It is the opposite.
+- texto:
+    es: Prohibir los ordenadores en casa
+    en: Banning computers at home
+  porque:
+    es: No.
+    en: No.
+pistas:
+- es: '"Ubicuo" quiere decir que está en todas partes.'
+  en: '"Ubiquitous" means being everywhere.'
+explicacion:
+  es: 'Un termostato que aprende o una luz que se enciende sola van en esa línea: [[computacion-ubicua|computación
+    ubicua]].'
+  en: 'A thermostat that learns or a light that turns itself on go along those lines: [[computacion-ubicua|ubiquitous
+    computing]].'

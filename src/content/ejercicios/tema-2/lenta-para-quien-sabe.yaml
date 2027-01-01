@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- wimp
+- linea-de-ordenes
+enunciado:
+  es: Un programa cambia su línea de órdenes por ventanas y menús. Las personas nuevas están contentas;
+    las expertas tardan ahora el triple. ¿Qué convendría?
+  en: A program swaps its command line for windows and menus. New people are happy; experts now take three
+    times as long. What would be best?
+opciones:
+- texto:
+    es: 'Dejarlo así: lo nuevo siempre es mejor'
+    en: 'Leave it: new is always better'
+  porque:
+    es: Para las expertas, no lo es.
+    en: For the experts it is not.
+- texto:
+    es: Quitar menús hasta que se pongan al día
+    en: Remove menus until they catch up
+  porque:
+    es: Perjudica a todo el mundo.
+    en: It harms everyone.
+- texto:
+    es: Volver solo a la línea de órdenes
+    en: Go back to the command line only
+  porque:
+    es: Las personas nuevas no podrían.
+    en: New people could not cope.
+- texto:
+    es: Mantener los menús y añadir atajos de teclado
+    en: Keep the menus and add keyboard shortcuts
+  correcta: true
+  porque:
+    es: Cada grupo usa lo suyo.
+    en: Each group uses what suits it.
+pistas:
+- es: ¿Se pueden sumar en vez de elegir?
+  en: Can they be combined instead of choosing?
+explicacion:
+  es: Reconocer ayuda al principio; recordar, a quien ya sabe. Los atajos unen los [[wimp|menús]] con
+    la rapidez de las [[linea-de-ordenes|órdenes]].
+  en: Recognising helps at first; remembering helps those who already know. Shortcuts join [[wimp|menus]]
+    with the speed of [[linea-de-ordenes|commands]].

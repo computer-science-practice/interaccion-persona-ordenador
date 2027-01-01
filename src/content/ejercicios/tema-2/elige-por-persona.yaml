@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- linea-de-ordenes
+enunciado:
+  es: Una técnica cambia el nombre de 5000 archivos cada semana, siempre con la misma regla. ¿Qué interfaz
+    le ahorra más trabajo?
+  en: A technician renames 5,000 files every week, always with the same rule. Which interface saves her
+    the most work?
+opciones:
+- texto:
+    es: La línea de órdenes
+    en: The command line
+  correcta: true
+  porque:
+    es: Una sola orden los cambia todos, y se puede guardar.
+    en: One command changes them all, and it can be saved.
+- texto:
+    es: Una pantalla táctil
+    en: A touch screen
+  porque:
+    es: El mismo problema, con menos precisión.
+    en: The same problem, with less precision.
+- texto:
+    es: Dictarlos a un altavoz
+    en: Dictating them to a speaker
+  porque:
+    es: 5000 frases.
+    en: 5,000 sentences.
+- texto:
+    es: Arrastrarlos uno a uno
+    en: Dragging them one by one
+  porque:
+    es: Serían 5000 gestos.
+    en: That would be 5,000 gestures.
+pistas:
+- es: Es repetitivo y ella sabe lo que hace.
+  en: It is repetitive and she knows what she is doing.
+explicacion:
+  es: Para mucho y repetido, la [[linea-de-ordenes|línea de órdenes]] sigue ganando.
+  en: For large, repeated work, the [[linea-de-ordenes|command line]] still wins.

@@ -1,0 +1,23 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- pioneros-de-la-interfaz
+- interfaz-grafica
+enunciado:
+  es: Engelbart enseñó el ratón en público en 1968, y el Macintosh lo llevó a mucha gente en 1984. ¿Cuántos
+    años pasaron? Escribe solo el número.
+  en: Engelbart showed the mouse in public in 1968, and the Macintosh brought it to many people in 1984.
+    How many years went by? Write only the number.
+respuestas:
+  es:
+  - '16'
+  en:
+  - '16'
+pistas:
+- es: Resta las fechas.
+  en: Subtract the dates.
+explicacion:
+  es: 1984 − 1968 = 16. Una buena idea de [[pioneros-de-la-interfaz|laboratorio]] puede tardar mucho en
+    ser barata y cómoda.
+  en: 1984 − 1968 = 16. A good [[pioneros-de-la-interfaz|laboratory]] idea can take a long time to become
+    cheap and convenient.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- la-web
+- accesibilidad
+enunciado:
+  es: ¿Qué dos efectos tuvo la web sobre el diseño de interfaces, según el tema?
+  en: According to the topic, which two effects did the web have on interface design?
+opciones:
+- texto:
+    es: La gente se va si no entiende
+    en: People leave if they do not understand
+  correcta: true
+  porque:
+    es: Cambiar de página es gratis.
+    en: Switching pages is free.
+- texto:
+    es: Aparecen normas de accesibilidad
+    en: Accessibility standards appear
+  correcta: true
+  porque:
+    es: Las WCAG 1.0, en 1999.
+    en: WCAG 1.0, in 1999.
+- texto:
+    es: Desaparecen los menús
+    en: Menus disappear
+  porque:
+    es: Las páginas los usan.
+    en: Pages use them.
+- texto:
+    es: Solo la usan personas expertas
+    en: Only experts use it
+  porque:
+    es: Es lo contrario.
+    en: It is the opposite.
+pistas:
+- es: Hay dos respuestas correctas.
+  en: There are two right answers.
+explicacion:
+  es: La [[la-web|web]] hizo que la usabilidad valiera dinero y que la [[accesibilidad|accesibilidad]]
+    tuviera normas.
+  en: The [[la-web|web]] made usability worth money and gave [[accesibilidad|accessibility]] its standards.

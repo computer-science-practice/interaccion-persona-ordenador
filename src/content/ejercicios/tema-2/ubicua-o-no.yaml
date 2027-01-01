@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- computacion-ubicua
+enunciado:
+  es: ¿Cuál se acerca más a la idea de Weiser?
+  en: Which one comes closest to Weiser's idea?
+opciones:
+- texto:
+    es: Una puerta que se abre al acercarse con la compra
+    en: A door that opens when you come near with your shopping
+  correcta: true
+  porque:
+    es: Nadie piensa en el ordenador.
+    en: Nobody thinks about the computer.
+- texto:
+    es: Un casco de realidad virtual
+    en: A virtual reality headset
+  porque:
+    es: Mete a la persona en el ordenador.
+    en: It puts the person inside the computer.
+- texto:
+    es: Un móvil que pide atención cada minuto
+    en: A phone that asks for attention every minute
+  porque:
+    es: Es lo contrario de pasar desapercibido.
+    en: It is the opposite of going unnoticed.
+- texto:
+    es: Un ordenador de mesa con tres pantallas
+    en: A desktop computer with three screens
+  porque:
+    es: Está muy a la vista.
+    en: It is very much in view.
+pistas:
+- es: ¿En cuál ni te das cuenta de que hay un ordenador?
+  en: In which one do you not even notice there is a computer?
+explicacion:
+  es: La [[computacion-ubicua|computación ubicua]] ayuda sin hacerse notar.
+  en: '[[computacion-ubicua|Ubiquitous computing]] helps without drawing attention.'

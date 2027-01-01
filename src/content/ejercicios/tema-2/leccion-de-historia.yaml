@@ -1,0 +1,43 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- computacion-ubicua
+- interfaz-tactil
+enunciado:
+  es: Mucha gente dice que dentro de unos años no habrá pantallas. Usa lo que enseña la historia de las
+    interfaces para opinar.
+  en: Many people say that in a few years there will be no screens. Use what the history of interfaces
+    teaches to give your opinion.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 80
+  max: 160
+criterios:
+- es: Usa al menos dos hechos del tema, correctos
+  en: Uses at least two facts from the topic, correctly
+- es: Dice qué se ganaría y qué se perdería
+  en: Says what would be gained and what would be lost
+- es: Distingue lo que sabe de lo que supone
+  en: Tells what they know from what they assume
+- es: Llega a una conclusión
+  en: Reaches a conclusion
+ejemplo:
+  es: 'No lo creo, aunque es una suposición. Hasta ahora, cada interfaz nueva se ha sumado a las anteriores:
+    las ventanas no acabaron con la línea de órdenes, ni el móvil con el ratón. Sin pantallas ganaríamos
+    manos y ojos libres, y los ordenadores pasarían desapercibidos, como imaginó Weiser en 1991. Pero
+    perderíamos algo difícil de sustituir: ver muchas cosas de un vistazo. Un mapa o una tabla con 30
+    horarios se miran en segundos, y leídos en voz alta son eternos. Pienso que habrá más cosas sin pantalla,
+    para tareas cortas, y que las pantallas seguirán donde haya que comparar.'
+  en: 'I do not think so, although it is a guess. So far, each new interface has been added to the previous
+    ones: windows did not put an end to the command line, nor phones to the mouse. Without screens we
+    would gain free hands and eyes, and computers would go unnoticed, as Weiser imagined in 1991. But
+    we would lose something hard to replace: seeing many things at a glance. A map or a table with 30
+    times can be looked at in seconds, and read aloud they last forever. I think there will be more things
+    without a screen, for short tasks, and that screens will remain wherever we need to compare.'
+pistas:
+- es: ¿Qué interfaz ha desaparecido del todo?
+  en: Which interface has disappeared completely?
+explicacion:
+  es: Apoya la opinión en hechos y avisa de que la conclusión es una suposición.
+  en: It rests the opinion on facts and warns that the conclusion is a guess.

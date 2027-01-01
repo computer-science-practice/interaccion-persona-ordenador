@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nacimiento-de-la-ipo
+enunciado:
+  es: ¿Qué es CHI, que se celebró por primera vez en 1982?
+  en: What is CHI, held for the first time in 1982?
+opciones:
+- texto:
+    es: El congreso más importante de la materia
+    en: The most important conference in the field
+  correcta: true
+  porque:
+    es: Se sigue celebrando.
+    en: It is still held.
+- texto:
+    es: Un lenguaje de programación
+    en: A programming language
+  porque:
+    es: No lo es.
+    en: It is not.
+- texto:
+    es: El primer ordenador con ratón
+    en: The first computer with a mouse
+  porque:
+    es: Fue el Alto, antes.
+    en: That was the Alto, earlier.
+- texto:
+    es: Una norma de accesibilidad
+    en: An accessibility standard
+  porque:
+    es: Las WCAG son de 1999.
+    en: WCAG is from 1999.
+pistas:
+- es: Con él, la materia empezó a tener nombre propio.
+  en: With it, the field started to have its own name.
+explicacion:
+  es: Marca el [[nacimiento-de-la-ipo|nacimiento]] de la disciplina.
+  en: It marks the [[nacimiento-de-la-ipo|birth]] of the discipline.

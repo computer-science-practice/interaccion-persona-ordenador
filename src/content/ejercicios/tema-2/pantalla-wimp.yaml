@@ -1,0 +1,66 @@
+tipo: test
+dificultad: media
+conceptos:
+- wimp
+enunciado:
+  es: Esta es la agenda de Nieves en el ordenador. ¿Qué pieza de WIMP es la fila "Día, Semana, Mes"?
+  en: This is Nieves's schedule on the computer. Which WIMP piece is the "Day, Week, Month" row?
+figura:
+  diagrama:
+    tipo: pantalla
+    aparato: ordenador
+    nombre: Agenda|Schedule
+    partes:
+    - tipo: menu
+      items:
+      - Día|Day
+      - Semana|Week
+      - Mes|Month
+      activa: 0.0
+    - tipo: tabla
+      cabeceras:
+      - Hora|Time
+      - Nombre|Name
+      filas:
+      - - '9:00'
+        - Amparo R.
+      - - '9:10'
+        - Iria P.
+    - tipo: fila
+      alinea: derecha
+      partes:
+      - tipo: boton
+        texto: Añadir cita|Add appointment
+        icono: mas
+opciones:
+- texto:
+    es: Una ventana
+    en: A window
+  porque:
+    es: Es el marco entero.
+    en: That is the whole frame.
+- texto:
+    es: Un icono
+    en: An icon
+  porque:
+    es: Es el signo más del botón.
+    en: That is the button's plus sign.
+- texto:
+    es: Un menú
+    en: A menu
+  correcta: true
+  porque:
+    es: Enseña las opciones para elegir una.
+    en: It shows the options so you can choose one.
+- texto:
+    es: El puntero
+    en: The pointer
+  porque:
+    es: Es la flecha que mueve el ratón.
+    en: That is the arrow moved by the mouse.
+pistas:
+- es: Ves las opciones y eliges.
+  en: You see the options and choose.
+explicacion:
+  es: Con el [[wimp|menú]] se reconoce lo que se busca sin recordar ninguna orden.
+  en: With the [[wimp|menu]] you recognise what you are looking for without remembering any command.

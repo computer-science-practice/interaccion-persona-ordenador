@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- linea-de-ordenes
+enunciado:
+  es: ¿Qué hace falta para usar bien una línea de órdenes?
+  en: What do you need to use a command line well?
+opciones:
+- texto:
+    es: Una pantalla táctil
+    en: A touch screen
+  porque:
+    es: Solo hace falta un teclado.
+    en: Only a keyboard is needed.
+- texto:
+    es: Tener buena puntería
+    en: Good aim
+  porque:
+    es: No hay nada a lo que apuntar.
+    en: There is nothing to aim at.
+- texto:
+    es: Recordar las órdenes
+    en: To remember the commands
+  correcta: true
+  porque:
+    es: No están a la vista.
+    en: They are not in view.
+- texto:
+    es: Distinguir los colores
+    en: To tell colours apart
+  porque:
+    es: Basta con el texto.
+    en: Text is enough.
+pistas:
+- es: ¿Qué se ve en la pantalla al empezar?
+  en: What do you see on the screen at the start?
+explicacion:
+  es: Quien recuerda las [[linea-de-ordenes|órdenes]] va muy rápido; quien no, no puede ni empezar.
+  en: Those who remember the [[linea-de-ordenes|commands]] are very fast; those who do not cannot even
+    start.

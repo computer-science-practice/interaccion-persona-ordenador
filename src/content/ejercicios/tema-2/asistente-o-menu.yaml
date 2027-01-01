@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- interfaz-de-voz
+- wimp
+enunciado:
+  es: Amparo quiere anular una cita. Puede hacerlo con un menú que tiene "Anular cita" a la vista, o escribiendo
+    lo que quiera a un asistente. Es la primera vez que entra y no sabe qué se puede hacer. ¿Qué le ayuda
+    más a descubrirlo?
+  en: Amparo wants to cancel an appointment. She can do it with a menu where "Cancel appointment" is in
+    view, or by writing whatever she likes to an assistant. It is her first time and she does not know
+    what can be done. What helps her most to find out?
+opciones:
+- texto:
+    es: 'Ninguno: tendría que leer un manual'
+    en: 'Neither: she would have to read a manual'
+  porque:
+    es: El menú ya lo dice.
+    en: The menu already says it.
+- texto:
+    es: El menú, porque enseña las opciones
+    en: The menu, because it shows the options
+  correcta: true
+  porque:
+    es: Reconoce "Anular cita" al verlo.
+    en: She recognises "Cancel appointment" on seeing it.
+- texto:
+    es: El asistente, porque adivina lo que quiere
+    en: The assistant, because it guesses what she wants
+  porque:
+    es: Ella no sabe qué puede pedir.
+    en: She does not know what she can ask for.
+- texto:
+    es: El asistente, porque es más moderno
+    en: The assistant, because it is more modern
+  porque:
+    es: Ser moderno no enseña las opciones.
+    en: Being modern does not show the options.
+pistas:
+- es: La pregunta es cuál enseña lo que hay.
+  en: The question is which one shows what there is.
+explicacion:
+  es: 'Reconocer frente a recordar: la idea que trajo el [[wimp|menú]] sigue valiendo con los [[interfaz-de-voz|asistentes]]
+    de ahora.'
+  en: 'Recognising versus remembering: the idea brought by the [[wimp|menu]] still holds with today''s
+    [[interfaz-de-voz|assistants]].'

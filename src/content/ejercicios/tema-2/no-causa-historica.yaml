@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- interfaz-grafica
+- la-web
+enunciado:
+  es: ¿Cuál de estas frases sobre la historia es correcta?
+  en: Which of these sentences about history is correct?
+opciones:
+- texto:
+    es: Mosaic fue el primer navegador
+    en: Mosaic was the first browser
+  porque:
+    es: Fue el que la hizo popular.
+    en: It was the one that made the web popular.
+- texto:
+    es: El iPhone fue el primer teléfono con pantalla táctil
+    en: The iPhone was the first phone with a touch screen
+  porque:
+    es: Hubo otros antes.
+    en: There were others before.
+- texto:
+    es: El Macintosh fue el primer ordenador con ventanas
+    en: The Macintosh was the first computer with windows
+  porque:
+    es: El Alto ya las tenía.
+    en: The Alto already had them.
+- texto:
+    es: Engelbart enseñó textos enlazados veinte años antes de la web
+    en: Engelbart showed linked texts twenty years before the web
+  correcta: true
+  porque:
+    es: 1968 y 1989.
+    en: 1968 and 1989.
+pistas:
+- es: Desconfía de "el primero".
+  en: Be wary of "the first".
+explicacion:
+  es: Quien populariza una idea no suele ser quien la inventa. Pasó con la [[interfaz-grafica|interfaz
+    gráfica]], con la [[la-web|web]] y con el móvil.
+  en: Whoever makes an idea popular is not usually the one who invents it. It happened with the [[interfaz-grafica|graphical
+    interface]], the [[la-web|web]] and the phone.

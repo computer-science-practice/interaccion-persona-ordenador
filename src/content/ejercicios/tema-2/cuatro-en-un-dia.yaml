@@ -1,0 +1,66 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- linea-de-ordenes
+- manipulacion-directa
+- interfaz-tactil
+- interfaz-de-voz
+enunciado:
+  es: ¿De qué tipo es cada cosa que hace Nieves en un día?
+  en: What type is each thing Nieves does in a day?
+grupos:
+- id: or
+  nombre:
+    es: Órdenes escritas
+    en: Typed commands
+- id: ma
+  nombre:
+    es: Manipulación directa
+    en: Direct manipulation
+- id: vo
+  nombre:
+    es: Voz
+    en: Voice
+elementos:
+- texto:
+    es: En el correo, busca con de:rosa antes:2027
+    en: Searches her email with from:rosa before:2027
+  grupo: or
+  porque:
+    es: Hay que saber cómo se escribe.
+    en: You have to know how to type it.
+- texto:
+    es: Amplía un mapa con dos dedos
+    en: Zooms a map with two fingers
+  grupo: ma
+  porque:
+    es: El mapa crece bajo los dedos.
+    en: The map grows under her fingers.
+- texto:
+    es: Pide al coche que llame a casa
+    en: Asks the car to call home
+  grupo: vo
+  porque:
+    es: Habla.
+    en: She talks.
+- texto:
+    es: Escribe =SUMA(A1:A9) en una hoja de cálculo
+    en: Types =SUM(A1:A9) in a spreadsheet
+  grupo: or
+  porque:
+    es: Es una orden exacta, escrita.
+    en: It is an exact, typed command.
+- texto:
+    es: Mueve una cita de hora con el ratón
+    en: Moves an appointment to another time with the mouse
+  grupo: ma
+  porque:
+    es: Coge el objeto y lo lleva.
+    en: She picks up the object and takes it.
+pistas:
+- es: ¿Describe lo que quiere con palabras exactas, lo coge o lo dice?
+  en: Does she describe it in exact words, pick it up or say it?
+explicacion:
+  es: 'Las formas antiguas siguen dentro de las nuevas: una fórmula es una pequeña [[linea-de-ordenes|línea
+    de órdenes]].'
+  en: 'The old ways live on inside the new ones: a formula is a small [[linea-de-ordenes|command line]].'

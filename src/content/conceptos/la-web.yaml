@@ -1,0 +1,6 @@
+nombre: { es: "La web", en: "The web" }
+tipo: definicion
+definicion:
+  es: "Sistema de documentos enlazados propuesto por Tim Berners-Lee en 1989, que hizo que cambiar de sitio costara un segundo."
+  en: "A system of linked documents proposed by Tim Berners-Lee in 1989, which made switching sites take one second."
+relacionados: [accesibilidad, usabilidad]

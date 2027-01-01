@@ -1,0 +1,6 @@
+nombre: { es: "Proceso por lotes", en: "Batch processing" }
+tipo: definicion
+definicion:
+  es: "Forma de trabajar en la que se entregan trabajos completos y el ordenador los hace uno detrás de otro, sin diálogo con la persona."
+  en: "A way of working in which whole jobs are handed in and the computer does them one after another, without any dialogue with the person."
+relacionados: [linea-de-ordenes]

@@ -1,0 +1,65 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- linea-de-ordenes
+- interfaz-grafica
+- interfaz-tactil
+- interfaz-de-voz
+enunciado:
+  es: ¿Qué interfaz encaja mejor en cada caso?
+  en: Which interface fits best in each case?
+grupos:
+- id: or
+  nombre:
+    es: Línea de órdenes
+    en: Command line
+- id: ta
+  nombre:
+    es: Táctil
+    en: Touch
+- id: vo
+  nombre:
+    es: Voz
+    en: Voice
+elementos:
+- texto:
+    es: Un plano interactivo a la entrada de un museo
+    en: An interactive map at a museum entrance
+  grupo: ta
+  porque:
+    es: Uso corto, de pie y sin aprender nada.
+    en: Short use, standing and with nothing to learn.
+- texto:
+    es: Repetir la misma copia de seguridad en 40 servidores
+    en: Repeating the same backup on 40 servers
+  grupo: or
+  porque:
+    es: Personas expertas y mucha repetición.
+    en: Expert people and a lot of repetition.
+- texto:
+    es: Cambiar la emisora mientras se conduce
+    en: Changing the radio station while driving
+  grupo: vo
+  porque:
+    es: Ojos y manos ocupados.
+    en: Eyes and hands are busy.
+- texto:
+    es: Poner un temporizador con las manos mojadas
+    en: Setting a timer with wet hands
+  grupo: vo
+  porque:
+    es: Es corto y no se puede tocar.
+    en: It is short and nothing can be touched.
+- texto:
+    es: Que un niño de cuatro años mueva piezas de un puzle
+    en: A four-year-old moving puzzle pieces
+  grupo: ta
+  porque:
+    es: Coge y arrastra, sin leer.
+    en: Pick up and drag, without reading.
+pistas:
+- es: Mira quién es, qué tiene libre y cuántas veces lo hace.
+  en: Look at who it is, what they have free and how often they do it.
+explicacion:
+  es: No gana la más nueva, sino la que encaja con la persona, el objetivo y el contexto.
+  en: The winner is not the newest, but the one that fits the person, the goal and the [[contexto-de-uso|context]].

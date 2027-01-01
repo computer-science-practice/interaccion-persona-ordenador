@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- interfaz-tactil
+enunciado:
+  es: ¿Qué problema tiene el dedo que no tenía el puntero del ratón?
+  en: What problem does a finger have that the mouse pointer did not?
+opciones:
+- texto:
+    es: Necesita un cable
+    en: It needs a cable
+  porque:
+    es: No necesita nada.
+    en: It needs nothing.
+- texto:
+    es: No puede arrastrar
+    en: It cannot drag
+  porque:
+    es: Sí puede.
+    en: It can.
+- texto:
+    es: No puede elegir de una lista
+    en: It cannot choose from a list
+  porque:
+    es: Sí puede.
+    en: It can.
+- texto:
+    es: Tapa lo que está tocando
+    en: It covers what it is touching
+  correcta: true
+  porque:
+    es: Y además es más grueso.
+    en: And it is also thicker.
+pistas:
+- es: Pon el dedo en una letra pequeña. ¿La ves?
+  en: Put your finger on a small letter. Can you see it?
+explicacion:
+  es: En una [[interfaz-tactil|interfaz táctil]] las cosas tienen que ser más grandes y estar más separadas.
+  en: In a [[interfaz-tactil|touch interface]] things have to be bigger and further apart.

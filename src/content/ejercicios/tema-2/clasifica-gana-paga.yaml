@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- interfaz-tactil
+- interfaz-de-voz
+- linea-de-ordenes
+enunciado:
+  es: ¿De qué interfaz es cada dificultad?
+  en: Which interface has each difficulty?
+grupos:
+- id: or
+  nombre:
+    es: Línea de órdenes
+    en: Command line
+- id: ta
+  nombre:
+    es: Táctil
+    en: Touch
+- id: vo
+  nombre:
+    es: Voz
+    en: Voice
+elementos:
+- texto:
+    es: La mano tapa lo que se está dibujando
+    en: Your hand covers what you are drawing
+  grupo: ta
+  porque:
+    es: El dedo está en la pantalla.
+    en: The finger is on the screen.
+- texto:
+    es: Se pulsa sin querer el botón de al lado
+    en: The button next to it gets pressed by accident
+  grupo: ta
+  porque:
+    es: El dedo es grueso.
+    en: Fingers are thick.
+- texto:
+    es: Una letra mal escrita y no funciona
+    en: One wrong letter and it does not work
+  grupo: or
+  porque:
+    es: Hay que escribir la orden exacta.
+    en: The exact command must be typed.
+- texto:
+    es: En un bar con música no entiende nada
+    en: In a bar with music it understands nothing
+  grupo: vo
+  porque:
+    es: El ruido estorba.
+    en: Noise gets in the way.
+- texto:
+    es: Hay que escuchar la lista entera para elegir
+    en: You have to listen to the whole list to choose
+  grupo: vo
+  porque:
+    es: No se puede mirar de un vistazo.
+    en: You cannot take a quick look.
+pistas:
+- es: Teclado, dedo o voz.
+  en: Keyboard, finger or voice.
+explicacion:
+  es: Cada paso cambia unas dificultades por otras, también la [[interfaz-tactil|pantalla táctil]].
+  en: Each step swaps some difficulties for others, and so does the [[interfaz-tactil|touch screen]].

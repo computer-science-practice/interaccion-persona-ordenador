@@ -1,0 +1,6 @@
+nombre: { es: "Computación ubicua", en: "Ubiquitous computing" }
+tipo: definicion
+definicion:
+  es: "Idea de Mark Weiser (1991): ordenadores repartidos por todas partes, tan integrados que no se notan."
+  en: "Mark Weiser's idea (1991): computers spread everywhere, so blended in that they go unnoticed."
+relacionados: [interfaz-de-voz]

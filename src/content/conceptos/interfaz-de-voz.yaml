@@ -1,0 +1,6 @@
+nombre: { es: "Interfaz de voz", en: "Voice interface" }
+tipo: definicion
+definicion:
+  es: "Interfaz que se maneja hablando y contesta con voz."
+  en: "An interface you use by talking, and which answers by voice."
+relacionados: [linea-de-ordenes]

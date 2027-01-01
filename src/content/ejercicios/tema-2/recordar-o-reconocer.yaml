@@ -1,0 +1,41 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- wimp
+- linea-de-ordenes
+enunciado:
+  es: Explica con un ejemplo de tu vida (sin ordenadores) la diferencia entre recordar y reconocer, y
+    relaciónalo con los menús y la línea de órdenes.
+  en: Explain with an example from your life (without computers) the difference between remembering and
+    recognising, and link it to menus and the command line.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 50
+  max: 110
+criterios:
+- es: El ejemplo separa bien recordar de reconocer
+  en: The example clearly separates remembering from recognising
+- es: Dice cuál cuesta menos
+  en: Says which is easier
+- es: Relaciona cada uno con su interfaz
+  en: Links each to its interface
+ejemplo:
+  es: 'Si me preguntan qué hay en la carta de mi restaurante favorito, recuerdo tres o cuatro platos.
+    Si me dan la carta, los reconozco todos en unos segundos y elijo. Recordar cuesta; reconocer, casi
+    nada. La línea de órdenes es como pedir sin carta: hay que saber el nombre exacto del plato. Un menú
+    es la carta: está todo escrito y solo hay que elegir. Eso sí, quien va a diario pide sin mirarla y
+    acaba antes.'
+  en: 'If I am asked what is on the menu at my favourite restaurant, I remember three or four dishes.
+    If I am given the menu, I recognise them all in a few seconds and choose. Remembering is hard; recognising
+    is almost effortless. The command line is like ordering without a menu: you have to know the exact
+    name of the dish. A menu is, well, the menu: everything is written down and you only have to choose.
+    Mind you, someone who goes every day orders without looking and finishes sooner.'
+pistas:
+- es: Un bar, una cara, una canción…
+  en: A bar, a face, a song…
+explicacion:
+  es: El ejemplo enseña también la ventaja de quien ya sabe, que es por lo que la línea de órdenes sigue
+    viva.
+  en: The example also shows the advantage of those who already know, which is why the command line is
+    still alive.

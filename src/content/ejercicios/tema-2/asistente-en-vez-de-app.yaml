@@ -1,0 +1,50 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- interfaz-de-voz
+- wimp
+enunciado:
+  es: Una empresa propone quitar todos los menús de la aplicación del centro de salud y dejar solo un
+    asistente al que se le escribe lo que se quiere. Da tu opinión razonada, pensando en Amparo, Rubén,
+    Iria y Nieves.
+  en: A company proposes removing all the menus from the health centre app and leaving only an assistant
+    to which you write what you want. Give your reasoned opinion, thinking of Amparo, Rubén, Iria and
+    Nieves.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 90
+  max: 180
+criterios:
+- es: Habla de al menos tres de las cuatro personas
+  en: Mentions at least three of the four people
+- es: Usa la idea de recordar y reconocer
+  en: Uses the idea of remembering and recognising
+- es: Dice algo bueno de la propuesta
+  en: Says something good about the proposal
+- es: Tiene en cuenta que el asistente se puede equivocar
+  en: Takes into account that the assistant can be wrong
+- es: Acaba con una propuesta concreta
+  en: Ends with a specific proposal
+ejemplo:
+  es: 'No quitaría los menús. Amparo entra dos veces al año y no sabe qué se puede hacer: un menú con
+    "Pedir cita" y "Anular cita" se lo enseña; un cuadro vacío, no. Nieves repite lo mismo 200 veces al
+    día, y escribir una frase cada vez la haría más lenta. A Iria el asistente podría ayudarla: decir
+    "cámbiame la cita al jueves" es más corto que recorrer la pantalla con el lector. Y a Rubén, con una
+    mano libre, le iría bien poder dictarlo. Además, un asistente puede entender mal "anula la del martes"
+    y quitar otra cita. Propongo dejar los menús y añadir el asistente como segunda forma de hacerlo.
+    Antes de anular o cambiar nada, enseñaría la cita exacta y pediría confirmación.'
+  en: 'I would not remove the menus. Amparo comes in twice a year and does not know what can be done:
+    a menu with "Book" and "Cancel" shows her; an empty box does not. Nieves repeats the same thing 200
+    times a day, and writing a sentence each time would slow her down. The assistant could help Iria:
+    saying "move my appointment to Thursday" is shorter than going through the screen with the reader.
+    And Rubén, with one hand free, would be glad to dictate it. Besides, an assistant may misunderstand
+    "cancel Tuesday''s" and remove another appointment. I suggest keeping the menus and adding the assistant
+    as a second way of doing it. Before cancelling or changing anything, it would show the exact appointment
+    and ask for confirmation.'
+pistas:
+- es: 'Haz una lista: a quién ayuda y a quién estorba.'
+  en: 'Make a list: who it helps and who it hinders.'
+explicacion:
+  es: Lo nuevo se suma y no sustituye, y lo delicado se confirma.
+  en: The new is added rather than replacing, and delicate actions are confirmed.

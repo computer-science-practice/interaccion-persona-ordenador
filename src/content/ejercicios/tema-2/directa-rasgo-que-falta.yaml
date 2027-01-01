@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- manipulacion-directa
+enunciado:
+  es: En un programa, al arrastrar un archivo a la papelera desaparece para siempre y sin aviso. ¿Qué
+    rasgo de la manipulación directa falta?
+  en: In a program, dragging a file to the bin makes it disappear forever without warning. Which feature
+    of direct manipulation is missing?
+opciones:
+- texto:
+    es: Que los objetos se vean
+    en: That the objects are visible
+  porque:
+    es: El archivo y la papelera se ven.
+    en: The file and the bin are visible.
+- texto:
+    es: Que la acción se pueda deshacer
+    en: That the action can be undone
+  correcta: true
+  porque:
+    es: No hay vuelta atrás.
+    en: There is no way back.
+- texto:
+    es: Que el resultado se vea al momento
+    en: That the result is seen at once
+  porque:
+    es: Desaparece al soltarlo.
+    en: It disappears on release.
+- texto:
+    es: Que se actúe sobre el objeto
+    en: That you act on the object
+  porque:
+    es: Se arrastra.
+    en: It is dragged.
+pistas:
+- es: Repasa los tres rasgos uno por uno.
+  en: Go through the three features one by one.
+explicacion:
+  es: Poder deshacer es lo que anima a probar. Es parte del tercer rasgo de la [[manipulacion-directa|manipulación
+    directa]].
+  en: Being able to undo is what encourages people to try. It is part of the third feature of [[manipulacion-directa|direct
+    manipulation]].

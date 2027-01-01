@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- manipulacion-directa
+enunciado:
+  es: Al mover un deslizador de brillo, la foto no cambia hasta que se pulsa "Aplicar" y pasan tres segundos.
+    ¿Qué rasgo falla?
+  en: When you move a brightness slider, the photo does not change until you press "Apply" and wait three
+    seconds. Which feature fails?
+opciones:
+- texto:
+    es: Que se pueda deshacer
+    en: That it can be undone
+  porque:
+    es: No se dice que no se pueda.
+    en: Nothing says it cannot.
+- texto:
+    es: Que el resultado se vea al momento
+    en: That the result is seen at once
+  correcta: true
+  porque:
+    es: Se ajusta a ciegas.
+    en: You adjust it blindly.
+- texto:
+    es: Que el objeto esté a la vista
+    en: That the object is in view
+  porque:
+    es: La foto se ve.
+    en: The photo is visible.
+- texto:
+    es: Que haya un menú
+    en: That there is a menu
+  porque:
+    es: No es un rasgo suyo.
+    en: That is not one of its features.
+pistas:
+- es: ¿Qué ves mientras mueves el dedo?
+  en: What do you see while your finger moves?
+explicacion:
+  es: Sin respuesta inmediata, el gesto deja de sentirse como tocar la foto. Por eso la [[manipulacion-directa|manipulación
+    directa]] tiene que ser rápida.
+  en: Without an immediate response, the gesture stops feeling like touching the photo. That is why [[manipulacion-directa|direct
+    manipulation]] has to be fast.

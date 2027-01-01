@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- wimp
+enunciado:
+  es: ¿Qué significan las letras de WIMP?
+  en: What do the letters in WIMP stand for?
+opciones:
+- texto:
+    es: Ventanas, imágenes, música y programas
+    en: Windows, images, music and programs
+  porque:
+    es: Solo acierta la primera.
+    en: Only the first is right.
+- texto:
+    es: Ventanas, iconos, menús y puntero
+    en: Windows, icons, menus and pointer
+  correcta: true
+  porque:
+    es: Son las piezas de la interfaz gráfica clásica.
+    en: They are the pieces of the classic graphical interface.
+- texto:
+    es: Palabras, imágenes, mensajes y personas
+    en: Words, images, messages and people
+  porque:
+    es: No son piezas de la interfaz.
+    en: They are not pieces of the interface.
+- texto:
+    es: Web, internet, móvil y pantalla
+    en: Web, internet, mobile and panel
+  porque:
+    es: Son tecnologías posteriores.
+    en: Those are later technologies.
+pistas:
+- es: Las cuatro cosas de un escritorio de ordenador.
+  en: The four things on a computer desktop.
+explicacion:
+  es: Con [[wimp|WIMP]] las opciones están a la vista y basta con reconocerlas.
+  en: With [[wimp|WIMP]] the options are in view and recognising them is enough.

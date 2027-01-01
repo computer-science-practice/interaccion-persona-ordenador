@@ -1,0 +1,28 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- proceso-por-lotes
+enunciado:
+  es: Con tarjetas perforadas, una persona entrega su programa a las 9 y recoge el resultado a las 15.
+    Tiene un error, lo corrige y lo entrega otra vez, con la misma espera. ¿A qué hora tiene el resultado
+    bueno, si lo corrige en una hora? Escribe solo la hora.
+  en: With punched cards, someone hands in their program at 9 and collects the result at 15. It has an
+    error; they fix it and hand it in again, with the same wait. At what time do they get the right result,
+    if fixing it takes one hour? Write only the hour.
+respuestas:
+  es:
+  - '22'
+  - '22:00'
+  - 22h
+  en:
+  - '22'
+  - '22:00'
+  - 10 pm
+  - 10pm
+pistas:
+- es: Cada vuelta tarda seis horas.
+  en: Each round takes six hours.
+explicacion:
+  es: 15 + 1 + 6 = 22. Por eso en el [[proceso-por-lotes|proceso por lotes]] un error costaba el día entero.
+  en: 15 + 1 + 6 = 22. That is why in [[proceso-por-lotes|batch processing]] one mistake cost the whole
+    day.

@@ -1,0 +1,6 @@
+nombre: { es: "Pioneros de la interfaz", en: "Interface pioneers" }
+tipo: definicion
+definicion:
+  es: "Vannevar Bush (memex, 1945), Ivan Sutherland (Sketchpad, 1963) y Douglas Engelbart (ratón y textos enlazados, 1968)."
+  en: "Vannevar Bush (memex, 1945), Ivan Sutherland (Sketchpad, 1963) and Douglas Engelbart (mouse and linked texts, 1968)."
+relacionados: [interfaz-grafica]

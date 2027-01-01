@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- interfaz-de-voz
+- linea-de-ordenes
+enunciado:
+  es: ¿En qué se parecen un altavoz inteligente y la línea de órdenes?
+  en: How are a smart speaker and the command line alike?
+opciones:
+- texto:
+    es: En que los dos dejan libres las manos
+    en: Both leave your hands free
+  porque:
+    es: La línea de órdenes, no.
+    en: The command line does not.
+- texto:
+    es: En que ninguno enseña lo que se puede pedir
+    en: Neither shows what you can ask for
+  correcta: true
+  porque:
+    es: Hay que saberlo o adivinarlo.
+    en: You have to know it or guess it.
+- texto:
+    es: En que los dos necesitan pantalla
+    en: Both need a screen
+  porque:
+    es: El altavoz, no.
+    en: The speaker does not.
+- texto:
+    es: En que los dos se manejan arrastrando
+    en: Both are used by dragging
+  porque:
+    es: Ninguno.
+    en: Neither is.
+pistas:
+- es: Te pones delante por primera vez. ¿Qué haces?
+  en: You stand before it for the first time. What do you do?
+explicacion:
+  es: Lo que no se ve hay que recordarlo. Es la debilidad de la [[interfaz-de-voz|voz]].
+  en: What cannot be seen has to be remembered. That is the weakness of [[interfaz-de-voz|voice]].

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- nacimiento-de-la-ipo
+- manipulacion-directa
+enunciado:
+  es: 'En 1983 se publicaron dos trabajos importantes: uno puso nombre a la manipulación directa y otro
+    aplicó la psicología a predecir el uso del ordenador. ¿Qué tienen en común?'
+  en: 'In 1983 two important works were published: one gave direct manipulation its name and the other
+    applied psychology to predicting computer use. What do they have in common?'
+opciones:
+- texto:
+    es: Se escribieron como publicidad para el Macintosh
+    en: They were written as advertising for the Macintosh
+  porque:
+    es: Son trabajos de investigación.
+    en: They are research.
+- texto:
+    es: Explican cómo construir ordenadores más rápidos y baratos
+    en: They explain how to build faster, cheaper computers
+  porque:
+    es: Ninguno trata de eso.
+    en: Neither is about that.
+- texto:
+    es: Proponen quitar las pantallas de todos los ordenadores
+    en: They propose removing screens from all computers
+  porque:
+    es: Ninguno lo hace.
+    en: Neither does.
+- texto:
+    es: Estudian a la persona usando la máquina, no solo la máquina
+    en: They study the person using the machine, not just the machine
+  correcta: true
+  porque:
+    es: Es lo propio de la IPO.
+    en: That is what HCI is about.
+pistas:
+- es: ¿De qué trata esta asignatura?
+  en: What is this subject about?
+explicacion:
+  es: Con esas preguntas [[nacimiento-de-la-ipo|nació la IPO]].
+  en: With those questions [[nacimiento-de-la-ipo|HCI was born]].

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- pioneros-de-la-interfaz
+enunciado:
+  es: ¿Quién enseñó en público el ratón en 1968?
+  en: Who showed the mouse in public in 1968?
+opciones:
+- texto:
+    es: Douglas Engelbart
+    en: Douglas Engelbart
+  correcta: true
+  porque:
+    es: En una demostración de hora y media.
+    en: In an hour-and-a-half demonstration.
+- texto:
+    es: Tim Berners-Lee
+    en: Tim Berners-Lee
+  porque:
+    es: Propuso la web en 1989.
+    en: He proposed the web in 1989.
+- texto:
+    es: Ivan Sutherland
+    en: Ivan Sutherland
+  porque:
+    es: Hizo Sketchpad, con lápiz óptico.
+    en: He made Sketchpad, with a light pen.
+- texto:
+    es: Steve Jobs
+    en: Steve Jobs
+  porque:
+    es: El Macintosh es de 1984.
+    en: The Macintosh is from 1984.
+pistas:
+- es: También enseñó textos enlazados y trabajo a distancia.
+  en: He also showed linked texts and remote work.
+explicacion:
+  es: Muchas ideas de [[pioneros-de-la-interfaz|Engelbart]] tardaron veinte años en llegar a las casas.
+  en: Many of [[pioneros-de-la-interfaz|Engelbart's]] ideas took twenty years to reach people's homes.

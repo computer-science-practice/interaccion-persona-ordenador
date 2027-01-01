@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- la-web
+enunciado:
+  es: ¿Por qué la web hizo más importante la usabilidad?
+  en: Why did the web make usability more important?
+opciones:
+- texto:
+    es: Porque las páginas son gratis
+    en: Because pages are free
+  porque:
+    es: No todas lo son, y no es la causa.
+    en: Not all of them are, and that is not the cause.
+- texto:
+    es: Porque irse a otra página cuesta un segundo
+    en: Because going to another page takes one second
+  correcta: true
+  porque:
+    es: Si no se entiende, la persona se marcha.
+    en: If it does not make sense, people leave.
+- texto:
+    es: Porque hay que saber programar
+    en: Because you need to know how to program
+  porque:
+    es: No hace falta para usarla.
+    en: You do not need to in order to use it.
+- texto:
+    es: Porque se compra antes de probarla
+    en: Because you buy it before trying it
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+pistas:
+- es: ¿Qué haces tú cuando una página es un lío?
+  en: What do you do when a page is a mess?
+explicacion:
+  es: Antes se compraba el programa y se aguantaba. En la [[la-web|web]] se prueba y, si no gusta, se
+    cambia.
+  en: Before, you bought the program and put up with it. On the [[la-web|web]] you try it and, if you
+    do not like it, you switch.

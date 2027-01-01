@@ -1,0 +1,31 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- interfaz-de-voz
+enunciado:
+  es: ¿Por qué no basta con añadir voz a una aplicación para que sea fácil de usar? Da un motivo con un
+    ejemplo.
+  en: Why is adding voice to an app not enough to make it easy to use? Give one reason with an example.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 60
+criterios:
+- es: Da un motivo que tiene que ver con la voz
+  en: Gives a reason that has to do with voice
+- es: El ejemplo es una situación concreta
+  en: The example is a specific situation
+- es: No dice que la voz sea mala siempre
+  en: Does not say voice is always bad
+ejemplo:
+  es: Porque la voz no enseña qué se puede pedir. Si le digo a la lavadora "quita esta mancha" y no lo
+    entiende, no sé si tengo que decirlo de otra forma o si no sabe hacerlo.
+  en: Because voice does not show what you can ask for. If I tell the washing machine "remove this stain"
+    and it does not understand, I do not know whether to say it another way or whether it cannot do it.
+pistas:
+- es: Piensa en el ruido, en la intimidad o en saber qué decir.
+  en: Think of noise, privacy or knowing what to say.
+explicacion:
+  es: El motivo sale de cómo es la voz, no de que esté mal hecha.
+  en: The reason comes from what voice is like, not from it being badly made.

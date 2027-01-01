@@ -1,0 +1,9 @@
+nombre: { es: "Manipulación directa", en: "Direct manipulation" }
+tipo: definicion
+definicion:
+  es: "Estilo en el que los objetos están a la vista, se actúa sobre ellos con gestos y el resultado se ve al momento y se puede deshacer."
+  en: "A style in which objects are visible, you act on them with gestures, and the result is seen at once and can be undone."
+ejemplo:
+  es: "Arrastrar un archivo a la papelera."
+  en: "Dragging a file to the bin."
+relacionados: [interfaz-grafica, linea-de-ordenes]

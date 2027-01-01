@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- interfaz-de-voz
+enunciado:
+  es: Alguien está cocinando, con las manos llenas de harina, y quiere poner una alarma. ¿Qué interfaz
+    encaja mejor?
+  en: Someone is cooking, with flour all over their hands, and wants to set an alarm. Which interface
+    fits best?
+opciones:
+- texto:
+    es: La voz
+    en: Voice
+  correcta: true
+  porque:
+    es: Deja libres las manos y los ojos.
+    en: It leaves hands and eyes free.
+- texto:
+    es: La pantalla táctil
+    en: The touch screen
+  porque:
+    es: Tiene las manos sucias.
+    en: Their hands are dirty.
+- texto:
+    es: El ratón
+    en: The mouse
+  porque:
+    es: Necesita una mano.
+    en: It needs a hand.
+- texto:
+    es: La línea de órdenes
+    en: The command line
+  porque:
+    es: Necesita las dos.
+    en: It needs both.
+pistas:
+- es: ¿Qué tiene libre esa persona?
+  en: What does that person have free?
+explicacion:
+  es: La [[interfaz-de-voz|voz]] va bien con las manos ocupadas y las cosas cortas.
+  en: '[[interfaz-de-voz|Voice]] works well with busy hands and short things.'

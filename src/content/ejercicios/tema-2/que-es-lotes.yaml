@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- proceso-por-lotes
+enunciado:
+  es: ¿Cómo se trabajaba con el proceso por lotes?
+  en: How did people work with batch processing?
+opciones:
+- texto:
+    es: Se entregaba el trabajo y se esperaba el resultado
+    en: They handed in the job and waited for the result
+  correcta: true
+  porque:
+    es: No había diálogo con la máquina.
+    en: There was no dialogue with the machine.
+- texto:
+    es: Se escribía una orden y la máquina contestaba al momento
+    en: They typed a command and the machine answered at once
+  porque:
+    es: Eso es la línea de órdenes.
+    en: That is the command line.
+- texto:
+    es: Se arrastraban objetos por la pantalla
+    en: They dragged objects across the screen
+  porque:
+    es: Eso llegó mucho después.
+    en: That came much later.
+- texto:
+    es: Se le hablaba y respondía con voz
+    en: They talked to it and it answered by voice
+  porque:
+    es: Eso son los asistentes.
+    en: Those are assistants.
+pistas:
+- es: Piensa en las tarjetas perforadas.
+  en: Think of punched cards.
+explicacion:
+  es: En los años cincuenta, el [[proceso-por-lotes|proceso por lotes]] aprovechaba la máquina, no a la
+    persona.
+  en: In the fifties, [[proceso-por-lotes|batch processing]] made the most of the machine, not of the
+    person.

@@ -1,0 +1,6 @@
+nombre: { es: "Nacimiento de la IPO", en: "The birth of HCI" }
+tipo: definicion
+definicion:
+  es: "A principios de los años ochenta, con el primer congreso CHI (1982) y la aplicación de la psicología al uso de los ordenadores."
+  en: "In the early eighties, with the first CHI conference (1982) and psychology applied to computer use."
+relacionados: [interaccion-persona-ordenador]

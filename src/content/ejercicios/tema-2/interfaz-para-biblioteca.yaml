@@ -1,0 +1,43 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- interfaz-grafica
+- interfaz-de-voz
+- interfaz-tactil
+enunciado:
+  es: Una biblioteca quiere una máquina en la entrada para saber si un libro está y en qué estantería.
+    ¿La harías táctil, con teclado o con voz? Justifícalo por el contexto.
+  en: A library wants a machine at the entrance to find out whether a book is there and on which shelf.
+    Would you make it touch, keyboard or voice? Justify it by the context.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 50
+  max: 110
+criterios:
+- es: 'Describe el contexto: quién, dónde, cuánto tiempo'
+  en: 'Describes the context: who, where, for how long'
+- es: Elige una y la razona con ese contexto
+  en: Chooses one and reasons it with that context
+- es: Dice por qué descarta al menos otra
+  en: Says why at least one other is ruled out
+- es: Reconoce qué se pierde
+  en: Admits what is lost
+ejemplo:
+  es: 'La usará gente de todas las edades, de pie, durante un minuto y en un sitio silencioso. Haría una
+    pantalla táctil grande, con un teclado en la propia pantalla: se entiende sin aprender nada y no molesta.
+    Descarto la voz porque en una biblioteca se habla bajo y todo el mundo oiría qué libro buscas. Pierdo
+    rapidez al escribir, porque en una pantalla se teclea peor; lo compensaría enseñando resultados desde
+    las primeras letras. Y quien no vea la pantalla necesitará otra forma de usarla.'
+  en: 'It will be used by people of all ages, standing, for a minute and in a quiet place. I would make
+    a large touch screen, with a keyboard on the screen itself: it makes sense without learning anything
+    and does not disturb. I rule out voice because people speak quietly in a library and everyone would
+    hear which book you want. I lose typing speed, because typing on a screen is worse; I would make up
+    for it by showing results from the first letters. And people who cannot see the screen will need another
+    way to use it.'
+pistas:
+- es: ¿Qué se puede y qué no se puede hacer en una biblioteca?
+  en: What can and cannot be done in a library?
+explicacion:
+  es: La razón sale del lugar y de las personas, no de qué tecnología es más nueva.
+  en: The reason comes from the place and the people, not from which technology is newer.

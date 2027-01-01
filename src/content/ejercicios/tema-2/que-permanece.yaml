@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- wimp
+- interfaz-tactil
+enunciado:
+  es: Una pantalla táctil de hoy tiene iconos, menús y objetos que se arrastran. ¿Qué pieza de WIMP ha
+    perdido?
+  en: Today's touch screen has icons, menus and objects to drag. Which WIMP piece has it lost?
+opciones:
+- texto:
+    es: Los menús
+    en: Menus
+  porque:
+    es: Siguen ahí.
+    en: They are still there.
+- texto:
+    es: Los iconos
+    en: Icons
+  porque:
+    es: Están en la pantalla de inicio.
+    en: They are on the home screen.
+- texto:
+    es: Ninguna
+    en: None
+  porque:
+    es: Falta una.
+    en: One is missing.
+- texto:
+    es: El puntero
+    en: The pointer
+  correcta: true
+  porque:
+    es: Lo sustituye el dedo.
+    en: The finger replaces it.
+pistas:
+- es: ¿Ves una flecha en el móvil?
+  en: Do you see an arrow on your phone?
+explicacion:
+  es: El dedo toca el objeto sin intermediario. Es un paso más en la [[manipulacion-directa|manipulación
+    directa]], y a la vez lo que trae los problemas de la [[interfaz-tactil|pantalla táctil]].
+  en: The finger touches the object with nothing in between. It is one more step in [[manipulacion-directa|direct
+    manipulation]], and also what brings the problems of the [[interfaz-tactil|touch screen]].

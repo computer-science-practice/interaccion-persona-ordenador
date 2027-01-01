@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- nacimiento-de-la-ipo
+enunciado:
+  es: ¿Por qué se empezó a aplicar la psicología a los ordenadores a principios de los ochenta?
+  en: Why did psychology start being applied to computers in the early eighties?
+opciones:
+- texto:
+    es: Porque los ordenadores empezaron a pensar
+    en: Because computers began to think
+  porque:
+    es: No se trataba de eso.
+    en: That was not the point.
+- texto:
+    es: Porque los empezaba a usar mucha gente sin formación
+    en: Because many untrained people were starting to use them
+  correcta: true
+  porque:
+    es: Ya no bastaba con que funcionaran.
+    en: It was no longer enough for them to work.
+- texto:
+    es: Porque se dejaron de usar en las empresas
+    en: Because companies stopped using them
+  porque:
+    es: Cada vez se usaban más.
+    en: They used them more and more.
+- texto:
+    es: Porque una ley obligó a hacerlo
+    en: Because a law required it
+  porque:
+    es: No hubo tal ley.
+    en: There was no such law.
+pistas:
+- es: ¿Quién usaba ordenadores en 1960? ¿Y en 1985?
+  en: Who used computers in 1960? And in 1985?
+explicacion:
+  es: 'Cuando cambia quién lo usa, cambia lo que hace falta estudiar: así [[nacimiento-de-la-ipo|nació
+    la IPO]].'
+  en: 'When those who use it change, what needs studying changes too: that is how [[nacimiento-de-la-ipo|HCI
+    was born]].'

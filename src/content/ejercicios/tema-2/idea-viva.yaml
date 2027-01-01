@@ -1,0 +1,32 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- linea-de-ordenes
+- interfaz-grafica
+enunciado:
+  es: Elige una idea de este tema que uses todos los días, di de qué época viene y qué problema te ahorra.
+  en: Choose an idea from this topic that you use every day, say which period it comes from and what problem
+    it saves you.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 60
+criterios:
+- es: La idea sale del tema y la época es correcta
+  en: The idea is from the topic and the period is right
+- es: Dice dónde la usa
+  en: Says where they use it
+- es: Explica qué sería más difícil sin ella
+  en: Explains what would be harder without it
+ejemplo:
+  es: Uso los enlaces de la web, que se propuso en 1989. Cuando leo una receta y no sé qué es una técnica,
+    pulso en la palabra y lo veo. Sin enlaces tendría que apuntarla y buscarla aparte.
+  en: I use web links, proposed in 1989. When I read a recipe and do not know what a technique is, I press
+    the word and see it. Without links I would have to write it down and look it up separately.
+pistas:
+- es: Abre el móvil y fíjate en lo primero que haces.
+  en: Open your phone and notice the first thing you do.
+explicacion:
+  es: Une una idea con un uso real y dice qué pasaría sin ella.
+  en: It joins an idea to a real use and says what would happen without it.
