@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- preguntas-que-no-dirigen
+enunciado:
+  es: '"¿La aplicación es bonita y fácil de usar?" ¿Qué problema tiene?'
+  en: '"Is the app attractive and easy to use?" What is the problem?'
+opciones:
+- texto:
+    es: Es demasiado corta
+    en: It is too short
+  porque:
+    es: Corta está bien.
+    en: Short is fine.
+- texto:
+    es: No se puede preguntar por la belleza
+    en: You cannot ask about beauty
+  porque:
+    es: Se puede, aparte.
+    en: You can, separately.
+- texto:
+    es: Ninguno, porque se contesta rápido con un sí o un no
+    en: None, because it is quick to answer with yes or no
+  porque:
+    es: No se sabría a qué contestan.
+    en: You would not know which they are answering.
+- texto:
+    es: Son dos preguntas en una
+    en: It is two questions in one
+  correcta: true
+  porque:
+    es: ¿Y si es bonita y difícil?
+    en: What if it is attractive and hard?
+pistas:
+- es: Contesta como si te pareciera bonita, pero difícil.
+  en: Answer as if you found it attractive but hard.
+explicacion:
+  es: '[[preguntas-que-no-dirigen|Una cosa cada vez]].'
+  en: '[[preguntas-que-no-dirigen|One thing at a time]].'

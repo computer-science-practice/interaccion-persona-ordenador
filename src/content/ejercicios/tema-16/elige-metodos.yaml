@@ -1,0 +1,53 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- que-quiero-saber
+- observar
+- encuesta
+- cruzar-fuentes
+enunciado:
+  es: Un ayuntamiento quiere saber por qué la gente no recicla las pilas. Elige dos métodos, di en qué
+    orden y qué aportaría cada uno.
+  en: A town council wants to know why people do not recycle batteries. Choose two methods, say in what
+    order and what each would add.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 60
+  max: 140
+criterios:
+- es: Elige dos métodos adecuados
+  en: Chooses two suitable methods
+- es: Justifica el orden
+  en: Justifies the order
+- es: Dice qué aporta cada uno
+  en: Says what each adds
+- es: Dice qué decisión dependerá del resultado
+  en: Says which decision will depend on the result
+ejemplo:
+  es: 'Primero, indagación en diez casas: pediría que me enseñaran dónde tienen las pilas gastadas. No
+    preguntaría si reciclan, porque casi todos dirían que sí. Espero cajones llenos de pilas, y una historia
+    en cada uno: "no sé dónde hay un contenedor", "iba a llevarlas".
+
+    Después, una encuesta a 400 personas al azar con esos motivos como opciones, para saber cuál pesa
+    más. El margen es de unos 5 puntos, que basta para ordenar motivos.
+
+    De ahí sale la decisión. Si gana "no sé dónde", hace falta información; si gana "me olvido", hace
+    falta que el contenedor esté donde ya van, como el supermercado. Al revés no funcionaría: habría hecho
+    una encuesta con motivos inventados por mí.'
+  en: 'First, inquiry in ten homes: I would ask people to show me where they keep dead batteries. I would
+    not ask whether they recycle, because almost everyone would say yes. I expect drawers full of batteries,
+    and a story in each: "I don''t know where there is a container", "I was going to take them".
+
+    Then, a survey of 400 random people with those reasons as options, to find out which weighs most.
+    The margin is about 5 points, which is enough to rank reasons.
+
+    The decision follows. If "I don''t know where" wins, information is needed; if "I forget" wins, the
+    container has to be where they already go, such as the supermarket. The other way round would not
+    work: I would have done a survey with reasons I made up.'
+pistas:
+- es: ¿Qué no te contarían si se lo preguntas?
+  en: What would they not tell you if you asked?
+explicacion:
+  es: Pide ver el cajón en vez de preguntar por la costumbre.
+  en: It asks to see the drawer instead of asking about the habit.

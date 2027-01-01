@@ -1,0 +1,7 @@
+nombre: { es: "Escala", en: "Scale" }
+tipo: definicion
+definicion:
+  es: "Opciones ordenadas por grado, las mismas a cada lado."
+  en: "Options ordered by degree, the same on each side."
+alias: { es: ["escala de Likert"], en: ["Likert scale"] }
+relacionados: [encuesta]

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diario
+enunciado:
+  es: Quieres saber en qué momentos la gente se olvida de beber agua a lo largo de una semana. ¿Qué método
+    va mejor?
+  en: You want to know when people forget to drink water over a week. Which method is best?
+opciones:
+- texto:
+    es: Un estudio de diario
+    en: A diary study
+  correcta: true
+  porque:
+    es: Lo apuntan cuando pasa.
+    en: They write it down when it happens.
+- texto:
+    es: Mirar a cada persona las 24 horas durante los siete días
+    en: Watching each person 24 hours a day for seven days
+  porque:
+    es: Nadie aceptaría.
+    en: Nobody would agree.
+- texto:
+    es: Un grupo de discusión
+    en: A focus group
+  porque:
+    es: Hablarían de memoria.
+    en: They would speak from memory.
+- texto:
+    es: Una entrevista el lunes
+    en: An interview on Monday
+  porque:
+    es: La semana no ha pasado.
+    en: The week has not happened yet.
+pistas:
+- es: Pasa de vez en cuando y en cualquier sitio.
+  en: It happens now and then, anywhere.
+explicacion:
+  es: El [[diario|diario]] va donde tú no puedes estar.
+  en: A [[diario|diary]] goes where you cannot be.

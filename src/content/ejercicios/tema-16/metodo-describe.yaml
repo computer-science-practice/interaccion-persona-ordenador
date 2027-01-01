@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- entrevista
+- observar
+- encuesta
+enunciado:
+  es: ¿Qué método es cada uno?
+  en: Which method is each one?
+grupos:
+- id: en
+  nombre:
+    es: Entrevista
+    en: Interview
+- id: ob
+  nombre:
+    es: Observación
+    en: Observation
+- id: cu
+  nombre:
+    es: Encuesta
+    en: Survey
+elementos:
+- texto:
+    es: '"Del 1 al 5, ¿cuánto de fácil ha sido?", al salir'
+    en: '"From 1 to 5, how easy was it?", on the way out'
+  grupo: cu
+  porque:
+    es: La misma escala para todos.
+    en: The same scale for everyone.
+- texto:
+    es: Apuntar cuántas veces se vuelve a pasar la tarjeta
+    en: Noting how many times the card is swiped again
+  grupo: ob
+  porque:
+    es: Un hecho que se ve.
+    en: A fact you can see.
+- texto:
+    es: Mirar en la caja de un supermercado cómo se paga
+    en: Watching how people pay at a supermarket till
+  grupo: ob
+  porque:
+    es: Se ve lo que hacen.
+    en: You see what they do.
+- texto:
+    es: Cuarenta minutos hablando con una cajera
+    en: Forty minutes talking with a cashier
+  grupo: en
+  porque:
+    es: Una conversación.
+    en: A conversation.
+- texto:
+    es: Ocho preguntas iguales a 600 clientes
+    en: The same eight questions to 600 customers
+  grupo: cu
+  porque:
+    es: Para contar.
+    en: For counting.
+pistas:
+- es: ¿Se habla, se mira o se cuenta?
+  en: Do you talk, watch or count?
+explicacion:
+  es: 'Hablar, [[observar|mirar]] y contar: se complementan.'
+  en: 'Talking, [[observar|watching]] and counting: they complement each other.'

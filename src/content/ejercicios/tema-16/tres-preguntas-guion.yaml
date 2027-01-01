@@ -1,0 +1,36 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- preguntas-que-no-dirigen
+enunciado:
+  es: Escribe tres preguntas para saber cómo elige alguien qué cocinar.
+  en: Write three questions for finding out how someone chooses what to cook.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 15
+  max: 60
+criterios:
+- es: No llevan la respuesta dentro
+  en: They do not carry the answer
+- es: Al menos una habla de algo que pasó
+  en: At least one is about something that happened
+- es: Cada una pregunta una sola cosa
+  en: Each asks a single thing
+ejemplo:
+  es: '1. Cuéntame qué cenaste ayer y cómo lo decidiste.
+
+    2. ¿Qué haces cuando no tienes nada pensado?
+
+    3. ¿Qué fue lo último que tiraste a la basura?'
+  en: '1. Tell me what you had for dinner yesterday and how you decided.
+
+    2. What do you do when you have nothing planned?
+
+    3. What was the last thing you threw away?'
+pistas:
+- es: Empieza por ayer.
+  en: Start with yesterday.
+explicacion:
+  es: La tercera parece de otro tema y cuenta mucho sobre cómo se planifica.
+  en: The third seems off the subject and says a lot about how people plan.

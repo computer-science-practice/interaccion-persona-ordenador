@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- encuesta
+- escalas
+enunciado:
+  es: 'Pregunta: "¿Usas la biblioteca a menudo?", con "Sí" y "No". Rosa va una vez al mes y pone que sí.
+    Omar va cada semana y pone que no. ¿Cómo se arregla?'
+  en: 'Question: "Do you use the library often?", with "Yes" and "No". Rosa goes once a month and says
+    yes. Omar goes every week and says no. How do you fix it?'
+opciones:
+- texto:
+    es: Preguntarlo dos veces
+    en: Asking it twice
+  porque:
+    es: Dirían lo mismo.
+    en: They would say the same.
+- texto:
+    es: Explicar en una nota larga qué significa "a menudo"
+    en: Explaining in a long note what "often" means
+  porque:
+    es: Pocos la leerían; mejor quitar la palabra.
+    en: Few would read it; better to remove the word.
+- texto:
+    es: '"¿Cuántas veces has ido este último mes?"'
+    en: '"How many times have you been in the last month?"'
+  correcta: true
+  porque:
+    es: Un número quiere decir lo mismo para los dos.
+    en: A number means the same to both.
+- texto:
+    es: Añadir "A veces"
+    en: Adding "Sometimes"
+  porque:
+    es: ¿Cuánto es a veces?
+    en: How much is sometimes?
+pistas:
+- es: ¿Qué palabra entiende cada cual a su manera?
+  en: Which word does each person understand in their own way?
+explicacion:
+  es: En una [[encuesta|encuesta]] nadie puede preguntarte qué querías decir.
+  en: In a [[encuesta|survey]] nobody can ask what you meant.

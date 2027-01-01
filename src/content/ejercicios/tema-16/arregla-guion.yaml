@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- preguntas-que-no-dirigen
+enunciado:
+  es: '"¿No le molesta tener que esperar tanto al teléfono?" ¿Cuál es la mejor versión?'
+  en: '"Doesn''t it bother you to wait so long on the phone?" Which is the best version?'
+opciones:
+- texto:
+    es: '"¿Cuánto le molesta esperar, del 1 al 10?"'
+    en: '"How much does waiting bother you, from 1 to 10?"'
+  porque:
+    es: Da por hecho que molesta.
+    en: It assumes it bothers them.
+- texto:
+    es: '"¿Llamaría usted si no tuviera que esperar nunca nada?"'
+    en: '"Would you ring if you never had to wait at all?"'
+  porque:
+    es: Pide adivinar.
+    en: It asks them to guess.
+- texto:
+    es: '"¿Le molesta o no le molesta esperar?"'
+    en: '"Does waiting bother you or not?"'
+  porque:
+    es: Mejor, pero cierra la respuesta y ya ha sacado la molestia.
+    en: Better, but it closes the answer and has already brought up the annoyance.
+- texto:
+    es: '"¿Cómo fue la última vez que llamó?"'
+    en: '"How was the last time you rang?"'
+  correcta: true
+  porque:
+    es: Si esperó mucho, lo contará.
+    en: If the wait was long, they will say so.
+pistas:
+- es: Que la molestia la saque la persona, si la hay.
+  en: Let the person bring up the annoyance, if there is one.
+explicacion:
+  es: Lo que sale [[preguntas-que-no-dirigen|sin preguntarlo]] vale el doble.
+  en: What comes up [[preguntas-que-no-dirigen|unprompted]] is worth double.

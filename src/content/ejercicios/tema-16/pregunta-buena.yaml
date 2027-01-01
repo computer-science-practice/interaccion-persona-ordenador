@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- preguntas-que-no-dirigen
+enunciado:
+  es: ¿Qué pregunta no lleva la respuesta dentro?
+  en: Which question does not carry the answer inside?
+opciones:
+- texto:
+    es: '"¿Verdad que comprar por internet es más cómodo?"'
+    en: '"Shopping online is easier, isn''t it?"'
+  porque:
+    es: Pide que le den la razón.
+    en: It asks for agreement.
+- texto:
+    es: '"¿Cómo haces la compra?"'
+    en: '"How do you do your shopping?"'
+  correcta: true
+  porque:
+    es: Deja contar cualquier cosa.
+    en: It lets them tell anything.
+- texto:
+    es: '"¿Te parece bien nuestra web, que es tan rápida?"'
+    en: '"Do you like our website, which is so fast?"'
+  porque:
+    es: Ya dice que es rápida.
+    en: It already says it is fast.
+- texto:
+    es: '"¿Por qué no te gusta hacer cola?"'
+    en: '"Why don''t you like queuing?"'
+  porque:
+    es: Da por hecho que no le gusta.
+    en: It assumes they do not.
+pistas:
+- es: Busca la que admite cualquier respuesta.
+  en: Look for the one that admits any answer.
+explicacion:
+  es: Una pregunta [[preguntas-que-no-dirigen|que no dirige]] empieza por cómo, qué o cuéntame.
+  en: A [[preguntas-que-no-dirigen|non-leading]] question starts with how, what or tell me.

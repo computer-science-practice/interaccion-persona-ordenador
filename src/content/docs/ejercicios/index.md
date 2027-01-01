@@ -38,3 +38,4 @@ En los exámenes salen dos, al final, y tampoco cuentan.
 ## Diseñar con las personas
 
 15. [El diseño centrado en el usuario](tema-15/) · [examen](tema-15/examen/)
+16. [Investigar: entrevistas, encuestas y observación](tema-16/) · [examen](tema-16/examen/)

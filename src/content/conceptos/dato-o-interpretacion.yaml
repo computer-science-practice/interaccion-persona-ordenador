@@ -1,0 +1,6 @@
+nombre: { es: "Hecho, interpretación y propuesta", en: "Fact, interpretation and proposal" }
+tipo: regla
+definicion:
+  es: "Separar lo que pasó, lo que crees que significa y lo que harías."
+  en: "Separating what happened, what you think it means and what you would do."
+relacionados: [sesgos-al-decidir]

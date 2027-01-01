@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- escalas
+enunciado:
+  es: 'Escala: "Buena", "Muy buena", "Excelente". ¿Qué falla?'
+  en: 'Scale: "Good", "Very good", "Excellent". What is wrong?'
+opciones:
+- texto:
+    es: No deja decir que es mala
+    en: It does not let you say it is bad
+  correcta: true
+  porque:
+    es: Todas las opciones son positivas.
+    en: All the options are positive.
+- texto:
+    es: Tiene pocas palabras
+    en: It has few words
+  porque:
+    es: Pocas está bien.
+    en: Few is fine.
+- texto:
+    es: Debería ir de mayor a menor
+    en: It should go from highest to lowest
+  porque:
+    es: El orden no es el problema.
+    en: The order is not the problem.
+- texto:
+    es: 'Nada: así sale siempre un resultado bueno para la empresa'
+    en: 'Nothing: that way the result is always good for the company'
+  porque:
+    es: Justo por eso no vale.
+    en: That is exactly why it is worthless.
+pistas:
+- es: ¿Qué marcaría quien la encontró horrible?
+  en: What would someone who hated it tick?
+explicacion:
+  es: Una [[escalas|escala]] tiene lo mismo a cada lado.
+  en: A [[escalas|scale]] has the same on each side.

@@ -1,0 +1,22 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- agrupar-lo-oido
+enunciado:
+  es: Ordena los pasos de un diagrama de afinidad.
+  en: Put the steps of an affinity diagram in order.
+pasos:
+- es: Escribir cada hecho o frase en un papel
+  en: Write each fact or sentence on a slip
+- es: Juntar los papeles que se parecen
+  en: Put similar slips together
+- es: Poner nombre a cada grupo
+  en: Name each group
+- es: Escribir en una frase lo que enseña cada grupo
+  en: Write in one sentence what each group teaches
+pistas:
+- es: Los nombres salen de los grupos, no al revés.
+  en: The names come from the groups, not the other way round.
+explicacion:
+  es: Si los nombres se ponen antes, se ve solo [[agrupar-lo-oido|lo que se esperaba]].
+  en: If the names come first, you only see [[agrupar-lo-oido|what you expected]].

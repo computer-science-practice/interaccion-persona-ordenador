@@ -1,0 +1,77 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- indagacion-contextual
+- observar
+- permiso-y-cuidado
+- cruzar-fuentes
+enunciado:
+  es: 'Vas a pasar una mañana con Nieves en el mostrador. Escribe tu plan: qué quieres saber, qué harás
+    durante la mañana, qué apuntarás, qué cuidado tendrás con los pacientes y cómo comprobarás después
+    lo que creas haber entendido.'
+  en: 'You are going to spend a morning with Nieves at the counter. Write your plan: what you want to
+    know, what you will do during the morning, what you will write down, how you will take care with the
+    patients and how you will later check what you think you understood.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 130
+  max: 260
+criterios:
+- es: Dice qué quiere saber y para qué
+  en: Says what you want to know and what for
+- es: Explica cómo mirar sin estorbar
+  en: Explains how to watch without getting in the way
+- es: Apunta hechos y los separa de lo que interpreta
+  en: Notes facts and separates them from interpretation
+- es: Protege a los pacientes
+  en: Protects the patients
+- es: Comprueba lo entendido con otra fuente o con ella
+  en: Checks what was understood with another source or with her
+ejemplo:
+  es: 'Quiero saber qué hace Nieves en los diez segundos en que da una cita, porque eso decidirá qué se
+    ve en la pantalla principal.
+
+    Antes: le explico que no evalúo su trabajo, sino el programa. Acordamos una señal por si molesto.
+    Pongo un cartel en el mostrador: "Hoy hay una persona aprendiendo cómo funciona el mostrador. Si prefiere
+    que se aparte, dígalo". No grabo, y me siento donde no vea la pantalla con nombres ni oiga los motivos
+    de consulta si bajan la voz.
+
+    Primera hora: solo miro. Apunto la hora, si es por teléfono o en persona, qué toca (ratón, libreta,
+    teléfono), cuántas veces cambia de una cosa a otra y qué la interrumpe. Solo hechos; lo que se me
+    ocurra va en otra hoja.
+
+    Segunda parte: en los ratos tranquilos pregunto por algo que acabo de ver. "Antes ha escrito una flecha
+    en la libreta, ¿qué significa?". No le pregunto qué programa querría.
+
+    Al final, le cuento lo que creo haber entendido y le pido que me corrija. Los errores de esos cinco
+    minutos valen más que la mañana entera.
+
+    Después lo cruzo con el registro: si digo que las llamadas se juntan entre las 9 y las 10, tiene que
+    verse ahí. Y vuelvo otro día, mejor un lunes, porque una mañana puede haber sido rara.'
+  en: 'I want to know what Nieves does in the ten seconds it takes to give an appointment, because that
+    will decide what is shown on the main screen.
+
+    Before: I explain that I am not assessing her work, but the program. We agree on a signal in case
+    I am in the way. I put a sign on the counter: "Today someone is here learning how the counter works.
+    If you would rather they moved away, please say so". I do not record, and I sit where I cannot see
+    the screen with names or hear reasons for visits if people lower their voices.
+
+    First hour: I only watch. I note the time, whether it is by phone or in person, what she touches (mouse,
+    notebook, phone), how often she switches and what interrupts her. Only facts; whatever occurs to me
+    goes on another sheet.
+
+    Second part: in quiet moments I ask about something I have just seen. "Earlier you drew an arrow in
+    the notebook, what does it mean?". I do not ask what program she would like.
+
+    At the end, I tell her what I think I have understood and ask her to correct me. The mistakes found
+    in those five minutes are worth more than the whole morning.
+
+    Afterwards I cross it with the log: if I say calls bunch up between 9 and 10, it has to show there.
+    And I go back another day, preferably a Monday, because one morning may have been unusual.'
+pistas:
+- es: 'Hay tres personas en la escena: tú, ella y quien espera.'
+  en: 'There are three people in the scene: you, her and whoever is waiting.'
+explicacion:
+  es: Lo más valioso del plan es dejar que Nieves corrija.
+  en: The most valuable part of the plan is letting Nieves correct.

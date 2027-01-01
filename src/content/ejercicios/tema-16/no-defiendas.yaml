@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- escuchar
+enunciado:
+  es: 'En una entrevista, la persona dice: "Vuestra web no tiene buscador". Sí lo tiene. ¿Qué conviene
+    contestar?'
+  en: 'In an interview, the person says: "Your website has no search". It does. What is the best reply?'
+opciones:
+- texto:
+    es: '"Sí lo tiene, arriba a la derecha"'
+    en: '"It does, at the top right"'
+  porque:
+    es: Ahora la persona ya lo sabe, y se siente torpe.
+    en: Now they know, and feel clumsy.
+- texto:
+    es: '"¿Qué hiciste cuando no lo viste?"'
+    en: '"What did you do when you didn''t see it?"'
+  correcta: true
+  porque:
+    es: 'No se ve: es un hallazgo.'
+    en: 'It cannot be seen: that is a finding.'
+- texto:
+    es: '"Todo el mundo lo encuentra menos tú, mira qué raro"'
+    en: '"Everyone finds it but you, how odd"'
+  porque:
+    es: No volverá a contar nada.
+    en: They will not tell you anything else.
+- texto:
+    es: '"Pasemos a otra pregunta"'
+    en: '"Let''s move on"'
+  porque:
+    es: Se pierde lo mejor de la entrevista.
+    en: The best part of the interview is lost.
+pistas:
+- es: No has venido a tener razón.
+  en: You are not there to be right.
+explicacion:
+  es: '[[escuchar|Curiosidad]] en vez de defensa.'
+  en: '[[escuchar|Curiosity]] instead of defence.'

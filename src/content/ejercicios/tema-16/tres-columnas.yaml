@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- dato-o-interpretacion
+enunciado:
+  es: ¿En qué columna va cada frase?
+  en: Which column does each sentence go in?
+grupos:
+- id: he
+  nombre:
+    es: Hecho
+    en: Fact
+- id: in
+  nombre:
+    es: Interpretación
+    en: Interpretation
+- id: pr
+  nombre:
+    es: Propuesta
+    en: Proposal
+elementos:
+- texto:
+    es: Poner el precio arriba
+    en: Put the price at the top
+  grupo: pr
+  porque:
+    es: Es un cambio.
+    en: It is a change.
+- texto:
+    es: Escribir "por noche" junto al precio
+    en: Write "per night" next to the price
+  grupo: pr
+  porque:
+    es: También es un cambio.
+    en: It is also a change.
+- texto:
+    es: Una persona preguntó si era por noche o por persona
+    en: One person asked if it was per night or per person
+  grupo: he
+  porque:
+    es: Ocurrió.
+    en: It happened.
+- texto:
+    es: Cinco de seis miraron primero el precio
+    en: Five out of six looked at the price first
+  grupo: he
+  porque:
+    es: Se vio y se contó.
+    en: It was seen and counted.
+- texto:
+    es: El precio les importa más que la marca
+    en: Price matters to them more than brand
+  grupo: in
+  porque:
+    es: Es lo que se deduce.
+    en: That is what you infer.
+pistas:
+- es: Lo que pasó, lo que crees, lo que harías.
+  en: What happened, what you believe, what you would do.
+explicacion:
+  es: De un hecho pueden salir varias [[dato-o-interpretacion|interpretaciones]], y de cada una, varias
+    propuestas.
+  en: One fact can lead to several [[dato-o-interpretacion|interpretations]], and each of those to several
+    proposals.

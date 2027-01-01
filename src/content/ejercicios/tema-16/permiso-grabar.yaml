@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- permiso-y-cuidado
+enunciado:
+  es: Ordena el principio de una entrevista.
+  en: Put the start of an interview in order.
+pasos:
+- es: Saludar y dar las gracias por venir
+  en: Greet them and thank them for coming
+- es: Explicar para qué es y quién verá las notas
+  en: Explain what it is for and who will see the notes
+- es: Pedir permiso para grabar
+  en: Ask for permission to record
+- es: Encender la grabadora
+  en: Turn on the recorder
+- es: Hacer una primera pregunta fácil
+  en: Ask an easy first question
+pistas:
+- es: No se graba antes de tener permiso.
+  en: You do not record before having permission.
+explicacion:
+  es: '[[permiso-y-cuidado|Explicar y pedir]] antes de empezar.'
+  en: '[[permiso-y-cuidado|Explain and ask]] before starting.'

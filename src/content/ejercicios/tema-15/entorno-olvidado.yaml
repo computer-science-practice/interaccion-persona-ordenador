@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- cuatro-actividades
+- contexto-de-uso
+enunciado:
+  es: Una aplicación para dar de alta a pacientes se prueba en una sala tranquila y va muy bien. En urgencias
+    falla. ¿Qué parte del contexto no se miró?
+  en: An app for registering patients is tested in a quiet room and works very well. In the emergency
+    department it fails. Which part of the context was not looked at?
+opciones:
+- texto:
+    es: Quién la usa
+    en: Who uses it
+  porque:
+    es: Podrían ser las mismas personas.
+    en: They could be the same people.
+- texto:
+    es: El color del programa, que se ve distinto en cada pantalla
+    en: The program's colour, which looks different on each screen
+  porque:
+    es: No explica el fallo.
+    en: It does not explain the failure.
+- texto:
+    es: Para qué la usan
+    en: What they use it for
+  porque:
+    es: La tarea es la misma.
+    en: The task is the same.
+- texto:
+    es: 'El lugar: ruido, prisa e interrupciones'
+    en: 'The place: noise, hurry and interruptions'
+  correcta: true
+  porque:
+    es: Nadie tiene allí dos minutos seguidos.
+    en: Nobody there has two minutes in a row.
+pistas:
+- es: Quién, para qué y dónde.
+  en: Who, what for and where.
+explicacion:
+  es: Entender el [[cuatro-actividades|contexto]] es también ir al sitio.
+  en: Understanding the [[cuatro-actividades|context]] also means going to the place.

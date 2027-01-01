@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- encuesta
+enunciado:
+  es: ¿Para qué va bien una encuesta?
+  en: What is a survey good for?
+opciones:
+- texto:
+    es: Para ver dónde se atascan al usarlo
+    en: Seeing where they get stuck using it
+  porque:
+    es: Eso se ve mirando.
+    en: You see that by watching.
+- texto:
+    es: Para entender por qué lo hacen
+    en: Understanding why they do it
+  porque:
+    es: Mejor una entrevista.
+    en: An interview is better.
+- texto:
+    es: Para conocer de cerca a una sola persona y su casa
+    en: Getting to know one single person and their home closely
+  porque:
+    es: 'Al revés: muchas y de lejos.'
+    en: 'The opposite: many, from afar.'
+- texto:
+    es: Para saber cuántas personas hacen algo
+    en: Knowing how many people do something
+  correcta: true
+  porque:
+    es: Cuenta.
+    en: It counts.
+pistas:
+- es: Muchas personas, las mismas preguntas.
+  en: Many people, the same questions.
+explicacion:
+  es: La [[encuesta|encuesta]] dice cuántas, no por qué.
+  en: A [[encuesta|survey]] says how many, not why.

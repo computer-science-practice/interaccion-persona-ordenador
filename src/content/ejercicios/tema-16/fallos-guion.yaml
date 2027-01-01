@@ -1,0 +1,80 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- preguntas-que-no-dirigen
+- que-quiero-saber
+enunciado:
+  es: Guion para saber cómo prepara la gente un viaje. Señala los tres elementos con un fallo.
+  en: A script for finding out how people prepare a trip. Mark the three elements with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: ordenador
+  nombre: Guion de entrevista|Interview script
+  fallos: true
+  partes:
+  - tipo: texto
+    id: g1
+    texto: 1. Cuéntame el último viaje que preparaste.|1. Tell me about the last trip you prepared.
+  - tipo: texto
+    id: g2
+    texto: 2. ¿Por qué prefieres hacerlo por internet?|2. Why do you prefer doing it online?
+  - tipo: texto
+    id: g3
+    texto: 3. ¿Comparas precios y lees opiniones?|3. Do you compare prices and read reviews?
+  - tipo: texto
+    id: g4
+    texto: 4. ¿Qué fue lo primero que hiciste?|4. What was the first thing you did?
+  - tipo: texto
+    id: g5
+    texto: 5. ¿Comprarías nuestra guía si saliera en mayo?|5. Would you buy our guide if it came out in
+      May?
+  - tipo: texto
+    id: g6
+    texto: 6. ¿Hay algo que no te haya preguntado?|6. Is there anything I haven't asked you?
+problemas:
+- id: supone
+  texto:
+    es: Da por hecho algo que no se sabe
+    en: It assumes something not known
+- id: doble
+  texto:
+    es: Pregunta dos cosas a la vez
+    en: It asks two things at once
+- id: futuro
+  texto:
+    es: Pide adivinar el futuro
+    en: It asks them to guess the future
+elementos:
+- id: g2
+  problema: supone
+  porque:
+    es: Quizá fue a una agencia.
+    en: Perhaps they went to an agency.
+- id: g3
+  problema: doble
+  porque:
+    es: Puede que compare y no lea.
+    en: They may compare and not read.
+- id: g5
+  problema: futuro
+  porque:
+    es: Dirá que sí por educación.
+    en: They will say yes to be polite.
+- id: g1
+  porque:
+    es: La última vez, sin dirigir.
+    en: The last time, without leading.
+- id: g4
+  porque:
+    es: Pide un hecho de aquel viaje.
+    en: It asks for a fact about that trip.
+- id: g6
+  porque:
+    es: El mejor final.
+    en: The best ending.
+pistas:
+- es: Un supuesto, una pregunta doble y una adivinanza.
+  en: An assumption, a double question and a guess.
+explicacion:
+  es: Las buenas hablan de [[preguntas-que-no-dirigen|algo que pasó]].
+  en: The good ones are about [[preguntas-que-no-dirigen|something that happened]].

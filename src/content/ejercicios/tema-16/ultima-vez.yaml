@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- preguntas-que-no-dirigen
+enunciado:
+  es: ¿Qué pregunta recoge mejor lo que pasa de verdad?
+  en: Which question best captures what really happens?
+opciones:
+- texto:
+    es: '"Cuéntame la última vez que llegaste tarde"'
+    en: '"Tell me about the last time you were late"'
+  correcta: true
+  porque:
+    es: Algo que ocurrió.
+    en: Something that happened.
+- texto:
+    es: '"¿Crees que la gente debería ser más puntual?"'
+    en: '"Do you think people should be more punctual?"'
+  porque:
+    es: Pide una opinión.
+    en: It asks for an opinion.
+- texto:
+    es: '"¿Sueles llegar tarde?"'
+    en: '"Are you usually late?"'
+  porque:
+    es: Contesta la imagen que tiene de sí.
+    en: They answer with their self-image.
+- texto:
+    es: '"¿Llegarías tarde si tuvieras esta aplicación?"'
+    en: '"Would you be late if you had this app?"'
+  porque:
+    es: Pide adivinar.
+    en: It asks them to guess.
+pistas:
+- es: Pasado concreto, no costumbre ni futuro.
+  en: A specific past, neither habit nor future.
+explicacion:
+  es: La [[preguntas-que-no-dirigen|última vez]] tiene detalles; "normalmente", no.
+  en: The [[preguntas-que-no-dirigen|last time]] has details; "usually" does not.

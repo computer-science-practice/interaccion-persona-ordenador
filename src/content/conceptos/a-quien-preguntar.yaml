@@ -1,0 +1,7 @@
+nombre: { es: "A quién preguntar", en: "Whom to ask" }
+tipo: regla
+definicion:
+  es: "A quien usa o usará el producto, personas distintas, y también a quien lo dejó."
+  en: "Those who use or will use the product, different people, and also those who left."
+alias: { es: ["reclutar"], en: ["recruiting"] }
+relacionados: [no-eres-el-usuario]

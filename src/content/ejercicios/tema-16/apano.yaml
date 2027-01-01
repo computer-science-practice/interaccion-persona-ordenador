@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- observar
+enunciado:
+  es: En un taller, alguien ha pintado con esmalte de uñas el botón correcto de una máquina. ¿Qué es eso
+    para quien investiga?
+  en: In a workshop, someone has painted a machine's right button with nail varnish. What is that to a
+    researcher?
+opciones:
+- texto:
+    es: La prueba de que la máquina se usa mal
+    en: Proof that the machine is misused
+  porque:
+    es: Se usa bien gracias a eso.
+    en: It is used well thanks to it.
+- texto:
+    es: Un apaño que señala un fallo del diseño
+    en: A workaround pointing to a design fault
+  correcta: true
+  porque:
+    es: El botón no se distingue.
+    en: The button does not stand out.
+- texto:
+    es: Una decoración sin importancia
+    en: An unimportant decoration
+  porque:
+    es: Alguien lo hizo por algo.
+    en: Someone did it for a reason.
+- texto:
+    es: Una falta que hay que avisar a la dirección
+    en: An offence to report to management
+  porque:
+    es: Se iría la confianza.
+    en: Trust would be gone.
+pistas:
+- es: ¿Por qué se tomó alguien esa molestia?
+  en: Why did someone go to that trouble?
+explicacion:
+  es: Los [[observar|apaños]] son diseño hecho por quien lo necesita.
+  en: '[[observar|Workarounds]] are design done by those who need it.'

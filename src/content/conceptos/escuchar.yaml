@@ -1,0 +1,6 @@
+nombre: { es: "Escuchar", en: "Listening" }
+tipo: metodo
+definicion:
+  es: "Hablar poco, dejar silencios, preguntar por qué y no defender el producto."
+  en: "Saying little, leaving silences, asking why and not defending the product."
+relacionados: [entrevista]

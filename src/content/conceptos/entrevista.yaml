@@ -1,0 +1,6 @@
+nombre: { es: "Entrevista", en: "Interview" }
+tipo: metodo
+definicion:
+  es: "Conversación con un propósito. Cerrada, semiabierta o abierta según el guion."
+  en: "A conversation with a purpose. Structured, semi-structured or unstructured depending on the script."
+relacionados: [preguntas-que-no-dirigen, escuchar]

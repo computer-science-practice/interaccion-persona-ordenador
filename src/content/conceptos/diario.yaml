@@ -1,0 +1,6 @@
+nombre: { es: "Estudio de diario", en: "Diary study" }
+tipo: metodo
+definicion:
+  es: "Las personas apuntan algo cada vez que pasa, durante días."
+  en: "People write something down each time it happens, for days."
+relacionados: [observar]

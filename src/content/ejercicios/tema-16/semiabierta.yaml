@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- entrevista
+enunciado:
+  es: ¿Cómo se llama la entrevista con un guion corto y libertad para seguir un tema que aparezca?
+  en: What is an interview with a short script and freedom to follow up a subject that comes up called?
+respuestas:
+  es:
+  - semiabierta
+  - entrevista semiabierta
+  - semiestructurada
+  - semi abierta
+  en:
+  - semi-structured
+  - semistructured
+  - semi structured
+  - semi-structured interview
+pistas:
+- es: Ni cerrada ni abierta.
+  en: Neither structured nor unstructured.
+explicacion:
+  es: La [[entrevista|semiabierta]] es la que más se usa.
+  en: The [[entrevista|semi-structured]] one is the most used.

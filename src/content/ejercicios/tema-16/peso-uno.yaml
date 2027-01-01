@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dato-o-interpretacion
+- a-quien-preguntar
+enunciado:
+  es: 'De ocho personas entrevistadas, solo Iria, que usa lector de pantalla, no pudo terminar. Alguien
+    dice: "Es una de ocho, lo dejamos". ¿Qué respuesta es mejor?'
+  en: 'Of eight people interviewed, only Iria, who uses a screen reader, could not finish. Someone says:
+    "It''s one in eight, leave it". Which answer is best?'
+opciones:
+- texto:
+    es: Hay que repetir con ocho más
+    en: It must be repeated with eight more
+  porque:
+    es: 'No hace falta: el obstáculo es seguro.'
+    en: 'No need: the obstacle is certain.'
+- texto:
+    es: Hay que buscar a otra persona que sí termine, para compensar
+    en: Another person who does finish must be found, to balance it out
+  porque:
+    es: Es esconder el dato.
+    en: That is hiding the fact.
+- texto:
+    es: 'Tiene razón: una de ocho es poco'
+    en: 'They are right: one in eight is not many'
+  porque:
+    es: Ocho entrevistas no sirven para contar.
+    en: Eight interviews are no good for counting.
+- texto:
+    es: A todas las que usan lector les pasará lo mismo
+    en: It will happen to everyone who uses a screen reader
+  correcta: true
+  porque:
+    es: No se cuenta como una opinión.
+    en: It does not count as one opinion.
+pistas:
+- es: ¿Es mala suerte o un muro?
+  en: Is it bad luck or a wall?
+explicacion:
+  es: En lo [[dicen-o-hacen|cualitativo]], un caso claro basta para saber que algo existe.
+  en: In [[dicen-o-hacen|qualitative]] work, one clear case is enough to know that something exists.

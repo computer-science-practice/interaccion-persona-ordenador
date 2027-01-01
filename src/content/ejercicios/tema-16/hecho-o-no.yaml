@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- dato-o-interpretacion
+enunciado:
+  es: ¿Es un hecho o una interpretación?
+  en: Is it a fact or an interpretation?
+grupos:
+- id: he
+  nombre:
+    es: Hecho
+    en: Fact
+- id: in
+  nombre:
+    es: Interpretación
+    en: Interpretation
+elementos:
+- texto:
+    es: '"No confía en la máquina"'
+    en: '"They don''t trust the machine"'
+  grupo: in
+  porque:
+    es: Es lo que crees.
+    en: That is what you believe.
+- texto:
+    es: '"Estaba nerviosa"'
+    en: '"She was nervous"'
+  grupo: in
+  porque:
+    es: Lo supones por algo que hizo.
+    en: You infer it from something she did.
+- texto:
+    es: '"Marcó el número tres veces"'
+    en: '"They dialled the number three times"'
+  grupo: he
+  porque:
+    es: Se vio.
+    en: It was seen.
+- texto:
+    es: '"Dijo: ''siempre se me olvida''"'
+    en: '"They said: ''I always forget''"'
+  grupo: he
+  porque:
+    es: Son sus palabras.
+    en: Those are their words.
+- texto:
+    es: '"Cuatro de seis pidieron un recibo"'
+    en: '"Four out of six asked for a receipt"'
+  grupo: he
+  porque:
+    es: Se puede contar.
+    en: It can be counted.
+pistas:
+- es: ¿Lo vería igual otra persona en el vídeo?
+  en: Would someone else see the same in the video?
+explicacion:
+  es: Se apuntan los dos, [[dato-o-interpretacion|por separado]].
+  en: You write down both, [[dato-o-interpretacion|separately]].

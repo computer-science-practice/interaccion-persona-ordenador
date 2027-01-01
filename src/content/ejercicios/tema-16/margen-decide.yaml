@@ -1,0 +1,27 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- cuantas-personas
+enunciado:
+  es: Se quiere un margen de 2 puntos con la cuenta rápida. ¿Cuántas personas al azar hacen falta? Escribe
+    solo el número.
+  en: A margin of 2 points is wanted using the quick sum. How many random people are needed? Write only
+    the number.
+respuestas:
+  es:
+  - '2500'
+  - '2.500'
+  - 2 500
+  - 2500 personas
+  en:
+  - '2500'
+  - 2,500
+  - 2 500
+  - 2500 people
+pistas:
+- es: 100 / √n = 2.
+  en: 100 / √n = 2.
+explicacion:
+  es: √n = 50, así que n = 2500. Para pasar de 4 puntos a 2 hay que [[cuantas-personas|multiplicar por
+    cuatro]] las personas.
+  en: √n = 50, so n = 2,500. Going from 4 points to 2 means [[cuantas-personas|four times]] as many people.

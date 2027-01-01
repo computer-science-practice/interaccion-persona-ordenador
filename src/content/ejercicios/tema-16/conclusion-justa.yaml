@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dato-o-interpretacion
+- cuantas-personas
+enunciado:
+  es: Tres de ocho personas entrevistadas guardan la contraseña en un papel. ¿Qué frase se puede escribir
+    en el informe?
+  en: Three of eight people interviewed keep their password on paper. Which sentence can go in the report?
+opciones:
+- texto:
+    es: '"La mayoría recuerda bien sus contraseñas, así que no hay que hacer nada"'
+    en: '"Most remember their passwords well, so nothing needs doing"'
+  porque:
+    es: No se sabe cómo lo hacen las otras cinco.
+    en: We do not know how the other five do it.
+- texto:
+    es: '"Tres de las ocho la guardan en un papel, por miedo a olvidarla"'
+    en: '"Three of the eight keep it on paper, for fear of forgetting it"'
+  correcta: true
+  porque:
+    es: El hecho y el motivo que dieron.
+    en: The fact and the reason they gave.
+- texto:
+    es: '"El 37,5% de la gente guarda la contraseña en papel"'
+    en: '"37.5% of people keep their password on paper"'
+  porque:
+    es: Ocho personas no dan un porcentaje de todos.
+    en: Eight people do not give a percentage of everyone.
+- texto:
+    es: '"La gente no sabe de seguridad"'
+    en: '"People know nothing about security"'
+  porque:
+    es: Es un juicio.
+    en: That is a judgement.
+pistas:
+- es: Di solo lo que sabes.
+  en: Say only what you know.
+explicacion:
+  es: 'Un [[dato-o-interpretacion|hecho]] con su tamaño: tres de ocho.'
+  en: 'A [[dato-o-interpretacion|fact]] with its size: three of eight.'

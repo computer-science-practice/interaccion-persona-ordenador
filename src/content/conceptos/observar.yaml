@@ -1,0 +1,6 @@
+nombre: { es: "Observación", en: "Observation" }
+tipo: metodo
+definicion:
+  es: "Ver a la persona hacer su tarea donde la hace."
+  en: "Seeing people do their task where they do it."
+relacionados: [indagacion-contextual, contexto-de-uso]

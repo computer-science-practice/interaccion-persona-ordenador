@@ -1,0 +1,33 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- observar
+- dato-o-interpretacion
+enunciado:
+  es: Mira durante unos minutos a alguien usando algo (un cajero, una puerta, un microondas). Escribe
+    dos hechos y una interpretación.
+  en: Watch someone using something for a few minutes (a cash machine, a door, a microwave). Write two
+    facts and one interpretation.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 70
+criterios:
+- es: Los hechos los habría visto cualquiera
+  en: Anyone would have seen the facts
+- es: La interpretación va aparte
+  en: The interpretation is kept apart
+- es: Se apoya en los hechos
+  en: It is based on the facts
+ejemplo:
+  es: 'Hechos: mi padre giró la rueda del microondas hasta 5 minutos y la volvió a bajar a 1. Lo hizo
+    dos veces. Interpretación: cree que hay que pasarse para que arranque, como en el que tenía antes.'
+  en: 'Facts: my father turned the microwave dial up to 5 minutes and back down to 1. He did it twice.
+    Interpretation: he thinks you have to go past to start it, as with the one he had before.'
+pistas:
+- es: ¿Lo que escribes se vería en un vídeo?
+  en: Would what you write be visible in a video?
+explicacion:
+  es: Separa bien lo visto de lo supuesto.
+  en: It clearly separates what was seen from what was supposed.

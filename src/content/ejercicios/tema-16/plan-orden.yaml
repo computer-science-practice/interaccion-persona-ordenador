@@ -1,0 +1,27 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- entrevista
+- encuesta
+- cruzar-fuentes
+- que-quiero-saber
+enunciado:
+  es: Ordena una investigación sobre por qué no se usa el carril bici de una ciudad.
+  en: Put a study on why a city's cycle lane is not used in order.
+pasos:
+- es: Escribir qué se quiere saber y para qué decisión
+  en: Write what you want to know and for which decision
+- es: Pasar dos tardes mirando el carril
+  en: Spend two afternoons watching the lane
+- es: Entrevistar a ocho personas que van en bici por otra calle
+  en: Interview eight people who cycle on another street
+- es: Encuestar a mil vecinos al azar con los motivos que han salido
+  en: Survey a thousand random residents using the reasons that came up
+- es: Comparar lo visto, lo dicho y lo contado
+  en: Compare what was seen, said and counted
+pistas:
+- es: De no saber nada a poder contar.
+  en: From knowing nothing to being able to count.
+explicacion:
+  es: Cada paso prepara las [[encuesta|preguntas]] del siguiente.
+  en: Each step prepares the [[encuesta|questions]] for the next.

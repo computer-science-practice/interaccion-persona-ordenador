@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cruzar-fuentes
+- observar
+enunciado:
+  es: En las entrevistas, seis enfermeras dicen que siguen los ocho pasos del protocolo. Al observar,
+    todas se saltan el sexto. ¿Cuál es la mejor pregunta para la séptima?
+  en: In interviews, six nurses say they follow the protocol's eight steps. On observing, they all skip
+    the sixth. Which is the best question for the seventh?
+opciones:
+- texto:
+    es: '"¿Por qué os saltáis el sexto paso?"'
+    en: '"Why do you all skip step six?"'
+  porque:
+    es: 'Acusa: se cerrará.'
+    en: 'It accuses: they will clam up.'
+- texto:
+    es: '"¿Siguen todos los pasos?"'
+    en: '"Do you follow all the steps?"'
+  porque:
+    es: Ya sabes qué dirá.
+    en: You already know what they will say.
+- texto:
+    es: '"¿Cómo se hace cuando hay prisa?"'
+    en: '"How is it done when you are in a hurry?"'
+  correcta: true
+  porque:
+    es: Deja contarlo sin acusar.
+    en: It lets them tell you without accusing.
+- texto:
+    es: '"¿Sabe usted que es obligatorio hacer los ocho pasos siempre?"'
+    en: '"Do you know that all eight steps are always compulsory?"'
+  porque:
+    es: Riñe.
+    en: It scolds.
+pistas:
+- es: Da permiso para contar la verdad.
+  en: Give permission to tell the truth.
+explicacion:
+  es: Si se lo saltan todas, el problema es [[observar|el paso]], no ellas.
+  en: If they all skip it, the problem is [[observar|the step]], not them.

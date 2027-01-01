@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- dato-o-interpretacion
+enunciado:
+  es: El equipo cree que la gente quiere pagar con el móvil. De seis entrevistas, apunta las dos frases
+    a favor y deja fuera las cuatro en contra, "porque no lo entendieron". ¿Qué error es?
+  en: The team believes people want to pay by phone. From six interviews, it writes down the two sentences
+    in favour and leaves out the four against, "because they didn't understand". What mistake is it?
+opciones:
+- texto:
+    es: Ver solo lo que confirma su idea
+    en: Seeing only what confirms its idea
+  correcta: true
+  porque:
+    es: Cuatro de seis dicen lo contrario.
+    en: Four out of six say the opposite.
+- texto:
+    es: No haber grabado las seis entrevistas completas con permiso
+    en: Not recording the six full interviews with permission
+  porque:
+    es: No es el problema.
+    en: That is not the problem.
+- texto:
+    es: Hacer preguntas cerradas
+    en: Asking closed questions
+  porque:
+    es: No se sabe cómo eran.
+    en: We do not know what they were like.
+- texto:
+    es: Entrevistar a muy pocas personas
+    en: Interviewing too few people
+  porque:
+    es: Para motivos bastan.
+    en: For reasons they are enough.
+pistas:
+- es: ¿Qué han hecho con las otras cuatro?
+  en: What did they do with the other four?
+explicacion:
+  es: Busca a propósito lo que [[dato-o-interpretacion|te lleva la contraria]].
+  en: Look on purpose for what [[dato-o-interpretacion|contradicts you]].

@@ -1,0 +1,7 @@
+nombre: { es: "Grupo de discusión", en: "Focus group" }
+tipo: metodo
+definicion:
+  es: "De 6 a 8 personas hablan de un tema. Da opiniones y palabras, no dice si algo se entiende."
+  en: "6 to 8 people talk about a subject. It gives opinions and words, not whether something is understood."
+alias: { es: ["focus group"], en: ["focus groups"] }
+relacionados: [influencia-social, dicen-o-hacen]

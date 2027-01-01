@@ -1,0 +1,66 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- entrevista
+- preguntas-que-no-dirigen
+- que-quiero-saber
+enunciado:
+  es: 'Prepara el guion para entrevistar a Amparo sobre sus citas médicas: qué quieres saber, cinco preguntas
+    en orden y qué no le preguntarías.'
+  en: 'Prepare the script for interviewing Amparo about her medical appointments: what you want to know,
+    five questions in order and what you would not ask.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 160
+criterios:
+- es: Dice qué se quiere saber
+  en: Says what you want to know
+- es: Cinco preguntas que no dirigen
+  en: Five non-leading questions
+- es: El orden va de lo fácil a lo concreto
+  en: The order goes from easy to specific
+- es: Descarta una pregunta con motivo
+  en: Rules out a question with a reason
+ejemplo:
+  es: 'Quiero saber cómo pide las citas y cómo se acuerda de ellas, para decidir qué tiene que hacer la
+    aplicación por ella.
+
+    1. ¿Cómo fue su última visita al centro? (Fácil, y suele salir todo.)
+
+    2. ¿Cómo la pidió?
+
+    3. ¿Qué hizo desde que la pidió hasta que fue?
+
+    4. ¿Puede enseñarme dónde la tenía apuntada?
+
+    5. ¿Alguna vez se le ha pasado una? ¿Qué hizo después?
+
+    Y para acabar: "¿Hay algo que no le haya preguntado?".
+
+    No le preguntaría "¿Le gustaría una aplicación con letra grande?". Diría que sí por ser amable, y
+    yo me iría contento sin haber aprendido nada. Tampoco por qué va al médico: no lo necesito.'
+  en: 'I want to know how she books appointments and how she remembers them, to decide what the app has
+    to do for her.
+
+    1. How was your last visit to the centre? (Easy, and everything usually comes out.)
+
+    2. How did you book it?
+
+    3. What did you do between booking and going?
+
+    4. Can you show me where you had it written down?
+
+    5. Have you ever missed one? What did you do then?
+
+    And to finish: "Is there anything I haven''t asked you?".
+
+    I would not ask "Would you like an app with large type?". She would say yes to be kind, and I would
+    leave happy without having learnt anything. Nor why she sees the doctor: I do not need it.'
+pistas:
+- es: Pide que te enseñe algo, no solo que lo cuente.
+  en: Ask her to show you something, not just to tell you.
+explicacion:
+  es: La cuarta pregunta convierte la entrevista en observación.
+  en: The fourth question turns the interview into observation.

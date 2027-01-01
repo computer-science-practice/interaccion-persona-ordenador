@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cuantas-personas
+- a-quien-preguntar
+enunciado:
+  es: 'Una encuesta en la web de un periódico deportivo recoge 80 000 votos: el 70% quiere más fútbol
+    en la tele. Otra pregunta a 1000 personas elegidas al azar: el 35%. ¿De cuál te fías para hablar de
+    todo el país?'
+  en: 'A survey on a sports newspaper''s website collects 80,000 votes: 70% want more football on TV.
+    Another asks 1,000 people chosen at random: 35%. Which do you trust to speak about the whole country?'
+opciones:
+- texto:
+    es: De la de 1000
+    en: The one with 1,000
+  correcta: true
+  porque:
+    es: Al azar representa; en la otra votó quien quiso.
+    en: Random represents; in the other, whoever wanted to voted.
+- texto:
+    es: De la de 80 000, porque es ochenta veces mayor
+    en: The one with 80,000, because it is eighty times larger
+  porque:
+    es: Muchas, pero todas lectoras de deportes.
+    en: Many, but all sports readers.
+- texto:
+    es: 'De la media de las dos: 52,5%'
+    en: 'The average of both: 52.5%'
+  porque:
+    es: Mezclar una mala no mejora la buena.
+    en: Mixing in a bad one does not improve the good one.
+- texto:
+    es: De ninguna
+    en: Neither
+  porque:
+    es: La de 1000 tiene un margen de unos 3 puntos.
+    en: The one with 1,000 has a margin of about 3 points.
+pistas:
+- es: ¿Quién lee ese periódico?
+  en: Who reads that newspaper?
+explicacion:
+  es: El tamaño no arregla una [[a-quien-preguntar|mala elección]].
+  en: Size does not fix a [[a-quien-preguntar|bad choice]].

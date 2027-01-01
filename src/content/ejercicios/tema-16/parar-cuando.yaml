@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- cuantas-personas
+enunciado:
+  es: Después de siete entrevistas con repartidores, las dos últimas no han traído nada nuevo. ¿Qué se
+    hace?
+  en: After seven interviews with delivery riders, the last two brought nothing new. What do you do?
+opciones:
+- texto:
+    es: Empezar de cero con otras preguntas
+    en: Start from scratch with other questions
+  porque:
+    es: Han funcionado.
+    en: They worked.
+- texto:
+    es: Hacer otras cien, para que los porcentajes sean fiables
+    en: Do another hundred, so that the percentages are reliable
+  porque:
+    es: No se buscan porcentajes.
+    en: You are not looking for percentages.
+- texto:
+    es: Parar y pasar a sacar conclusiones
+    en: Stop and move on to drawing conclusions
+  correcta: true
+  porque:
+    es: Ya se repite.
+    en: It is repeating.
+- texto:
+    es: Tirar las dos últimas
+    en: Throw away the last two
+  porque:
+    es: Confirman que se puede parar.
+    en: They confirm that you can stop.
+pistas:
+- es: ¿Qué esperas oír en la octava?
+  en: What do you expect to hear in the eighth?
+explicacion:
+  es: 'Cuando se repite, [[cuantas-personas|basta]]. Salvo que falte otro tipo de persona: repartir en
+    un pueblo puede ser distinto.'
+  en: 'When it repeats, [[cuantas-personas|it is enough]]. Unless another type of person is missing: delivering
+    in a village may be different.'

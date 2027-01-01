@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- encuesta
+enunciado:
+  es: 'Opciones de edad: "18 a 30", "30 a 45", "45 a 60", "Más de 60". ¿Qué falla?'
+  en: 'Age options: "18 to 30", "30 to 45", "45 to 60", "Over 60". What is wrong?'
+opciones:
+- texto:
+    es: Hay demasiadas
+    en: There are too many
+  porque:
+    es: Cuatro están bien.
+    en: Four is fine.
+- texto:
+    es: Faltan los nombres de cada grupo, como "jóvenes" o "mayores"
+    en: The groups' names are missing, such as "young" or "older"
+  porque:
+    es: No hacen falta.
+    en: They are not needed.
+- texto:
+    es: Quien tiene 30 o 45 cabe en dos
+    en: Someone aged 30 or 45 fits in two
+  correcta: true
+  porque:
+    es: Se pisan.
+    en: They overlap.
+- texto:
+    es: No se puede preguntar la edad nunca
+    en: You can never ask for age
+  porque:
+    es: Se puede si sirve para algo.
+    en: You can if it is useful.
+pistas:
+- es: Prueba con 30 años.
+  en: Try with age 30.
+explicacion:
+  es: '"18 a 29", "30 a 44"…: las [[encuesta|opciones]] no se pisan.'
+  en: '"18 to 29", "30 to 44"…: the [[encuesta|options]] do not overlap.'

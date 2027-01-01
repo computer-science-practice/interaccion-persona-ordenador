@@ -38,3 +38,4 @@ Exams include two of them, at the end, and they do not count either.
 ## Designing with people
 
 15. [User-centred design](tema-15/) · [exam](tema-15/examen/)
+16. [Research: interviews, surveys and observation](tema-16/) · [exam](tema-16/examen/)

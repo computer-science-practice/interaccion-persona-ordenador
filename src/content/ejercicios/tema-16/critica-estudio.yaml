@@ -1,0 +1,73 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- dato-o-interpretacion
+- cuantas-personas
+- a-quien-preguntar
+- cruzar-fuentes
+enunciado:
+  es: 'Un informe dice: "Preguntamos en nuestra cuenta de una red social si gustaría pagar con el móvil
+    en el mercado. El 91% de las 230 personas que contestaron dijo que sí. Recomendamos quitar el efectivo".
+    Critica el estudio y propón qué hacer ahora.'
+  en: 'A report says: "We asked on our social media account whether people would like to pay by phone
+    at the market. 91% of the 230 who answered said yes. We recommend removing cash". Critique the study
+    and suggest what to do now.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 230
+criterios:
+- es: Dice a quién no llegó la pregunta
+  en: Says whom the question did not reach
+- es: Explica el fallo de la pregunta
+  en: Explains the fault in the question
+- es: Explica que 230 no arregla lo anterior
+  en: Explains that 230 does not fix that
+- es: Ve el salto de la conclusión
+  en: Sees the leap in the conclusion
+- es: Propone un estudio mejor
+  en: Proposes a better study
+ejemplo:
+  es: 'El número es bonito y no contesta a la pregunta que importa.
+
+    A quién: contestó quien sigue al mercado en una red, tiene móvil y quiso responder. Falta justo quien
+    paga en efectivo: personas mayores, turistas de paso y quien no quiere dar sus datos. Con 230 o con
+    23 000, seguirían faltando.
+
+    Qué se preguntó: "¿te gustaría?" es gratis. No dice si lo usarían ni cuántas veces. Y gustar que exista
+    el móvil no es querer que desaparezca el efectivo.
+
+    El salto: de "les gustaría también" a "quitemos lo otro". Aunque el 91% fuera verdad, el 9% restante
+    se quedaría sin comprar, y los puestos perderían esas ventas.
+
+    Ahora haría tres cosas. Un sábado y un martes en el mercado, contando cómo se paga en seis puestos:
+    es un dato de lo que hacen. Ocho entrevistas, cuatro de ellas a quien paga en efectivo: "cuénteme
+    la última compra". Y hablar con los puestos, que son los que cobran y pagan comisión.
+
+    Si aun así interesa el móvil, lo pondría en tres puestos un mes, sin quitar el efectivo, y miraría
+    cuánto se usa. Esa recomendación se puede deshacer; la del informe, no.'
+  en: 'The figure is attractive and does not answer the question that matters.
+
+    Whom: those who answered follow the market on a social network, have a phone and wanted to reply.
+    Exactly those who pay cash are missing: older people, passing tourists and those who do not want to
+    give their data. With 230 or with 23,000, they would still be missing.
+
+    What was asked: "would you like?" is free. It does not say whether they would use it or how often.
+    And liking phone payment to exist is not wanting cash to disappear.
+
+    The leap: from "they would also like" to "let us remove the other". Even if the 91% were true, the
+    remaining 9% would be unable to buy, and the stalls would lose those sales.
+
+    I would now do three things. A Saturday and a Tuesday at the market, counting how people pay at six
+    stalls: that is data about what they do. Eight interviews, four of them with those who pay cash: "tell
+    me about your last purchase". And talk to the stalls, which take the money and pay the fee.
+
+    If phone payment is still of interest, I would put it in three stalls for a month, without removing
+    cash, and see how much it is used. That recommendation can be undone; the report''s cannot.'
+pistas:
+- es: Mira quién, qué se preguntó y qué se concluye.
+  en: Look at who, what was asked and what is concluded.
+explicacion:
+  es: Separa tres fallos que suelen ir juntos y acaba con una prueba que se puede deshacer.
+  en: It separates three faults that often come together and ends with a trial that can be undone.

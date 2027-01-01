@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- indagacion-contextual
+enunciado:
+  es: ¿Qué distingue la indagación contextual de una observación en silencio?
+  en: What distinguishes contextual inquiry from silent observation?
+opciones:
+- texto:
+    es: La persona va explicando mientras trabaja
+    en: The person explains while working
+  correcta: true
+  porque:
+    es: Se pregunta sobre la marcha.
+    en: You ask along the way.
+- texto:
+    es: Que participan ocho personas a la vez
+    en: Eight people take part at once
+  porque:
+    es: Eso es un grupo de discusión.
+    en: That is a focus group.
+- texto:
+    es: Que se hace en una oficina del equipo
+    en: It is done in the team's office
+  porque:
+    es: Se hace en el sitio de la persona.
+    en: It is done at the person's place.
+- texto:
+    es: Que se rellena un cuestionario con opciones cerradas al terminar
+    en: A questionnaire with set options is filled in at the end
+  porque:
+    es: No hace falta.
+    en: It is not needed.
+pistas:
+- es: Maestra y aprendiz.
+  en: Master and apprentice.
+explicacion:
+  es: Ver y [[indagacion-contextual|preguntar en el momento]].
+  en: Seeing and [[indagacion-contextual|asking at that moment]].

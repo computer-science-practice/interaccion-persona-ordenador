@@ -1,0 +1,7 @@
+nombre: { es: "Cuántas personas", en: "How many people" }
+tipo: regla
+definicion:
+  es: "De 5 a 8 de cada tipo para motivos; para cantidades, cientos elegidas al azar."
+  en: "5 to 8 of each type for reasons; for quantities, hundreds chosen at random."
+alias: { es: ["margen de error"], en: ["margin of error"] }
+relacionados: [dicen-o-hacen]

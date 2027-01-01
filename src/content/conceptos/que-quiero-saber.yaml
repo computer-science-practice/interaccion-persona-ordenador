@@ -1,0 +1,9 @@
+nombre: { es: "Pregunta de investigación", en: "Research question" }
+tipo: metodo
+definicion:
+  es: "Lo que se quiere saber, escrito antes de elegir el método, con lo que se hará con la respuesta."
+  en: "What you want to know, written before choosing the method, with what you will do with the answer."
+relacionados: [metodo-para-cada-duda]
+errores:
+  - es: "Hacérsela tal cual a la persona: de ella salen las preguntas del guion."
+    en: "Putting it as it stands to the person: the questions in the script come from it."

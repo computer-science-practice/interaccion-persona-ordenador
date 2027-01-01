@@ -1,0 +1,196 @@
+---
+title: 'Topic 16. Research: interviews, surveys and observation'
+description: 'Learning from people before designing: interviews that do not lead the answer, surveys that can be counted, watching without disturbing and drawing honest conclusions.'
+sidebar:
+  label: '16. Research: interviews, surveys and observation'
+  order: 16
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+"Would you like an app with reminders?" "Yes, of course", says Amparo, to be polite. The team writes down "older people want reminders". Nobody asked her how she remembers now: with a piece of paper on the fridge, which her daughter checks every Sunday.
+
+Research is easy to do and easy to do badly. What fails is almost always **the question**.
+
+## Preparing
+
+<Explica concepto="que-quiero-saber">
+
+
+Before choosing the method you write down **what you want to know** and **what you will do with the answer**. "How do people remember their appointments?" is a research question. It is not a question to put to anyone as it stands: the questions in the script come from it.
+
+If no answer would change what you are going to do, do not ask.
+
+
+</Explica>
+
+<Explica concepto="a-quien-preguntar">
+
+
+You look for people **who use or will use** the product, and who are **different from one another**: young and old, expert and new, those who do well and those who gave up. The three traps:
+
+- Asking those who are **to hand**: friends, colleagues.
+- Asking only those who **answer**: they tend to be very happy or very angry.
+- Forgetting those who **are not there**: those who stopped using it.
+
+
+</Explica>
+
+<Explica concepto="cuantas-personas">
+
+
+For **reasons**, a few are enough: with 5 to 8 people of each type, the last ones start repeating what the first ones said. When nothing new comes up, you stop.
+
+For **quantities** you need many. A survey of 100 people chosen at random has a margin of about ±10 points; with 400, about ±5; with 1,000, about ±3. If you get 40% with 100 people, the real value is almost certainly between 30 and 50%.
+
+The quick sum is 100 / √n. Where it comes from is in [Statistics](https://computer-science-practice.github.io/estadistica/en/). It only holds if people were chosen **at random**.
+
+
+</Explica>
+
+<Explica concepto="permiso-y-cuidado">
+
+
+Before starting you explain **what it is for**, what is written down, who will see it and that they can **stop at any time**. You ask for permission, especially to record. Afterwards, names are changed and recordings deleted when no longer needed.
+
+
+</Explica>
+
+## Interviewing
+
+<Explica concepto="entrevista">
+
+
+An **interview** is a conversation with a purpose. Depending on the script:
+
+- **Structured**: the same questions in the same order. Easy to compare.
+- **Semi-structured**: a short script and freedom to follow a thread. It is the most used.
+- **Unstructured**: a subject, and listening. It works well when nothing is known.
+
+Order helps: start with something easy, go from general to specific and end with "Is there anything I haven't asked you?".
+
+
+</Explica>
+
+<Explica concepto="preguntas-que-no-dirigen">
+
+
+A good question **does not carry the answer inside**:
+
+| Bad | Why | Better |
+|---|---|---|
+| Do you find it convenient to ring? | It suggests the answer | How do you book an appointment? |
+| Would you use an app? | It asks them to guess the future | Tell me about the last time you booked |
+| Is it fast and easy? | It is two questions | Two separate questions |
+| Are you usually late? | It is answered with yes or no, and it shames | What happened last time? |
+
+The best one is **"Tell me about the last time you…"**: what really happened is worth more than what people think always happens.
+
+
+</Explica>
+
+<Explica concepto="escuchar">
+
+
+Interviewers say little. They **stay silent** for a few seconds after each answer: the interesting part often comes next. They ask "why?" several times, out of curiosity and not as an exam. They do not correct, do not defend the product and do not teach how to use it.
+
+
+</Explica>
+
+## Watching
+
+<Explica concepto="observar">
+
+
+**Observing** is seeing people do their task **where they do it**. It shows what nobody mentions because it seems normal to them: the note stuck on the screen, the calculator next to it, the trick for skipping a step. Those workarounds point to where the design falls short.
+
+It disturbs a little: people behave better when watched. You reduce that by going more than one day and saying little.
+
+
+</Explica>
+
+<Explica concepto="indagacion-contextual">
+
+
+**Contextual inquiry** joins the two: the person works and **shows** as they go, and the researcher asks along the way. One is the master and the other, the apprentice: "Why did you look there before answering?".
+
+
+</Explica>
+
+<Explica concepto="diario">
+
+
+In a **diary study**, people write something down each time it happens, for days: "I forgot my pill today, I was at my sister's". It is for what happens **now and then** or over time. The hard part is keeping them at it: you ask for very little each time.
+
+
+</Explica>
+
+<Explica concepto="grupo-de-discusion">
+
+
+A **focus group** gathers 6 to 8 people to talk about a subject. Many opinions and words come up in little time. It is no use for knowing whether something is understood, nor for asking private things. And whoever speaks loudest sways the rest.
+
+
+</Explica>
+
+## Surveying
+
+<Explica concepto="encuesta">
+
+
+A **survey** asks many people the same questions in order to **count**. It says how many, not why. It works well **after** interviewing, once you know what to ask and in which words.
+
+- Short: each extra question loses people.
+- Options that **do not overlap** and **cover everything**: "18 to 30" and "30 to 40" share 30.
+- With a way out: "I don't know", "Other".
+- It is **tried first** with three people.
+
+
+</Explica>
+
+<Explica concepto="escalas">
+
+
+A **scale** asks for a degree: from "Very hard" to "Very easy". It has to be **balanced**, with the same options on each side. "Fair, good, very good, excellent" does not let anyone say it is bad.
+
+
+</Explica>
+
+## Drawing conclusions
+
+<Explica concepto="agrupar-lo-oido">
+
+
+With the notes from six interviews you make an **affinity diagram**: each sentence or fact on a slip of paper, and the slips are put together by likeness. The groups come from the data, they are not set beforehand. Each group ends in a sentence you can use: "Nobody trusts it unless they are left with a piece of paper".
+
+
+</Explica>
+
+<Explica concepto="dato-o-interpretacion">
+
+
+Always separate what **happened** from what **you think it means**:
+
+| Fact | Interpretation | Proposal |
+|---|---|---|
+| Four out of six ring after booking on the website | They do not trust that it was done | A confirmation they can keep |
+
+And look on purpose for what **contradicts you**. Seeing only what confirms your idea is the commonest mistake.
+
+
+</Explica>
+
+<Explica concepto="cruzar-fuentes">
+
+
+No method is enough. If the interview, the observation and the log **say the same**, you can trust it. If not, you have found something interesting: almost always, the difference between what is said and what is done. Crossing sources is called **triangulation**.
+
+
+</Explica>
+
+## Practice
+
+- Ask someone "Tell me about the last time you bought a ticket". Do not interrupt for two minutes.
+- Spend ten minutes watching how people use a machine or a door. Write down only facts.
+
+The templates page has an interview script to fill in.

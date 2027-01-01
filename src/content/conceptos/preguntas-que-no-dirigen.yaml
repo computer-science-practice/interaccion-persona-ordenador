@@ -1,0 +1,9 @@
+nombre: { es: "Preguntas que no dirigen", en: "Non-leading questions" }
+tipo: regla
+definicion:
+  es: "No llevan la respuesta dentro, piden una cosa y hablan de lo que pasó."
+  en: "They do not carry the answer, ask one thing and are about what happened."
+relacionados: [entrevista]
+errores:
+  - es: "\"¿Usaría una aplicación?\": casi todo el mundo dice que sí."
+    en: "\"Would you use an app?\": almost everyone says yes."

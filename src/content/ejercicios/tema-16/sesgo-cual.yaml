@@ -1,0 +1,65 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- a-quien-preguntar
+- grupo-de-discusion
+- observar
+- preguntas-que-no-dirigen
+enunciado:
+  es: ¿Qué ha estropeado cada resultado?
+  en: What spoiled each result?
+grupos:
+- id: qu
+  nombre:
+    es: A quién se preguntó
+    en: Whom they asked
+- id: co
+  nombre:
+    es: Cómo se preguntó
+    en: How they asked
+- id: si
+  nombre:
+    es: La situación
+    en: The situation
+elementos:
+- texto:
+    es: '"¿Está de acuerdo en mejorar la limpieza?"'
+    en: '"Do you agree with improving cleanliness?"'
+  grupo: co
+  porque:
+    es: Nadie dice que no.
+    en: Nobody says no.
+- texto:
+    es: En el grupo habló primero la más famosa del barrio y todos asintieron
+    en: In the group the best-known person in the area spoke first and everyone nodded
+  grupo: si
+  porque:
+    es: Arrastró al resto.
+    en: They swayed the rest.
+- texto:
+    es: Los empleados contestan con su jefe delante
+    en: Employees answer with their boss present
+  grupo: si
+  porque:
+    es: Dirán lo que conviene.
+    en: They will say what suits.
+- texto:
+    es: Una encuesta sobre el uso de internet, hecha por internet
+    en: A survey on internet use, done on the internet
+  grupo: qu
+  porque:
+    es: No llega a quien no lo usa.
+    en: It does not reach those who do not use it.
+- texto:
+    es: Se entrevista solo a quien mandó una queja
+    en: Only those who complained are interviewed
+  grupo: qu
+  porque:
+    es: Todos descontentos.
+    en: All unhappy.
+pistas:
+- es: ¿Falla la persona elegida, la frase o lo que había alrededor?
+  en: Is it the person chosen, the wording or what was around?
+explicacion:
+  es: Tres sitios donde se [[a-quien-preguntar|tuerce]] un dato.
+  en: Three places where data [[a-quien-preguntar|goes crooked]].

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- permiso-y-cuidado
+enunciado:
+  es: En una residencia, la dirección da permiso para grabar a los residentes. Uno, al ver la cámara,
+    dice "Bueno, si no hay más remedio". ¿Qué haces?
+  en: In a care home, management gives permission to record the residents. One, on seeing the camera,
+    says "Well, if there is no choice". What do you do?
+opciones:
+- texto:
+    es: Grabar, pero con la cámara más lejos, para que se sienta cómodo
+    en: Record, but with the camera further away, so that he feels comfortable
+  porque:
+    es: Sigue sin querer.
+    en: He still does not want to.
+- texto:
+    es: No grabarle y recordarle que puede decir que no
+    en: Not record him and remind him he can say no
+  correcta: true
+  porque:
+    es: Su permiso es suyo.
+    en: The permission is his to give.
+- texto:
+    es: 'Grabar: la dirección ya ha firmado'
+    en: 'Record: management has signed'
+  porque:
+    es: No puede consentir por él.
+    en: They cannot consent for him.
+- texto:
+    es: Ofrecerle dinero para que acepte
+    en: Offer him money to accept
+  porque:
+    es: Presiona más.
+    en: It presses harder.
+pistas:
+- es: ¿Ha dicho que sí?
+  en: Has he said yes?
+explicacion:
+  es: Un sí a la fuerza [[permiso-y-cuidado|no es un permiso]].
+  en: A forced yes [[permiso-y-cuidado|is not permission]].

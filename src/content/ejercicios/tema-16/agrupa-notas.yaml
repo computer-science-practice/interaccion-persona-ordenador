@@ -1,0 +1,56 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- agrupar-lo-oido
+- dato-o-interpretacion
+enunciado:
+  es: 'Notas de seis personas que usan un gimnasio: "voy cuando va mi hermana", "no sé usar esa máquina",
+    "me miran", "pago y no voy", "el monitor no estaba", "con amigas es otra cosa", "me da corte preguntar",
+    "los lunes siempre". Agrúpalas y escribe lo que enseña cada grupo.'
+  en: 'Notes from six people who use a gym: "I go when my sister goes", "I don''t know how to use that
+    machine", "people look at me", "I pay and don''t go", "the instructor wasn''t there", "with friends
+    it''s different", "I''m embarrassed to ask", "always on Mondays". Group them and write what each group
+    teaches.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 50
+  max: 130
+criterios:
+- es: Hace entre 2 y 4 grupos
+  en: Makes between 2 and 4 groups
+- es: Los grupos salen de las notas
+  en: The groups come from the notes
+- es: Cada grupo acaba en una frase útil
+  en: Each group ends in a useful sentence
+- es: Dice qué nota no encaja
+  en: Says which note does not fit
+ejemplo:
+  es: 'Compañía: "voy cuando va mi hermana", "con amigas es otra cosa". Enseña: se va más si se ha quedado
+    con alguien.
+
+    Vergüenza de no saber: "no sé usar esa máquina", "me miran", "me da corte preguntar", "el monitor
+    no estaba". Enseña: nadie pregunta, así que la ayuda tiene que llegar sin pedirla.
+
+    Sueltas: "los lunes siempre" y "pago y no voy". La primera podría ser costumbre y la segunda es lo
+    que queremos explicar, no un motivo. No las meto a la fuerza: preguntaría más.
+
+    Si hubiera empezado con los grupos "precio", "horario" e "instalaciones", la vergüenza no habría salido.'
+  en: 'Company: "I go when my sister goes", "with friends it''s different". It teaches: people go more
+    if they have arranged to meet someone.
+
+    Embarrassment at not knowing: "I don''t know how to use that machine", "people look at me", "I''m
+    embarrassed to ask", "the instructor wasn''t there". It teaches: nobody asks, so help has to arrive
+    without being requested.
+
+    Loose: "always on Mondays" and "I pay and don''t go". The first could be a habit and the second is
+    what we want to explain, not a reason. I do not force them in: I would ask more.
+
+    If I had started with the groups "price", "timetable" and "facilities", embarrassment would not have
+    come up.'
+pistas:
+- es: Junta por lo que sienten, no por la palabra que usan.
+  en: Put together by what they feel, not by the word they use.
+explicacion:
+  es: Deja notas sueltas, que es mejor que forzar un grupo.
+  en: It leaves loose notes, which is better than forcing a group.

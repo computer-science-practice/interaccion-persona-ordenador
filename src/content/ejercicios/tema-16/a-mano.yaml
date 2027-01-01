@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- a-quien-preguntar
+enunciado:
+  es: Para una aplicación de camioneros, el equipo entrevista a sus propios compañeros de oficina. ¿En
+    qué trampa ha caído?
+  en: For an app for lorry drivers, the team interviews its own office colleagues. Which trap has it fallen
+    into?
+opciones:
+- texto:
+    es: Preguntar a quien está a mano
+    en: Asking those who are to hand
+  correcta: true
+  porque:
+    es: No conducen camiones.
+    en: They do not drive lorries.
+- texto:
+    es: Preguntar a demasiada gente
+    en: Asking too many people
+  porque:
+    es: El número no es el problema.
+    en: The number is not the problem.
+- texto:
+    es: Preguntar solo a los descontentos
+    en: Asking only the unhappy ones
+  porque:
+    es: Ni siquiera son usuarios.
+    en: They are not even users.
+- texto:
+    es: No pagarles por el tiempo que han dedicado a contestar
+    en: Not paying them for the time spent answering
+  porque:
+    es: No es lo que falla.
+    en: That is not what is wrong.
+pistas:
+- es: ¿Quién va a usar la aplicación?
+  en: Who is going to use the app?
+explicacion:
+  es: Cómodo y [[a-quien-preguntar|equivocado]].
+  en: Convenient and [[a-quien-preguntar|wrong]].

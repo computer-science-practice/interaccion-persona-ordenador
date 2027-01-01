@@ -1,0 +1,7 @@
+nombre: { es: "Cruzar fuentes", en: "Crossing sources" }
+tipo: metodo
+definicion:
+  es: "Comparar lo que dicen varios métodos sobre lo mismo."
+  en: "Comparing what several methods say about the same thing."
+alias: { es: ["triangular"], en: ["triangulation"] }
+relacionados: [dicen-o-hacen]

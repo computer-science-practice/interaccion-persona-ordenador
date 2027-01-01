@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grupo-de-discusion
+enunciado:
+  es: ¿Para qué no sirve un grupo de discusión?
+  en: What is a focus group no good for?
+opciones:
+- texto:
+    es: Para oír qué palabras usan
+    en: Hearing which words they use
+  porque:
+    es: Sirve muy bien.
+    en: It is very good for that.
+- texto:
+    es: Para saber si cada persona entiende una pantalla
+    en: Knowing whether each person understands a screen
+  correcta: true
+  porque:
+    es: Eso se ve de una en una.
+    en: That is seen one at a time.
+- texto:
+    es: Para saber qué temas les preocupan y cuáles les dan igual
+    en: Knowing which subjects worry them and which they do not mind
+  porque:
+    es: También sirve.
+    en: It works for that too.
+- texto:
+    es: Para recoger opiniones distintas
+    en: Gathering different opinions
+  porque:
+    es: Para eso es.
+    en: That is what it is for.
+pistas:
+- es: En grupo, ¿quién admite que no lo entiende?
+  en: In a group, who admits to not understanding?
+explicacion:
+  es: El [[grupo-de-discusion|grupo]] da opiniones, no uso.
+  en: A [[grupo-de-discusion|group]] gives opinions, not use.

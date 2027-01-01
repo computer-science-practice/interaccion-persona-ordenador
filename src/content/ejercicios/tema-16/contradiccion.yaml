@@ -1,0 +1,71 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- cruzar-fuentes
+- dicen-o-hacen
+- dato-o-interpretacion
+enunciado:
+  es: 'Un centro de día tiene tres datos: en la encuesta, el 85% está "satisfecho" con el menú; en la
+    cocina se tira el 40% de la comida; y en las entrevistas repiten "no me quejo". Explica qué crees
+    que pasa, qué otra explicación habría y cómo saldrías de dudas.'
+  en: 'A day centre has three pieces of data: in the survey, 85% are "satisfied" with the menu; the kitchen
+    throws away 40% of the food; and in interviews they repeat "I can''t complain". Explain what you think
+    is happening, what other explanation there could be and how you would find out.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 110
+  max: 220
+criterios:
+- es: Usa los tres datos
+  en: Uses all three pieces of data
+- es: Da una explicación apoyada en hechos
+  en: Gives an explanation based on facts
+- es: Da otra explicación posible
+  en: Gives another possible explanation
+- es: Propone cómo distinguirlas
+  en: Suggests how to tell them apart
+- es: Cuida a las personas
+  en: Takes care of the people
+ejemplo:
+  es: 'El dato que no opina es la basura: cuatro de cada diez platos vuelven llenos en parte. Así que
+    algo pasa, aunque digan que están bien.
+
+    Creo que no se atreven a decirlo. "No me quejo" no es "me gusta": es lo que dice quien depende de
+    quien le da de comer. Y la encuesta la reparte el propio centro.
+
+    Hay otra explicación: que la comida guste y sobre. Las raciones pueden ser grandes para su edad, o
+    comer a las 12:30 puede ser pronto. Entonces el 85% sería verdad.
+
+    Para distinguirlas miraría tres días el comedor y los platos al volver: si se deja un poco de todo,
+    es la cantidad; si vuelven enteros los mismos platos, es el menú. Cuesta poco y nadie tiene que quejarse.
+
+    Después hablaría con ellos de otra manera: "¿Qué comía usted los domingos?" o "¿A quién le pediría
+    esta receta?". Que lo pregunte alguien de fuera del centro, de uno en uno, y que quede claro que nadie
+    sabrá quién dijo qué.
+
+    Y no usaría la encuesta hasta cambiar quién la reparte.'
+  en: 'The data that has no opinion is the rubbish: four in ten plates come back partly full. So something
+    is happening, even if they say they are fine.
+
+    I think they do not dare to say so. "I can''t complain" is not "I like it": it is what people say
+    when they depend on those who feed them. And the centre itself hands out the survey.
+
+    There is another explanation: they like the food and there is too much. Portions may be large for
+    their age, or eating at 12:30 may be too early. Then the 85% would be true.
+
+    To tell them apart I would watch the dining room and the returned plates for three days: if a little
+    of everything is left, it is the amount; if the same dishes come back untouched, it is the menu. It
+    costs little and nobody has to complain.
+
+    Then I would talk to them in another way: "What did you eat on Sundays?" or "Whom would you ask for
+    this recipe?". It should be asked by someone from outside the centre, one at a time, making it clear
+    that nobody will know who said what.
+
+    And I would not use the survey until someone else hands it out.'
+pistas:
+- es: ¿Cuál de los tres datos no puede quedar bien con nadie?
+  en: Which of the three cannot be trying to please anyone?
+explicacion:
+  es: Da dos explicaciones y una manera barata de elegir entre ellas.
+  en: It gives two explanations and a cheap way of choosing between them.

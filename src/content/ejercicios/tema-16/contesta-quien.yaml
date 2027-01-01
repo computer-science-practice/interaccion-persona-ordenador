@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- a-quien-preguntar
+enunciado:
+  es: Una web pregunta "¿Qué tal ha ido?" solo a quien termina la compra. Sale un 4,8 sobre 5. ¿Qué problema
+    tiene la cifra?
+  en: A website asks "How did it go?" only of those who finish buying. The score is 4.8 out of 5. What
+    is the problem with the figure?
+opciones:
+- texto:
+    es: Ninguno, porque han contestado muchas personas
+    en: None, because many people answered
+  porque:
+    es: Muchas, pero todas del mismo lado.
+    en: Many, but all from the same side.
+- texto:
+    es: Que es demasiado alta
+    en: It is too high
+  porque:
+    es: Puede ser verdad para los que acabaron.
+    en: It may be true for those who finished.
+- texto:
+    es: Faltan quienes no consiguieron comprar
+    en: Those who failed to buy are missing
+  correcta: true
+  porque:
+    es: Son los que más tienen que contar.
+    en: They have the most to tell.
+- texto:
+    es: Que debería ser sobre 10
+    en: It should be out of 10
+  porque:
+    es: La escala no lo arregla.
+    en: The scale does not fix it.
+pistas:
+- es: ¿Quién no llegó a ver la pregunta?
+  en: Who never got to see the question?
+explicacion:
+  es: Hay que buscar también [[a-quien-preguntar|a quien no está]].
+  en: You also have to look for [[a-quien-preguntar|those who are not there]].

@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- cuantas-personas
+enunciado:
+  es: Una encuesta a 625 personas elegidas al azar. Con la cuenta rápida, ¿de cuántos puntos es el margen?
+    Escribe solo el número.
+  en: A survey of 625 people chosen at random. Using the quick sum, how many points is the margin? Write
+    only the number.
+respuestas:
+  es:
+  - '4'
+  - ±4
+  - 4 puntos
+  en:
+  - '4'
+  - ±4
+  - 4 points
+pistas:
+- es: La raíz de 625 es 25.
+  en: The square root of 625 is 25.
+explicacion:
+  es: 100 / 25 = [[cuantas-personas|4 puntos]] arriba o abajo.
+  en: 100 / 25 = [[cuantas-personas|4 points]] up or down.

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cruzar-fuentes
+- dicen-o-hacen
+enunciado:
+  es: 'Entrevistas: "apago siempre las luces". Observación: en 7 de 10 casas había luces encendidas sin
+    nadie. Recibos: el gasto no baja. ¿Qué conclusión es la mejor?'
+  en: 'Interviews: "I always turn off the lights". Observation: in 7 of 10 homes lights were on with nobody
+    there. Bills: consumption does not fall. Which is the best conclusion?'
+opciones:
+- texto:
+    es: La observación está mal, porque la gente conoce su propia casa
+    en: The observation is wrong, because people know their own home
+  porque:
+    es: Los recibos la apoyan.
+    en: The bills support it.
+- texto:
+    es: Mienten a quien pregunta
+    en: They lie to the interviewer
+  porque:
+    es: No hace falta que mientan.
+    en: They need not be lying.
+- texto:
+    es: Creen que las apagan, y se les olvida
+    en: They believe they turn them off, and forget
+  correcta: true
+  porque:
+    es: Dos fuentes de hechos contra una de palabras.
+    en: Two sources of facts against one of words.
+- texto:
+    es: No se puede concluir nada
+    en: Nothing can be concluded
+  porque:
+    es: Dos de tres coinciden y la otra se explica.
+    en: Two out of three agree and the other can be explained.
+pistas:
+- es: ¿Qué dos fuentes recogen hechos?
+  en: Which two sources record facts?
+explicacion:
+  es: '[[cruzar-fuentes|Cruzar]] enseña justo lo que hay que diseñar: algo para el olvido, no para la
+    voluntad.'
+  en: '[[cruzar-fuentes|Crossing]] shows exactly what has to be designed: something for forgetting, not
+    for willpower.'

@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- encuesta
+- cuantas-personas
+enunciado:
+  es: Se manda una encuesta a 2000 personas y contesta el 6%. ¿Cuántas respuestas llegan? Escribe solo
+    el número.
+  en: A survey is sent to 2,000 people and 6% answer. How many answers arrive? Write only the number.
+respuestas:
+  es:
+  - '120'
+  - 120 respuestas
+  en:
+  - '120'
+  - 120 answers
+pistas:
+- es: 6 de cada 100.
+  en: 6 in every 100.
+explicacion:
+  es: '2000 × 0,06 = 120. Y además no son al azar: son las que [[a-quien-preguntar|quisieron contestar]].'
+  en: '2,000 × 0.06 = 120. And they are not random: they are those who [[a-quien-preguntar|chose to answer]].'

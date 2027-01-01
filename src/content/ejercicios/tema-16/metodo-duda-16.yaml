@@ -1,0 +1,69 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- entrevista
+- observar
+- encuesta
+- diario
+enunciado:
+  es: ¿Qué método contesta mejor?
+  en: Which method answers best?
+grupos:
+- id: en
+  nombre:
+    es: Entrevista
+    en: Interview
+- id: ob
+  nombre:
+    es: Observación
+    en: Observation
+- id: cu
+  nombre:
+    es: Encuesta
+    en: Survey
+- id: di
+  nombre:
+    es: Diario
+    en: Diary
+elementos:
+- texto:
+    es: ¿Cuándo discuten por el mando a distancia a lo largo de un mes?
+    en: When do they argue over the remote control during a month?
+  grupo: di
+  porque:
+    es: De vez en cuando y en casa.
+    en: Now and then, at home.
+- texto:
+    es: ¿Qué hacen con las manos ocupadas al abrir la puerta del almacén?
+    en: What do they do with their hands full when opening the warehouse door?
+  grupo: ob
+  porque:
+    es: Se ve en el sitio.
+    en: You see it on the spot.
+- texto:
+    es: ¿Por qué dejaron de venir tres familias?
+    en: Why did three families stop coming?
+  grupo: en
+  porque:
+    es: Motivos, y son pocas.
+    en: Reasons, and there are few of them.
+- texto:
+    es: ¿Qué parte de los socios viene en bicicleta?
+    en: What share of members come by bicycle?
+  grupo: cu
+  porque:
+    es: Una cantidad.
+    en: A quantity.
+- texto:
+    es: ¿Cómo se pasan los pedidos los cocineros en hora punta?
+    en: How do cooks pass orders on at peak time?
+  grupo: ob
+  porque:
+    es: No sabrían contarlo.
+    en: They could not explain it.
+pistas:
+- es: ¿Cuántos, por qué, cómo o cuándo?
+  en: How many, why, how or when?
+explicacion:
+  es: La forma de la duda ya apunta al [[metodo-para-cada-duda|método]].
+  en: The shape of the question already points to the [[metodo-para-cada-duda|method]].

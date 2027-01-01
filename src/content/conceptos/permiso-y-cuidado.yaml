@@ -1,0 +1,7 @@
+nombre: { es: "Permiso y cuidado", en: "Permission and care" }
+tipo: regla
+definicion:
+  es: "Explicar para qué es, pedir permiso, dejar parar y proteger los datos."
+  en: "Explaining what it is for, asking permission, allowing people to stop and protecting the data."
+alias: { es: ["consentimiento informado"], en: ["informed consent"] }
+relacionados: [pedir-lo-justo]

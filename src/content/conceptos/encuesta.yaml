@@ -1,0 +1,6 @@
+nombre: { es: "Encuesta", en: "Survey" }
+tipo: metodo
+definicion:
+  es: "Las mismas preguntas a muchas personas, para contar."
+  en: "The same questions to many people, in order to count."
+relacionados: [cuantas-personas, escalas]

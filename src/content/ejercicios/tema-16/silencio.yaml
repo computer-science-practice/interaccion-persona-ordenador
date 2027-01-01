@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- escuchar
+enunciado:
+  es: La persona entrevistada contesta y se queda callada. ¿Qué conviene hacer?
+  en: The person interviewed answers and goes quiet. What is best?
+opciones:
+- texto:
+    es: Explicarle cómo funciona la aplicación mientras piensa
+    en: Explain how the app works while they think
+  porque:
+    es: No has venido a enseñar.
+    en: You are not there to teach.
+- texto:
+    es: Terminar tú su frase
+    en: Finish the sentence for them
+  porque:
+    es: Sería tu respuesta.
+    en: It would be your answer.
+- texto:
+    es: Esperar unos segundos
+    en: Wait a few seconds
+  correcta: true
+  porque:
+    es: Muchas veces sigue con lo importante.
+    en: They often go on to what matters.
+- texto:
+    es: Pasar corriendo a la siguiente pregunta
+    en: Rush on to the next question
+  porque:
+    es: Se pierde lo que venía.
+    en: What was coming is lost.
+pistas:
+- es: El silencio incomoda a los dos, y a ti te conviene.
+  en: Silence makes both uncomfortable, and it is good for you.
+explicacion:
+  es: '[[escuchar|Callar]] es la mitad del trabajo.'
+  en: '[[escuchar|Staying silent]] is half the job.'

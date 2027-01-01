@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- salida-dificil
+- diseno-honesto
+enunciado:
+  es: Una suscripción anual de 60 € se renueva sola. ¿Qué correo es el más honesto?
+  en: A €60 yearly subscription renews by itself. Which email is the most honest?
+opciones:
+- texto:
+    es: 'El mismo día: "¡Gracias por seguir un año más con nosotros!"'
+    en: 'On the day: "Thank you for staying with us another year!"'
+  porque:
+    es: Ya se ha cobrado.
+    en: It has already been charged.
+- texto:
+    es: 'Una semana antes: "Tenemos novedades para ti"'
+    en: 'A week before: "We have news for you"'
+  porque:
+    es: Esconde de qué va.
+    en: It hides what it is about.
+- texto:
+    es: 'Una semana antes: "El día 8 cobraremos 60 €. Anular"'
+    en: 'A week before: "On the 8th we will charge €60. Cancel"'
+  correcta: true
+  porque:
+    es: A tiempo, con el precio y la salida.
+    en: In time, with the price and the way out.
+- texto:
+    es: Ninguno, porque ya estaba en las condiciones
+    en: None, because it was already in the terms
+  porque:
+    es: Un año después nadie se acuerda.
+    en: A year later nobody remembers.
+pistas:
+- es: ¿Cuándo sirve de algo saberlo?
+  en: When is it any use to know?
+explicacion:
+  es: Avisar [[diseno-honesto|antes]], con la cantidad y la manera de salir.
+  en: Warn [[diseno-honesto|beforehand]], with the amount and the way out.

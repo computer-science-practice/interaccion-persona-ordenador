@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- encuesta
+- entrevista
+enunciado:
+  es: ¿Por qué conviene entrevistar a unas pocas personas antes de hacer una encuesta?
+  en: Why is it best to interview a few people before doing a survey?
+opciones:
+- texto:
+    es: Para no tener que hacer la encuesta nunca
+    en: So as never to have to do the survey
+  porque:
+    es: Si hace falta contar, hará falta.
+    en: If counting is needed, it will be.
+- texto:
+    es: Para convencer a esas personas de que contesten luego lo que interesa
+    en: To persuade those people to give the desired answers later
+  porque:
+    es: Sería hacer trampa.
+    en: That would be cheating.
+- texto:
+    es: Para saber qué preguntar y con qué palabras
+    en: To know what to ask and in which words
+  correcta: true
+  porque:
+    es: Las opciones salen de respuestas reales.
+    en: The options come from real answers.
+- texto:
+    es: Porque lo exige la ley de protección de datos
+    en: Because data protection law requires it
+  porque:
+    es: No.
+    en: No.
+pistas:
+- es: ¿De dónde salen las opciones de una pregunta?
+  en: Where do a question's options come from?
+explicacion:
+  es: Primero [[entrevista|los motivos]], después cuántas personas tienen cada uno.
+  en: First [[entrevista|the reasons]], then how many people have each.

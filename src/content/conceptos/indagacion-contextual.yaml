@@ -1,0 +1,6 @@
+nombre: { es: "Indagación contextual", en: "Contextual inquiry" }
+tipo: metodo
+definicion:
+  es: "La persona trabaja y enseña; quien investiga pregunta como aprendiz."
+  en: "The person works and shows; the researcher asks as an apprentice."
+relacionados: [observar, entrevista]

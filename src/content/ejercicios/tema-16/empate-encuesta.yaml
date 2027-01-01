@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- cuantas-personas
+enunciado:
+  es: Con 400 personas elegidas al azar, el 52% prefiere A y el 48%, B. El margen es de unos 5 puntos.
+    ¿Qué se puede decir?
+  en: With 400 people chosen at random, 52% prefer A and 48% prefer B. The margin is about 5 points. What
+    can be said?
+opciones:
+- texto:
+    es: Que la encuesta está mal hecha y hay que tirarla entera
+    en: That the survey is badly done and must be thrown away
+  porque:
+    es: 'Está bien: dice que están muy igualadas.'
+    en: 'It is fine: it says they are very close.'
+- texto:
+    es: Que no se sabe cuál gana
+    en: That the winner is not known
+  correcta: true
+  porque:
+    es: 52 ± 5 y 48 ± 5 se cruzan.
+    en: 52 ± 5 and 48 ± 5 overlap.
+- texto:
+    es: Que gana A
+    en: That A wins
+  porque:
+    es: La diferencia es menor que el margen.
+    en: The difference is smaller than the margin.
+- texto:
+    es: Que gana B, por el margen
+    en: That B wins, because of the margin
+  porque:
+    es: Tampoco.
+    en: Not that either.
+pistas:
+- es: Escribe los dos intervalos.
+  en: Write down both ranges.
+explicacion:
+  es: Una diferencia menor que el [[cuantas-personas|margen]] no dice nada.
+  en: A difference smaller than the [[cuantas-personas|margin]] says nothing.

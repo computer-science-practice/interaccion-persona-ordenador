@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- que-quiero-saber
+- preguntas-que-no-dirigen
+enunciado:
+  es: Quieres saber si la gente entiende la factura de la luz. ¿Qué pregunta lo descubre mejor?
+  en: You want to know whether people understand their electricity bill. Which question best finds out?
+opciones:
+- texto:
+    es: '"¿Qué nota le pondrías a la claridad de la factura, del 1 al 10?"'
+    en: '"What mark would you give the bill for clarity, from 1 to 10?"'
+  porque:
+    es: Da una opinión, no lo que entiende.
+    en: It gives an opinion, not what they understand.
+- texto:
+    es: '"¿Me explicas esta factura, línea a línea?"'
+    en: '"Can you explain this bill to me, line by line?"'
+  correcta: true
+  porque:
+    es: Se ve qué entiende y qué no.
+    en: You see what they understand and what not.
+- texto:
+    es: '"¿Sabes que aquí pone la potencia?"'
+    en: '"Do you know that this shows the contracted power?"'
+  porque:
+    es: Le da la respuesta.
+    en: It gives away the answer.
+- texto:
+    es: '"¿Entiendes la factura?"'
+    en: '"Do you understand the bill?"'
+  porque:
+    es: Casi todos dirán que sí.
+    en: Almost everyone will say yes.
+pistas:
+- es: Mejor que lo haga que preguntar si sabe.
+  en: Better to have them do it than to ask whether they can.
+explicacion:
+  es: La [[que-quiero-saber|pregunta de investigación]] no se hace tal cual.
+  en: The [[que-quiero-saber|research question]] is not asked as it stands.

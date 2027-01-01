@@ -1,0 +1,82 @@
+tipo: encontrar-fallos
+dificultad: media
+conceptos:
+- escalas
+- encuesta
+- preguntas-que-no-dirigen
+enunciado:
+  es: Encuesta de una piscina. Señala los dos elementos con un fallo.
+  en: A swimming pool's survey. Mark the two elements with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Tu opinión|Your opinion
+  fallos: true
+  partes:
+  - tipo: texto
+    id: p1
+    texto: 1. ¿Cuántas veces has venido esta semana?|1. How many times have you come this week?
+  - tipo: campo
+    id: r1
+    etiqueta: Número de veces|Number of times
+  - tipo: texto
+    id: p2
+    texto: 2. ¿Te gusta nuestra agua, siempre tan limpia?|2. Do you like our water, always so clean?
+  - tipo: texto
+    id: p3
+    texto: 3. ¿Cómo has visto los vestuarios hoy?|3. How were the changing rooms today?
+  - tipo: menu
+    id: r3
+    items:
+    - Bien|Good
+    - Muy bien|Very good
+    - Genial|Great
+  - tipo: enlace
+    id: 'no'
+    texto: Prefiero no contestar|I would rather not answer
+problemas:
+- id: dirige
+  texto:
+    es: La pregunta lleva la respuesta dentro
+    en: The question carries the answer inside
+- id: coja
+  texto:
+    es: No deja dar una opinión mala
+    en: It does not let you give a bad opinion
+- id: doble
+  texto:
+    es: Pregunta dos cosas a la vez
+    en: It asks two things at once
+elementos:
+- id: p2
+  problema: dirige
+  porque:
+    es: Ya dice que está limpia.
+    en: It already says it is clean.
+- id: r3
+  problema: coja
+  porque:
+    es: Faltan "regular" y "mal".
+    en: '"Fair" and "bad" are missing.'
+- id: p1
+  porque:
+    es: Un hecho reciente.
+    en: A recent fact.
+- id: r1
+  porque:
+    es: Un número que la persona sabe.
+    en: A number the person knows.
+- id: p3
+  porque:
+    es: Pregunta por hoy, sin proponer nada.
+    en: It asks about today, without suggesting anything.
+- id: 'no'
+  porque:
+    es: Deja una salida.
+    en: It leaves a way out.
+pistas:
+- es: Uno está en una pregunta y el otro en unas respuestas.
+  en: One is in a question and the other in some answers.
+explicacion:
+  es: 'Así siempre saldría "Bien": la encuesta no [[escalas|mide]], presume.'
+  en: 'The result would always be "Good": the survey does not [[escalas|measure]], it boasts.'

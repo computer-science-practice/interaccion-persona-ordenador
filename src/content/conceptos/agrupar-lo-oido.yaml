@@ -1,0 +1,6 @@
+nombre: { es: "Diagrama de afinidad", en: "Affinity diagram" }
+tipo: metodo
+definicion:
+  es: "Cada dato en un papel, y los papeles se juntan por parecido hasta que salen los grupos."
+  en: "Each fact on a slip of paper, and the slips are put together by likeness until groups emerge."
+relacionados: [ordenar-tarjetas, dato-o-interpretacion]

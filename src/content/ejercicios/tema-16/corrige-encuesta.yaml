@@ -1,0 +1,53 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- encuesta
+- escalas
+- preguntas-que-no-dirigen
+enunciado:
+  es: 'Corrige esta encuesta de un comedor y explica cada cambio: "1. ¿Comes sano y variado? Sí / No.
+    2. ¿Cuánto te gusta nuestra comida? Bastante / Mucho / Muchísimo. 3. Edad: 10-20, 20-30, 30-40".'
+  en: 'Correct this canteen survey and explain each change: "1. Do you eat healthily and with variety?
+    Yes / No. 2. How much do you like our food? Quite a lot / A lot / Very much. 3. Age: 10-20, 20-30,
+    30-40".'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 60
+  max: 150
+criterios:
+- es: Separa la pregunta doble
+  en: Splits the double question
+- es: Equilibra la escala
+  en: Balances the scale
+- es: Arregla las edades
+  en: Fixes the ages
+- es: Explica el motivo de cada cambio
+  en: Explains the reason for each change
+ejemplo:
+  es: '1. "¿Cuántos días comiste fruta la semana pasada?" y "¿Cuántos platos distintos probaste en el
+    comedor la semana pasada?". Eran dos preguntas en una, y "sano" significa algo distinto para cada
+    cual. Un número, no.
+
+    2. "¿Qué te pareció la comida de hoy?": muy mala, mala, ni buena ni mala, buena, muy buena. Antes
+    solo se podía decir que gustaba. Pregunto por hoy porque "en general" se contesta de cualquier manera.
+
+    3. "10 a 19, 20 a 29, 30 a 39, 40 o más, prefiero no decirlo". Quien tenía 20 cabía en dos y quien
+    tenía 50, en ninguno. Aunque antes me preguntaría si la edad va a cambiar algo del menú; si no, la
+    quito.'
+  en: '1. "On how many days did you eat fruit last week?" and "How many different dishes did you try at
+    the canteen last week?". It was two questions in one, and "healthily" means something different to
+    each person. A number does not.
+
+    2. "What did you think of today''s food?": very bad, bad, neither good nor bad, good, very good. Before,
+    you could only say you liked it. I ask about today because "in general" gets any old answer.
+
+    3. "10 to 19, 20 to 29, 30 to 39, 40 or over, I would rather not say". Someone aged 20 fitted in two
+    and someone aged 50 in none. Though first I would ask whether age will change anything on the menu;
+    if not, I remove it.'
+pistas:
+- es: Contesta tú la encuesta como si la comida te pareciera horrible.
+  en: Answer the survey as if you thought the food was horrible.
+explicacion:
+  es: Además de arreglar la tercera, se pregunta si hace falta.
+  en: Besides fixing the third, it asks whether it is needed.

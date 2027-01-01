@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- escuchar
+enunciado:
+  es: '"No uso la lista de la compra del móvil." ¿Por qué? "Porque se apaga la pantalla." ¿Cuál es la
+    mejor pregunta siguiente?'
+  en: '"I don''t use the shopping list on my phone." Why? "Because the screen turns off." Which is the
+    best next question?'
+opciones:
+- texto:
+    es: '"¿Qué haces cuando se apaga?"'
+    en: '"What do you do when it turns off?"'
+  correcta: true
+  porque:
+    es: Sigue en lo que pasa de verdad.
+    en: It stays with what really happens.
+- texto:
+    es: '"¿Qué móvil tienes?"'
+    en: '"Which phone do you have?"'
+  porque:
+    es: Se va a otro tema.
+    en: It moves to another subject.
+- texto:
+    es: '"¿Sabes que se puede cambiar en los ajustes?"'
+    en: '"Do you know you can change it in the settings?"'
+  porque:
+    es: Enseña en vez de aprender.
+    en: It teaches instead of learning.
+- texto:
+    es: '"¿Entonces la usarías si no se apagara nunca la pantalla?"'
+    en: '"So would you use it if the screen never turned off?"'
+  porque:
+    es: Pide adivinar y propone la solución.
+    en: It asks them to guess and suggests the solution.
+pistas:
+- es: Tira del mismo hilo.
+  en: Follow the same thread.
+explicacion:
+  es: 'Con las manos ocupadas y el carro, desbloquear es imposible: eso sale al [[escuchar|seguir preguntando]].'
+  en: 'With full hands and a trolley, unlocking is impossible: that comes up by [[escuchar|asking on]].'

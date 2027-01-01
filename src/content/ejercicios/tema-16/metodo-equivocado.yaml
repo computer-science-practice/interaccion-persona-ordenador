@@ -1,0 +1,65 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- que-quiero-saber
+- grupo-de-discusion
+- encuesta
+- diario
+enunciado:
+  es: ¿Qué le falla al plan?
+  en: What is wrong with the plan?
+grupos:
+- id: me
+  nombre:
+    es: El método no contesta
+    en: The method does not answer
+- id: na
+  nombre:
+    es: Nada se hará con la respuesta
+    en: Nothing will be done with the answer
+- id: ok
+  nombre:
+    es: Está bien
+    en: It is fine
+elementos:
+- texto:
+    es: Una entrevista sobre si hace falta la aplicación, con el contrato firmado
+    en: An interview on whether the app is needed, with the contract signed
+  grupo: na
+  porque:
+    es: La decisión está tomada.
+    en: The decision is made.
+- texto:
+    es: Una encuesta para ver si se encuentra el botón de ayuda
+    en: A survey to see whether the help button is found
+  grupo: me
+  porque:
+    es: Hay que verlos buscar.
+    en: You have to see them look.
+- texto:
+    es: Un diario de dos semanas para saber cuándo se pierden las llaves
+    en: A two-week diary to find out when keys get lost
+  grupo: ok
+  porque:
+    es: Pasa de vez en cuando.
+    en: It happens now and then.
+- texto:
+    es: Preguntar qué color gusta, con el color ya impreso
+    en: Asking which colour people like, with the colour already printed
+  grupo: na
+  porque:
+    es: No cambiará nada.
+    en: Nothing will change.
+- texto:
+    es: Un grupo de discusión para saber cuántos tienen coche
+    en: A focus group to find out how many have a car
+  grupo: me
+  porque:
+    es: Para contar, una encuesta.
+    en: For counting, a survey.
+pistas:
+- es: ¿Contestará? ¿Y cambiará algo?
+  en: Will it answer? And will anything change?
+explicacion:
+  es: Dos preguntas antes de [[que-quiero-saber|empezar]].
+  en: Two questions before [[que-quiero-saber|starting]].

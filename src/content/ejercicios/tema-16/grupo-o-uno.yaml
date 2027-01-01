@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- grupo-de-discusion
+- entrevista
+enunciado:
+  es: Un centro quiere saber cómo viven las deudas sus vecinos. ¿Por qué entrevistas y no un grupo?
+  en: A centre wants to know how residents live with debt. Why interviews and not a group?
+opciones:
+- texto:
+    es: Nadie cuenta sus deudas delante de conocidos
+    en: Nobody talks about their debts in front of acquaintances
+  correcta: true
+  porque:
+    es: Es algo íntimo.
+    en: It is private.
+- texto:
+    es: Porque en un grupo hablan todos demasiado poco tiempo
+    en: Because in a group everyone speaks for too short a time
+  porque:
+    es: Es cierto, pero lo que pesa es la vergüenza.
+    en: True, but embarrassment is what weighs.
+- texto:
+    es: Porque un grupo es más caro
+    en: Because a group is more expensive
+  porque:
+    es: Suele ser más barato.
+    en: It is usually cheaper.
+- texto:
+    es: Porque en un grupo no se puede tomar notas
+    en: Because you cannot take notes in a group
+  porque:
+    es: Se puede.
+    en: You can.
+pistas:
+- es: ¿De qué hablarías tú en un grupo de vecinos?
+  en: What would you talk about in a group of neighbours?
+explicacion:
+  es: El tema decide si se puede [[grupo-de-discusion|hablar en grupo]].
+  en: The subject decides whether you can [[grupo-de-discusion|talk in a group]].

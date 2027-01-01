@@ -1,0 +1,36 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- permiso-y-cuidado
+enunciado:
+  es: Escribe lo que dirías antes de empezar una entrevista de media hora que quieres grabar.
+  en: Write what you would say before starting a half-hour interview you want to record.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 25
+  max: 80
+criterios:
+- es: Dice para qué es
+  en: Says what it is for
+- es: Pide permiso para grabar
+  en: Asks for permission to record
+- es: Dice que se puede parar
+  en: Says they can stop
+- es: Explica qué se hará con los datos
+  en: Explains what will be done with the data
+ejemplo:
+  es: 'Gracias por venir. Queremos mejorar las paradas de autobús y nos ayuda saber cómo viajas. No hay
+    respuestas buenas ni malas. Me gustaría grabar la voz para no ir apuntando: solo la oiremos mi compañera
+    y yo, y la borraremos en marzo. Puedes no contestar a algo o parar cuando quieras. ¿Te parece bien
+    que grabe?'
+  en: 'Thank you for coming. We want to improve bus stops and it helps to know how you travel. There are
+    no right or wrong answers. I would like to record the sound so that I do not have to take notes: only
+    my colleague and I will hear it, and we will delete it in March. You can skip a question or stop whenever
+    you like. Is it all right if I record?'
+pistas:
+- es: ¿Qué querrías saber tú antes de que te grabaran?
+  en: What would you want to know before being recorded?
+explicacion:
+  es: Acaba con una pregunta y espera la respuesta.
+  en: It ends with a question and waits for the answer.
