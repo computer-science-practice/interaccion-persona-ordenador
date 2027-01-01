@@ -1,0 +1,55 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- productos-de-apoyo
+enunciado:
+  es: ¿Qué producto de apoyo encaja con cada persona?
+  en: Which assistive product suits each person?
+grupos:
+- id: le
+  nombre:
+    es: Lector de pantalla
+    en: Screen reader
+- id: am
+  nombre:
+    es: Ampliador
+    en: Magnifier
+- id: pu
+  nombre:
+    es: Pulsador
+    en: Switch
+elementos:
+- texto:
+    es: Es ciega y quiere leer el correo
+    en: She is blind and wants to read her email
+  grupo: le
+  porque:
+    es: Lo oye.
+    en: She hears it.
+- texto:
+    es: Solo puede mover la cabeza a un lado
+    en: She can only move her head to one side
+  grupo: pu
+  porque:
+    es: Con un botón basta.
+    en: One button is enough.
+- texto:
+    es: Ve, pero no consigue leer por una lesión
+    en: He can see, but cannot read because of an injury
+  grupo: le
+  porque:
+    es: También le sirve oírlo.
+    en: Hearing it helps him too.
+- texto:
+    es: Ve un poco, si las letras son enormes
+    en: He can see a little, if the letters are huge
+  grupo: am
+  porque:
+    es: Agranda un trozo.
+    en: It enlarges a piece.
+pistas:
+- es: ¿Oír, agrandar o pulsar?
+  en: Hear, enlarge or press?
+explicacion:
+  es: Un mismo [[productos-de-apoyo|producto]] sirve a personas distintas.
+  en: One [[productos-de-apoyo|product]] serves different people.

@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nada-sin-nosotras
+enunciado:
+  es: ¿Verdadero o falso? Usar una web una tarde con los ojos vendados enseña cómo la usa una persona
+    ciega.
+  en: True or false? Using a website for an afternoon with a blindfold shows how a blind person uses it.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Cuántos años de práctica tiene ella?
+  en: How many years of practice do they have?
+explicacion:
+  es: Enseña [[nada-sin-nosotras|el primer día]] de alguien, no sus veinte años.
+  en: It shows someone's [[nada-sin-nosotras|first day]], not their twenty years.

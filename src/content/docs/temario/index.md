@@ -41,7 +41,7 @@ Explicación completa de cada tema de la asignatura.
 
 ## Diseñar para todos
 
-20. Diversidad y diseño universal
+20. [Diversidad y diseño universal](tema-20/)
 21. Las normas de accesibilidad
 22. Revisar la accesibilidad de una web
 

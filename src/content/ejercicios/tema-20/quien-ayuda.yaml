@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- para-siempre-o-un-rato
+- oido-y-habla
+- comprension
+enunciado:
+  es: Un vídeo lleva subtítulos. ¿A quién no le ayudan?
+  en: A video has captions. Who do they not help?
+opciones:
+- texto:
+    es: A alguien en un tren sin auriculares
+    en: Someone on a train without headphones
+  porque:
+    es: Puede seguirlo.
+    en: They can follow it.
+- texto:
+    es: A una persona sorda
+    en: A deaf person
+  porque:
+    es: Para ella se hicieron.
+    en: They were made for them.
+- texto:
+    es: A una persona que está aprendiendo el idioma y oye rápido lo que dicen
+    en: A person learning the language who finds the speech too fast
+  porque:
+    es: Leer ayuda a entender.
+    en: Reading helps understanding.
+- texto:
+    es: A una persona ciega que lo escucha
+    en: A blind person listening to it
+  correcta: true
+  porque:
+    es: Necesita que se cuente lo que se ve.
+    en: They need what is seen to be described.
+pistas:
+- es: ¿Quién no los puede leer?
+  en: Who cannot read them?
+explicacion:
+  es: Una solución quita [[oido-y-habla|una barrera]], no todas.
+  en: One solution removes [[oido-y-habla|one barrier]], not all.

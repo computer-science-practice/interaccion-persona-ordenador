@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- productos-de-apoyo
+- como-lee-un-lector
+enunciado:
+  es: Alguien que maneja el móvil con la voz dice "Pulsa Enviar" y no pasa nada. En la pantalla se ve
+    un botón "Enviar", pero por dentro se llama "btn_ok". ¿Qué ha fallado?
+  en: Someone who controls their phone by voice says "Press Send" and nothing happens. The screen shows
+    a "Send" button, but internally it is called "btn_ok". What went wrong?
+opciones:
+- texto:
+    es: El control por voz no sirve con botones
+    en: Voice control does not work with buttons
+  porque:
+    es: Sí sirve.
+    en: It does.
+- texto:
+    es: El nombre de dentro no coincide con el que se ve
+    en: The internal name does not match the visible one
+  correcta: true
+  porque:
+    es: El control por voz busca el de dentro.
+    en: Voice control looks for the internal one.
+- texto:
+    es: El botón tendría que ser mucho más grande para que lo oyera
+    en: The button should be much larger for it to hear
+  porque:
+    es: El tamaño no cuenta con la voz.
+    en: Size does not matter for voice.
+- texto:
+    es: La persona ha hablado bajo
+    en: The person spoke quietly
+  porque:
+    es: No se dice eso.
+    en: That is not stated.
+pistas:
+- es: ¿Qué nombre le dice el botón al aparato?
+  en: What name does the button give the device?
+explicacion:
+  es: El mismo fallo deja fuera a [[como-lee-un-lector|Iria]], que oiría "btn ok, botón".
+  en: The same fault leaves out [[como-lee-un-lector|Iria]], who would hear "btn ok, button".

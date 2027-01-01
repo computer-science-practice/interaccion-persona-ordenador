@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sirve-a-todos
+enunciado:
+  es: 'Alguien defiende quitar la audiodescripción de las películas: "los subtítulos los usa mucha gente,
+    pero esto solo lo usan personas ciegas". ¿Qué falla en el argumento?'
+  en: 'Someone argues for removing audio description from films: "lots of people use captions, but only
+    blind people use this". What is wrong with the argument?'
+opciones:
+- texto:
+    es: Que en realidad nadie la usa
+    en: That in fact nobody uses it
+  porque:
+    es: Sí se usa.
+    en: It is used.
+- texto:
+    es: 'Nada: si no sirve a muchos, no compensa'
+    en: 'Nothing: if it does not help many, it is not worthwhile'
+  porque:
+    es: Así no habría rampas en los pueblos.
+    en: Then there would be no ramps in villages.
+- texto:
+    es: Que una barrera se quita aunque solo sirva a quien la tiene
+    en: A barrier is removed even if it only helps those who face it
+  correcta: true
+  porque:
+    es: El efecto en los demás es un extra.
+    en: The effect on others is a bonus.
+- texto:
+    es: Que los subtítulos tampoco los usa casi nadie en el cine
+    en: That hardly anyone uses captions in the cinema either
+  porque:
+    es: No es el fallo.
+    en: That is not the flaw.
+pistas:
+- es: ¿Y si solo la usara una persona?
+  en: What if only one person used it?
+explicacion:
+  es: El argumento de que [[sirve-a-todos|sirve a todos]] ayuda, pero no es el principal.
+  en: The argument that [[sirve-a-todos|it helps everyone]] is useful, but not the main one.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- hacerse-mayor
+enunciado:
+  es: ¿Qué decisión ayuda más a Amparo?
+  en: Which decision helps Amparo most?
+opciones:
+- texto:
+    es: Un aviso de que existe un menú para personas mayores
+    en: A notice that there is a menu for older people
+  porque:
+    es: A casi nadie le gusta la etiqueta.
+    en: Hardly anyone likes the label.
+- texto:
+    es: Un menú "Accesibilidad" con treinta opciones
+    en: An "Accessibility" menu with thirty options
+  porque:
+    es: No pensará que es para ella.
+    en: She will not think it is for her.
+- texto:
+    es: Que la letra ya venga grande
+    en: The text already coming large
+  correcta: true
+  porque:
+    es: No tiene que buscar nada.
+    en: She does not have to look for anything.
+- texto:
+    es: Un curso de un mes para aprender a usar bien la aplicación de citas
+    en: A month's course in using the appointments app
+  porque:
+    es: Son dos citas al año.
+    en: It is two appointments a year.
+pistas:
+- es: ¿Qué funciona sin que haga nada?
+  en: What works without her doing anything?
+explicacion:
+  es: Lo que viene [[hacerse-mayor|de serie]] llega a todos.
+  en: What comes [[hacerse-mayor|as standard]] reaches everyone.

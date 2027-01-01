@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- para-siempre-o-un-rato
+enunciado:
+  es: ¿Cuánto dura cada situación?
+  en: How long does each situation last?
+grupos:
+- id: pe
+  nombre:
+    es: Permanente
+    en: Permanent
+- id: te
+  nombre:
+    es: Temporal
+    en: Temporary
+- id: mo
+  nombre:
+    es: Del momento
+    en: Situational
+elementos:
+- texto:
+    es: Una mano escayolada
+    en: A hand in plaster
+  grupo: te
+  porque:
+    es: Unas semanas.
+    en: A few weeks.
+- texto:
+    es: Cocinar con las manos sucias
+    en: Cooking with dirty hands
+  grupo: mo
+  porque:
+    es: Un rato.
+    en: A while.
+- texto:
+    es: Tener el ojo tapado tras una operación
+    en: Having one eye covered after an operation
+  grupo: te
+  porque:
+    es: Unos días.
+    en: A few days.
+- texto:
+    es: Ser sordo de nacimiento
+    en: Having been born deaf
+  grupo: pe
+  porque:
+    es: Siempre.
+    en: Always.
+- texto:
+    es: Estar en un concierto
+    en: Being at a concert
+  grupo: mo
+  porque:
+    es: Hasta que acabe.
+    en: Until it ends.
+pistas:
+- es: ¿Siempre, semanas o un rato?
+  en: Always, weeks or a while?
+explicacion:
+  es: Para la pantalla, la barrera es [[para-siempre-o-un-rato|la misma]].
+  en: For the screen, the barrier is [[para-siempre-o-un-rato|the same]].

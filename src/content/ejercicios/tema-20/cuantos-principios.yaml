@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- siete-principios
+enunciado:
+  es: ¿Cuántos son los principios del diseño universal? Escribe solo el número.
+  en: How many principles of universal design are there? Write only the number.
+respuestas:
+  es:
+  - '7'
+  - siete
+  en:
+  - '7'
+  - seven
+pistas:
+- es: Uno más que los de la ISO del tema 15.
+  en: One more than those of the ISO in topic 15.
+explicacion:
+  es: 'Van de "uso equitativo" a "tamaño y espacio": son [[siete-principios|siete]].'
+  en: 'From "equitable use" to "size and space": there are [[siete-principios|seven]].'

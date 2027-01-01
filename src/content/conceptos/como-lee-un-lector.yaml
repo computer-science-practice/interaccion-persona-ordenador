@@ -1,0 +1,6 @@
+nombre: { es: "Cómo lee un lector de pantalla", en: "How a screen reader reads" }
+tipo: ley
+definicion:
+  es: "Salta entre títulos, enlaces y campos, y de cada cosa dice el nombre, qué es y cómo está."
+  en: "It jumps between headings, links and fields, and for each thing says its name, what it is and its state."
+relacionados: [productos-de-apoyo, etiquetas, orden-de-lectura]

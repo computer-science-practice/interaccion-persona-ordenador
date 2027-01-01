@@ -1,0 +1,66 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- siete-principios
+enunciado:
+  es: ¿Qué principio se cumple?
+  en: Which principle is met?
+grupos:
+- id: eq
+  nombre:
+    es: Uso equitativo
+    en: Equitable use
+- id: fl
+  nombre:
+    es: Uso flexible
+    en: Flexibility in use
+- id: pe
+  nombre:
+    es: Información perceptible
+    en: Perceptible information
+- id: es
+  nombre:
+    es: Poco esfuerzo físico
+    en: Low physical effort
+elementos:
+- texto:
+    es: El ascensor dice el piso, lo escribe y lo marca en relieve
+    en: The lift says the floor, writes it and marks it in relief
+  grupo: pe
+  porque:
+    es: Por tres sentidos.
+    en: Through three senses.
+- texto:
+    es: Todo el mundo entra por la misma puerta
+    en: Everyone goes in through the same door
+  grupo: eq
+  porque:
+    es: Nadie va por detrás.
+    en: Nobody goes round the back.
+- texto:
+    es: La web es la misma con lector y sin él
+    en: The website is the same with or without a reader
+  grupo: eq
+  porque:
+    es: No hay "versión para ciegos".
+    en: There is no "version for blind people".
+- texto:
+    es: Se puede pagar con tarjeta, con el móvil o en efectivo
+    en: You can pay by card, phone or cash
+  grupo: fl
+  porque:
+    es: Cada uno elige cómo.
+    en: Each person chooses how.
+- texto:
+    es: El grifo se abre al acercar la mano
+    en: The tap opens when a hand approaches
+  grupo: es
+  porque:
+    es: Sin fuerza.
+    en: Without strength.
+pistas:
+- es: ¿El mismo, varias maneras, varios sentidos o sin fuerza?
+  en: The same one, several ways, several senses or without strength?
+explicacion:
+  es: Los [[siete-principios|principios]] valen para un grifo y para una web.
+  en: The [[siete-principios|principles]] hold for a tap and for a website.

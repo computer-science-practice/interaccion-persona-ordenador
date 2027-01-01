@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- diseno-universal
+- nadie-es-la-media
+enunciado:
+  es: 'Diseño A: sirve sin adaptar al 90% y el 10% restante no puede usarlo de ninguna manera. Diseño
+    B: sirve sin adaptar al 85% y encaja con los productos de apoyo del otro 15%. ¿Cuál es más universal?'
+  en: 'Design A: works unadapted for 90%, and the remaining 10% cannot use it at all. Design B: works
+    unadapted for 85% and fits with the assistive products of the other 15%. Which is more universal?'
+opciones:
+- texto:
+    es: Los dos igual
+    en: Both the same
+  porque:
+    es: 'No: mira a quién dejan fuera.'
+    en: 'No: look at who is left out.'
+- texto:
+    es: 'B: no deja a nadie fuera'
+    en: 'B: it leaves nobody out'
+  correcta: true
+  porque:
+    es: Los productos de apoyo cuentan.
+    en: Assistive products count.
+- texto:
+    es: 'A: 90 es más que 85'
+    en: 'A: 90 is more than 85'
+  porque:
+    es: Pero deja fuera a una de cada diez.
+    en: But it leaves out one in ten.
+- texto:
+    es: Ninguno, porque lo universal tiene que servir al 100% sin ayuda
+    en: Neither, because universal must mean 100% without help
+  porque:
+    es: Es "en la mayor extensión posible".
+    en: It is "to the greatest extent possible".
+pistas:
+- es: Suma quién puede acabar usándolo.
+  en: Add up who ends up able to use it.
+explicacion:
+  es: El diseño universal [[diseno-universal|no excluye los productos de apoyo]].
+  en: Universal design [[diseno-universal|does not exclude assistive products]].

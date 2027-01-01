@@ -1,0 +1,7 @@
+nombre: { es: "Diseño universal", en: "Universal design" }
+tipo: definicion
+definicion:
+  es: "Diseñar desde el origen para que lo pueda usar el máximo de personas sin adaptarlo ni hacer uno especial."
+  en: "Designing from the outset so that as many people as possible can use it without adapting it or making a special one."
+alias: { es: ["diseño para todas las personas"], en: ["design for all"] }
+relacionados: [siete-principios, desde-el-principio]

@@ -1,0 +1,7 @@
+nombre: { es: "Discapacidad", en: "Disability" }
+tipo: definicion
+definicion:
+  es: "Lo que resulta cuando una persona con una limitación se encuentra con una barrera del entorno."
+  en: "What results when a person with an impairment meets a barrier in the environment."
+alias: { es: ["modelo social", "modelo médico"], en: ["social model", "medical model"] }
+relacionados: [accesibilidad, productos-de-apoyo]

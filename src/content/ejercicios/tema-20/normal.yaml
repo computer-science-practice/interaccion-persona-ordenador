@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- hablar-con-respeto
+enunciado:
+  es: ¿Qué expresión conviene evitar en un informe?
+  en: Which expression should be avoided in a report?
+opciones:
+- texto:
+    es: '"Personas con discapacidad"'
+    en: '"People with disabilities"'
+  porque:
+    es: Es la de la ley.
+    en: It is the one the law uses.
+- texto:
+    es: '"Persona que usa un lector de pantalla"'
+    en: '"A person who uses a screen reader"'
+  porque:
+    es: Dice lo que importa.
+    en: It says what matters.
+- texto:
+    es: '"Los usuarios normales"'
+    en: '"Normal users"'
+  correcta: true
+  porque:
+    es: Convierte a los demás en raros.
+    en: It makes everyone else odd.
+- texto:
+    es: '"Persona ciega"'
+    en: '"Blind person"'
+  porque:
+    es: Es correcta.
+    en: It is correct.
+pistas:
+- es: ¿Cuál deja a alguien fuera?
+  en: Which one leaves someone out?
+explicacion:
+  es: '[[hablar-con-respeto|Primero la persona]].'
+  en: '[[hablar-con-respeto|The person first]].'

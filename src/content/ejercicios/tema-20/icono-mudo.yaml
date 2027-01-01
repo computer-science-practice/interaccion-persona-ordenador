@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- como-lee-un-lector
+enunciado:
+  es: Un icono de papelera es un botón al que nadie puso nombre. ¿Qué oye Iria?
+  en: A bin icon is a button nobody gave a name to. What does Iria hear?
+opciones:
+- texto:
+    es: '"Botón"'
+    en: '"Button"'
+  correcta: true
+  porque:
+    es: Sabe qué es, no qué hace.
+    en: She knows what it is, not what it does.
+- texto:
+    es: '"Papelera"'
+    en: '"Bin"'
+  porque:
+    es: El lector no adivina el dibujo.
+    en: The reader does not guess the picture.
+- texto:
+    es: Una descripción del dibujo, con la tapa y las rayas
+    en: A description of the picture, with the lid and the lines
+  porque:
+    es: No la tiene.
+    en: It has none.
+- texto:
+    es: '"Borrar el mensaje"'
+    en: '"Delete the message"'
+  porque:
+    es: 'Ojalá: eso había que escribirlo.'
+    en: 'If only: that had to be written.'
+pistas:
+- es: De tres datos, falta el primero.
+  en: Of three pieces of information, the first is missing.
+explicacion:
+  es: '[[como-lee-un-lector|Nombre, qué es y cómo está]].'
+  en: '[[como-lee-un-lector|Name, what it is and its state]].'

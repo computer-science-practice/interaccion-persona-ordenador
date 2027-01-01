@@ -1,0 +1,22 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- diseno-universal
+- desde-el-principio
+- productos-de-apoyo
+enunciado:
+  es: Ordena lo que se intenta, de lo primero a lo último, para que nadie se quede fuera.
+  en: Put what you try in order, from first to last, so that nobody is left out.
+pasos:
+- es: Diseñar algo que sirva al máximo de gente
+  en: Design something that works for as many people as possible
+- es: Comprobar que encaja con los productos de apoyo
+  en: Check that it fits with assistive products
+- es: Hacer un ajuste para quien aún no pueda
+  en: Make an accommodation for anyone who still cannot manage
+pistas:
+- es: De lo que sirve a más a lo que sirve a una persona.
+  en: From what serves most to what serves one person.
+explicacion:
+  es: Cuanto mejor es lo primero, [[diseno-universal|menos ajustes]] hacen falta.
+  en: The better the first is, [[diseno-universal|the fewer accommodations]] are needed.

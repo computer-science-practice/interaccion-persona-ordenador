@@ -1,0 +1,84 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- hablar-con-respeto
+- oido-y-habla
+- siete-principios
+enunciado:
+  es: Pantalla de un gimnasio. Señala los tres elementos que no respetan o dejan fuera a alguien.
+  en: A gym's screen. Mark the three elements that are disrespectful or leave someone out.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Apúntate|Sign up
+  atras: true
+  fallos: true
+  partes:
+  - tipo: texto
+    id: pre
+    texto: Elige cómo quieres venir|Choose how you want to come
+  - tipo: opcion
+    id: nor
+    texto: Usuario normal|Normal user
+  - tipo: opcion
+    id: min
+    texto: Usuario especial (otra puerta)|Special user (other door)
+  - tipo: casilla
+    id: sub
+    texto: Quiero los vídeos con subtítulos|I want videos with captions
+  - tipo: boton
+    id: lla
+    texto: 'Dudas: solo por teléfono|Questions: by phone only'
+    estilo: secundario
+    ancho: 268.0
+  - tipo: boton
+    id: apu
+    texto: Apuntarme|Sign me up
+    ancho: 268.0
+problemas:
+- id: nombre
+  texto:
+    es: Trata a alguien como raro con el nombre
+    en: The name treats someone as odd
+- id: aparte
+  texto:
+    es: Manda a alguien por otro camino
+    en: It sends someone another way
+- id: una
+  texto:
+    es: Hay una sola vía, y no todos pueden usarla
+    en: There is only one way, and not everyone can use it
+elementos:
+- id: nor
+  problema: nombre
+  porque:
+    es: ¿Quién sería el anormal?
+    en: Who would be the abnormal one?
+- id: min
+  problema: aparte
+  porque:
+    es: La misma puerta para todos. Y "especial" tampoco ayuda.
+    en: The same door for everyone. And "special" does not help either.
+- id: lla
+  problema: una
+  porque:
+    es: Un chat o un correo, además.
+    en: A chat or an email as well.
+- id: pre
+  porque:
+    es: Pregunta por la actividad, no por la persona.
+    en: It asks about the activity, not the person.
+- id: sub
+  porque:
+    es: Lo pide quien quiera, sin decir por qué.
+    en: Anyone can ask for it, without saying why.
+- id: apu
+  porque:
+    es: Dice lo que hace.
+    en: It says what it does.
+pistas:
+- es: Un nombre, una puerta y un teléfono.
+  en: A name, a door and a phone.
+explicacion:
+  es: Preguntar qué necesita alguien es mejor que preguntar [[hablar-con-respeto|qué es]].
+  en: Asking what someone needs is better than asking [[hablar-con-respeto|what they are]].

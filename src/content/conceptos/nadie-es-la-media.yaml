@@ -1,0 +1,6 @@
+nombre: { es: "Nadie es la media", en: "Nobody is average" }
+tipo: ley
+definicion:
+  es: "Casi nadie está en la media en todo a la vez: se diseña para un abanico de personas."
+  en: "Hardly anyone is average in everything at once: you design for a range of people."
+relacionados: [diseno-universal, persona-y-estereotipo]

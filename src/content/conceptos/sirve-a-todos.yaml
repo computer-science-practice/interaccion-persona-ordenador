@@ -1,0 +1,6 @@
+nombre: { es: "Lo que se hace para unos sirve a muchos", en: "What is done for some helps many" }
+tipo: ley
+definicion:
+  es: "Como los rebajes de las aceras o los subtítulos."
+  en: "Like dropped kerbs or captions."
+relacionados: [para-siempre-o-un-rato]

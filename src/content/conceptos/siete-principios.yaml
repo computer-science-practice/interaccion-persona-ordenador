@@ -1,0 +1,6 @@
+nombre: { es: "Los siete principios del diseño universal", en: "The seven principles of universal design" }
+tipo: regla
+definicion:
+  es: "Uso equitativo, uso flexible, simple e intuitivo, información perceptible, tolerancia al error, poco esfuerzo físico, y tamaño y espacio."
+  en: "Equitable use, flexibility in use, simple and intuitive, perceptible information, tolerance for error, low physical effort, and size and space."
+relacionados: [diseno-universal, flexibilidad, prevenir-errores]

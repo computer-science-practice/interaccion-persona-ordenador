@@ -1,0 +1,6 @@
+nombre: { es: "Nada sobre nosotras sin nosotras", en: "Nothing about us without us" }
+tipo: regla
+definicion:
+  es: "Se diseña y se prueba con personas con discapacidad, no imitándolas."
+  en: "You design and test with people with disabilities, not by imitating them."
+relacionados: [disenar-con-ellas, no-eres-el-usuario]

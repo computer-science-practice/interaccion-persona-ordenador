@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- nada-sin-nosotras
+enunciado:
+  es: El equipo quiere saber si su web sirve a personas ciegas. ¿Qué hace bien?
+  en: The team wants to know whether their website works for blind people. What should they do?
+opciones:
+- texto:
+    es: Pedir la prueba gratis, porque a las personas ciegas les interesa
+    en: Ask for the test for free, since it is in blind people's interest
+  porque:
+    es: Es un trabajo.
+    en: It is work.
+- texto:
+    es: Cerrar los ojos en la oficina
+    en: Close their eyes in the office
+  porque:
+    es: Es su primer día.
+    en: It is their first day.
+- texto:
+    es: Preguntar a un familiar de una persona ciega
+    en: Ask a relative of a blind person
+  porque:
+    es: Cuenta lo que cree.
+    en: They tell what they think.
+- texto:
+    es: Pagar a varias personas ciegas para que la prueben
+    en: Pay several blind people to try it
+  correcta: true
+  porque:
+    es: Con su aparato y su práctica.
+    en: With their device and their practice.
+pistas:
+- es: ¿Quién sabe?
+  en: Who knows?
+explicacion:
+  es: '[[nada-sin-nosotras|Nada sobre nosotras sin nosotras]].'
+  en: '[[nada-sin-nosotras|Nothing about us without us]].'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- vista
+enunciado:
+  es: Una persona amplía la pantalla al 400% y mira el formulario, a la izquierda. El mensaje de error
+    sale arriba a la derecha. ¿Qué pasa?
+  en: A person magnifies the screen to 400% and looks at the form, on the left. The error message appears
+    at the top right. What happens?
+opciones:
+- texto:
+    es: Lo ve mejor que nadie
+    en: They see it better than anyone
+  porque:
+    es: Ve solo un trozo.
+    en: They see only a piece.
+- texto:
+    es: Lo oye
+    en: They hear it
+  porque:
+    es: Un ampliador no lo dice.
+    en: A magnifier does not say it.
+- texto:
+    es: Lo ve enseguida, porque los errores van siempre en rojo
+    en: They see it at once, because errors are always in red
+  porque:
+    es: Está fuera de la vista.
+    en: It is out of view.
+- texto:
+    es: 'No lo ve: queda fuera del trozo ampliado'
+    en: 'They do not see it: it falls outside the magnified piece'
+  correcta: true
+  porque:
+    es: El mensaje va junto al campo.
+    en: The message should go next to the field.
+pistas:
+- es: Mira por el hueco de un papel enrollado.
+  en: Look through a rolled-up sheet of paper.
+explicacion:
+  es: '[[proximidad|Cerca]] es más importante aún con [[vista|baja visión]].'
+  en: '[[proximidad|Close]] matters even more with [[vista|low vision]].'

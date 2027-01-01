@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- desde-el-principio
+- siete-principios
+enunciado:
+  es: Una tienda ofrece una "versión accesible" en otra dirección. ¿Cuál es el problema?
+  en: A shop offers an "accessible version" at another address. What is the problem?
+opciones:
+- texto:
+    es: Que es demasiado rápida
+    en: That it is too fast
+  porque:
+    es: No es un problema.
+    en: That is not a problem.
+- texto:
+    es: Ninguno, porque cada cual tiene así la suya
+    en: None, because that way everyone has their own
+  porque:
+    es: No es un uso equitativo.
+    en: That is not equitable use.
+- texto:
+    es: Suele quedarse anticuada y con menos cosas
+    en: It usually falls out of date and has fewer things
+  correcta: true
+  porque:
+    es: Y separa a la gente.
+    en: And it separates people.
+- texto:
+    es: Que las personas con discapacidad no compran por internet
+    en: That people with disabilities do not shop online
+  porque:
+    es: Claro que compran.
+    en: Of course they do.
+pistas:
+- es: ¿Quién la actualiza cuando hay rebajas?
+  en: Who updates it when there is a sale?
+explicacion:
+  es: Es [[desde-el-principio|la puerta de atrás]].
+  en: It is [[desde-el-principio|the back door]].

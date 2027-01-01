@@ -1,0 +1,32 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- para-siempre-o-un-rato
+enunciado:
+  es: Elige una barrera (por ejemplo, "hay que oír el aviso") y escribe un caso permanente, uno temporal
+    y uno del momento.
+  en: Choose a barrier (for instance, "the notice has to be heard") and write a permanent, a temporary
+    and a situational case.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 15
+  max: 60
+criterios:
+- es: Los tres casos son de la misma barrera
+  en: All three cases belong to the same barrier
+- es: Cada uno tiene su duración
+  en: Each has its duration
+- es: Son creíbles
+  en: They are believable
+ejemplo:
+  es: 'Hay que oír el aviso. Permanente: una persona sorda. Temporal: alguien con un tapón en el oído
+    hasta que vaya al médico. Del momento: quien pasa la aspiradora.'
+  en: 'The notice has to be heard. Permanent: a deaf person. Temporary: someone with a blocked ear until
+    they see the doctor. Situational: whoever is vacuuming.'
+pistas:
+- es: Siempre, unos días, un rato.
+  en: Always, a few days, a while.
+explicacion:
+  es: Con un aviso que también se vea, los tres se enteran.
+  en: With a notice that can also be seen, all three find out.

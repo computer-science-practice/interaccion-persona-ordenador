@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- discapacidad
+enunciado:
+  es: '"El problema es que el formulario solo se puede rellenar con ratón." ¿Qué modelo es?'
+  en: '"The problem is that the form can only be filled in with a mouse." Which model is this?'
+opciones:
+- texto:
+    es: El médico
+    en: The medical one
+  porque:
+    es: Diría que el problema es la mano.
+    en: It would say the problem is the hand.
+- texto:
+    es: 'Ninguno: es una queja de alguien que no sabe usar el ratón'
+    en: 'None: it is a complaint by someone who cannot use a mouse'
+  porque:
+    es: Habla de una barrera.
+    en: It is about a barrier.
+- texto:
+    es: El social
+    en: The social one
+  correcta: true
+  porque:
+    es: La barrera está en el formulario.
+    en: The barrier is in the form.
+- texto:
+    es: El mental
+    en: The mental one
+  porque:
+    es: Eso es otra cosa, del tema 7.
+    en: That is something else, from topic 7.
+pistas:
+- es: ¿Qué hay que arreglar según la frase?
+  en: What needs fixing according to the sentence?
+explicacion:
+  es: El [[discapacidad|modelo social]] señala lo que podemos cambiar.
+  en: The [[discapacidad|social model]] points to what we can change.

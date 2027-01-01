@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- desde-el-principio
+- hablar-con-respeto
+enunciado:
+  es: Una web pregunta al entrar "¿Tiene alguna discapacidad? ¿Cuál?" para "adaptarse". ¿Qué sería mejor?
+  en: On entry a website asks "Do you have a disability? Which?" in order to "adapt". What would be better?
+opciones:
+- texto:
+    es: Pedir además el certificado, para estar del todo seguros
+    en: Asking for the certificate as well, to be quite sure
+  porque:
+    es: Muchísimo peor.
+    en: Far worse.
+- texto:
+    es: Preguntarlo al final
+    en: Asking at the end
+  porque:
+    es: Sigue siendo un dato de salud que no hace falta.
+    en: It is still unnecessary health data.
+- texto:
+    es: Hacer obligatoria la respuesta
+    en: Making the answer compulsory
+  porque:
+    es: Peor.
+    en: Worse.
+- texto:
+    es: Hacerla accesible para todos y ofrecer ajustes sin preguntar por qué
+    en: Making it accessible for everyone and offering settings without asking why
+  correcta: true
+  porque:
+    es: No hace falta un dato de salud.
+    en: No health data is needed.
+pistas:
+- es: ¿Necesitas saber qué tiene, o qué tamaño de letra quiere?
+  en: Do you need to know what they have, or what text size they want?
+explicacion:
+  es: Se pregunta [[pedir-lo-justo|lo justo]].
+  en: You ask only for [[pedir-lo-justo|what is needed]].

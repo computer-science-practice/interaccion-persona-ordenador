@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- discapacidad
+enunciado:
+  es: Según la Organización Mundial de la Salud, ¿qué parte de la población vive con una discapacidad
+    importante?
+  en: According to the World Health Organization, what share of the population lives with a significant
+    disability?
+opciones:
+- texto:
+    es: La mitad
+    en: Half
+  porque:
+    es: Menos.
+    en: Fewer.
+- texto:
+    es: Una de cada seis personas
+    en: One in six people
+  correcta: true
+  porque:
+    es: Unos 1300 millones.
+    en: Some 1.3 billion.
+- texto:
+    es: Una de cada cien
+    en: One in a hundred
+  porque:
+    es: Más.
+    en: More.
+- texto:
+    es: Una de cada mil
+    en: One in a thousand
+  porque:
+    es: Muchísimas más.
+    en: Far more.
+pistas:
+- es: No es un grupo pequeño.
+  en: It is not a small group.
+explicacion:
+  es: En una clase de treinta, [[discapacidad|unas cinco]].
+  en: In a class of thirty, [[discapacidad|about five]].

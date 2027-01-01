@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sirve-a-todos
+enunciado:
+  es: ¿Qué enseña el ejemplo del rebaje de las aceras?
+  en: What does the dropped kerb example teach?
+opciones:
+- texto:
+    es: Que hay que quitar las aceras
+    en: That pavements should be removed
+  porque:
+    es: No.
+    en: No.
+- texto:
+    es: Que la accesibilidad solo sirve en la calle
+    en: That accessibility is only useful in the street
+  porque:
+    es: También en la pantalla.
+    en: On screen too.
+- texto:
+    es: Lo que se hace para unas personas suele servir a muchas más
+    en: What is done for some people usually helps many more
+  correcta: true
+  porque:
+    es: Carritos, maletas, bicis.
+    en: Prams, suitcases, bikes.
+- texto:
+    es: Que solo vale la pena hacer lo que vaya a usar mucha gente
+    en: That only what many will use is worth doing
+  porque:
+    es: Vale la pena aunque sea una persona.
+    en: It is worth it even for one person.
+pistas:
+- es: ¿Quién lo usa hoy?
+  en: Who uses it today?
+explicacion:
+  es: Como los [[sirve-a-todos|subtítulos]] en el metro.
+  en: Like [[sirve-a-todos|captions]] on the underground.

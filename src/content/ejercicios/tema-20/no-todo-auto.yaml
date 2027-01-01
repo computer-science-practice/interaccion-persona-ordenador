@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- productos-de-apoyo
+- diseno-universal
+enunciado:
+  es: 'Un fabricante dice: "Ya existen lectores de pantalla, así que nuestra web no tiene que hacer nada".
+    ¿Qué se le contesta?'
+  en: 'A manufacturer says: "Screen readers already exist, so our website doesn''t have to do anything".
+    What do you answer?'
+opciones:
+- texto:
+    es: El lector solo puede decir lo que la web le da
+    en: The reader can only say what the website gives it
+  correcta: true
+  porque:
+    es: Sin nombres ni títulos, no hay nada que leer.
+    en: Without names and headings, there is nothing to read.
+- texto:
+    es: Que entonces tiene que fabricar su propio lector de pantalla
+    en: That then they must make their own screen reader
+  porque:
+    es: 'No hace falta: encajar con el que hay.'
+    en: 'No need: fit with the existing ones.'
+- texto:
+    es: Tiene razón
+    en: They are right
+  porque:
+    es: Apoyo y diseño van juntos.
+    en: Assistance and design go together.
+- texto:
+    es: Que los lectores de pantalla están prohibidos en las tiendas
+    en: That screen readers are banned in shops
+  porque:
+    es: No.
+    en: No.
+pistas:
+- es: Unas gafas no sirven si la hoja está en blanco.
+  en: Glasses are no use if the page is blank.
+explicacion:
+  es: 'Se [[diseno-universal|baja la barrera]] y se suman capacidades: las dos cosas.'
+  en: 'You [[diseno-universal|lower the barrier]] and add abilities: both.'

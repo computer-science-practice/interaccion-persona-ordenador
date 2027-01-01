@@ -59,7 +59,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 ### Diseñar para todos
 
-20. Diversidad y diseño universal
+20. [Diversidad y diseño universal](temario/tema-20/) · [resumen](resumen/tema-20/) · [ejercicios](ejercicios/tema-20/) · [examen](ejercicios/tema-20/examen/)
 21. Las normas de accesibilidad
 22. Revisar la accesibilidad de una web
 

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- siete-principios
+enunciado:
+  es: 'Un quiosco tiene una pantalla perfecta: clara, sencilla, con sonido y con texto. Está a 1,80 m
+    del suelo y detrás de un escalón. ¿Qué principio falla?'
+  en: 'A kiosk has a perfect screen: clear, simple, with sound and text. It is 1.80 m off the ground,
+    behind a step. Which principle fails?'
+opciones:
+- texto:
+    es: Tamaño y espacio para acercarse y usarlo
+    en: Size and space for approach and use
+  correcta: true
+  porque:
+    es: No se llega.
+    en: It cannot be reached.
+- texto:
+    es: Información perceptible
+    en: Perceptible information
+  porque:
+    es: Esa está bien.
+    en: That one is fine.
+- texto:
+    es: Simple e intuitivo
+    en: Simple and intuitive
+  porque:
+    es: También.
+    en: That one too.
+- texto:
+    es: Tolerancia al error, porque alguien se podría tropezar con el escalón
+    en: Tolerance for error, because someone could trip over the step
+  porque:
+    es: Va de equivocarse al usarlo; lo que falla es llegar.
+    en: That is about mistakes in using it; what fails is reaching it.
+pistas:
+- es: ¿Dónde está la barrera?
+  en: Where is the barrier?
+explicacion:
+  es: Hay que [[siete-principios|llegar]] antes de leer.
+  en: You have to [[siete-principios|get there]] before reading.

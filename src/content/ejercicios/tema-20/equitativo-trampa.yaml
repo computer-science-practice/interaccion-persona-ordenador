@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- siete-principios
+- desde-el-principio
+enunciado:
+  es: Una web tiene un botón "Soy una persona ciega" que lleva a una página solo con texto. La página
+    funciona muy bien con lector. ¿Qué principio incumple?
+  en: A website has an "I am a blind person" button leading to a text-only page. The page works very well
+    with a reader. Which principle does it break?
+opciones:
+- texto:
+    es: Ninguno, ya que funciona bien con el lector de pantalla
+    en: None, since it works well with the screen reader
+  porque:
+    es: Funciona, pero aparte.
+    en: It works, but apart.
+- texto:
+    es: Poco esfuerzo físico
+    en: Low physical effort
+  porque:
+    es: No es lo que falla.
+    en: That is not what fails.
+- texto:
+    es: Uso equitativo
+    en: Equitable use
+  correcta: true
+  porque:
+    es: Separa a la gente y obliga a decir algo privado.
+    en: It separates people and forces them to reveal something private.
+- texto:
+    es: Simple e intuitivo
+    en: Simple and intuitive
+  porque:
+    es: La página se entiende.
+    en: The page is understandable.
+pistas:
+- es: ¿Por qué tendría que decirlo?
+  en: Why should they have to say so?
+explicacion:
+  es: El [[siete-principios|primero]] pide la misma manera para todos, sin señalar a nadie.
+  en: The [[siete-principios|first]] asks for the same way for everyone, without singling anyone out.

@@ -1,0 +1,68 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- nadie-es-la-media
+- comprension
+- vista
+- oido-y-habla
+enunciado:
+  es: Diseña la pantalla de llamada de una sala de espera ("Turno 42, consulta 3") para una persona ciega,
+    una sorda, una con demencia leve y una niña de seis años. Explica dónde chocan sus necesidades y qué
+    decides.
+  en: Design the calling screen of a waiting room ("Number 42, room 3") for a blind person, a deaf person,
+    someone with mild dementia and a six-year-old girl. Explain where their needs clash and what you decide.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 250
+criterios:
+- es: Piensa en las cuatro personas
+  en: Considers all four people
+- es: Encuentra al menos un choque
+  en: Finds at least one clash
+- es: Lo resuelve sin dejar fuera a nadie
+  en: Resolves it without leaving anyone out
+- es: Dice cómo lo comprobaría
+  en: Says how they would check it
+ejemplo:
+  es: 'Lo básico sirve a las cuatro: el turno se ve muy grande y se dice en voz alta a la vez. La pantalla
+    enseña una sola cosa: "42 → Consulta 3", y la puerta 3 tiene el mismo color y el mismo dibujo, un
+    árbol. La niña busca el árbol; quien tiene demencia sigue una línea de ese color en el suelo.
+
+    Primer choque: la persona ciega necesita oír el aviso, mejor dos veces; a la persona con demencia
+    el ruido constante la altera. Decido una voz tranquila, sin música ni timbre antes, y que se repita
+    solo si nadie entra en medio minuto.
+
+    Segundo choque: el número es más privado, pero a la persona con demencia se le olvida que es el 42.
+    Dejo el número en la pantalla y le doy al llegar un papel grande con su número y el árbol, y quien
+    la acompaña recibe también un mensaje.
+
+    La persona sorda puede estar mirando a otro lado: si quiere, el mismo mensaje le hace vibrar el móvil.
+
+    Lo probaría una mañana de verdad, con las cuatro y con la sala llena, mirando cuánto tarda cada una
+    en levantarse y si va a la puerta que toca. Si alguien del personal tiene que salir a buscarlas, no
+    funciona todavía.'
+  en: 'The basics serve all four: the number is shown very large and said aloud at the same time. The
+    screen shows a single thing: "42 → Room 3", and door 3 has the same colour and the same picture, a
+    tree. The girl looks for the tree; the person with dementia follows a line of that colour on the floor.
+
+    First clash: the blind person needs to hear the call, ideally twice; constant noise upsets the person
+    with dementia. I choose a calm voice, with no music or bell beforehand, repeated only if nobody goes
+    in within half a minute.
+
+    Second clash: a number is more private, but the person with dementia forgets they are number 42. I
+    keep the number on the screen and on arrival give them a large piece of paper with their number and
+    the tree, and whoever is with them gets a message too.
+
+    The deaf person may be looking elsewhere: if they wish, the same message makes their phone vibrate.
+
+    I would test it on a real morning, with all four and a full room, watching how long each takes to
+    get up and whether they go to the right door. If a member of staff has to come out and fetch them,
+    it does not work yet.'
+pistas:
+- es: ¿Qué le viene bien a una y mal a otra?
+  en: What suits one and not another?
+explicacion:
+  es: Los choques se resuelven con volumen, momento y opciones, no eligiendo a una.
+  en: The clashes are settled with volume, timing and options, not by choosing one person.

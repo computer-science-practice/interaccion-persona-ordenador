@@ -1,0 +1,6 @@
+nombre: { es: "Permanente, temporal o del momento", en: "Permanent, temporary or situational" }
+tipo: definicion
+definicion:
+  es: "La misma barrera afecta a quien la encuentra siempre, a quien la encuentra unas semanas y a quien la encuentra un rato."
+  en: "The same barrier affects those who always meet it, those who meet it for some weeks and those who meet it for a while."
+relacionados: [discapacidad, contexto-movil]

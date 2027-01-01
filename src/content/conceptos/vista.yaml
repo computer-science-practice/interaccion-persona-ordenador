@@ -1,0 +1,6 @@
+nombre: { es: "Diseñar para la vista", en: "Designing for sight" }
+tipo: regla
+definicion:
+  es: "Que funcione con lector y teclado, que se pueda ampliar y que el color no vaya solo."
+  en: "It should work with a reader and keyboard, be enlargeable and not rely on colour alone."
+relacionados: [como-lee-un-lector, contraste, color-nunca-solo]

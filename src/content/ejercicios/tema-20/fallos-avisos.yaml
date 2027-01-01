@@ -1,0 +1,79 @@
+tipo: encontrar-fallos
+dificultad: media
+conceptos:
+- como-lee-un-lector
+- movimiento
+- comprension
+enunciado:
+  es: Pantalla de una farmacia. Señala los tres elementos con una barrera.
+  en: A chemist's screen. Mark the three elements with a barrier.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Tu receta|Your prescription
+  atras: true
+  fallos: true
+  medidas: true
+  partes:
+  - tipo: texto
+    id: rec
+    texto: Ibuprofeno, 1 caja|Ibuprofen, 1 box
+  - tipo: icono
+    id: pap
+    icono: papelera
+    alto: 44.0
+    ancho: 44.0
+  - tipo: mensaje
+    id: tie
+    texto: Te quedan 30 segundos para terminar.|You have 30 seconds left to finish.
+    estilo: aviso
+  - tipo: boton
+    id: con
+    texto: Mantén pulsado 5 s y pide|Hold 5 s to order
+    ancho: 268.0
+  - tipo: enlace
+    id: tel
+    texto: Chat o teléfono de ayuda|Help by chat or phone
+problemas:
+- id: nombre
+  texto:
+    es: 'Botón sin nombre: el lector solo dirá "botón"'
+    en: 'Nameless button: the reader will only say "button"'
+- id: prisa
+  texto:
+    es: Mete prisa sin necesidad
+    en: It rushes people unnecessarily
+- id: esfuerzo
+  texto:
+    es: Pide un esfuerzo físico que se puede evitar
+    en: It asks for avoidable physical effort
+elementos:
+- id: pap
+  problema: nombre
+  porque:
+    es: '"Quitar el ibuprofeno".'
+    en: '"Remove the ibuprofen".'
+- id: tie
+  problema: prisa
+  porque:
+    es: Una receta no caduca en medio minuto.
+    en: A prescription does not expire in half a minute.
+- id: con
+  problema: esfuerzo
+  porque:
+    es: Con temblor no se aguanta. Un toque y confirmar.
+    en: It cannot be held with a tremor. One touch and a confirmation.
+- id: rec
+  porque:
+    es: Dice qué y cuánto.
+    en: It says what and how much.
+- id: tel
+  porque:
+    es: Dos maneras de pedir ayuda.
+    en: Two ways of asking for help.
+pistas:
+- es: Iria, alguien que lee despacio y alguien a quien le tiembla la mano.
+  en: Iria, someone who reads slowly and someone with a shaky hand.
+explicacion:
+  es: Cada elemento deja fuera [[discapacidad|a alguien distinto]].
+  en: Each element leaves out [[discapacidad|someone different]].

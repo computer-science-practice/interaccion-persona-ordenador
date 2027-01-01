@@ -1,0 +1,6 @@
+nombre: { es: "Diseñar para la comprensión", en: "Designing for understanding" }
+tipo: regla
+definicion:
+  es: "Frases cortas, un paso cada vez, nada que parpadee ni que haya que recordar."
+  en: "Short sentences, one step at a time, nothing blinking and nothing to remember."
+relacionados: [lenguaje-claro, carga-cognitiva]

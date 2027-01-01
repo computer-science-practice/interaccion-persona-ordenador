@@ -1,0 +1,6 @@
+nombre: { es: "Hacerse mayor", en: "Getting older" }
+tipo: ley
+definicion:
+  es: "Con la edad se juntan varios cambios pequeños; lo que cuenta es lo que viene de serie."
+  en: "Age brings together several small changes; what counts is what comes as standard."
+relacionados: [medidas-del-texto, vista]

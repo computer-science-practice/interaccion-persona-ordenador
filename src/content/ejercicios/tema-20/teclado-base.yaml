@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- movimiento
+- productos-de-apoyo
+enunciado:
+  es: ¿Por qué hacer que todo funcione con teclado ayuda también a quien no usa teclado?
+  en: Why does making everything work with a keyboard also help those who do not use one?
+opciones:
+- texto:
+    es: Porque así todo el mundo acaba por aprender mecanografía
+    en: Because that way everyone ends up learning to type
+  porque:
+    es: No es el fin.
+    en: That is not the aim.
+- texto:
+    es: Porque el teclado es más bonito
+    en: Because the keyboard is prettier
+  porque:
+    es: No.
+    en: No.
+- texto:
+    es: Porque la ley prohíbe los ratones
+    en: Because the law forbids mice
+  porque:
+    es: No.
+    en: No.
+- texto:
+    es: Porque los pulsadores y otros aparatos se apoyan en lo mismo
+    en: Because switches and other devices rely on the same thing
+  correcta: true
+  porque:
+    es: Mandan las mismas órdenes.
+    en: They send the same commands.
+pistas:
+- es: ¿Qué le llega al ordenador cuando se aprieta un pulsador?
+  en: What reaches the computer when a switch is pressed?
+explicacion:
+  es: El teclado es [[movimiento|la puerta]] por la que entran muchos.
+  en: The keyboard is [[movimiento|the door]] many come in through.

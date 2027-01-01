@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- desde-el-principio
+enunciado:
+  es: ¿Cuál es un ajuste razonable y no diseño universal?
+  en: Which is a reasonable accommodation and not universal design?
+opciones:
+- texto:
+    es: Hacer todos los exámenes con letra clara
+    en: Making all exams in clear type
+  porque:
+    es: Es para todos, desde el principio.
+    en: That is for everyone, from the start.
+- texto:
+    es: Construir la escuela nueva entera sin un solo escalón
+    en: Building the whole new school without a single step
+  porque:
+    es: Desde el origen.
+    en: From the outset.
+- texto:
+    es: Dar a una alumna concreta el examen en braille
+    en: Giving a particular pupil the exam in braille
+  correcta: true
+  porque:
+    es: Es para una persona y un caso.
+    en: It is for one person and one case.
+- texto:
+    es: Poner subtítulos en todos los vídeos
+    en: Putting captions on all videos
+  porque:
+    es: Para todos.
+    en: For everyone.
+pistas:
+- es: ¿Cuál se hace cuando alguien lo necesita?
+  en: Which is done when someone needs it?
+explicacion:
+  es: 'Los dos hacen falta: uno [[desde-el-principio|completa]] al otro.'
+  en: 'Both are needed: one [[desde-el-principio|completes]] the other.'

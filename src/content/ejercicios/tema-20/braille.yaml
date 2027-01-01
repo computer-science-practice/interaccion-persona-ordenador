@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- productos-de-apoyo
+enunciado:
+  es: ¿Cómo se llama el aparato que escribe en puntos que suben y bajan lo que hay en la pantalla?
+  en: What is the device that writes what is on the screen in rising and falling dots called?
+respuestas:
+  es:
+  - línea braille
+  - linea braille
+  - una línea braille
+  - pantalla braille
+  en:
+  - braille display
+  - a braille display
+  - braille line
+  - refreshable braille display
+pistas:
+- es: Se lee con los dedos.
+  en: It is read with the fingers.
+explicacion:
+  es: La [[productos-de-apoyo|línea braille]] permite leer en silencio y revisar letra a letra.
+  en: A [[productos-de-apoyo|braille display]] lets you read in silence and check letter by letter.

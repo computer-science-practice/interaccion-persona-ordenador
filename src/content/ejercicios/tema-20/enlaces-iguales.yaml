@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- como-lee-un-lector
+enunciado:
+  es: Una web de noticias tiene diez enlaces "Leer más". Iria pide la lista de enlaces. ¿Qué arregla el
+    problema?
+  en: A news website has ten "Read more" links. Iria asks for the list of links. What solves the problem?
+opciones:
+- texto:
+    es: 'Numerarlos: "Leer más 1", "Leer más 2"'
+    en: 'Numbering them: "Read more 1", "Read more 2"'
+  porque:
+    es: Sigue sin saber de qué.
+    en: She still does not know what about.
+- texto:
+    es: Que cada enlace diga de qué noticia es
+    en: Each link saying which story it belongs to
+  correcta: true
+  porque:
+    es: Se entiende fuera de su sitio.
+    en: It is understood out of context.
+- texto:
+    es: Quitar la mitad, para que la lista que tiene que oír sea más corta
+    en: Removing half, so that the list she has to hear is shorter
+  porque:
+    es: Faltarían noticias.
+    en: Stories would be missing.
+- texto:
+    es: Ponerlos en negrita
+    en: Putting them in bold
+  porque:
+    es: No se oye.
+    en: It cannot be heard.
+pistas:
+- es: Léelos uno detrás de otro, sin nada más.
+  en: Read them one after another, with nothing else.
+explicacion:
+  es: 'El lector [[como-lee-un-lector|salta]]: cada cosa tiene que entenderse sola.'
+  en: 'The reader [[como-lee-un-lector|jumps]]: each thing has to be understood on its own.'

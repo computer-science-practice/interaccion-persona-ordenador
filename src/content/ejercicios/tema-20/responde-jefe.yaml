@@ -1,0 +1,45 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- desde-el-principio
+- sirve-a-todos
+- nada-sin-nosotras
+enunciado:
+  es: 'Te dicen: "La accesibilidad, al final, si sobra tiempo". Contesta en un párrafo que pueda convencer.'
+  en: 'You are told: "Accessibility at the end, if there''s time left". Answer in a paragraph that could
+    persuade.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 60
+  max: 150
+criterios:
+- es: Explica por qué al final cuesta más
+  en: Explains why it costs more at the end
+- es: Da un ejemplo del propio proyecto
+  en: Gives an example from the project itself
+- es: Habla de derechos, no solo de dinero
+  en: Speaks of rights, not just money
+- es: Propone algo concreto para esta semana
+  en: Suggests something specific for this week
+ejemplo:
+  es: 'Si lo dejamos para el final, no sobrará tiempo, y además saldrá más caro. Ahora poner nombre a
+    los iconos son diez minutos; cuando haya noventa pantallas, serán dos semanas. Lo mismo con el calendario
+    que se arrastra: hoy es un dibujo y se cambia con un lápiz. Hay algo más importante: quien usa un
+    lector de pantalla tiene derecho a pedir su cita como los demás, y la ley lo exige. Os propongo algo
+    pequeño: que esta semana hagamos solo la pantalla de pedir cita, que funcione con teclado y con letra
+    grande, y que el jueves la pruebe una persona que usa lector. Si nos retrasa más de un día, lo volvemos
+    a hablar.'
+  en: 'If we leave it to the end, there won''t be time left, and it will also cost more. Naming the icons
+    now takes ten minutes; when there are ninety screens, it will be two weeks. The same with the calendar
+    you drag: today it is a drawing and is changed with a pencil. There is something more important: someone
+    who uses a screen reader has a right to book their appointment like everyone else, and the law requires
+    it. I suggest something small: this week let''s do only the booking screen, working with the keyboard
+    and large text, and on Thursday have someone who uses a reader test it. If it delays us by more than
+    a day, we''ll talk again.'
+pistas:
+- es: ¿Qué cuesta hoy diez minutos y mañana dos semanas?
+  en: What takes ten minutes today and two weeks tomorrow?
+explicacion:
+  es: Acaba con un plan pequeño que es difícil rechazar.
+  en: It ends with a small plan that is hard to refuse.

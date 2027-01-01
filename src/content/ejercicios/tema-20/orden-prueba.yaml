@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- nada-sin-nosotras
+- desde-el-principio
+enunciado:
+  es: Ordena cómo cuidar la accesibilidad en un proyecto.
+  en: Put the ways of looking after accessibility in a project in order.
+pasos:
+- es: Hablar con personas con discapacidad sobre lo que necesitan
+  en: Talk to people with disabilities about what they need
+- es: Dibujar pantallas pensando en teclado, lector y letra grande
+  en: Draw screens with keyboard, reader and large text in mind
+- es: Programar una parte y probarla con ellas
+  en: Program a part and test it with them
+- es: Publicar
+  en: Publish
+- es: Atender a quien avise de una barrera
+  en: Deal with anyone who reports a barrier
+pistas:
+- es: Ninguna fase se queda sin ella.
+  en: No phase goes without it.
+explicacion:
+  es: La accesibilidad no es [[desde-el-principio|el último paso]].
+  en: Accessibility is not [[desde-el-principio|the last step]].

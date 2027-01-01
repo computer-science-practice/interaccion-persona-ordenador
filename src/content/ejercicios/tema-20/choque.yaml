@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- nadie-es-la-media
+- diseno-universal
+enunciado:
+  es: A una persona le ayuda la letra blanca sobre fondo negro. A otra, con dislexia, ese contraste le
+    hace bailar las letras. ¿Qué se hace?
+  en: White text on black helps one person. For another, with dyslexia, that contrast makes the letters
+    dance. What do you do?
+opciones:
+- texto:
+    es: Nada, porque está claro que no se puede diseñar para todos
+    en: Nothing, since clearly you cannot design for everyone
+  porque:
+    es: Se puede ajustar.
+    en: It can be adjusted.
+- texto:
+    es: Hacer caso a la primera
+    en: Listen to the first one
+  porque:
+    es: Deja fuera a la otra.
+    en: It leaves the other out.
+- texto:
+    es: Gris sobre gris, que es la media
+    en: Grey on grey, which is the average
+  porque:
+    es: Mal para las dos.
+    en: Bad for both.
+- texto:
+    es: Dejar elegir, con un punto de partida que sirva a la mayoría
+    en: Let people choose, with a starting point that works for most
+  correcta: true
+  porque:
+    es: Como el asiento que se ajusta.
+    en: Like the adjustable seat.
+pistas:
+- es: Recuerda la cabina.
+  en: Remember the cockpit.
+explicacion:
+  es: Cuando las necesidades [[nadie-es-la-media|chocan]], la salida es la flexibilidad.
+  en: When needs [[nadie-es-la-media|clash]], the way out is flexibility.

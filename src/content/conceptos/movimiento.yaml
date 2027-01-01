@@ -1,0 +1,6 @@
+nombre: { es: "Diseñar para el movimiento", en: "Designing for movement" }
+tipo: regla
+definicion:
+  es: "Botones grandes y separados, todo con teclado, sin prisa."
+  en: "Large, well-separated buttons, everything by keyboard, no rush."
+relacionados: [ley-de-fitts, donde-se-toca]

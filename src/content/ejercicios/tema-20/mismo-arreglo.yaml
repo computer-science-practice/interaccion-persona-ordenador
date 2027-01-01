@@ -1,0 +1,70 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- para-siempre-o-un-rato
+- movimiento
+- comprension
+- vista
+enunciado:
+  es: ¿Qué barrera quita cada arreglo?
+  en: Which barrier does each fix remove?
+grupos:
+- id: vi
+  nombre:
+    es: De la vista
+    en: Sight
+- id: oi
+  nombre:
+    es: Del oído
+    en: Hearing
+- id: mv
+  nombre:
+    es: Del movimiento
+    en: Movement
+- id: co
+  nombre:
+    es: De la comprensión
+    en: Understanding
+elementos:
+- texto:
+    es: Que el formulario no caduque a los dos minutos
+    en: The form not expiring after two minutes
+  grupo: mv
+  porque:
+    es: Quien escribe despacio llega.
+    en: Slow typists make it.
+- texto:
+    es: Un botón "Subir" además de arrastrar
+    en: A "Move up" button as well as dragging
+  grupo: mv
+  porque:
+    es: No hace falta arrastrar.
+    en: No dragging needed.
+- texto:
+    es: '"Trae el DNI" en vez de "Persónese debidamente identificado"'
+    en: '"Bring your ID" instead of "Attend duly identified"'
+  grupo: co
+  porque:
+    es: Se entiende.
+    en: It is understandable.
+- texto:
+    es: Un aviso que parpadea una vez cuando llaman a la puerta
+    en: A light that flashes once when the doorbell rings
+  grupo: oi
+  porque:
+    es: El timbre se ve.
+    en: The bell can be seen.
+- texto:
+    es: Un texto que dice lo que enseña la gráfica
+    en: Text saying what the chart shows
+  grupo: vi
+  porque:
+    es: Se oye o se amplía.
+    en: It can be heard or enlarged.
+pistas:
+- es: ¿Qué ya no hace falta poder hacer?
+  en: What is it no longer necessary to be able to do?
+explicacion:
+  es: El último ayuda también a la [[comprension|comprensión]], pero quien más lo nota es quien escribe
+    con un pulsador.
+  en: The last also helps [[comprension|understanding]], but those who write with a switch notice it most.

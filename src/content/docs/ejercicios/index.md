@@ -42,3 +42,7 @@ En los exámenes salen dos, al final, y tampoco cuentan.
 17. [Personas, escenarios y recorridos](tema-17/) · [examen](tema-17/examen/)
 18. [Tareas y flujos](tema-18/) · [examen](tema-18/examen/)
 19. [Prototipos](tema-19/) · [examen](tema-19/examen/)
+
+## Diseñar para todos
+
+20. [Diversidad y diseño universal](tema-20/) · [examen](tema-20/examen/)

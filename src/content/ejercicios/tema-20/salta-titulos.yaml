@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- como-lee-un-lector
+enunciado:
+  es: Una página tiene un solo título y veinte apartados, cuyos nombres están en letra grande pero no
+    marcados como títulos. ¿Qué le pasa a Iria?
+  en: A page has a single heading and twenty sections whose names are in large type but not marked as
+    headings. What happens to Iria?
+opciones:
+- texto:
+    es: No puede entrar
+    en: She cannot get in
+  porque:
+    es: Entra, pero se pierde.
+    en: She gets in, but is lost.
+- texto:
+    es: No puede saltar de apartado en apartado
+    en: She cannot jump from section to section
+  correcta: true
+  porque:
+    es: Para el lector es un texto seguido.
+    en: For the reader it is continuous text.
+- texto:
+    es: Nada, porque el lector se fija en el tamaño de la letra
+    en: Nothing, because the reader looks at the size of the type
+  porque:
+    es: No lo hace.
+    en: It does not.
+- texto:
+    es: Oye los títulos más altos
+    en: She hears the headings louder
+  porque:
+    es: No.
+    en: No.
+pistas:
+- es: '¿Quién sabe que son títulos: la vista o el código?'
+  en: 'Who knows they are headings: the eye or the code?'
+explicacion:
+  es: '[[como-lee-un-lector|Parecer]] un título no es serlo.'
+  en: '[[como-lee-un-lector|Looking]] like a heading is not being one.'

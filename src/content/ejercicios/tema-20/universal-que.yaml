@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diseno-universal
+enunciado:
+  es: ¿Qué es el diseño universal?
+  en: What is universal design?
+opciones:
+- texto:
+    es: Usar en todos los países del mundo los mismos colores y letras
+    en: Using the same colours and type in every country
+  porque:
+    es: No.
+    en: No.
+- texto:
+    es: Traducir la web a todos los idiomas
+    en: Translating the website into every language
+  porque:
+    es: Ayuda a algunos, pero no es esto.
+    en: It helps some, but that is not it.
+- texto:
+    es: Hacer una versión para cada discapacidad
+    en: Making a version for each disability
+  porque:
+    es: Es lo contrario.
+    en: That is the opposite.
+- texto:
+    es: Diseñar para que lo use el máximo de gente sin adaptarlo
+    en: Designing so that as many people as possible can use it without adapting it
+  correcta: true
+  porque:
+    es: Desde el origen.
+    en: From the outset.
+pistas:
+- es: Uno para muchos, no muchos unos.
+  en: One for many, not many ones.
+explicacion:
+  es: Lo [[diseno-universal|especial]] se intenta que no haga falta.
+  en: The aim is for nothing [[diseno-universal|special]] to be needed.

@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- discapacidad
+enunciado:
+  es: ¿Qué modelo hay detrás de cada frase?
+  en: Which model is behind each sentence?
+grupos:
+- id: me
+  nombre:
+    es: Médico
+    en: Medical
+- id: so
+  nombre:
+    es: Social
+    en: Social
+elementos:
+- texto:
+    es: '"Nadie subtituló la charla"'
+    en: '"Nobody captioned the talk"'
+  grupo: so
+  porque:
+    es: Una barrera que se pudo evitar.
+    en: A barrier that could have been avoided.
+- texto:
+    es: '"El programa no deja agrandar la letra"'
+    en: '"The program doesn''t let you enlarge the text"'
+  grupo: so
+  porque:
+    es: El problema, en el programa.
+    en: The problem is in the program.
+- texto:
+    es: '"Cuando se cure podrá usar la máquina"'
+    en: '"Once he''s cured he''ll be able to use the machine"'
+  grupo: me
+  porque:
+    es: Espera que cambie la persona.
+    en: It expects the person to change.
+- texto:
+    es: '"Con esa vista no puede trabajar de administrativa"'
+    en: '"With that eyesight she can''t work in an office"'
+  grupo: me
+  porque:
+    es: El problema, en ella.
+    en: The problem is in her.
+- texto:
+    es: '"Nos falta un plano que se pueda tocar"'
+    en: '"We''re missing a map that can be touched"'
+  grupo: so
+  porque:
+    es: Falta algo en el entorno.
+    en: Something is missing in the environment.
+pistas:
+- es: ¿Quién tiene que cambiar según la frase?
+  en: Who has to change according to the sentence?
+explicacion:
+  es: Quien diseña trabaja con lo que el [[discapacidad|modelo social]] señala.
+  en: Designers work with what the [[discapacidad|social model]] points to.

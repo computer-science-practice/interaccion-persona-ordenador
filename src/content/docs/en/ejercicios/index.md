@@ -42,3 +42,7 @@ Exams include two of them, at the end, and they do not count either.
 17. [Personas, scenarios and journeys](tema-17/) · [exam](tema-17/examen/)
 18. [Tasks and flows](tema-18/) · [exam](tema-18/examen/)
 19. [Prototypes](tema-19/) · [exam](tema-19/examen/)
+
+## Designing for everyone
+
+20. [Diversity and universal design](tema-20/) · [exam](tema-20/examen/)

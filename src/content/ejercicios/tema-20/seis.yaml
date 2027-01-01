@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- discapacidad
+enunciado:
+  es: En un pueblo de 600 habitantes, si se cumple la proporción mundial de una de cada seis, ¿cuántas
+    personas viven con una discapacidad importante? Escribe solo el número.
+  en: In a village of 600, if the world proportion of one in six holds, how many people live with a significant
+    disability? Write only the number.
+respuestas:
+  es:
+  - '100'
+  - 100 personas
+  en:
+  - '100'
+  - 100 people
+pistas:
+- es: 600 entre 6.
+  en: 600 divided by 6.
+explicacion:
+  es: 'Cien vecinos: no es un [[discapacidad|caso raro]].'
+  en: 'A hundred neighbours: it is not a [[discapacidad|rare case]].'

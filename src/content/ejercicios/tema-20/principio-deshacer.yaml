@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- siete-principios
+enunciado:
+  es: Un botón "Deshacer", ¿a qué principio responde?
+  en: Which principle does an "Undo" button respond to?
+opciones:
+- texto:
+    es: Uso equitativo
+    en: Equitable use
+  porque:
+    es: Va de que sea el mismo para todos.
+    en: That is about it being the same for everyone.
+- texto:
+    es: Información perceptible, porque el botón se ve muy bien
+    en: Perceptible information, because the button is easy to see
+  porque:
+    es: Lo importante es lo que hace.
+    en: What matters is what it does.
+- texto:
+    es: Tamaño y espacio
+    en: Size and space
+  porque:
+    es: Va de llegar.
+    en: That is about reaching.
+- texto:
+    es: Tolerancia al error
+    en: Tolerance for error
+  correcta: true
+  porque:
+    es: Equivocarse no cuesta.
+    en: Mistakes do not cost.
+pistas:
+- es: ¿Qué pasa si me equivoco?
+  en: What if I make a mistake?
+explicacion:
+  es: Es el [[siete-principios|quinto]].
+  en: It is the [[siete-principios|fifth]].

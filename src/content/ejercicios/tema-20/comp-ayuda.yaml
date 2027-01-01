@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- comprension
+enunciado:
+  es: ¿Ayuda o estorba a quien le cuesta concentrarse?
+  en: Does it help or hinder someone who finds it hard to concentrate?
+grupos:
+- id: ay
+  nombre:
+    es: Ayuda
+    en: Helps
+- id: es
+  nombre:
+    es: Estorba
+    en: Hinders
+elementos:
+- texto:
+    es: Ver lo que ya se ha contestado
+    en: Seeing what has already been answered
+  grupo: ay
+  porque:
+    es: No hay que recordarlo.
+    en: No need to remember.
+- texto:
+    es: Un contador que da dos minutos
+    en: A counter allowing two minutes
+  grupo: es
+  porque:
+    es: Añade presión.
+    en: It adds pressure.
+- texto:
+    es: Poder parar el vídeo
+    en: Being able to pause the video
+  grupo: ay
+  porque:
+    es: A su ritmo.
+    en: At their own pace.
+- texto:
+    es: Un anuncio que se mueve al lado del texto
+    en: An advert moving next to the text
+  grupo: es
+  porque:
+    es: Se lleva la vista.
+    en: It draws the eye.
+- texto:
+    es: Una pregunta por pantalla
+    en: One question per screen
+  grupo: ay
+  porque:
+    es: Un paso cada vez.
+    en: One step at a time.
+pistas:
+- es: ¿Quita trabajo a la cabeza o se lo da?
+  en: Does it take work off the mind or add it?
+explicacion:
+  es: Y a quien no le cuesta, [[comprension|también le ayuda]].
+  en: And those who do not find it hard are [[comprension|helped too]].

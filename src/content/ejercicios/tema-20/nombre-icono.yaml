@@ -1,0 +1,30 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- como-lee-un-lector
+enunciado:
+  es: 'Una aplicación de música tiene tres iconos sin texto: un corazón, tres puntos y una flecha hacia
+    abajo. Escribe el nombre que oiría Iria en cada uno.'
+  en: 'A music app has three icons with no text: a heart, three dots and a down arrow. Write the name
+    Iria would hear for each one.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 8
+  max: 40
+criterios:
+- es: Los nombres dicen lo que hace el botón
+  en: The names say what the button does
+- es: No describen el dibujo
+  en: They do not describe the picture
+- es: Dicen sobre qué canción
+  en: They say which song
+ejemplo:
+  es: '"Guardar Otoño en favoritas", "Más opciones de Otoño" y "Descargar Otoño".'
+  en: '"Save Autumn to favourites", "More options for Autumn" and "Download Autumn".'
+pistas:
+- es: No digas "corazón".
+  en: Do not say "heart".
+explicacion:
+  es: Con el nombre de la canción, se entiende aunque llegue saltando.
+  en: With the song's name, it is understood even if she gets there by jumping.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nadie-es-la-media
+enunciado:
+  es: ¿Qué pasó al medir a miles de pilotos para hacer una cabina a la medida media?
+  en: What happened when thousands of pilots were measured to make an average-sized cockpit?
+opciones:
+- texto:
+    es: Se hizo una cabina distinta para cada uno de los pilotos
+    en: A different cockpit was made for each pilot
+  porque:
+    es: Se hizo que el asiento se ajustara.
+    en: The seat was made adjustable.
+- texto:
+    es: Casi todos estaban en la media
+    en: Almost all were average
+  porque:
+    es: Ninguno.
+    en: None.
+- texto:
+    es: Ninguno estaba en la media en las diez medidas
+    en: None was average on all ten measurements
+  correcta: true
+  porque:
+    es: La cabina no le iba bien a nadie.
+    en: The cockpit suited nobody.
+- texto:
+    es: Se eligió solo a los pilotos medios
+    en: Only average pilots were chosen
+  porque:
+    es: No había.
+    en: There were none.
+pistas:
+- es: ¿Conoces a alguien medio en todo?
+  en: Do you know anyone average in everything?
+explicacion:
+  es: Se diseña para [[nadie-es-la-media|un abanico]].
+  en: You design for [[nadie-es-la-media|a range]].

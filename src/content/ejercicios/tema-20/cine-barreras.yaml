@@ -1,0 +1,57 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- vista
+- oido-y-habla
+- movimiento
+- comprension
+enunciado:
+  es: 'Una máquina vende entradas de cine: pantalla táctil alta, sin sonido, 60 segundos por paso y solo
+    tarjeta. Señala barreras para personas distintas y propón cómo quitarlas.'
+  en: 'A machine sells cinema tickets: a high touchscreen, no sound, 60 seconds per step and cards only.
+    Point out barriers for different people and suggest how to remove them.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 160
+criterios:
+- es: Hay al menos tres barreras de tipos distintos
+  en: There are at least three barriers of different kinds
+- es: Cada una tiene quién la sufre
+  en: Each says who meets it
+- es: Las soluciones sirven a todos, no aparte
+  en: The solutions are for everyone, not separate
+- es: Hablar de las personas es respetuoso
+  en: People are spoken of respectfully
+ejemplo:
+  es: 'Está alta: no llega quien usa silla de ruedas ni un niño de ocho años. La bajaría, con la pantalla
+    inclinada.
+
+    No tiene sonido: una persona ciega no sabe qué toca. Pondría una toma de auriculares y unas teclas
+    con relieve que digan lo que hay y dejen elegir, como en algunos cajeros.
+
+    Da 60 segundos: quien lee despacio o tiene temblor se queda a medias. Quitaría el límite y, si nadie
+    toca en un rato, preguntaría "¿Sigues ahí?" sin borrar nada.
+
+    Solo admite tarjeta: deja fuera a quien paga en efectivo; dejaría abierta la taquilla.
+
+    No haría una máquina especial en un rincón: casi todo esto ayuda también a quien va cargado de palomitas.'
+  en: 'It is high: people in wheelchairs and an eight-year-old cannot reach. I would lower it, with a
+    tilted screen.
+
+    It has no sound: a blind person does not know what they are touching. I would add a headphone socket
+    and some raised keys that say what is there and let you choose, as on some cash machines.
+
+    It gives 60 seconds: those who read slowly or have a tremor are left half done. I would remove the
+    limit and, if nobody touches it for a while, ask "Are you still there?" without deleting anything.
+
+    It takes only cards: it leaves out those who pay in cash; I would keep the ticket office open.
+
+    I would not make a special machine in a corner: almost all of this also helps anyone loaded with popcorn.'
+pistas:
+- es: Recorre vista, oído, movimiento y comprensión.
+  en: Go through sight, hearing, movement and understanding.
+explicacion:
+  es: Ninguna solución obliga a nadie a decir qué le pasa.
+  en: No solution forces anyone to say what their situation is.

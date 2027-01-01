@@ -1,0 +1,199 @@
+---
+title: 'Tema 20. Diversidad y diseño universal'
+description: 'La persona media no existe: cómo usan la tecnología personas muy distintas, con qué aparatos, y cómo diseñar desde el principio para el máximo de gente.'
+sidebar:
+  label: '20. Diversidad y diseño universal'
+  order: 20
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Iria no ve la pantalla. Rubén la ve, pero tiene una sola mano libre. Amparo la ve borrosa y le tiembla el dedo. Nieves ve bien y usa las dos manos, hasta que le da el sol en el monitor. Ninguno es "el usuario normal".
+
+## Somos distintos
+
+<Explica concepto="nadie-es-la-media">
+
+
+En los años cincuenta se midió a unos 4000 pilotos en diez medidas del cuerpo para hacer una cabina "a la medida media". **Ninguno** estaba en la media en las diez. La cabina para todos no le iba bien a nadie, y la solución fue el asiento que se ajusta.
+
+Con las pantallas pasa igual. Cambian el cuerpo, los sentidos, la memoria, la lengua, la edad, el aparato y la conexión. Se diseña para un **abanico**, no para una media.
+
+
+</Explica>
+
+<Explica concepto="discapacidad">
+
+
+Según la Organización Mundial de la Salud, unos 1300 millones de personas, **una de cada seis**, viven con una discapacidad importante. Hay dos maneras de mirarlo:
+
+- **Modelo médico**: el problema está en la persona. "No puede leer el cartel".
+- **Modelo social**: el problema está en la **barrera**. "El cartel solo se puede leer con los ojos".
+
+Hoy se entiende que la discapacidad aparece **entre** la persona y el entorno. Importa porque el entorno lo hacemos nosotros: una web con botones sin nombre crea una discapacidad que con nombre no estaba.
+
+
+</Explica>
+
+<Explica concepto="para-siempre-o-un-rato">
+
+
+Una misma barrera afecta a mucha más gente de la que parece:
+
+| | Permanente | Temporal | Del momento |
+|---|---|---|---|
+| **Mano** | Le falta un brazo | Lo tiene escayolado | Lleva a Leo en brazos |
+| **Vista** | Es ciega | La acaban de operar | Le da el sol |
+| **Oído** | Es sorda | Tiene otitis | Va en un autobús lleno |
+| **Habla** | No habla | Está afónica | Está en una biblioteca |
+
+No son lo mismo: a Rubén se le pasa cuando Leo baja al suelo. Pero la solución suele servir a los tres.
+
+
+</Explica>
+
+## Quién y cómo
+
+<Explica concepto="vista">
+
+
+- **Ceguera**: se usa un lector de pantalla o una línea braille. No hay ratón: todo va con teclado o con gestos.
+- **Baja visión**: ampliar mucho, letra grande, buen contraste. Al ampliar se ve solo un **trozo** de la pantalla, así que un aviso en la otra punta no se ve.
+- **Daltonismo**: el color no puede ir solo ([[color-nunca-solo|tema 10]]).
+
+
+</Explica>
+
+<Explica concepto="oido-y-habla">
+
+
+- **Sordera e hipoacusia**: subtítulos, transcripciones y avisos que también se vean. Para quien tiene la **lengua de signos** como primera lengua, leer es leer en una segunda lengua: ayuda el lenguaje claro.
+- **Habla**: si solo se puede pedir ayuda por teléfono, quien no habla se queda fuera. Hace falta un chat o un correo.
+
+
+</Explica>
+
+<Explica concepto="movimiento">
+
+
+Temblor, poca fuerza, dolor o falta de movilidad. Cuesta **acertar**, **arrastrar**, **mantener pulsado** y hacer dos cosas a la vez. Ayudan los botones grandes y separados, que todo se pueda hacer **con teclado** y tener tiempo. Si va con teclado, también va con pulsadores y con la voz, que se apoyan en lo mismo.
+
+
+</Explica>
+
+<Explica concepto="comprension">
+
+
+Dislexia, falta de atención, discapacidad intelectual, demencia, una lesión o, sencillamente, mucho cansancio. Ayudan las frases cortas, un paso cada vez, que nada parpadee, no tener que recordar y poder volver atrás. Es el grupo **más grande y más olvidado**, y lo que se hace por él lo nota todo el mundo.
+
+
+</Explica>
+
+<Explica concepto="hacerse-mayor">
+
+
+Con la edad suelen venir **varios cambios pequeños a la vez**: se ve peor de cerca, se oyen peor los agudos, se acierta menos, se tarda más en aprender algo nuevo. Amparo no tiene "una discapacidad": tiene un poco de cada cosa. Y mucha gente mayor no buscará una opción de accesibilidad, porque no cree que sea para ella: lo que trae **de serie** es lo que cuenta.
+
+
+</Explica>
+
+## Los aparatos
+
+<Explica concepto="productos-de-apoyo">
+
+
+Un **producto de apoyo** es lo que ayuda a una persona con discapacidad a hacer algo. Unas gafas lo son. En la pantalla:
+
+| Producto | Qué hace |
+|---|---|
+| **Lector de pantalla** | Dice en voz alta lo que hay y se maneja con teclado o gestos |
+| **Línea braille** | Escribe lo mismo en puntos que suben y bajan |
+| **Ampliador** | Agranda un trozo |
+| **Pulsador** | Un botón grande; el sistema va recorriendo las opciones |
+| **Control por voz** | "Pulsa Confirmar" |
+| **Seguimiento de la mirada** | El puntero va donde se mira |
+| **Teclado de conceptos** | Dibujos en lugar de letras |
+
+Muchos ya vienen en el móvil.
+
+
+</Explica>
+
+<Explica concepto="como-lee-un-lector">
+
+
+Un lector no lee de arriba abajo sin parar. Iria **salta**: de título en título, de enlace en enlace, de campo en campo. Por cada cosa oye tres datos: el **nombre** ("Anular"), **qué es** ("botón") y **cómo está** ("desactivado"). Si al icono nadie le puso nombre, oye "botón" y nada más. Y si hay ocho enlaces "Ver más", oye ocho veces lo mismo.
+
+
+</Explica>
+
+## Diseñar para el máximo de gente
+
+<Explica concepto="diseno-universal">
+
+
+El **diseño universal**, o para todas las personas, hace que algo lo pueda usar **el máximo de gente posible, sin adaptarlo ni hacer uno especial**. La ley española lo define así y pide pensarlo **desde el origen**. No excluye los productos de apoyo: se diseña para que **encajen** con ellos.
+
+Ayuda por los dos lados: se **baja la barrera** (diseño) y se **suman capacidades** (apoyo).
+
+
+</Explica>
+
+<Explica concepto="siete-principios">
+
+
+Los escribió un grupo de la Universidad Estatal de Carolina del Norte en 1997:
+
+| Principio | En una pantalla |
+|---|---|
+| 1. **Uso equitativo** | La misma web para todos, no una "versión para ciegos" |
+| 2. **Uso flexible** | Teclado, dedo o voz |
+| 3. **Simple e intuitivo** | Se entiende sin experiencia |
+| 4. **Información perceptible** | Texto además de sonido y color |
+| 5. **Tolerancia al error** | Deshacer, y no perder lo escrito |
+| 6. **Poco esfuerzo físico** | Pocos toques, sin mantener pulsado |
+| 7. **Tamaño y espacio** para acercarse y usarlo | Botones grandes, al alcance |
+
+Nacieron pensando en edificios y objetos; por eso el séptimo habla de sitio para una silla de ruedas.
+
+
+</Explica>
+
+<Explica concepto="sirve-a-todos">
+
+
+Los **rebajes de las aceras** se hicieron para las sillas de ruedas. Hoy los usa quien lleva un carrito, una maleta o una bici. Con las pantallas pasa lo mismo: los subtítulos se hicieron para personas sordas, y se ven en el metro sin auriculares. Es un argumento útil, pero no el principal: un rebaje valdría la pena aunque solo lo usara una persona.
+
+
+</Explica>
+
+<Explica concepto="desde-el-principio">
+
+
+Poner una rampa al dibujar el edificio cuesta un trazo. Ponerla después cuesta una obra, y suele acabar **por la puerta de atrás**. Las "versiones accesibles" aparte se quedan anticuadas a los pocos meses, porque nadie las actualiza.
+
+Cuando, aun así, alguien en un caso concreto no puede, se hace un **ajuste razonable**: una adaptación para esa persona. La ley obliga a hacerlo si no es una carga desproporcionada. No sustituye al buen diseño: lo completa.
+
+
+</Explica>
+
+<Explica concepto="nada-sin-nosotras">
+
+
+Ponerse una venda en los ojos no enseña cómo usa el móvil Iria: enseña lo torpe que es alguien **el primer día**. Iria lleva veinte años. Se pregunta y se prueba **con personas con discapacidad**, desde el principio, y se les paga como a cualquiera. El lema es "nada sobre nosotras sin nosotras".
+
+
+</Explica>
+
+<Explica concepto="hablar-con-respeto">
+
+
+Primero la persona: **"persona con discapacidad"**, que es como lo dicen la Convención de la ONU y la ley. Hay quien prefiere "persona sorda" o "diversidad funcional": se respeta cómo se nombra cada cual. Se evita "minusválido", "sufre" o "a pesar de", y se evita "usuario normal", porque convierte a los demás en raros.
+
+
+</Explica>
+
+## Para practicar
+
+- Enciende el lector de pantalla del móvil (VoiceOver o TalkBack) y abre el tiempo. Antes, mira cómo se apaga.
+- Usa una web cinco minutos sin ratón, solo con Tab, Intro y las flechas. ¿Dónde te pierdes?

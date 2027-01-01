@@ -1,0 +1,6 @@
+nombre: { es: "Diseñar para el oído y el habla", en: "Designing for hearing and speech" }
+tipo: regla
+definicion:
+  es: "Subtítulos, avisos que se vean y maneras de pedir ayuda sin hablar."
+  en: "Captions, notices that can be seen and ways of asking for help without speaking."
+relacionados: [lenguaje-claro]

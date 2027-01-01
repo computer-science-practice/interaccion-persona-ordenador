@@ -1,0 +1,48 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- como-lee-un-lector
+enunciado:
+  es: 'El lector dice: "Recibir avisos, casilla, marcada". ¿Qué es cada parte?'
+  en: 'The reader says: "Get notices, checkbox, checked". What is each part?'
+grupos:
+- id: 'no'
+  nombre:
+    es: Nombre
+    en: Name
+- id: qu
+  nombre:
+    es: Qué es
+    en: What it is
+- id: co
+  nombre:
+    es: Cómo está
+    en: Its state
+elementos:
+- texto:
+    es: Marcada
+    en: Checked
+  grupo: co
+  porque:
+    es: Puede cambiar.
+    en: It can change.
+- texto:
+    es: Casilla
+    en: Checkbox
+  grupo: qu
+  porque:
+    es: El tipo de control.
+    en: The kind of control.
+- texto:
+    es: Recibir avisos
+    en: Get notices
+  grupo: 'no'
+  porque:
+    es: Lo que dice la etiqueta.
+    en: What the label says.
+pistas:
+- es: ¿Cuál cambia al tocarla?
+  en: Which changes when you touch it?
+explicacion:
+  es: Si falta [[como-lee-un-lector|cualquiera de los tres]], no se puede usar con seguridad.
+  en: If [[como-lee-un-lector|any of the three]] is missing, it cannot be used with confidence.

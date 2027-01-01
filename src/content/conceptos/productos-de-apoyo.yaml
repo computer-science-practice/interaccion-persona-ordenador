@@ -1,0 +1,7 @@
+nombre: { es: "Producto de apoyo", en: "Assistive product" }
+tipo: definicion
+definicion:
+  es: "Lo que ayuda a una persona con discapacidad a hacer algo: lector de pantalla, línea braille, pulsador…"
+  en: "Whatever helps a person with a disability to do something: screen reader, braille display, switch…"
+alias: { es: ["tecnología de apoyo", "ayuda técnica"], en: ["assistive technology"] }
+relacionados: [como-lee-un-lector, diseno-universal]

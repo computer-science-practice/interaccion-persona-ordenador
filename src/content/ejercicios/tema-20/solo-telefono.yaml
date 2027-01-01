@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- oido-y-habla
+enunciado:
+  es: Para cancelar hay que llamar por teléfono. ¿Quién se queda fuera seguro?
+  en: To cancel you have to ring. Who is certainly left out?
+opciones:
+- texto:
+    es: Una persona zurda
+    en: A left-handed person
+  porque:
+    es: Puede llamar.
+    en: They can ring.
+- texto:
+    es: Una persona que usa silla de ruedas y vive lejos
+    en: A person who uses a wheelchair and lives far away
+  porque:
+    es: Puede llamar.
+    en: They can ring.
+- texto:
+    es: Una persona con las gafas rotas
+    en: A person with broken glasses
+  porque:
+    es: Puede llamar.
+    en: They can ring.
+- texto:
+    es: Una persona que no habla
+    en: A person who does not speak
+  correcta: true
+  porque:
+    es: 'Hace falta otra vía: chat o correo.'
+    en: 'Another way is needed: chat or email.'
+pistas:
+- es: ¿Qué se necesita para llamar?
+  en: What do you need in order to ring?
+explicacion:
+  es: Siempre [[oido-y-habla|dos maneras]] de pedir ayuda.
+  en: Always [[oido-y-habla|two ways]] of asking for help.

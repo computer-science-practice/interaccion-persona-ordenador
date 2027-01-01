@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- hacerse-mayor
+- nadie-es-la-media
+enunciado:
+  es: Una aplicación para mayores de 65 tiene dibujos infantiles y frases como "¡Muy bien, campeona!".
+    ¿Qué error hay?
+  en: An app for over-65s has childish drawings and phrases like "Well done, champ!". What is the mistake?
+opciones:
+- texto:
+    es: Que tendría que ser solo para mayores de 75 años
+    en: That it should be for over-75s only
+  porque:
+    es: La edad no define lo que necesitan.
+    en: Age does not define what they need.
+- texto:
+    es: Confundir ver o moverse peor con entender menos
+    en: Confusing seeing or moving less well with understanding less
+  correcta: true
+  porque:
+    es: Amparo es adulta.
+    en: Amparo is an adult.
+- texto:
+    es: Que faltan más dibujos
+    en: That more drawings are needed
+  porque:
+    es: Sobran.
+    en: There are too many.
+- texto:
+    es: Que la letra es grande
+    en: That the text is large
+  porque:
+    es: Eso ayuda.
+    en: That helps.
+pistas:
+- es: ¿Le hablarías así a tu médico?
+  en: Would you talk to your doctor like that?
+explicacion:
+  es: Con la edad cambian [[hacerse-mayor|algunas capacidades]], y de forma distinta en cada persona.
+  en: With age, [[hacerse-mayor|some abilities]] change, and differently in each person.

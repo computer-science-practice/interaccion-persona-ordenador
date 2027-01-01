@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- sirve-a-todos
+- desde-el-principio
+enunciado:
+  es: '"Solo el 1% de nuestros clientes usa lector de pantalla, no compensa." ¿Qué respuesta es la más
+    sólida?'
+  en: '"Only 1% of our customers use a screen reader, it isn''t worth it." Which answer is strongest?'
+opciones:
+- texto:
+    es: '"El 1% no es nada"'
+    en: '"1% is nothing"'
+  porque:
+    es: De cien mil son mil.
+    en: Of a hundred thousand, that is a thousand.
+- texto:
+    es: '"Quizá son pocos porque no pueden entrar, y tienen derecho"'
+    en: '"Perhaps there are few because they can''t get in, and they have a right to"'
+  correcta: true
+  porque:
+    es: El dato puede ser el efecto de la barrera.
+    en: The figure may be the effect of the barrier.
+- texto:
+    es: '"Hagamos una web aparte solo para ese uno por ciento de clientes"'
+    en: '"Let''s make a separate website just for that 1%"'
+  porque:
+    es: Otra puerta de atrás.
+    en: Another back door.
+- texto:
+    es: '"Entonces esperamos a que sean más"'
+    en: '"Then we''ll wait until there are more"'
+  porque:
+    es: No podrán llegar.
+    en: They will not be able to come.
+pistas:
+- es: En un local con escalones entran pocas sillas de ruedas.
+  en: Few wheelchairs go into a shop with steps.
+explicacion:
+  es: Contar a quien está dentro no dice [[desde-el-principio|quién se quedó fuera]].
+  en: Counting who is inside does not tell [[desde-el-principio|who was left out]].

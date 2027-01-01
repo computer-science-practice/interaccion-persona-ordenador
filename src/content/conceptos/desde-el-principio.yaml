@@ -1,0 +1,7 @@
+nombre: { es: "Desde el principio", en: "From the start" }
+tipo: regla
+definicion:
+  es: "La accesibilidad se piensa al diseñar; el ajuste razonable es una adaptación para un caso concreto."
+  en: "Accessibility is considered when designing; reasonable accommodation is an adaptation for a particular case."
+alias: { es: ["ajuste razonable"], en: ["reasonable accommodation"] }
+relacionados: [diseno-universal]

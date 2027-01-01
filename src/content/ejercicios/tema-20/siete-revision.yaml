@@ -1,0 +1,74 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- siete-principios
+- diseno-universal
+enunciado:
+  es: Repasa con los siete principios la aplicación de un banco que conozcas o una inventada. Di cuáles
+    cumple, cuáles no y qué cambiarías primero.
+  en: Go through a bank app you know, or an invented one, with the seven principles. Say which it meets,
+    which it does not and what you would change first.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 260
+criterios:
+- es: Usa los siete o explica por qué no aplica alguno
+  en: Uses all seven or explains why one does not apply
+- es: Da un ejemplo de pantalla en cada uno
+  en: Gives a screen example for each
+- es: Distingue lo grave de lo leve
+  en: Distinguishes serious from minor
+- es: Elige qué cambiar primero, con motivo
+  en: Chooses what to change first, with a reason
+ejemplo:
+  es: 'Banco inventado, "Caja Norte".
+
+    Uso equitativo: lo cumple a medias. La aplicación es la misma para todos, pero "Modo sénior" quita
+    las transferencias, como si a los setenta no se pagara el alquiler.
+
+    Uso flexible: no. Para entrar hay que dibujar una figura con el dedo; no deja escribir una clave ni
+    usar la huella.
+
+    Simple e intuitivo: bastante. La portada enseña el saldo y los últimos pagos.
+
+    Información perceptible: no. Los gastos van en rojo y los ingresos en verde, sin signo.
+
+    Tolerancia al error: lo mejor. Enseña nombre y cantidad antes de enviar y deja anular durante un minuto.
+
+    Poco esfuerzo físico: falla en el calendario, que obliga a arrastrar mes a mes.
+
+    Tamaño y espacio: los botones son grandes, aunque "Enviar" queda arriba del todo, lejos del pulgar.
+
+    Primero cambiaría la entrada, porque quien no puede dibujar la figura no llega a ninguna otra pantalla.
+    Después, los signos más y menos: cuesta una tarde y evita leer un gasto como un ingreso. El modo sénior
+    lo quitaría, y dejaría la letra grande y el orden claro para todo el mundo.'
+  en: 'An invented bank, "North Savings".
+
+    Equitable use: half met. The app is the same for everyone, but "Senior mode" removes transfers, as
+    if people of seventy did not pay rent.
+
+    Flexibility in use: no. To get in you have to draw a figure with your finger; it does not allow typing
+    a code or using a fingerprint.
+
+    Simple and intuitive: fairly. The front page shows the balance and the latest payments.
+
+    Perceptible information: no. Spending is in red and income in green, with no sign.
+
+    Tolerance for error: the best part. It shows name and amount before sending and allows cancelling
+    for a minute.
+
+    Low physical effort: it fails in the calendar, which forces you to drag month by month.
+
+    Size and space: the buttons are large, although "Send" is right at the top, far from the thumb.
+
+    First I would change the way in, because anyone who cannot draw the figure does not reach any other
+    screen. Then, the plus and minus signs: it takes an afternoon and prevents spending being read as
+    income. I would remove senior mode, and keep large text and a clear order for everyone.'
+pistas:
+- es: ¿Qué fallo impide llegar a todo lo demás?
+  en: Which fault prevents reaching everything else?
+explicacion:
+  es: El orden de los arreglos sale de quién se queda en la puerta.
+  en: The order of the fixes comes from who is left at the door.

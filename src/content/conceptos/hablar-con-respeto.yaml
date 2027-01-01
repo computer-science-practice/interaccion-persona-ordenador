@@ -1,0 +1,6 @@
+nombre: { es: "Hablar con respeto", en: "Speaking with respect" }
+tipo: regla
+definicion:
+  es: "Primero la persona, y el nombre que ella prefiera. Nada de \"usuario normal\"."
+  en: "The person first, and the name they prefer. No \"normal user\"."
+relacionados: [tono]

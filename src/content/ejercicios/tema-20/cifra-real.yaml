@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- para-siempre-o-un-rato
+- discapacidad
+enunciado:
+  es: '"En nuestro hospital solo hay 3 trabajadores con un brazo: el botón puede pedir dos manos." ¿Qué
+    no se ha contado?'
+  en: '"Our hospital has only 3 staff with one arm: the button can require two hands." What has not been
+    counted?'
+opciones:
+- texto:
+    es: A los que están de vacaciones o trabajan en otro turno
+    en: Those on holiday or on another shift
+  porque:
+    es: No es lo importante.
+    en: That is not what matters.
+- texto:
+    es: A quien lleva una bandeja, una escayola o a un paciente del brazo
+    en: Those carrying a tray, wearing a plaster cast or holding a patient's arm
+  correcta: true
+  porque:
+    es: Temporal y del momento.
+    en: Temporary and situational.
+- texto:
+    es: A los zurdos
+    en: Left-handed people
+  porque:
+    es: También tienen dos manos.
+    en: They have two hands too.
+- texto:
+    es: 'A nadie: los datos están bien'
+    en: 'Nobody: the figures are right'
+  porque:
+    es: Faltan los que lo viven un rato.
+    en: Those who live it for a while are missing.
+pistas:
+- es: Piensa en Rubén con Leo.
+  en: Think of Rubén with Leo.
+explicacion:
+  es: Y aunque solo fueran [[para-siempre-o-un-rato|tres]], son tres.
+  en: And even if it were only [[para-siempre-o-un-rato|three]], three is three.
