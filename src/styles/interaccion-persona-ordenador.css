@@ -1,0 +1,14 @@
+/* Estilos propios de Interacción Persona-Ordenador. */
+
+/* Paleta: el rosa lila de su logo (tono 302). Más claro en modo oscuro y más oscuro en modo claro, para que el texto de acento tenga contraste. Los grises son los de Starlight. */
+:root {
+	--sl-color-accent-low: hsl(302, 35%, 17%);
+	--sl-color-accent: hsl(302, 71%, 80%);
+	--sl-color-accent-high: hsl(302, 85%, 94%);
+}
+
+:root[data-theme='light'] {
+	--sl-color-accent-low: hsl(302, 70%, 94%);
+	--sl-color-accent: hsl(302, 50%, 36%);
+	--sl-color-accent-high: hsl(302, 52%, 19%);
+}
