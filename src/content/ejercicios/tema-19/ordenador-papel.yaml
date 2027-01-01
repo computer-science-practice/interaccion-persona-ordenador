@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- prototipo-de-papel
+enunciado:
+  es: En una prueba con papel, ¿qué hace quien hace de ordenador?
+  en: In a paper test, what does the person playing the computer do?
+opciones:
+- texto:
+    es: Cambiar las hojas sin explicar nada
+    en: Change the sheets without explaining anything
+  correcta: true
+  porque:
+    es: Como haría la pantalla.
+    en: As the screen would.
+- texto:
+    es: Apuntar los nombres y el teléfono de quien se equivoca
+    en: Write down the name and phone number of whoever makes mistakes
+  porque:
+    es: No se juzga a las personas.
+    en: People are not judged.
+- texto:
+    es: Contar lo bonita que será la versión final
+    en: Say how lovely the final version will be
+  porque:
+    es: No ayuda.
+    en: No help.
+- texto:
+    es: Decir a la persona dónde tocar
+    en: Tell the person where to touch
+  porque:
+    es: Se pierde la prueba.
+    en: The test is lost.
+pistas:
+- es: Un ordenador no da consejos.
+  en: A computer gives no advice.
+explicacion:
+  es: En el [[prototipo-de-papel|papel]], lo que no se entiende se ve enseguida.
+  en: On [[prototipo-de-papel|paper]], what is not understood shows at once.

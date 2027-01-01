@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- fidelidad
+- boceto
+enunciado:
+  es: Un equipo enseña su primera idea en una maqueta perfecta. En una hora de reunión solo se habla del
+    azul. ¿Qué habría ayudado?
+  en: A team shows its first idea in a perfect mock-up. In an hour-long meeting only the blue is discussed.
+    What would have helped?
+opciones:
+- texto:
+    es: Traer tres azules
+    en: Bringing three blues
+  porque:
+    es: Se hablaría aún más del azul.
+    en: Even more talk about blue.
+- texto:
+    es: No enseñar nada hasta que el producto esté terminado del todo
+    en: Showing nothing until the product is completely finished
+  porque:
+    es: Sería tarde para cambiar.
+    en: Too late to change.
+- texto:
+    es: Enseñar un esquema y preguntar por los pasos
+    en: Showing a wireframe and asking about the steps
+  correcta: true
+  porque:
+    es: Sin color, se habla de la idea.
+    en: Without colour, people talk about the idea.
+- texto:
+    es: Alargar la reunión
+    en: Making the meeting longer
+  porque:
+    es: Más azul.
+    en: More blue.
+pistas:
+- es: ¿De qué habla la gente cuando algo parece terminado?
+  en: What do people talk about when something looks finished?
+explicacion:
+  es: La [[fidelidad|fidelidad]] decide de qué se opina.
+  en: '[[fidelidad|Fidelity]] decides what people comment on.'

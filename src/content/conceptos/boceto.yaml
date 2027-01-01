@@ -1,0 +1,6 @@
+nombre: { es: "Boceto", en: "Sketch" }
+tipo: definicion
+definicion:
+  es: "Dibujo a mano, rápido, para pensar y para hablar."
+  en: "A quick drawing by hand, for thinking and talking."
+relacionados: [esquema-de-pantalla]

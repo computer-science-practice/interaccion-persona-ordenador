@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contenido-real
+- permiso-y-cuidado
+enunciado:
+  es: Para que el prototipo "sea realista", alguien copia 300 fichas de pacientes de verdad y cambia los
+    apellidos. ¿Es correcto?
+  en: To make the prototype "realistic", someone copies 300 real patient records and changes the surnames.
+    Is that right?
+opciones:
+- texto:
+    es: Sí, porque las pruebas siempre necesitan datos auténticos
+    en: Yes, because tests always need genuine data
+  porque:
+    es: Basta con que lo parezcan.
+    en: Realistic is enough.
+- texto:
+    es: 'No: con la edad, la calle y la enfermedad se puede saber quiénes son'
+    en: 'No: age, street and illness can show who they are'
+  correcta: true
+  porque:
+    es: Siguen siendo datos de personas.
+    en: They are still people's data.
+- texto:
+    es: Sí, si el prototipo se tira después
+    en: Yes, if the prototype is binned afterwards
+  porque:
+    es: Mientras tanto ya los ha visto gente.
+    en: In the meantime people have seen them.
+- texto:
+    es: 'Sí: sin apellido ya no son de nadie'
+    en: 'Yes: without a surname they are nobody''s'
+  porque:
+    es: El resto también los señala.
+    en: The rest points to them too.
+pistas:
+- es: ¿Cuántas personas de 91 años hay en esa calle?
+  en: How many 91-year-olds live in that street?
+explicacion:
+  es: 'Se [[contenido-real|inventan]] con las mismas rarezas: nombres largos, huecos, fechas antiguas.'
+  en: 'You [[contenido-real|make them up]] with the same oddities: long names, gaps, old dates.'

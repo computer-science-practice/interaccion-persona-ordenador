@@ -1,0 +1,25 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- prototipo
+- que-prototipo
+enunciado:
+  es: Un cambio cuesta 1 hora en papel, 8 en la maqueta y 60 ya programado. Hay 5 cambios que hacer. ¿Cuántas
+    horas se ahorran si se descubren en papel y no en el programa? Escribe solo el número.
+  en: A change costs 1 hour on paper, 8 in the mock-up and 60 once programmed. There are 5 changes to
+    make. How many hours are saved if they are discovered on paper and not in the program? Write only
+    the number.
+respuestas:
+  es:
+  - '295'
+  - 295 horas
+  en:
+  - '295'
+  - 295 hours
+pistas:
+- es: 5 × 60 − 5 × 1.
+  en: 5 × 60 − 5 × 1.
+explicacion:
+  es: '300 − 5 = 295. Los números son inventados, pero la idea es la de siempre: [[prototipo|antes es
+    más barato]].'
+  en: '300 − 5 = 295. The numbers are made up, but the idea is the usual one: [[prototipo|earlier is cheaper]].'

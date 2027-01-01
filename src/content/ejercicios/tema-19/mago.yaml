@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mago-de-oz
+enunciado:
+  es: Una persona habla con "un asistente" y, en la sala de al lado, alguien del equipo teclea las respuestas.
+    ¿Qué técnica es?
+  en: A person talks to "an assistant" and, in the next room, someone on the team types the answers. Which
+    technique is it?
+opciones:
+- texto:
+    es: Mago de Oz
+    en: Wizard of Oz
+  correcta: true
+  porque:
+    es: Detrás de la cortina hay una persona.
+    en: There is a person behind the curtain.
+- texto:
+    es: Ordenar tarjetas en grupos y ponerles un nombre
+    en: Sorting cards into groups and naming them
+  porque:
+    es: No hay tarjetas.
+    en: There are no cards.
+- texto:
+    es: Prototipo de papel
+    en: Paper prototype
+  porque:
+    es: No hay hojas.
+    en: There are no sheets.
+- texto:
+    es: Diario
+    en: Diary
+  porque:
+    es: No se apunta nada durante días.
+    en: Nothing is written down over days.
+pistas:
+- es: Un cuento con una cortina.
+  en: A story with a curtain.
+explicacion:
+  es: El [[mago-de-oz|mago de Oz]] prueba lo que aún no existe.
+  en: The [[mago-de-oz|Wizard of Oz]] tests what does not exist yet.

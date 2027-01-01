@@ -1,0 +1,29 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- critica-de-diseno
+enunciado:
+  es: 'Reescribe este comentario para que ayude: "El botón es horrible, ponlo rojo".'
+  en: 'Rewrite this comment so that it helps: "The button is horrible, make it red".'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 10
+  max: 45
+criterios:
+- es: Dice qué problema hay
+  en: It says what the problem is
+- es: Dice a quién le pasa o cuándo
+  en: It says who it happens to or when
+- es: No impone la solución
+  en: It does not impose the solution
+ejemplo:
+  es: '"Con tantos botones iguales, quien entra por primera vez no va a saber cuál es el de pagar."'
+  en: '"With so many identical buttons, someone coming in for the first time will not know which one is
+    for paying."'
+pistas:
+- es: ¿Por qué querría alguien ponerlo rojo?
+  en: Why would someone want it red?
+explicacion:
+  es: Detrás de "ponlo rojo" había un problema de jerarquía.
+  en: Behind "make it red" there was a hierarchy problem.

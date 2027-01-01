@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- fidelidad-por-partes
+enunciado:
+  es: Quieres saber si se entienden las instrucciones de un medicamento en la aplicación. ¿Qué parte tiene
+    que ser "de alta fidelidad"?
+  en: You want to know whether a medicine's instructions are understood in the app. Which part has to
+    be "high fidelity"?
+opciones:
+- texto:
+    es: Las animaciones al pasar de una página a otra
+    en: The animations between pages
+  porque:
+    es: Ni esto.
+    en: Nor does this.
+- texto:
+    es: El color del botón
+    en: The button colour
+  porque:
+    es: No cambia si se entiende.
+    en: It does not change whether it is understood.
+- texto:
+    es: El logotipo
+    en: The logo
+  porque:
+    es: Tampoco.
+    en: Nor does that.
+- texto:
+    es: El texto
+    en: The text
+  correcta: true
+  porque:
+    es: Es lo que se prueba.
+    en: That is what is being tested.
+pistas:
+- es: ¿Qué leen para contestar?
+  en: What do they read in order to answer?
+explicacion:
+  es: Se sube [[fidelidad-por-partes|solo lo que hace falta]].
+  en: Only [[fidelidad-por-partes|what is needed]] is raised.

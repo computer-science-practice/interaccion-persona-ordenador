@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- mago-de-oz
+enunciado:
+  es: En una prueba de mago de Oz, el asistente entiende bromas y ironías. En el producto real, la gente
+    se enfada. ¿Qué falló?
+  en: In a Wizard of Oz test, the assistant understands jokes and irony. In the real product, people get
+    angry. What went wrong?
+opciones:
+- texto:
+    es: La voz era aburrida
+    en: The voice was boring
+  porque:
+    es: No es lo que cuentan.
+    en: That is not what is described.
+- texto:
+    es: 'Faltaban participantes: con cien personas habría salido bien'
+    en: 'Participants were missing: with a hundred it would have worked'
+  porque:
+    es: Tendrían la misma experiencia falsa.
+    en: They would have had the same false experience.
+- texto:
+    es: La gente hablaba mal
+    en: People spoke badly
+  porque:
+    es: Igual que en la prueba.
+    en: Just as in the test.
+- texto:
+    es: El mago era más listo que la máquina
+    en: The wizard was cleverer than the machine
+  correcta: true
+  porque:
+    es: Sin reglas, contestó como una persona.
+    en: Without rules, they answered like a person.
+pistas:
+- es: ¿Podía la máquina hacer lo mismo?
+  en: Could the machine do the same?
+explicacion:
+  es: Hace falta un [[mago-de-oz|guion]] con lo que el sistema sabrá hacer.
+  en: A [[mago-de-oz|script]] is needed with what the system will be able to do.

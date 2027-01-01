@@ -1,0 +1,73 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- esquema-de-pantalla
+- entregar-el-diseno
+- pantallas-vacias
+enunciado:
+  es: Esquema de una lista de tareas para probar el primer día de uso, sin ninguna tarea todavía. Señala
+    los dos elementos que no encajan con esa prueba.
+  en: Wireframe of a to-do list for testing the first day of use, with no tasks yet. Mark the two elements
+    that do not fit that test.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Mis tareas|My tasks
+  boceto: true
+  fallos: true
+  partes:
+  - tipo: mensaje
+    id: vac
+    texto: Aún no tienes tareas.|You have no tasks yet.
+    estilo: info
+  - tipo: boton
+    id: cre
+    texto: Crear la primera|Create the first one
+    ancho: 268.0
+  - tipo: texto
+    id: tot
+    texto: 14 tareas hechas esta semana|14 tasks done this week
+  - tipo: enlace
+    id: aqu
+    texto: Enlace|Link
+  - tipo: texto
+    id: ayu
+    texto: 'Por ejemplo: comprar pan|For example: buy bread'
+problemas:
+- id: estado
+  texto:
+    es: No corresponde al estado que se prueba
+    en: It does not match the state being tested
+- id: nombre
+  texto:
+    es: No se sabe qué hará
+    en: There is no telling what it will do
+elementos:
+- id: tot
+  problema: estado
+  porque:
+    es: El primer día no puede haber 14.
+    en: There cannot be 14 on the first day.
+- id: aqu
+  problema: nombre
+  porque:
+    es: Hasta un esquema necesita el nombre de verdad.
+    en: Even a wireframe needs the real name.
+- id: vac
+  porque:
+    es: Es justo ese estado.
+    en: Exactly that state.
+- id: cre
+  porque:
+    es: Dice qué hacer.
+    en: It says what to do.
+- id: ayu
+  porque:
+    es: Da una idea para empezar.
+    en: It gives an idea to start with.
+pistas:
+- es: Es el primer día. Y lee cada texto en voz alta.
+  en: It is the first day. And read each text aloud.
+explicacion:
+  es: Gris no quiere decir [[contenido-real|vacío de contenido]].
+  en: Grey does not mean [[contenido-real|empty of content]].

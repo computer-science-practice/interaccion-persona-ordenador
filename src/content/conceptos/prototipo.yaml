@@ -1,0 +1,6 @@
+nombre: { es: "Prototipo", en: "Prototype" }
+tipo: definicion
+definicion:
+  es: "Versión de prueba hecha para contestar una pregunta sobre el diseño."
+  en: "A trial version made to answer a question about the design."
+relacionados: [que-prototipo, fidelidad]

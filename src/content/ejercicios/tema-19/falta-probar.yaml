@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- que-prototipo
+- limites-del-prototipo
+- contenido-real
+enunciado:
+  es: Una aplicación de autobuses se probó en maqueta, en un despacho, con ratón y con paradas cortas
+    ("Sol", "Mar"). ¿Qué se queda sin probar?
+  en: A bus app was tested as a mock-up, in an office, with a mouse and short stop names ("Sol", "Mar").
+    What is left untested?
+opciones:
+- texto:
+    es: Solo el color
+    en: Only the colour
+  porque:
+    es: Eso es lo que sí se probó.
+    en: That is what was tested.
+- texto:
+    es: 'Nada: la maqueta era igual que el producto final'
+    en: 'Nothing: the mock-up was the same as the final product'
+  porque:
+    es: El uso no lo era.
+    en: Its use was not.
+- texto:
+    es: Solo el precio
+    en: Only the price
+  porque:
+    es: No tiene que ver.
+    en: Not relevant.
+- texto:
+    es: La calle, el dedo y los nombres largos
+    en: The street, the finger and long names
+  correcta: true
+  porque:
+    es: Las tres cosas de verdad.
+    en: The three real things.
+pistas:
+- es: Piensa en quien espera en la parada, con sol.
+  en: Think of someone waiting at the stop, in the sun.
+explicacion:
+  es: Lo que se aprende vale para [[que-prototipo|lo que se ha probado]].
+  en: What is learnt holds for [[que-prototipo|what was tested]].

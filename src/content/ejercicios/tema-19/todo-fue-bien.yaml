@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- prototipo-de-papel
+- escuchar
+enunciado:
+  es: 'En una prueba de papel, las cinco personas acaban la tarea. En las notas pone: "Le dije que mirara
+    abajo" en cuatro de ellas. ¿Qué se concluye?'
+  en: In a paper test, all five people finish the task. The notes say "I told them to look lower down"
+    for four of them. What is the conclusion?
+opciones:
+- texto:
+    es: Que cuatro no lo encontraron solas
+    en: That four did not find it on their own
+  correcta: true
+  porque:
+    es: El ordenador habló.
+    en: The computer talked.
+- texto:
+    es: Que el papel no sirve para probar
+    en: That paper is no use for testing
+  porque:
+    es: 'Sirvió: se ve dónde se atascan.'
+    en: 'It was useful: you see where they get stuck.'
+- texto:
+    es: Que hacen falta cien personas para poder sacar algo en claro
+    en: That a hundred people are needed to draw any conclusion
+  porque:
+    es: Cuatro de cinco ya es un aviso.
+    en: Four out of five is already a warning.
+- texto:
+    es: Que el diseño funciona
+    en: That the design works
+  porque:
+    es: Funcionó la ayuda.
+    en: The help worked.
+pistas:
+- es: ¿Quién hará de ayudante cuando sea un móvil?
+  en: Who will help them when it is a phone?
+explicacion:
+  es: La [[prototipo-de-papel|pista]] borra justo lo que se quería ver.
+  en: The [[prototipo-de-papel|hint]] erases exactly what you wanted to see.

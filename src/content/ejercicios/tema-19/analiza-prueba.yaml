@@ -1,0 +1,65 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- prototipo-de-papel
+- mago-de-oz
+- dato-o-interpretacion
+enunciado:
+  es: 'Informe de una prueba: "Enseñamos el prototipo a tres compañeros del despacho. Les explicamos cómo
+    funcionaba y les preguntamos si les gustaba. Dijeron que sí. El diseño está validado." Señala qué
+    falla y cómo lo harías.'
+  en: 'Report on a test: "We showed the prototype to three colleagues in the office. We explained how
+    it worked and asked whether they liked it. They said yes. The design is validated." Point out what
+    is wrong and how you would do it.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 110
+  max: 240
+criterios:
+- es: Señala al menos tres fallos
+  en: Points out at least three faults
+- es: Explica qué estropea cada uno
+  en: Explains what each one spoils
+- es: Propone una prueba mejor
+  en: Suggests a better test
+- es: Dice qué se podría concluir de ella
+  en: Says what could be concluded from it
+ejemplo:
+  es: 'Hay cuatro fallos.
+
+    Primero, los compañeros no son quienes lo van a usar: conocen el proyecto y las palabras que usa el
+    equipo. Segundo, les explicaron cómo funcionaba, y nadie estará en casa de cada persona para explicarlo;
+    justo lo que había que averiguar se contó antes de empezar. Tercero, preguntaron si gustaba. A un
+    compañero que te enseña su trabajo se le dice que sí, y además gustar no es poder usarlo. Cuarto,
+    "validado" es demasiado: nadie hizo ninguna tarea.
+
+    Lo repetiría así. Cinco personas de fuera, parecidas a quienes lo usarán. Nada de explicaciones: solo
+    "Esto es una prueba del dibujo, no de usted" y una tarea con una situación. Mientras, callar y apuntar
+    dónde se paran y dónde tocan primero. Al final, "¿qué ha sido lo más raro?" en vez de "¿le ha gustado?".
+
+    Con eso podría escribir: "Cuatro de cinco buscaron la factura en Mi cuenta, y está en Documentos.
+    La cambiamos de sitio y probamos otra vez el jueves". Es menos brillante que "validado", pero dice
+    qué hacer.'
+  en: 'There are four faults.
+
+    First, colleagues are not the ones who will use it: they know the project and the words the team uses.
+    Second, they had it explained to them, and nobody will be in each person''s home to explain it; the
+    very thing to be found out was told before starting. Third, they were asked whether they liked it.
+    You say yes to a colleague showing you their work, and besides, liking is not being able to use. Fourth,
+    "validated" is too much: nobody did any task.
+
+    I would repeat it like this. Five people from outside, similar to those who will use it. No explanations:
+    just "This is a test of the drawing, not of you" and a task with a situation. Meanwhile, keep quiet
+    and note where they stop and where they touch first. At the end, "what was the oddest thing?" instead
+    of "did you like it?".
+
+    With that I could write: "Four out of five looked for the invoice in My account, and it is in Documents.
+    We are moving it and testing again on Thursday". It is less dazzling than "validated", but it says
+    what to do.'
+pistas:
+- es: ¿Quiénes eran?, ¿qué les dijeron?, ¿qué les preguntaron?
+  en: Who were they? What were they told? What were they asked?
+explicacion:
+  es: La conclusión propuesta es un dato con un cambio, no una medalla.
+  en: The suggested conclusion is a fact with a change, not a medal.

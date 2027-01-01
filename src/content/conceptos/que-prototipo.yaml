@@ -1,0 +1,6 @@
+nombre: { es: "Qué prototipo para cada duda", en: "Which prototype for each question" }
+tipo: regla
+definicion:
+  es: "El más barato que conteste la pregunta."
+  en: "The cheapest one that answers the question."
+relacionados: [metodo-para-cada-duda, fidelidad]

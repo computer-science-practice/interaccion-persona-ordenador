@@ -37,7 +37,7 @@ Explicación completa de cada tema de la asignatura.
 16. [Investigar: entrevistas, encuestas y observación](tema-16/)
 17. [Personas, escenarios y recorridos](tema-17/)
 18. [Tareas y flujos](tema-18/)
-19. Prototipos
+19. [Prototipos](tema-19/)
 
 ## Diseñar para todos
 

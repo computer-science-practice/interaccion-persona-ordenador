@@ -1,0 +1,6 @@
+nombre: { es: "Prototipo horizontal y vertical", en: "Horizontal and vertical prototype" }
+tipo: definicion
+definicion:
+  es: "El horizontal enseña muchas funciones por encima; el vertical, una completa."
+  en: "The horizontal one shows many functions on the surface; the vertical one, a complete one."
+relacionados: [que-prototipo]

@@ -1,0 +1,6 @@
+nombre: { es: "Prototipo de papel", en: "Paper prototype" }
+tipo: metodo
+definicion:
+  es: "Cada pantalla es una hoja y alguien hace de ordenador cambiándolas."
+  en: "Each screen is a sheet and someone plays the computer by changing them."
+relacionados: [fidelidad, boceto]

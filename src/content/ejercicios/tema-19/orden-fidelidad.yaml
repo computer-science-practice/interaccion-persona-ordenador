@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- fidelidad
+- esquema-de-pantalla
+enunciado:
+  es: Ordénalos de menos a más parecidos al producto.
+  en: Put them in order from least to most like the product.
+pasos:
+- es: Boceto a lápiz
+  en: Pencil sketch
+- es: Esquema en gris
+  en: Grey wireframe
+- es: Maqueta con colores, quieta
+  en: Mock-up in colour, still
+- es: Maqueta que se toca
+  en: Mock-up you can touch
+- es: Producto
+  en: Product
+pistas:
+- es: Primero a mano, luego gris, luego color, luego se mueve.
+  en: First by hand, then grey, then colour, then it moves.
+explicacion:
+  es: La [[fidelidad|fidelidad]] sube, y el coste de cambiarlo también.
+  en: '[[fidelidad|Fidelity]] goes up, and so does the cost of changing it.'

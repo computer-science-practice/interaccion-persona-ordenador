@@ -1,0 +1,33 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- contenido-real
+enunciado:
+  es: Una lista de un restaurante se ha probado con "Plato 1", "Plato 2" y "Plato 3". Inventa tres platos
+    que pongan a prueba el diseño y di qué prueba cada uno.
+  en: A restaurant list has been tested with "Dish 1", "Dish 2" and "Dish 3". Make up three dishes that
+    put the design to the test and say what each one tests.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 80
+criterios:
+- es: Son tres casos distintos
+  en: They are three different cases
+- es: Cada uno prueba algo
+  en: Each tests something
+- es: Podrían existir
+  en: They could exist
+ejemplo:
+  es: '"Arroz meloso con verduras de temporada, setas y queso curado": si cabe un nombre largo. "Pan",
+    0,80 €: si uno muy corto queda raro. "Merluza, hoy agotada": si se ve que no se puede pedir.'
+  en: '"Creamy rice with seasonal vegetables, mushrooms and mature cheese": whether a long name fits.
+    "Bread", €0.80: whether a very short one looks odd. "Hake, sold out today": whether you can see it
+    cannot be ordered.'
+pistas:
+- es: Muy largo, muy corto, y algo que no se puede.
+  en: Very long, very short, and something unavailable.
+explicacion:
+  es: El tercero no prueba el tamaño, sino un estado.
+  en: The third does not test size, but a state.

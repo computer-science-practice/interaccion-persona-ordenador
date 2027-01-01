@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- muchas-ideas
+- critica-de-diseno
+enunciado:
+  es: Se prueban dos prototipos distintos con cinco personas. Nadie critica el primero; cuando ven los
+    dos, todas señalan problemas en ambos. ¿Por qué?
+  en: Two different prototypes are tested with five people. Nobody criticises the first; when they see
+    both, everyone points out problems in each. Why?
+opciones:
+- texto:
+    es: El segundo estropea al primero
+    en: The second spoils the first
+  porque:
+    es: No cambia.
+    en: It does not change.
+- texto:
+    es: Comparar es más fácil, y criticar uno parece menos feo
+    en: Comparing is easier, and criticising one seems less rude
+  correcta: true
+  porque:
+    es: Hay con qué medir.
+    en: There is something to measure against.
+- texto:
+    es: El primero era perfecto
+    en: The first was perfect
+  porque:
+    es: También le encuentran problemas.
+    en: They find problems in it too.
+- texto:
+    es: Se cansaron y empezaron a ver fallos donde no los había
+    en: They got tired and began to see faults where there were none
+  porque:
+    es: Señalan cosas concretas.
+    en: They point out specific things.
+pistas:
+- es: ¿Qué dirías si solo te enseñan un regalo?
+  en: What would you say if shown just one present?
+explicacion:
+  es: Otra razón para no llevar [[muchas-ideas|una sola idea]].
+  en: Another reason not to bring [[muchas-ideas|a single idea]].

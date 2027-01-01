@@ -1,0 +1,69 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- que-prototipo
+- fidelidad
+- horizontal-o-vertical
+enunciado:
+  es: Hay cuatro semanas para diseñar una aplicación con la que un comedor escolar recoja alergias y avisos
+    de las familias. Propón qué prototipos harías, en qué orden y qué pregunta contesta cada uno.
+  en: There are four weeks to design an app with which a school canteen collects allergies and notices
+    from families. Suggest which prototypes you would make, in what order and which question each one
+    answers.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 250
+criterios:
+- es: Cada prototipo tiene su pregunta
+  en: Each prototype has its question
+- es: Van de barato a caro
+  en: They go from cheap to expensive
+- es: 'Atiende a lo grave: las alergias'
+  en: 'Deals with what is serious: allergies'
+- es: Prueba con las personas adecuadas
+  en: Tests with the right people
+- es: Cabe en cuatro semanas
+  en: It fits in four weeks
+ejemplo:
+  es: 'Semana 1. Bocetos: ocho ideas de cada persona del equipo. Pregunta: ¿cómo llega la información
+    a la cocina? Con quien cocina delante, elegimos dos.
+
+    Semana 2. Papel, con seis familias y dos cocineras, y solo dos tareas: decir que tu hija no puede
+    comer huevo y avisar de que mañana no va. Pregunta: ¿se confunde "no le gusta" con "es alérgica"?
+    Es el fallo más grave posible, así que lo probamos lo primero. Corregimos cada tarde.
+
+    Semana 3. Maqueta que se toca, en T: el menú entero por encima y la parte de alergias completa, con
+    los textos definitivos, también en los idiomas que más se hablan en el colegio. Pregunta: ¿se entiende
+    sin ayuda? En la cocina la prueban en la tableta de verdad, con prisa y las manos mojadas.
+
+    Semana 4. Una versión en HTML solo de la pantalla de alergias. Pregunta: ¿se puede usar con lector
+    de pantalla y con la letra al doble? La dibujada no puede contestarla. Los dos últimos días son para
+    la entrega, con todos los estados.
+
+    Todo es desechable, y se dice el primer día: un prototipo de alergias puesto en uso sin terminar podría
+    hacer daño a alguien.'
+  en: 'Week 1. Sketches: eight ideas from each person on the team. Question: how does the information
+    reach the kitchen? With those who cook present, we choose two.
+
+    Week 2. Paper, with six families and two cooks, and only two tasks: saying that your daughter cannot
+    eat egg and letting them know she is not coming tomorrow. Question: is "doesn''t like it" confused
+    with "is allergic"? It is the most serious possible fault, so we test it first. We correct every afternoon.
+
+    Week 3. A mock-up you can touch, in a T: the whole menu on the surface and the allergies part complete,
+    with the final text, also in the languages most spoken at the school. Question: is it understood without
+    help? In the kitchen they try it on the real tablet, in a hurry and with wet hands.
+
+    Week 4. An HTML version of the allergies screen only. Question: can it be used with a screen reader
+    and with text at double size? The drawn one cannot answer that. The last two days are for the handover,
+    with all the states.
+
+    It is all throwaway, and we say so on day one: an allergies prototype put into use unfinished could
+    harm someone.'
+pistas:
+- es: ¿Qué error haría más daño? Empieza por ahí.
+  en: Which mistake would do most harm? Start there.
+explicacion:
+  es: El orden no lo da solo el coste, sino también el riesgo.
+  en: The order comes not only from cost, but also from risk.

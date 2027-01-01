@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- prototipo
+enunciado:
+  es: Un equipo lleva tres meses perfeccionando un prototipo que nadie de fuera ha visto. ¿Qué ha olvidado?
+  en: A team has spent three months perfecting a prototype nobody outside has seen. What have they forgotten?
+opciones:
+- texto:
+    es: Que necesitaba más colores
+    en: That it needed more colours
+  porque:
+    es: No es eso.
+    en: That is not it.
+- texto:
+    es: Que tres meses son pocos para un prototipo bien hecho
+    en: That three months is too short for a well-made prototype
+  porque:
+    es: Son muchísimos.
+    en: It is very long.
+- texto:
+    es: Que los prototipos se hacen siempre en papel
+    en: That prototypes are always made on paper
+  porque:
+    es: No siempre.
+    en: Not always.
+- texto:
+    es: Que se hace para probarlo con alguien
+    en: That it is made to be tested with someone
+  correcta: true
+  porque:
+    es: Sin prueba no hay respuesta.
+    en: Without a test there is no answer.
+pistas:
+- es: ¿Qué pregunta ha contestado?
+  en: Which question has it answered?
+explicacion:
+  es: Un [[prototipo|prototipo]] que no se prueba es solo un producto lento.
+  en: A [[prototipo|prototype]] that is not tested is just a slow product.

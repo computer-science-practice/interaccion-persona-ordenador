@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- prototipo-de-papel
+enunciado:
+  es: Ordena una prueba con prototipo de papel.
+  en: Put a paper prototype test in order.
+pasos:
+- es: Decidir qué se quiere saber
+  en: Decide what you want to find out
+- es: Dibujar las hojas que hacen falta
+  en: Draw the sheets needed
+- es: Ensayar con alguien del equipo
+  en: Rehearse with someone on the team
+- es: Dar la tarea a la persona y mirar
+  en: Give the person the task and watch
+- es: Apuntar dónde se atasca
+  en: Note where they get stuck
+- es: Cambiar las hojas
+  en: Change the sheets
+pistas:
+- es: Antes de invitar a nadie, se ensaya.
+  en: You rehearse before inviting anyone.
+explicacion:
+  es: Y se [[iterar|repite]] con otra persona esa misma tarde.
+  en: And you [[iterar|repeat]] with someone else the same afternoon.

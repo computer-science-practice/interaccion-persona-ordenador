@@ -1,0 +1,6 @@
+nombre: { es: "Fidelidad", en: "Fidelity" }
+tipo: definicion
+definicion:
+  es: "Cuánto se parece el prototipo al producto de verdad."
+  en: "How much the prototype resembles the real product."
+relacionados: [fidelidad-por-partes, que-prototipo]

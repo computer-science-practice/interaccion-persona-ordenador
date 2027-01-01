@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- limites-del-prototipo
+enunciado:
+  es: Iria prueba un prototipo hecho con una herramienta de dibujo y su lector de pantalla no lee los
+    botones. ¿Qué se concluye?
+  en: Iria tries a prototype made with a drawing tool and her screen reader does not read the buttons.
+    What is the conclusion?
+opciones:
+- texto:
+    es: Que Iria necesita otro lector
+    en: That Iria needs another reader
+  porque:
+    es: El problema es el dibujo.
+    en: The problem is the drawing.
+- texto:
+    es: 'Nada del diseño: hay que probarlo con código'
+    en: 'Nothing about the design: it has to be tested with code'
+  correcta: true
+  porque:
+    es: El dibujo no tiene botones de verdad.
+    en: The drawing has no real buttons.
+- texto:
+    es: Que el lector de pantalla no hace falta en esta aplicación
+    en: That a screen reader is not needed for this app
+  porque:
+    es: Iria lo usa.
+    en: Iria uses one.
+- texto:
+    es: Que el diseño es inaccesible
+    en: That the design is inaccessible
+  porque:
+    es: No se sabe todavía.
+    en: That is not known yet.
+pistas:
+- es: ¿Hay botones o dibujos de botones?
+  en: Are there buttons or drawings of buttons?
+explicacion:
+  es: Hay cosas que un [[limites-del-prototipo|prototipo dibujado]] no puede contestar.
+  en: There are things a [[limites-del-prototipo|drawn prototype]] cannot answer.

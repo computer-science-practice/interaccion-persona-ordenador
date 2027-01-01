@@ -1,0 +1,6 @@
+nombre: { es: "Crítica de diseño", en: "Design critique" }
+tipo: metodo
+definicion:
+  es: "Pedir opinión sobre algo concreto y darla hablando del objetivo, no del gusto."
+  en: "Asking for opinions on something specific and giving them in terms of the goal, not taste."
+relacionados: [dato-o-interpretacion]

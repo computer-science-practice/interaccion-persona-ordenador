@@ -1,0 +1,6 @@
+nombre: { es: "Lo que un prototipo dibujado no prueba", en: "What a drawn prototype does not test" }
+tipo: regla
+definicion:
+  es: "El lector de pantalla, el teclado y la letra grande se prueban con código."
+  en: "Screen readers, the keyboard and large text are tested with code."
+relacionados: [accesibilidad, esquema-de-pantalla]

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- critica-de-diseno
+- muchas-ideas
+enunciado:
+  es: 'En una crítica, dos personas piden cosas contrarias: "más grande la foto" y "quita la foto". ¿Qué
+    se hace primero?'
+  en: 'In a critique, two people ask for opposite things: "make the photo bigger" and "remove the photo".
+    What do you do first?'
+opciones:
+- texto:
+    es: Votar
+    en: Vote
+  porque:
+    es: Se votan gustos.
+    en: You would be voting on taste.
+- texto:
+    es: Preguntar a cada una qué problema ve
+    en: Ask each what problem they see
+  correcta: true
+  porque:
+    es: Quizá el mismo.
+    en: Perhaps the same one.
+- texto:
+    es: Hacer caso a la persona que lleve más años en la empresa
+    en: Listen to whoever has been at the company longest
+  porque:
+    es: El cargo no es un motivo.
+    en: Seniority is not a reason.
+- texto:
+    es: Dejarla a medio tamaño
+    en: Leave it at half size
+  porque:
+    es: No contenta a nadie ni arregla nada.
+    en: It pleases nobody and fixes nothing.
+pistas:
+- es: Te han dado soluciones. ¿Y el problema?
+  en: They have given you solutions. What about the problem?
+explicacion:
+  es: Puede ser que la foto [[critica-de-diseno|no se entienda]].
+  en: It may be that the photo [[critica-de-diseno|is not understood]].

@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- que-prototipo
+- limites-del-prototipo
+- prototipo-de-papel
+enunciado:
+  es: ¿Contesta ese prototipo a esa duda?
+  en: Does that prototype answer that question?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Un vídeo de la aplicación, para saber si la gente sabría usarla
+    en: A video of the app, to find out whether people could use it
+  grupo: 'no'
+  porque:
+    es: Mirar no es usar.
+    en: Watching is not using.
+- texto:
+    es: Papel, para saber si un botón de 24 px se acierta con el pulgar
+    en: Paper, to find out whether a 24 px button can be hit with the thumb
+  grupo: 'no'
+  porque:
+    es: Hace falta el tamaño y el aparato reales.
+    en: The real size and device are needed.
+- texto:
+    es: Papel, para saber si entienden la palabra "Triaje"
+    en: Paper, to find out whether they understand the word "Triage"
+  grupo: si
+  porque:
+    es: Basta con leerla.
+    en: Reading it is enough.
+- texto:
+    es: Una maqueta quieta, para saber si se pierden entre pantallas
+    en: A still mock-up, to find out whether they get lost between screens
+  grupo: 'no'
+  porque:
+    es: No se puede pasar de una a otra.
+    en: You cannot go from one to another.
+- texto:
+    es: Una versión en HTML, para saber si se puede usar solo con teclado
+    en: An HTML version, to find out whether it can be used with just a keyboard
+  grupo: si
+  porque:
+    es: Tiene botones de verdad.
+    en: It has real buttons.
+pistas:
+- es: ¿Puede pasar en el prototipo lo que quieres ver?
+  en: Can what you want to see happen in the prototype?
+explicacion:
+  es: Si no puede fallar, [[que-prototipo|no prueba nada]].
+  en: If it cannot fail, [[que-prototipo|it tests nothing]].

@@ -1,0 +1,6 @@
+nombre: { es: "Fidelidad por partes", en: "Fidelity part by part" }
+tipo: regla
+definicion:
+  es: "Aspecto, contenido, funcionamiento y datos se acercan al producto por separado, según la pregunta."
+  en: "Look, content, behaviour and data get closer to the product separately, depending on the question."
+relacionados: [fidelidad, contenido-real]

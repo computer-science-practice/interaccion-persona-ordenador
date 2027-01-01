@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- entregar-el-diseno
+enunciado:
+  es: ¿Es algo que la entrega a programación tiene que decir?
+  en: Is it something the handover to programming has to say?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: No hace falta
+    en: Not necessary
+elementos:
+- texto:
+    es: Cuántos bocetos se descartaron
+    en: How many sketches were discarded
+  grupo: 'no'
+  porque:
+    es: No cambia lo que hay que hacer.
+    en: It does not change what has to be done.
+- texto:
+    es: Cómo queda con la letra al doble
+    en: How it looks with text at double size
+  grupo: si
+  porque:
+    es: Cambia la pantalla.
+    en: The screen changes.
+- texto:
+    es: Con qué lápiz se dibujó
+    en: Which pencil it was drawn with
+  grupo: 'no'
+  porque:
+    es: Tampoco.
+    en: Nor does that.
+- texto:
+    es: A dónde lleva "Cancelar"
+    en: Where "Cancel" leads
+  grupo: si
+  porque:
+    es: Comportamiento.
+    en: Behaviour.
+- texto:
+    es: Qué se ve mientras carga
+    en: What is shown while loading
+  grupo: si
+  porque:
+    es: Es un estado.
+    en: It is a state.
+pistas:
+- es: ¿Lo necesita para construirlo?
+  en: Do they need it to build it?
+explicacion:
+  es: '[[entregar-el-diseno|Estados, acciones, tamaños y nombres]].'
+  en: '[[entregar-el-diseno|States, actions, sizes and names]].'

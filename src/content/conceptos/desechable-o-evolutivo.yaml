@@ -1,0 +1,9 @@
+nombre: { es: "Prototipo desechable y evolutivo", en: "Throwaway and evolutionary prototype" }
+tipo: definicion
+definicion:
+  es: "El primero se tira al contestar la pregunta; el segundo se mejora hasta ser el producto."
+  en: "The first is binned once the question is answered; the second is improved until it becomes the product."
+relacionados: [prototipo]
+errores:
+  - es: "Poner en uso un prototipo desechable."
+    en: "Putting a throwaway prototype into use."

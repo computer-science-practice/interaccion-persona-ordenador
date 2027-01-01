@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- horizontal-o-vertical
+enunciado:
+  es: ¿Horizontal o vertical?
+  en: Horizontal or vertical?
+grupos:
+- id: ho
+  nombre:
+    es: Horizontal
+    en: Horizontal
+- id: ve
+  nombre:
+    es: Vertical
+    en: Vertical
+elementos:
+- texto:
+    es: Todas las secciones de un banco, sin que se pueda hacer nada en ellas
+    en: All the sections of a bank, without being able to do anything in them
+  grupo: ho
+  porque:
+    es: Ancho y sin fondo.
+    en: Wide and shallow.
+- texto:
+    es: Comprar una entrada, con sus errores
+    en: Buying a ticket, with its errors
+  grupo: ve
+  porque:
+    es: A fondo.
+    en: In depth.
+- texto:
+    es: Solo "enviar dinero", desde elegir a quién hasta el recibo
+    en: Only "send money", from choosing who to the receipt
+  grupo: ve
+  porque:
+    es: Una cosa entera.
+    en: One whole thing.
+- texto:
+    es: El menú completo y el título de cada página
+    en: The whole menu and the title of each page
+  grupo: ho
+  porque:
+    es: Por encima.
+    en: On the surface.
+pistas:
+- es: ¿Muchas cosas o una entera?
+  en: Many things or one whole one?
+explicacion:
+  es: Juntos hacen [[horizontal-o-vertical|una T]].
+  en: Together they make [[horizontal-o-vertical|a T]].

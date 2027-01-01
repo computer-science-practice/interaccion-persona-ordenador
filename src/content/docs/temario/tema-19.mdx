@@ -1,0 +1,175 @@
+---
+title: 'Tema 19. Prototipos'
+description: 'Probar una idea antes de construirla: bocetos, papel, maquetas y prototipos que se tocan, y cuál conviene para cada duda.'
+sidebar:
+  label: '19. Prototipos'
+  order: 19
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Cambiar un dibujo cuesta una goma de borrar. Cambiar un programa terminado cuesta semanas. Por eso las dudas se resuelven cuando la idea todavía es un papel.
+
+## Para qué
+
+<Explica concepto="prototipo">
+
+
+Un **prototipo** es una versión de prueba que se hace para **contestar una pregunta**: "¿encuentra Amparo dónde anular la cita?". No es un trozo del producto: es un experimento. Lo que no ayude a contestar la pregunta se deja fuera.
+
+
+</Explica>
+
+<Explica concepto="muchas-ideas">
+
+
+La primera idea casi nunca es la mejor; es la primera. Antes de elegir se dibujan **varias distintas**, deprisa y sin juzgar. Un ejercicio conocido: doblar una hoja en ocho partes y dibujar ocho ideas en ocho minutos. Después se elige, o se juntan trozos de varias.
+
+
+</Explica>
+
+## Del papel a la pantalla
+
+<Explica concepto="boceto">
+
+
+El **boceto** se hace a mano y en un minuto. Sirve para pensar y para hablar. Que sea feo es una ventaja: nadie discute el color y cualquiera se atreve a tachar.
+
+
+</Explica>
+
+<Explica concepto="esquema-de-pantalla">
+
+
+El **esquema de pantalla** ("wireframe") dice **qué hay y dónde**, en gris, con cajas en vez de fotos. La **maqueta** ("mockup") enseña el **aspecto final**: color, letra, imágenes. Ninguno de los dos se mueve. Si al tocarlos pasa algo, ya es un **prototipo interactivo**.
+
+<Diagrama nombre="tema-19/fases" />
+
+
+</Explica>
+
+<Explica concepto="fidelidad">
+
+
+La **fidelidad** es cuánto se parece al producto de verdad.
+
+| | Baja | Alta |
+|---|---|---|
+| Ejemplo | Papel, esquema | Maqueta que se toca |
+| Se hace en | Minutos u horas | Días |
+| Sirve para | Ver si la idea y el orden valen | Ver detalles: textos, letra, tiempos |
+| La gente critica | La idea | El color y la letra |
+| Riesgo | Hay que imaginar mucho | Parece terminado y da pena tirarlo |
+
+
+</Explica>
+
+<Explica concepto="fidelidad-por-partes">
+
+
+No hay que subirlo todo a la vez. Un prototipo puede ser feo y tener **textos de verdad**, o ser bonito y no hacer nada. Aspecto, contenido, funcionamiento y datos suben **por separado**: se sube lo que la pregunta necesita.
+
+
+</Explica>
+
+<Explica concepto="contenido-real">
+
+
+Con "Texto de ejemplo" y "Nombre Apellido" todo cabe. Con "María de los Desamparados Fernández-Villaverde", no. Se prueba con **contenido real o que lo parezca**: nombres largos, listas vacías, 200 citas y el mensaje de error. Pero **nunca datos de personas de verdad**.
+
+
+</Explica>
+
+## Probarlo
+
+<Explica concepto="prototipo-de-papel">
+
+
+En el **prototipo de papel** cada pantalla es una hoja. La persona "toca" con el dedo y alguien del equipo, que hace de **ordenador**, cambia la hoja sin explicar nada. Funciona mejor de lo que parece, y una pantalla que falta se dibuja allí mismo. No sirve para tiempos, gestos finos ni letra.
+
+
+</Explica>
+
+<Explica concepto="horizontal-o-vertical">
+
+
+Hay dos maneras de recortar:
+
+- **Horizontal**: muchas funciones por encima, ninguna completa. Contesta "¿se entiende el menú?".
+- **Vertical**: una sola función, de principio a fin. Contesta "¿pueden pedir una cita?".
+- Mezclados hacen una **T**: todo por encima y una cosa a fondo.
+
+
+</Explica>
+
+<Explica concepto="mago-de-oz">
+
+
+En el **mago de Oz** la persona cree que contesta el sistema, pero contesta alguien escondido. Permite probar un asistente de voz antes de hacerlo. Al terminar **se le cuenta**, y el que se esconde sigue unas reglas escritas, para no ser más listo que la máquina.
+
+
+</Explica>
+
+<Explica concepto="desechable-o-evolutivo">
+
+
+El **desechable** se tira cuando ha contestado. El **evolutivo** se va mejorando hasta ser el producto. El peligro está en confundirlos: un programa hecho deprisa para probar que acaba funcionando de verdad, sin seguridad ni accesibilidad. Se decide **antes** de empezar.
+
+
+</Explica>
+
+<Explica concepto="que-prototipo">
+
+
+| Duda | Prototipo |
+|---|---|
+| ¿Qué idea seguimos? | Bocetos |
+| ¿Se entiende el orden de los pasos? | Papel o esquema que se toca |
+| ¿Encuentran las cosas en el menú? | Horizontal |
+| ¿Se lee bien, gusta el tono? | Maqueta con textos reales |
+| ¿Se puede usar con una mano o con lector de pantalla? | Programado, en el aparato de verdad |
+| ¿Entiende la gente a un asistente de voz? | Mago de Oz |
+
+La regla: el **más barato** que conteste la pregunta.
+
+
+</Explica>
+
+<Explica concepto="limites-del-prototipo">
+
+
+Las herramientas de dibujo hacen prototipos que se tocan, pero casi siempre son **dibujos con zonas activas**: el lector de pantalla de Iria apenas encuentra nada, la letra no crece y el teclado no llega. Que Iria no pueda usar el prototipo no dice nada del diseño: hay que probarlo con HTML.
+
+
+</Explica>
+
+## Con el equipo
+
+<Explica concepto="critica-de-diseno">
+
+
+Para pedir opinión se dice **qué se quiere saber**: "¿se ve antes la fecha que el botón?". Quien opina habla del **objetivo**, no de su gusto: "Amparo no verá que se puede anular", y no "no me gusta". Señala el problema; la solución la busca quien diseña.
+
+
+</Explica>
+
+<Explica concepto="entregar-el-diseno">
+
+
+Quien programa necesita más que una pantalla bonita:
+
+- Todos los **estados**: vacío, cargando, con error, con un nombre larguísimo.
+- Qué hace **cada botón** y a dónde lleva.
+- Cómo cambia en **pantalla pequeña** y con letra grande.
+- El nombre que lee el **lector de pantalla** en cada icono.
+
+Lo que no se diga lo decidirá alguien con prisa.
+
+
+</Explica>
+
+## Para practicar
+
+- Dobla una hoja en ocho y dibuja ocho maneras de enseñar la próxima cita. ¿Cuál no se te habría ocurrido al principio?
+- Haz en papel tres pantallas de un cajero y pide a alguien que saque 20 euros.

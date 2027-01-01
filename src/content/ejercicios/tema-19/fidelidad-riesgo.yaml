@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- fidelidad
+- prototipo
+enunciado:
+  es: 'Se enseña al cliente un prototipo que parece terminado, pero detrás no hay nada. El cliente dice:
+    "Perfecto, entonces lo tenemos la semana que viene". ¿Cómo se evita?'
+  en: 'The client is shown a prototype that looks finished, but there is nothing behind it. The client
+    says: "Perfect, so we''ll have it next week". How is this avoided?'
+opciones:
+- texto:
+    es: Prometiendo que sí
+    en: By promising it
+  porque:
+    es: Sería falso.
+    en: That would be false.
+- texto:
+    es: No enseñándole nada hasta el final
+    en: By showing them nothing until the end
+  porque:
+    es: Se pierde su opinión.
+    en: You lose their opinion.
+- texto:
+    es: Diciendo antes qué es, qué no funciona y qué se quiere saber
+    en: By saying first what it is, what does not work and what you want to find out
+  correcta: true
+  porque:
+    es: Lo que se ve terminado se cree terminado.
+    en: What looks finished is taken as finished.
+- texto:
+    es: Haciéndolo todavía más perfecto, para que se note el esfuerzo
+    en: By making it even more perfect, so that the effort shows
+  porque:
+    es: Empeora la confusión.
+    en: That adds to the confusion.
+pistas:
+- es: ¿Qué ve el cliente y qué no ve?
+  en: What does the client see and not see?
+explicacion:
+  es: Un aspecto más basto también [[fidelidad|avisa]] sin palabras.
+  en: A rougher look also [[fidelidad|warns]] without words.

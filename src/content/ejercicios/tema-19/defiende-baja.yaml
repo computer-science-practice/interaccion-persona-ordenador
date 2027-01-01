@@ -1,0 +1,44 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- fidelidad
+- que-prototipo
+enunciado:
+  es: Tu jefa quiere ver "algo bonito" el lunes, pero aún no sabéis si la idea se entiende. Escríbele
+    un mensaje que proponga otra cosa.
+  en: Your boss wants to see "something pretty" on Monday, but you do not yet know whether the idea is
+    understood. Write her a message suggesting something else.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 50
+  max: 130
+criterios:
+- es: Entiende lo que ella necesita
+  en: Understands what she needs
+- es: Propone un prototipo sencillo
+  en: Suggests a simple prototype
+- es: Da una razón que le importe a ella
+  en: Gives a reason that matters to her
+- es: Dice cuándo llegará lo bonito
+  en: Says when the pretty one will come
+ejemplo:
+  es: 'Hola, Marta: el lunes te enseño algo mejor que una pantalla bonita: a tres personas intentando
+    usarla en papel. Así sabremos si la idea funciona antes de gastar las dos semanas de diseño. Si algo
+    no se entiende, lo cambiamos el mismo lunes con un lápiz; en la versión bonita nos costaría tres días.
+
+    El viernes tendrás la pantalla principal con su aspecto final, para que puedas enseñarla. ¿Te viene
+    bien pasarte el lunes a las 11 a ver la última prueba?'
+  en: 'Hi Marta: on Monday I''ll show you something better than a pretty screen: three people trying to
+    use it on paper. That way we''ll know whether the idea works before spending the two weeks of design.
+    If something isn''t understood, we change it that same Monday with a pencil; in the pretty version
+    it would take us three days.
+
+    On Friday you''ll have the main screen with its final look, so that you can show it. Could you drop
+    in on Monday at 11 to watch the last test?'
+pistas:
+- es: ¿Para qué quiere ella algo bonito?
+  en: What does she want something pretty for?
+explicacion:
+  es: 'No dice que no: cambia el orden y pone fecha.'
+  en: 'It does not say no: it changes the order and sets a date.'

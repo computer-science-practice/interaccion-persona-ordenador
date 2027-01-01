@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- critica-de-diseno
+enunciado:
+  es: ¿Qué opinión ayuda más?
+  en: Which opinion helps most?
+opciones:
+- texto:
+    es: '"Yo lo habría hecho en verde, que es el color que más me gusta"'
+    en: '"I''d have done it in green, which is my favourite colour"'
+  porque:
+    es: Es gusto.
+    en: That is taste.
+- texto:
+    es: '"No me gusta"'
+    en: '"I don''t like it"'
+  porque:
+    es: ¿Qué se cambia?
+    en: What should be changed?
+- texto:
+    es: '"Quien tenga prisa no verá el precio: está debajo del botón"'
+    en: '"Anyone in a hurry will miss the price: it is below the button"'
+  correcta: true
+  porque:
+    es: Habla de una persona y de un motivo.
+    en: It talks about a person and a reason.
+- texto:
+    es: '"Está genial"'
+    en: '"It''s great"'
+  porque:
+    es: Tampoco dice nada.
+    en: That says nothing either.
+pistas:
+- es: ¿Cuál dice a quién le pasa qué?
+  en: Which one says what happens to whom?
+explicacion:
+  es: En la [[critica-de-diseno|crítica]], el problema va con su motivo.
+  en: In a [[critica-de-diseno|critique]], the problem comes with its reason.

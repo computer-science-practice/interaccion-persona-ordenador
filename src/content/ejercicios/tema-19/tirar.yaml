@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- desechable-o-evolutivo
+enunciado:
+  es: ¿Qué se hace con un prototipo desechable cuando ha contestado la pregunta?
+  en: What is done with a throwaway prototype once it has answered the question?
+opciones:
+- texto:
+    es: Tirarlo y guardar lo aprendido
+    en: Bin it and keep what was learnt
+  correcta: true
+  porque:
+    es: Ese era el trato.
+    en: That was the deal.
+- texto:
+    es: Guardarlo en secreto para que nadie sepa qué salió mal
+    en: Keep it secret so that nobody knows what went wrong
+  porque:
+    es: Lo aprendido se comparte.
+    en: What is learnt is shared.
+- texto:
+    es: Venderlo
+    en: Sell it
+  porque:
+    es: No está hecho para eso.
+    en: It is not made for that.
+- texto:
+    es: Ponerlo en uso mientras se hace el bueno
+    en: Put it into use while the good one is made
+  porque:
+    es: Es el error típico.
+    en: That is the typical mistake.
+pistas:
+- es: Lo dice su nombre.
+  en: Its name says it.
+explicacion:
+  es: Lo valioso es la respuesta, no el [[desechable-o-evolutivo|objeto]].
+  en: The valuable thing is the answer, not the [[desechable-o-evolutivo|object]].

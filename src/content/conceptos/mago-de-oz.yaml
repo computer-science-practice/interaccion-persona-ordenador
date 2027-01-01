@@ -1,0 +1,6 @@
+nombre: { es: "Mago de Oz", en: "Wizard of Oz" }
+tipo: metodo
+definicion:
+  es: "Alguien escondido contesta en lugar del sistema. Al final se le cuenta a la persona."
+  en: "Someone hidden answers instead of the system. At the end the person is told."
+relacionados: [interfaz-de-voz, permiso-y-cuidado]

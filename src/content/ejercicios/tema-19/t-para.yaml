@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- horizontal-o-vertical
+- que-prototipo
+enunciado:
+  es: 'Hay dos dudas: si la gente encuentra "Recetas" en el menú y si es capaz de renovar una. Solo hay
+    tiempo para un prototipo. ¿Cuál?'
+  en: 'There are two questions: whether people find "Prescriptions" in the menu and whether they can renew
+    one. There is time for only one prototype. Which?'
+opciones:
+- texto:
+    es: Todo el menú por encima y solo Recetas completa
+    en: The whole menu on the surface and only Prescriptions complete
+  correcta: true
+  porque:
+    es: La T contesta las dos.
+    en: The T answers both.
+- texto:
+    es: Solo Recetas, sin menú
+    en: Only Prescriptions, with no menu
+  porque:
+    es: No dice si la encuentran.
+    en: It does not say whether they find it.
+- texto:
+    es: Todas las secciones completas, para que no falte nada
+    en: All the sections complete, so that nothing is missing
+  porque:
+    es: No hay tiempo ni hace falta.
+    en: There is no time, nor is it needed.
+- texto:
+    es: Solo el menú
+    en: Only the menu
+  porque:
+    es: No dice si saben renovar.
+    en: It does not say whether they can renew.
+pistas:
+- es: Una pregunta es ancha y la otra, honda.
+  en: One question is wide and the other deep.
+explicacion:
+  es: El recorte sale [[horizontal-o-vertical|de las preguntas]].
+  en: The cut comes [[horizontal-o-vertical|from the questions]].

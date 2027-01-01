@@ -1,0 +1,54 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- prototipo-de-papel
+enunciado:
+  es: 'Describe un prototipo de papel para que Amparo anule una cita: qué hojas harías, qué tarea le darías
+    y qué mirarías.'
+  en: 'Describe a paper prototype for Amparo to cancel an appointment: which sheets you would make, which
+    task you would give her and what you would watch.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 160
+criterios:
+- es: Dice las hojas
+  en: Lists the sheets
+- es: La tarea no da la respuesta
+  en: The task does not give away the answer
+- es: Dice qué mirar
+  en: Says what to watch
+- es: Nadie le ayuda
+  en: Nobody helps her
+ejemplo:
+  es: 'Haría cinco hojas del tamaño de un móvil: la portada con su próxima cita, los detalles de la cita,
+    la pregunta "¿Anulamos la cita del martes?", la de "Anulada" y una más, el menú, por si va por ahí.
+
+    La tarea: "El martes viene su hermana y no puede ir al médico. Haga lo que haría usted". No digo "anule
+    la cita", porque esa es la palabra que quiero ver si encuentra.
+
+    Un compañero cambia las hojas sin hablar. Yo apunto dónde pone el dedo primero, qué lee en voz alta
+    y cuánto duda ante la pregunta. Si toca algo que no lleva a ningún sitio, el compañero dice solo "ahí
+    no pasa nada".
+
+    Si llama a su hija en vez de tocar la pantalla, también me vale: es lo que haría en casa.'
+  en: 'I would make five sheets the size of a phone: the front page with her next appointment, the appointment
+    details, the question "Cancel Tuesday''s appointment?", the "Cancelled" one and one more, the menu,
+    in case she goes that way.
+
+    The task: "Your sister is coming on Tuesday and you can''t go to the doctor. Do whatever you would
+    do". I do not say "cancel the appointment", because that is the word I want to see whether she finds.
+
+    A colleague changes the sheets without speaking. I note where she puts her finger first, what she
+    reads aloud and how long she hesitates at the question. If she touches something that leads nowhere,
+    my colleague says only "nothing happens there".
+
+    If she rings her daughter instead of touching the screen, that is useful too: it is what she would
+    do at home.'
+pistas:
+- es: No uses en la tarea la palabra del botón.
+  en: Do not use the button's word in the task.
+explicacion:
+  es: La última frase acepta un resultado que no estaba previsto.
+  en: The last sentence accepts an unforeseen result.

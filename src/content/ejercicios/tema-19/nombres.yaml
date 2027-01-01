@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- esquema-de-pantalla
+- boceto
+enunciado:
+  es: ¿Qué es cada cosa?
+  en: What is each thing?
+grupos:
+- id: bo
+  nombre:
+    es: Boceto
+    en: Sketch
+- id: es
+  nombre:
+    es: Esquema
+    en: Wireframe
+- id: ma
+  nombre:
+    es: Maqueta
+    en: Mock-up
+- id: in
+  nombre:
+    es: Prototipo interactivo
+    en: Interactive prototype
+elementos:
+- texto:
+    es: Una imagen con los colores y las fotos finales
+    en: A picture with the final colours and photos
+  grupo: ma
+  porque:
+    es: El aspecto.
+    en: The look.
+- texto:
+    es: Pantallas enlazadas que cambian al tocarlas
+    en: Linked screens that change when touched
+  grupo: in
+  porque:
+    es: Responde.
+    en: It responds.
+- texto:
+    es: Un dibujo a lápiz en una servilleta
+    en: A pencil drawing on a napkin
+  grupo: bo
+  porque:
+    es: A mano y rápido.
+    en: By hand and fast.
+- texto:
+    es: Cajas grises que dicen dónde va cada cosa
+    en: Grey boxes saying where each thing goes
+  grupo: es
+  porque:
+    es: Qué y dónde.
+    en: What and where.
+pistas:
+- es: ¿A mano?, ¿gris?, ¿bonito y quieto?, ¿se toca?
+  en: By hand? Grey? Pretty and still? Touchable?
+explicacion:
+  es: De menos a más [[fidelidad|parecido]] con el producto.
+  en: From less to more [[fidelidad|resemblance]] to the product.

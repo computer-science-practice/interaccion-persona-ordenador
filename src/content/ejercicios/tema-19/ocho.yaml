@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- muchas-ideas
+enunciado:
+  es: Con el ejercicio de ocho ideas en ocho minutos, un equipo de 5 personas hace su hoja cada uno. ¿Cuántos
+    dibujos hay para elegir? Escribe solo el número.
+  en: With the eight-ideas-in-eight-minutes exercise, each of a team's 5 people does their own sheet.
+    How many drawings are there to choose from? Write only the number.
+respuestas:
+  es:
+  - '40'
+  en:
+  - '40'
+pistas:
+- es: 5 × 8.
+  en: 5 × 8.
+explicacion:
+  es: 40 ideas en menos de diez minutos. Muchas se [[muchas-ideas|parecerán]], y eso también dice algo.
+  en: 40 ideas in under ten minutes. Many will be [[muchas-ideas|alike]], and that says something too.

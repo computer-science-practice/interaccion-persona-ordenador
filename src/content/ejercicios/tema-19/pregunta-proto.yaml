@@ -1,0 +1,33 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- prototipo
+- que-prototipo
+enunciado:
+  es: Quieres hacer una aplicación para que los vecinos se presten herramientas. Escribe una pregunta
+    que resolverías con un prototipo y di cuál harías.
+  en: You want to make an app for neighbours to lend each other tools. Write a question you would settle
+    with a prototype and say which one you would make.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 15
+  max: 60
+criterios:
+- es: La pregunta se puede contestar probando
+  en: The question can be answered by testing
+- es: El prototipo sirve para esa pregunta
+  en: The prototype suits that question
+- es: Es de los baratos
+  en: It is one of the cheap ones
+ejemplo:
+  es: 'Pregunta: ¿entienden que hay que pedir permiso al dueño antes de ir a por el taladro? Haría cuatro
+    hojas de papel y miraría qué hacen después de tocar "Lo quiero".'
+  en: 'Question: do they understand that they have to ask the owner''s permission before going for the
+    drill? I would make four sheets of paper and watch what they do after touching "I want it".'
+pistas:
+- es: Empieza por "¿Entienden…?" o "¿Encuentran…?".
+  en: Start with "Do they understand…?" or "Do they find…?".
+explicacion:
+  es: La pregunta se contesta mirando, no preguntando si les gusta.
+  en: The question is answered by watching, not by asking whether they like it.

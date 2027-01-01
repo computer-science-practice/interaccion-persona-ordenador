@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- prototipo
+enunciado:
+  es: ¿Para qué se hace un prototipo?
+  en: What is a prototype made for?
+opciones:
+- texto:
+    es: Para enseñar que el equipo trabaja mucho
+    en: To show that the team works hard
+  porque:
+    es: No es su fin.
+    en: That is not its purpose.
+- texto:
+    es: Para entregarlo como producto
+    en: To deliver it as the product
+  porque:
+    es: Es una prueba.
+    en: It is a trial.
+- texto:
+    es: Para contestar una pregunta antes de construir
+    en: To answer a question before building
+  correcta: true
+  porque:
+    es: Es un experimento.
+    en: It is an experiment.
+- texto:
+    es: Para no tener que hablar nunca con las personas que lo usarán
+    en: So as never to have to talk to the people who will use it
+  porque:
+    es: Se hace para probarlo con ellas.
+    en: It is made to be tested with them.
+pistas:
+- es: ¿Qué es más barato de cambiar, un dibujo o un programa?
+  en: What is cheaper to change, a drawing or a program?
+explicacion:
+  es: Sin pregunta, un [[prototipo|prototipo]] es solo un dibujo.
+  en: Without a question, a [[prototipo|prototype]] is just a drawing.

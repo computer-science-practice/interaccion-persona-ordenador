@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- boceto
+- fidelidad
+enunciado:
+  es: ¿Verdadero o falso? Que un boceto sea feo ayuda a que la gente critique la idea y no el color.
+  en: True or false? A sketch being ugly helps people to criticise the idea and not the colour.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿De qué se habla cuando algo parece terminado?
+  en: What do people talk about when something looks finished?
+explicacion:
+  es: Y a nadie le da pena [[boceto|tacharlo]].
+  en: And nobody minds [[boceto|crossing it out]].

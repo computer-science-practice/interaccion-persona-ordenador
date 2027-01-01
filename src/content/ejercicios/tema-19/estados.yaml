@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- entregar-el-diseno
+enunciado:
+  es: Entregan a quien programa una pantalla de mensajes con tres mensajes. ¿Qué falta casi siempre?
+  en: Whoever programs is handed a messages screen with three messages. What is almost always missing?
+opciones:
+- texto:
+    es: Cómo se ve sin ningún mensaje y cuando falla la red
+    en: What it looks like with no messages and when the network fails
+  correcta: true
+  porque:
+    es: Los otros estados.
+    en: The other states.
+- texto:
+    es: El nombre del diseñador
+    en: The designer's name
+  porque:
+    es: No hace falta.
+    en: Not needed.
+- texto:
+    es: Un cuarto mensaje
+    en: A fourth message
+  porque:
+    es: Se entiende con tres.
+    en: Three are enough to understand.
+- texto:
+    es: La historia de la empresa, con la fecha en que se fundó
+    en: The history of the company, with its founding date
+  porque:
+    es: No se necesita.
+    en: Not needed.
+pistas:
+- es: Piensa en el primer día de uso.
+  en: Think of the first day of use.
+explicacion:
+  es: Lo que no se [[entregar-el-diseno|entrega]] se improvisa.
+  en: Whatever is not [[entregar-el-diseno|handed over]] is improvised.

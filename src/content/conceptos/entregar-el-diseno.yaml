@@ -1,0 +1,6 @@
+nombre: { es: "Entregar el diseño", en: "Handing over the design" }
+tipo: metodo
+definicion:
+  es: "Dar a quien programa los estados, el comportamiento, los cambios de tamaño y los nombres para el lector."
+  en: "Giving whoever programs the states, the behaviour, the size changes and the names for the screen reader."
+relacionados: [pantallas-vacias, mensajes-de-error, diseno-adaptable]

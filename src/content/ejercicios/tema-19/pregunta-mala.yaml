@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- critica-de-diseno
+enunciado:
+  es: ¿Con qué pregunta se consigue la crítica más útil?
+  en: Which question gets the most useful critique?
+opciones:
+- texto:
+    es: '"¿Alguien tiene algo malo que decir de todo lo que he trabajado?"'
+    en: '"Has anyone got anything bad to say about all my hard work?"'
+  porque:
+    es: Nadie se atreverá.
+    en: Nobody will dare.
+- texto:
+    es: '"¿A que está bien?"'
+    en: '"It''s good, isn''t it?"'
+  porque:
+    es: Dirige la respuesta.
+    en: It leads the answer.
+- texto:
+    es: '"¿Qué os parece?"'
+    en: '"What do you think?"'
+  porque:
+    es: Cada uno hablará de lo suyo.
+    en: Everyone will talk about their own thing.
+- texto:
+    es: '"¿Se entiende en esta pantalla qué pasa al tocar Seguir?"'
+    en: '"Is it clear on this screen what happens when you touch Continue?"'
+  correcta: true
+  porque:
+    es: Concreta.
+    en: Specific.
+pistas:
+- es: La que diga qué se quiere saber.
+  en: The one that says what you want to know.
+explicacion:
+  es: Pedir bien una [[critica-de-diseno|crítica]] es la mitad.
+  en: Asking well for a [[critica-de-diseno|critique]] is half of it.

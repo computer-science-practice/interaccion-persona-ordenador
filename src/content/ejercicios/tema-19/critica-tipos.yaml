@@ -1,0 +1,63 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- critica-de-diseno
+- dato-o-interpretacion
+enunciado:
+  es: ¿Qué le pasa a cada comentario en una crítica?
+  en: What is wrong with each comment in a critique?
+grupos:
+- id: gu
+  nombre:
+    es: Habla de gusto
+    en: It is about taste
+- id: so
+  nombre:
+    es: Da la solución sin el problema
+    en: It gives the solution without the problem
+- id: bi
+  nombre:
+    es: Está bien
+    en: It is fine
+elementos:
+- texto:
+    es: '"Con una mano, Rubén no llega a Confirmar"'
+    en: '"With one hand, Rubén cannot reach Confirm"'
+  grupo: bi
+  porque:
+    es: Persona y motivo.
+    en: Person and reason.
+- texto:
+    es: '"Cambia el icono por una casa"'
+    en: '"Change the icon to a house"'
+  grupo: so
+  porque:
+    es: No dice qué falla en el otro.
+    en: It does not say what is wrong with the other one.
+- texto:
+    es: '"Pon una barra de pestañas"'
+    en: '"Put in a tab bar"'
+  grupo: so
+  porque:
+    es: ¿Qué arregla?
+    en: What does it fix?
+- texto:
+    es: '"No sé si al tocar Seguir ya he pagado"'
+    en: '"I can''t tell whether touching Continue means I''ve paid"'
+  grupo: bi
+  porque:
+    es: Señala la duda.
+    en: It points out the doubt.
+- texto:
+    es: '"Ese gris es triste"'
+    en: '"That grey is sad"'
+  grupo: gu
+  porque:
+    es: ¿Para quién y qué importa?
+    en: For whom, and why does it matter?
+pistas:
+- es: ¿Dice a quién le pasa qué?
+  en: Does it say what happens to whom?
+explicacion:
+  es: Con el [[critica-de-diseno|problema]], quien diseña puede encontrar algo mejor.
+  en: With the [[critica-de-diseno|problem]], the designer may find something better.

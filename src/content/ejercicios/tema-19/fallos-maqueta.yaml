@@ -1,0 +1,73 @@
+tipo: encontrar-fallos
+dificultad: media
+conceptos:
+- entregar-el-diseno
+- contenido-real
+enunciado:
+  es: Maqueta que se va a entregar a programación. Señala los dos elementos que darán problemas con datos
+    de verdad o con el lector de pantalla.
+  en: A mock-up about to be handed over for programming. Mark the two elements that will cause trouble
+    with real data or the screen reader.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Contactos|Contacts
+  fallos: true
+  partes:
+  - tipo: tarjeta
+    id: uno
+    partes:
+    - tipo: texto
+      texto: Nombre Apellido|Name Surname
+      negrita: true
+    - tipo: texto
+      texto: Aquí va un texto|Text goes here
+  - tipo: icono
+    id: ic
+    icono: puntos
+  - tipo: tarjeta
+    id: dos
+    partes:
+    - tipo: texto
+      texto: Ana de la Fuente-Castellanos y Aguirregabiria|Ana de la Fuente-Castellanos y Aguirregabiria
+      negrita: true
+    - tipo: texto
+      texto: 'Última llamada: ayer|Last call: yesterday'
+  - tipo: boton
+    id: nue
+    texto: Añadir contacto|Add contact
+    ancho: 268.0
+problemas:
+- id: relleno
+  texto:
+    es: 'Texto de relleno: no se ve si lo real cabe'
+    en: 'Filler text: you cannot see whether the real thing fits'
+- id: nombre
+  texto:
+    es: Falta decir qué nombre leerá el lector de pantalla
+    en: There is no note of the name the screen reader will read
+elementos:
+- id: uno
+  problema: relleno
+  porque:
+    es: Hay que poner un nombre y una línea que parezcan reales.
+    en: It needs a realistic name and line.
+- id: ic
+  problema: nombre
+  porque:
+    es: 'Tres puntos sin texto: "Más opciones de Ana".'
+    en: 'Three dots with no text: "More options for Ana".'
+- id: dos
+  porque:
+    es: Prueba un nombre muy largo.
+    en: It tests a very long name.
+- id: nue
+  porque:
+    es: Dice lo que hace.
+    en: It says what it does.
+pistas:
+- es: Uno no dice nada y otro no dice cómo se llama.
+  en: One says nothing and the other does not say its name.
+explicacion:
+  es: Son dos huecos de la [[entregar-el-diseno|entrega]] que se llenan en cinco minutos.
+  en: These are two gaps in the [[entregar-el-diseno|handover]] that take five minutes to fill.

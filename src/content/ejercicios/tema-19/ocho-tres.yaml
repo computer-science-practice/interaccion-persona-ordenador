@@ -1,0 +1,72 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- muchas-ideas
+- critica-de-diseno
+- fidelidad
+enunciado:
+  es: Describe tres ideas muy distintas para que un mercado de barrio avise de qué puestos abren hoy.
+    Elige una y explica qué probarías primero.
+  en: Describe three very different ideas for a neighbourhood market to announce which stalls are open
+    today. Choose one and explain what you would test first.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 110
+  max: 240
+criterios:
+- es: Las tres ideas son de verdad distintas
+  en: The three ideas are really different
+- es: Compara con motivos
+  en: Compares with reasons
+- es: Piensa en quien compra y en quien vende
+  en: Considers both shoppers and sellers
+- es: Dice qué probaría y con qué
+  en: Says what to test and with what
+ejemplo:
+  es: 'Idea A: una web con la lista de puestos y un punto verde en los abiertos. Cada vendedora lo enciende
+    desde su móvil al levantar la persiana.
+
+    Idea B: un panel en la puerta del mercado con una luz por puesto, unida al interruptor de la luz.
+    Nadie tiene que acordarse de nada.
+
+    Idea C: un mensaje a las nueve, "Hoy no abre la pescadería", solo a quien se apunta y solo cuando
+    falta alguien.
+
+    La A es la que más enseña, pero depende de que doce personas se acuerden cada mañana con las manos
+    llenas de cajas; el día que una falle, la gente dejará de creerla. La B siempre acierta, pero hay
+    que ir hasta la puerta para verla, y eso es justo lo que se quiere evitar. La C molesta poco y dice
+    lo único que cambia el plan, aunque alguien tiene que mandar el mensaje.
+
+    Elijo unir B y C: la luz encendida sabe quién ha abierto, y a las nueve sale el mensaje solo con los
+    que faltan.
+
+    Lo primero que probaría es si a la gente le sirve, sin construir nada: durante una semana, alguien
+    del mercado mira qué puestos están cerrados y manda el mensaje a mano a veinte vecinos. Si el viernes
+    quince quieren seguir, hacemos lo de las luces.'
+  en: 'Idea A: a website with the list of stalls and a green dot on those that are open. Each stallholder
+    turns it on from their phone when raising the shutter.
+
+    Idea B: a panel at the market door with a light per stall, connected to the light switch. Nobody has
+    to remember anything.
+
+    Idea C: a message at nine, "The fishmonger is not opening today", only to those who sign up and only
+    when someone is missing.
+
+    A shows the most, but depends on twelve people remembering every morning with their hands full of
+    boxes; the day one fails, people will stop believing it. B is always right, but you have to go to
+    the door to see it, which is exactly what we want to avoid. C bothers people little and says the only
+    thing that changes the plan, although someone has to send the message.
+
+    I choose to join B and C: the light knows who has opened, and at nine the message goes out only with
+    those missing.
+
+    The first thing I would test is whether it is useful to people, without building anything: for a week,
+    someone at the market looks at which stalls are closed and sends the message by hand to twenty neighbours.
+    If on Friday fifteen want to carry on, we do the lights.'
+pistas:
+- es: Que una no sea una aplicación.
+  en: Make one of them not an app.
+explicacion:
+  es: 'La prueba es un mago de Oz: una persona hace de sistema antes de construirlo.'
+  en: 'The test is a Wizard of Oz: a person acts as the system before it is built.'

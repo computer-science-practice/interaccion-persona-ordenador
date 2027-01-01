@@ -1,0 +1,68 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- que-prototipo
+- mago-de-oz
+- horizontal-o-vertical
+enunciado:
+  es: ¿Qué prototipo elegirías para cada duda?
+  en: Which prototype would you choose for each question?
+grupos:
+- id: pa
+  nombre:
+    es: Papel
+    en: Paper
+- id: mz
+  nombre:
+    es: Mago de Oz
+    en: Wizard of Oz
+- id: ma
+  nombre:
+    es: Maqueta
+    en: Mock-up
+- id: pr
+  nombre:
+    es: Programado
+    en: Programmed
+elementos:
+- texto:
+    es: ¿Qué le pediría la gente a un altavoz de cocina?
+    en: What would people ask a kitchen speaker for?
+  grupo: mz
+  porque:
+    es: Aún no existe.
+    en: It does not exist yet.
+- texto:
+    es: ¿Sobra algún paso al devolver un libro?
+    en: Is any step unnecessary when returning a book?
+  grupo: pa
+  porque:
+    es: Idea y orden.
+    en: Idea and order.
+- texto:
+    es: ¿Entienden que primero va el día y luego la hora?
+    en: Do they understand that the day comes first and then the time?
+  grupo: pa
+  porque:
+    es: Basta ver el orden.
+    en: Seeing the order is enough.
+- texto:
+    es: ¿Funciona con el lector de pantalla?
+    en: Does it work with the screen reader?
+  grupo: pr
+  porque:
+    es: Hace falta código.
+    en: Code is needed.
+- texto:
+    es: ¿Se lee bien este texto sobre la foto?
+    en: Does this text read well over the photo?
+  grupo: ma
+  porque:
+    es: Depende del aspecto.
+    en: It depends on the look.
+pistas:
+- es: El más barato que conteste.
+  en: The cheapest that answers.
+explicacion:
+  es: Cada duda pide [[que-prototipo|lo suyo]].
+  en: Each question needs [[que-prototipo|its own]].

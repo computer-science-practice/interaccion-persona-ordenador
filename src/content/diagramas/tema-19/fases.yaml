@@ -1,0 +1,32 @@
+tipo: pantallas
+pantallas:
+- rotulo: Esquema|Wireframe
+  aparato: movil
+  nombre: Tu cita|Your appointment
+  boceto: true
+  partes:
+  - tipo: imagen
+    alto: 60.0
+  - tipo: texto
+    texto: Martes, 9:30|Tuesday, 9:30
+  - tipo: boton
+    texto: Cambiar|Change
+    estilo: secundario
+    ancho: 268.0
+- rotulo: Maqueta|Mock-up
+  aparato: movil
+  nombre: Tu cita|Your appointment
+  partes:
+  - tipo: fila
+    partes:
+    - tipo: icono
+      icono: calendario
+    - tipo: texto
+      texto: Martes, 9:30|Tuesday, 9:30
+      negrita: true
+  - tipo: texto
+    texto: Con Nieves, consulta 2|With Nieves, room 2
+  - tipo: boton
+    texto: Cambiar|Change
+    estilo: secundario
+    ancho: 268.0

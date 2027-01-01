@@ -55,7 +55,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 16. [Research: interviews, surveys and observation](temario/tema-16/) · [summary](resumen/tema-16/) · [exercises](ejercicios/tema-16/) · [exam](ejercicios/tema-16/examen/)
 17. [Personas, scenarios and journeys](temario/tema-17/) · [summary](resumen/tema-17/) · [exercises](ejercicios/tema-17/) · [exam](ejercicios/tema-17/examen/)
 18. [Tasks and flows](temario/tema-18/) · [summary](resumen/tema-18/) · [exercises](ejercicios/tema-18/) · [exam](ejercicios/tema-18/examen/)
-19. Prototypes
+19. [Prototypes](temario/tema-19/) · [summary](resumen/tema-19/) · [exercises](ejercicios/tema-19/) · [exam](ejercicios/tema-19/examen/)
 
 ### Designing for everyone
 

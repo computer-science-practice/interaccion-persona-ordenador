@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- mago-de-oz
+- prototipo-de-papel
+enunciado:
+  es: ¿Qué tienen en común el prototipo de papel y el mago de Oz?
+  en: What do the paper prototype and the Wizard of Oz have in common?
+opciones:
+- texto:
+    es: Los dos sirven para medir con exactitud cuánto se tarda
+    en: Both serve to measure exactly how long things take
+  porque:
+    es: 'Ninguno: la persona es más lenta que la máquina.'
+    en: 'Neither: a person is slower than the machine.'
+- texto:
+    es: En los dos se engaña a quien participa
+    en: In both the participant is misled
+  porque:
+    es: 'En el papel no: se ve todo.'
+    en: 'Not on paper: everything is visible.'
+- texto:
+    es: Los dos necesitan un ordenador
+    en: Both need a computer
+  porque:
+    es: El papel, no.
+    en: Paper does not.
+- texto:
+    es: Una persona hace el trabajo del sistema
+    en: A person does the system's work
+  correcta: true
+  porque:
+    es: En uno a la vista; en el otro, a escondidas.
+    en: In one openly; in the other, hidden.
+pistas:
+- es: ¿Quién contesta cuando tocas o hablas?
+  en: Who answers when you touch or speak?
+explicacion:
+  es: La diferencia es si [[mago-de-oz|se sabe]].
+  en: The difference is whether [[mago-de-oz|people know]].

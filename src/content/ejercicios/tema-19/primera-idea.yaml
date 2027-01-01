@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- muchas-ideas
+enunciado:
+  es: '"Ya tengo la idea, ¿para qué dibujar más?" ¿Cuál es la mejor respuesta?'
+  en: '"I''ve already got the idea, why draw more?" What is the best answer?'
+opciones:
+- texto:
+    es: '"Para que cada miembro del equipo se quede con una idea suya"'
+    en: '"So that each team member keeps one of their own"'
+  porque:
+    es: Se elige por lo que sirve.
+    en: You choose by usefulness.
+- texto:
+    es: '"Para compararla con otras antes de gastar tiempo"'
+    en: '"To compare it with others before spending time"'
+  correcta: true
+  porque:
+    es: La primera es solo la primera.
+    en: The first is only the first.
+- texto:
+    es: '"No hace falta: la primera idea suele ser la buena"'
+    en: '"No need: the first idea is usually the right one"'
+  porque:
+    es: Rara vez.
+    en: Rarely.
+- texto:
+    es: '"Para que el proyecto tenga más hojas"'
+    en: '"So that the project has more pages"'
+  porque:
+    es: No sirve de nada.
+    en: It is of no use.
+pistas:
+- es: ¿Con qué la has comparado?
+  en: What have you compared it with?
+explicacion:
+  es: Dibujar [[muchas-ideas|ocho]] cuesta ocho minutos.
+  en: Drawing [[muchas-ideas|eight]] takes eight minutes.

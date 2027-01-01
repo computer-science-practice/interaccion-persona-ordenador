@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contenido-real
+enunciado:
+  es: ¿Qué conviene poner en un prototipo de una lista de pacientes?
+  en: What should you put in a prototype of a list of patients?
+opciones:
+- texto:
+    es: '"Nombre Apellido" en todas las filas'
+    en: '"Name Surname" in every row'
+  porque:
+    es: 'Siempre cabe: no enseña nada.'
+    en: 'It always fits: it shows nothing.'
+- texto:
+    es: 'Nada: con dejar el hueco en blanco la gente lo imagina sola'
+    en: 'Nothing: leave it blank and people will imagine it'
+  porque:
+    es: No se puede probar.
+    en: It cannot be tested.
+- texto:
+    es: La lista de pacientes de verdad
+    en: The real list of patients
+  porque:
+    es: Son datos de salud.
+    en: That is health data.
+- texto:
+    es: Nombres inventados, algunos muy largos
+    en: Made-up names, some very long
+  correcta: true
+  porque:
+    es: Se ve si caben.
+    en: You see whether they fit.
+pistas:
+- es: Que parezca real, sin serlo.
+  en: It should look real without being so.
+explicacion:
+  es: El [[contenido-real|contenido]] enseña los problemas que el relleno esconde.
+  en: '[[contenido-real|Content]] shows the problems that filler hides.'

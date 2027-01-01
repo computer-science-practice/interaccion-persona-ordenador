@@ -1,0 +1,6 @@
+nombre: { es: "Muchas ideas antes de elegir", en: "Many ideas before choosing" }
+tipo: metodo
+definicion:
+  es: "Dibujar varias ideas distintas, deprisa y sin juzgar, y elegir después."
+  en: "Drawing several different ideas, fast and without judging, and choosing afterwards."
+relacionados: [abrir-y-cerrar, boceto]

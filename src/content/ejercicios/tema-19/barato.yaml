@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- que-prototipo
+enunciado:
+  es: Entre dos prototipos que contestan igual de bien la pregunta, ¿cuál se elige?
+  en: Between two prototypes that answer the question equally well, which do you choose?
+opciones:
+- texto:
+    es: El que más gente haya hecho
+    en: The one most people worked on
+  porque:
+    es: No importa.
+    en: It does not matter.
+- texto:
+    es: El más barato
+    en: The cheapest
+  correcta: true
+  porque:
+    es: La respuesta es la misma.
+    en: The answer is the same.
+- texto:
+    es: El que se parezca más al producto, siempre
+    en: The one most like the product, always
+  porque:
+    es: Solo si la pregunta lo pide.
+    en: Only if the question requires it.
+- texto:
+    es: El más bonito
+    en: The prettiest
+  porque:
+    es: No aporta nada más.
+    en: It adds nothing.
+pistas:
+- es: El objetivo es aprender.
+  en: The aim is to learn.
+explicacion:
+  es: Con lo que se ahorra se contesta [[que-prototipo|otra pregunta]].
+  en: What is saved pays for answering [[que-prototipo|another question]].

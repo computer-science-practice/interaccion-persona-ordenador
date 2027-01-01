@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- fidelidad
+enunciado:
+  es: ¿Es de fidelidad baja o alta?
+  en: Is it low or high fidelity?
+grupos:
+- id: ba
+  nombre:
+    es: Baja
+    en: Low
+- id: al
+  nombre:
+    es: Alta
+    en: High
+elementos:
+- texto:
+    es: Hojas de papel con botones dibujados
+    en: Sheets of paper with drawn buttons
+  grupo: ba
+  porque:
+    es: Se hace en minutos.
+    en: Made in minutes.
+- texto:
+    es: Notas adhesivas que hacen de menú
+    en: Sticky notes acting as a menu
+  grupo: ba
+  porque:
+    es: Hay que imaginar el resto.
+    en: The rest has to be imagined.
+- texto:
+    es: Una demostración en el móvil, con sus colores y animaciones
+    en: A demo on the phone, with its colours and animations
+  grupo: al
+  porque:
+    es: Casi igual que el producto.
+    en: Almost the same as the product.
+- texto:
+    es: Un esquema en gris en una pizarra
+    en: A grey wireframe on a whiteboard
+  grupo: ba
+  porque:
+    es: Solo la idea.
+    en: Just the idea.
+- texto:
+    es: Una maqueta que se toca, con los textos definitivos
+    en: A mock-up you can touch, with the final text
+  grupo: al
+  porque:
+    es: Muy parecida.
+    en: Very similar.
+pistas:
+- es: ¿Podrías confundirlo con el producto?
+  en: Could you mistake it for the product?
+explicacion:
+  es: '[[fidelidad|Fidelidad]]: cuánto se parece al de verdad.'
+  en: '[[fidelidad|Fidelity]]: how much it resembles the real thing.'

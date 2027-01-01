@@ -1,0 +1,55 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- entregar-el-diseno
+enunciado:
+  es: Vas a entregar a programación la pantalla "Mis mensajes". Escribe los estados y detalles que incluirías.
+  en: You are going to hand the "My messages" screen over to programming. Write the states and details
+    you would include.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 60
+  max: 150
+criterios:
+- es: Hay al menos cuatro estados
+  en: There are at least four states
+- es: Dice qué hacen los botones
+  en: Says what the buttons do
+- es: Piensa en el lector de pantalla o la letra grande
+  en: Considers the screen reader or large text
+- es: Los textos están escritos
+  en: The text is written out
+ejemplo:
+  es: 'Estados: sin mensajes ("Aquí verás los avisos de tus citas"), cargando (tres líneas grises), con
+    mensajes sin leer (en negrita y con la palabra "Nuevo"), con 200 mensajes (de 20 en 20, con "Ver más")
+    y sin conexión ("No podemos traer los mensajes nuevos. Estos son de ayer").
+
+    Tocar un mensaje lo abre y lo da por leído. La papelera lo borra y enseña "Borrado. Deshacer" durante
+    10 segundos.
+
+    Nombres para el lector: la papelera se lee "Borrar el mensaje de Nieves, 3 de marzo", no "Borrar"
+    veinte veces.
+
+    Con la letra al doble, la fecha pasa debajo del título en lugar de cortarse.
+
+    Un asunto largo ocupa dos líneas y después lleva puntos suspensivos.'
+  en: 'States: no messages ("You will see notices about your appointments here"), loading (three grey
+    lines), with unread messages (in bold and with the word "New"), with 200 messages (20 at a time, with
+    "See more") and offline ("We cannot fetch new messages. These are from yesterday").
+
+    Touching a message opens it and marks it as read. The bin deletes it and shows "Deleted. Undo" for
+    10 seconds.
+
+    Names for the reader: the bin is read as "Delete Nieves''s message, 3 March", not "Delete" twenty
+    times.
+
+    With text at double size, the date moves below the title instead of being cut off.
+
+    A long subject takes up two lines and then ends in dots.'
+pistas:
+- es: Ninguno, muchos, cargando, error…
+  en: None, many, loading, error…
+explicacion:
+  es: 'Los textos ya están escritos: nadie tendrá que improvisarlos.'
+  en: 'The text is already written: nobody will have to improvise it.'

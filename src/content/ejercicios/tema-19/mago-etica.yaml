@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- mago-de-oz
+- permiso-y-cuidado
+enunciado:
+  es: Después de una prueba de mago de Oz, ¿qué es obligado?
+  en: After a Wizard of Oz test, what must be done?
+opciones:
+- texto:
+    es: Contar a la persona que contestaba alguien
+    en: Tell the person that someone was answering
+  correcta: true
+  porque:
+    es: Se la ha engañado para la prueba, y tiene que saberlo.
+    en: They were misled for the test and have to know.
+- texto:
+    es: Borrar las respuestas
+    en: Delete the answers
+  porque:
+    es: Solo si ella lo pide.
+    en: Only if they ask for it.
+- texto:
+    es: Pedirle que no cuente a nadie lo que ha pasado en la sala
+    en: Ask them not to tell anyone what happened in the room
+  porque:
+    es: No arregla nada.
+    en: That fixes nothing.
+- texto:
+    es: No decir nada, para no avergonzarla
+    en: Say nothing, so as not to embarrass them
+  porque:
+    es: Tiene derecho a saberlo.
+    en: They have a right to know.
+pistas:
+- es: Creía que hablaba con una máquina.
+  en: They thought they were talking to a machine.
+explicacion:
+  es: Y se le pregunta si sigue de acuerdo en que se [[permiso-y-cuidado|usen sus datos]].
+  en: And they are asked whether they still agree to [[permiso-y-cuidado|their data being used]].

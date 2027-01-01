@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- prototipo-de-papel
+- que-prototipo
+enunciado:
+  es: ¿Qué duda no contesta un prototipo de papel?
+  en: Which question does a paper prototype not answer?
+opciones:
+- texto:
+    es: Si la espera de tres segundos desespera
+    en: Whether the three-second wait is maddening
+  correcta: true
+  porque:
+    es: El papel no tiene tiempos reales.
+    en: Paper has no real timing.
+- texto:
+    es: Si la gente busca "Anular" en la primera hoja o en la segunda
+    en: Whether people look for "Cancel" on the first sheet or the second
+  porque:
+    es: 'Sí: se ve dónde tocan.'
+    en: 'It does: you see where they touch.'
+- texto:
+    es: Si falta un paso
+    en: Whether a step is missing
+  porque:
+    es: 'Sí: se nota.'
+    en: 'It does: you notice.'
+- texto:
+    es: Si se entiende el nombre del botón
+    en: Whether the button's name is understood
+  porque:
+    es: 'Sí: se lee.'
+    en: 'It does: you read it.'
+pistas:
+- es: ¿Qué depende del aparato?
+  en: What depends on the device?
+explicacion:
+  es: 'Tiempos, gestos y letra: fuera del [[prototipo-de-papel|papel]].'
+  en: 'Timing, gestures and type: outside [[prototipo-de-papel|paper]].'

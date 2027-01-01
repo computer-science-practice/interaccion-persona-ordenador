@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- desechable-o-evolutivo
+enunciado:
+  es: Un prototipo hecho en dos tardes funciona tan bien que la dirección quiere usarlo mañana. ¿Cuál
+    es el mayor riesgo?
+  en: A prototype made in two afternoons works so well that management wants to use it tomorrow. What
+    is the greatest risk?
+opciones:
+- texto:
+    es: No tiene seguridad, ni errores previstos, ni accesibilidad
+    en: It has no security, no error handling and no accessibility
+  correcta: true
+  porque:
+    es: Se hizo para contestar, no para durar.
+    en: It was made to answer, not to last.
+- texto:
+    es: Que el equipo se quede sin trabajo por haber acabado antes
+    en: That the team runs out of work for finishing early
+  porque:
+    es: No.
+    en: No.
+- texto:
+    es: Que tenga pocos colores
+    en: That it has few colours
+  porque:
+    es: No importa.
+    en: It does not matter.
+- texto:
+    es: Que se aburran de él
+    en: That people get bored with it
+  porque:
+    es: No es lo grave.
+    en: That is not the serious part.
+pistas:
+- es: ¿Qué no se hizo porque "era una prueba"?
+  en: What was not done because "it was a test"?
+explicacion:
+  es: Se avisa [[desechable-o-evolutivo|desde el principio]] de qué tipo es.
+  en: Say [[desechable-o-evolutivo|from the start]] which kind it is.

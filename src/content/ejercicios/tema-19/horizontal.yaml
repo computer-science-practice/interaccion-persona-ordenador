@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- horizontal-o-vertical
+enunciado:
+  es: ¿Cómo se llama el prototipo que enseña todas las secciones, pero en el que ninguna funciona del
+    todo?
+  en: What is a prototype that shows all the sections, but where none fully works, called?
+respuestas:
+  es:
+  - horizontal
+  - prototipo horizontal
+  en:
+  - horizontal
+  - horizontal prototype
+pistas:
+- es: 'Como el horizonte: ancho y sin fondo.'
+  en: 'Like the horizon: wide and with no depth.'
+explicacion:
+  es: El [[horizontal-o-vertical|vertical]] haría una sola función entera.
+  en: The [[horizontal-o-vertical|vertical]] one would do a single whole function.

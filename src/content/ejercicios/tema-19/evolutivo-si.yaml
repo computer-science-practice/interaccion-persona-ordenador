@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- desechable-o-evolutivo
+enunciado:
+  es: ¿Qué hay que decidir al empezar si el prototipo va a ser evolutivo?
+  en: What must be decided at the start if the prototype is going to be evolutionary?
+opciones:
+- texto:
+    es: Hacerlo lo más deprisa posible
+    en: Making it as fast as possible
+  porque:
+    es: Así se hace el desechable.
+    en: That is how you make a throwaway one.
+- texto:
+    es: Dibujarlo a mano, que es más fácil de cambiar cuando haga falta
+    en: Drawing it by hand, which is easier to change
+  porque:
+    es: Un papel no se convierte en programa.
+    en: A paper does not become a program.
+- texto:
+    es: Hacerlo desde el primer día con la calidad del producto
+    en: Making it from day one with the quality of the product
+  correcta: true
+  porque:
+    es: Se va a quedar.
+    en: It is going to stay.
+- texto:
+    es: No enseñarlo a nadie
+    en: Not showing it to anyone
+  porque:
+    es: Se mejora probándolo.
+    en: It improves through testing.
+pistas:
+- es: ¿Qué partes acabarán en manos de la gente?
+  en: Which parts will end up in people's hands?
+explicacion:
+  es: '[[desechable-o-evolutivo|Deprisa o para quedarse]]: las dos cosas a la vez, no.'
+  en: '[[desechable-o-evolutivo|In a hurry or to stay]]: not both at once.'

@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- que-prototipo
+- muchas-ideas
+- fidelidad
+enunciado:
+  es: Ordena el trabajo para diseñar una aplicación de riego.
+  en: Put the work of designing a watering app in order.
+pasos:
+- es: Dibujar ocho ideas
+  en: Draw eight ideas
+- es: Elegir una
+  en: Choose one
+- es: Probar los pasos en papel
+  en: Test the steps on paper
+- es: Probar los textos y el aspecto en una maqueta
+  en: Test text and look in a mock-up
+- es: Programar una versión y probarla con el lector de pantalla
+  en: Program a version and test it with the screen reader
+pistas:
+- es: De lo barato a lo caro.
+  en: From cheap to expensive.
+explicacion:
+  es: Cada paso quita [[que-prototipo|dudas]] antes de gastar más.
+  en: Each step removes [[que-prototipo|doubts]] before spending more.

@@ -1,0 +1,51 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- mago-de-oz
+enunciado:
+  es: Prepara una prueba de mago de Oz para un teléfono que da citas hablando. Di qué hace el mago, tres
+    reglas y qué se cuenta al final.
+  en: Prepare a Wizard of Oz test for a phone line that gives appointments by speech. Say what the wizard
+    does, three rules and what is said at the end.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 160
+criterios:
+- es: Explica qué hace el mago
+  en: Explains what the wizard does
+- es: Da tres reglas concretas
+  en: Gives three specific rules
+- es: Las reglas imitan los límites de la máquina
+  en: The rules imitate the machine's limits
+- es: Se cuenta la verdad al final
+  en: The truth is told at the end
+ejemplo:
+  es: 'La persona llama desde otra sala y cree que contesta un programa. El mago escucha y elige entre
+    frases ya grabadas: no habla con su voz.
+
+    Reglas: 1. Solo puede usar las quince frases de la lista. 2. Si la persona dice dos cosas a la vez
+    ("el martes, y también para mi marido"), atiende solo la primera, porque el sistema hará eso. 3. Si
+    no entiende algo, dice "No le he entendido. ¿Qué día prefiere?" y, a la segunda, pasa la llamada a
+    recepción.
+
+    Al acabar se le dice: "Quien contestaba era una persona, no un programa. Queríamos ver cómo le hablaría
+    a un sistema así antes de hacerlo. ¿Le parece bien que usemos la grabación o prefiere que la borremos?".'
+  en: 'The person rings from another room and believes a program is answering. The wizard listens and
+    chooses from recorded phrases: they do not speak in their own voice.
+
+    Rules: 1. They can use only the fifteen phrases on the list. 2. If the person says two things at once
+    ("Tuesday, and also for my husband"), they deal only with the first, because that is what the system
+    will do. 3. If they do not understand something, they say "I didn''t understand. Which day would you
+    like?" and, the second time, pass the call to reception.
+
+    At the end the person is told: "It was a person answering, not a program. We wanted to see how you
+    would talk to such a system before making it. Are you happy for us to use the recording, or would
+    you rather we deleted it?".'
+pistas:
+- es: ¿Qué no sabrá hacer la máquina?
+  en: What will the machine not be able to do?
+explicacion:
+  es: La segunda regla hace al mago torpe a propósito.
+  en: The second rule makes the wizard clumsy on purpose.

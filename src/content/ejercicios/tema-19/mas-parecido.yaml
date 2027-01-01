@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- fidelidad
+- fidelidad-por-partes
+enunciado:
+  es: Dos prototipos de la misma idea. El de papel da 9 problemas de orden y de palabras. El de alta fidelidad,
+    3, todos de color. ¿Qué es lo más probable?
+  en: Two prototypes of the same idea. The paper one yields 9 problems of order and wording. The high-fidelity
+    one, 3, all about colour. What is most likely?
+opciones:
+- texto:
+    es: Que el aspecto acabado distrajo de la idea
+    en: The finished look distracted from the idea
+  correcta: true
+  porque:
+    es: Cada uno hace mirar una cosa.
+    en: Each makes people look at one thing.
+- texto:
+    es: Que las personas del segundo grupo sabían más de informática
+    en: The people in the second group knew more about computers
+  porque:
+    es: Nada lo dice.
+    en: Nothing says so.
+- texto:
+    es: Que el papel causa problemas que no existen de verdad
+    en: Paper causes problems that do not really exist
+  porque:
+    es: El orden es el mismo en los dos.
+    en: The order is the same in both.
+- texto:
+    es: Que el segundo ya no tiene problemas de orden
+    en: The second has no order problems any more
+  porque:
+    es: Es la misma idea.
+    en: It is the same idea.
+pistas:
+- es: La idea no ha cambiado.
+  en: The idea has not changed.
+explicacion:
+  es: Que no salga un problema no significa [[fidelidad|que no esté]].
+  en: A problem not showing up does not mean [[fidelidad|it is not there]].

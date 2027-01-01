@@ -1,0 +1,175 @@
+---
+title: 'Topic 19. Prototypes'
+description: 'Trying out an idea before building it: sketches, paper, mock-ups and prototypes you can touch, and which one suits each question.'
+sidebar:
+  label: '19. Prototypes'
+  order: 19
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Changing a drawing costs a rubber. Changing a finished program costs weeks. That is why doubts are settled while the idea is still a piece of paper.
+
+## What for
+
+<Explica concepto="prototipo">
+
+
+A **prototype** is a trial version made to **answer a question**: "does Amparo find where to cancel the appointment?". It is not a piece of the product: it is an experiment. Whatever does not help to answer the question is left out.
+
+
+</Explica>
+
+<Explica concepto="muchas-ideas">
+
+
+The first idea is hardly ever the best; it is the first. Before choosing, you draw **several different ones**, fast and without judging. A well-known exercise: fold a sheet into eight and draw eight ideas in eight minutes. Then you choose one, or join pieces of several.
+
+
+</Explica>
+
+## From paper to screen
+
+<Explica concepto="boceto">
+
+
+A **sketch** is done by hand and in a minute. It is for thinking and talking. Its being ugly is an advantage: nobody argues about the colour and anyone dares to cross things out.
+
+
+</Explica>
+
+<Explica concepto="esquema-de-pantalla">
+
+
+A **wireframe** says **what there is and where**, in grey, with boxes instead of photos. A **mock-up** shows the **final look**: colour, type, images. Neither of them moves. If something happens when you touch them, it is already an **interactive prototype**.
+
+<Diagrama nombre="tema-19/fases" />
+
+
+</Explica>
+
+<Explica concepto="fidelidad">
+
+
+**Fidelity** is how much it resembles the real product.
+
+| | Low | High |
+|---|---|---|
+| Example | Paper, wireframe | A mock-up you can touch |
+| Made in | Minutes or hours | Days |
+| Good for | Seeing whether the idea and the order work | Seeing details: text, type, timing |
+| People criticise | The idea | The colour and the type |
+| Risk | A lot has to be imagined | It looks finished and nobody wants to throw it away |
+
+
+</Explica>
+
+<Explica concepto="fidelidad-por-partes">
+
+
+You do not have to raise it all at once. A prototype can be ugly and have **real text**, or be pretty and do nothing. Look, content, behaviour and data are raised **separately**: you raise what the question needs.
+
+
+</Explica>
+
+<Explica concepto="contenido-real">
+
+
+With "Sample text" and "Name Surname" everything fits. With "María de los Desamparados Fernández-Villaverde", it does not. You test with **real or realistic content**: long names, empty lists, 200 appointments and the error message. But **never real people's data**.
+
+
+</Explica>
+
+## Trying it out
+
+<Explica concepto="prototipo-de-papel">
+
+
+In a **paper prototype** each screen is a sheet. The person "touches" with a finger and someone on the team, playing the **computer**, changes the sheet without explaining anything. It works better than it seems, and a missing screen is drawn there and then. It is no use for timing, fine gestures or type.
+
+
+</Explica>
+
+<Explica concepto="horizontal-o-vertical">
+
+
+There are two ways of cutting it down:
+
+- **Horizontal**: many functions on the surface, none complete. It answers "is the menu understood?".
+- **Vertical**: a single function, from start to finish. It answers "can they book an appointment?".
+- Mixed, they make a **T**: everything on the surface and one thing in depth.
+
+
+</Explica>
+
+<Explica concepto="mago-de-oz">
+
+
+In the **Wizard of Oz** the person believes the system is answering, but someone hidden is. It lets you test a voice assistant before making it. At the end **the person is told**, and whoever is hiding follows written rules, so as not to be cleverer than the machine.
+
+
+</Explica>
+
+<Explica concepto="desechable-o-evolutivo">
+
+
+A **throwaway** prototype is binned once it has answered. An **evolutionary** one is improved until it becomes the product. The danger is confusing them: a program made in a hurry for a test that ends up in real use, with no security or accessibility. It is decided **before** starting.
+
+
+</Explica>
+
+<Explica concepto="que-prototipo">
+
+
+| Question | Prototype |
+|---|---|
+| Which idea do we follow? | Sketches |
+| Is the order of the steps understood? | Paper or a wireframe you can touch |
+| Do they find things in the menu? | Horizontal |
+| Does it read well, do they like the tone? | Mock-up with real text |
+| Can it be used with one hand or a screen reader? | Programmed, on the real device |
+| Do people understand a voice assistant? | Wizard of Oz |
+
+The rule: the **cheapest** one that answers the question.
+
+
+</Explica>
+
+<Explica concepto="limites-del-prototipo">
+
+
+Drawing tools make prototypes you can touch, but they are almost always **drawings with active areas**: Iria's screen reader finds hardly anything, the text does not grow and the keyboard does not reach. Iria being unable to use the prototype says nothing about the design: it has to be tested with HTML.
+
+
+</Explica>
+
+## With the team
+
+<Explica concepto="critica-de-diseno">
+
+
+To ask for opinions, say **what you want to know**: "is the date seen before the button?". Whoever gives an opinion talks about the **goal**, not their taste: "Amparo will not see that it can be cancelled", and not "I don't like it". They point out the problem; whoever designs looks for the solution.
+
+
+</Explica>
+
+<Explica concepto="entregar-el-diseno">
+
+
+Whoever programs needs more than a pretty screen:
+
+- All the **states**: empty, loading, with an error, with a very long name.
+- What **each button** does and where it leads.
+- How it changes on a **small screen** and with large text.
+- The name the **screen reader** reads for each icon.
+
+Whatever is not said will be decided by someone in a hurry.
+
+
+</Explica>
+
+## Practice
+
+- Fold a sheet into eight and draw eight ways of showing the next appointment. Which one would not have occurred to you at first?
+- Make three screens of a cash machine on paper and ask someone to withdraw 20 euros.

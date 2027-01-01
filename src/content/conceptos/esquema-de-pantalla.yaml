@@ -1,0 +1,7 @@
+nombre: { es: "Esquema de pantalla, maqueta y prototipo interactivo", en: "Wireframe, mock-up and interactive prototype" }
+tipo: definicion
+definicion:
+  es: "El esquema dice qué hay y dónde; la maqueta enseña el aspecto final; el interactivo responde al tocarlo."
+  en: "The wireframe says what there is and where; the mock-up shows the final look; the interactive one responds when touched."
+alias: { es: ["wireframe", "mockup"], en: ["wireframe", "mock-up"] }
+relacionados: [boceto, fidelidad]

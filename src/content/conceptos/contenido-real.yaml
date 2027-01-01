@@ -1,0 +1,6 @@
+nombre: { es: "Contenido real", en: "Real content" }
+tipo: regla
+definicion:
+  es: "Probar con textos, nombres y cantidades como los de verdad, pero inventados."
+  en: "Testing with text, names and quantities like the real ones, but made up."
+relacionados: [fidelidad-por-partes, permiso-y-cuidado]

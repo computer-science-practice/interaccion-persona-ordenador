@@ -1,0 +1,56 @@
+tipo: test
+dificultad: baja
+conceptos:
+- esquema-de-pantalla
+enunciado:
+  es: ¿Qué es este dibujo?
+  en: What is this drawing?
+figura:
+  diagrama:
+    tipo: pantalla
+    aparato: movil
+    nombre: Receta|Recipe
+    boceto: true
+    partes:
+    - tipo: imagen
+      alto: 80.0
+    - tipo: titulo
+      texto: Nombre del plato|Name of the dish
+    - tipo: texto
+      texto: Tiempo y personas|Time and servings
+    - tipo: boton
+      texto: Empezar|Start
+      estilo: secundario
+      ancho: 268.0
+opciones:
+- texto:
+    es: Un mapa de navegación
+    en: A navigation map
+  porque:
+    es: Es una sola pantalla.
+    en: It is a single screen.
+- texto:
+    es: Un esquema de pantalla
+    en: A wireframe
+  correcta: true
+  porque:
+    es: Qué hay y dónde, sin aspecto final.
+    en: What there is and where, without the final look.
+- texto:
+    es: Una maqueta
+    en: A mock-up
+  porque:
+    es: Tendría foto y color.
+    en: It would have a photo and colour.
+- texto:
+    es: Un recorrido, con sus fases y lo que piensa la persona
+    en: A journey, with its phases and what the person thinks
+  porque:
+    es: No hay fases.
+    en: There are no phases.
+pistas:
+- es: Hay una caja en lugar de la foto.
+  en: There is a box instead of the photo.
+explicacion:
+  es: El [[esquema-de-pantalla|esquema]] deja fuera el aspecto a propósito.
+  en: A [[esquema-de-pantalla|wireframe]] leaves the look out on purpose.
