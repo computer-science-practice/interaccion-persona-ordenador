@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- deshacer-o-confirmar
+enunciado:
+  es: Al archivar un correo, ¿qué conviene?
+  en: When archiving an email, what is best?
+opciones:
+- texto:
+    es: Preguntar "¿Seguro?" cada vez
+    en: Asking "Are you sure?" every time
+  porque:
+    es: Se contestará sin leer.
+    en: People will answer without reading.
+- texto:
+    es: No decir nada, ni antes ni después
+    en: Saying nothing, before or after
+  porque:
+    es: Si era un desliz, no se entera.
+    en: If it was a slip, they never know.
+- texto:
+    es: Archivarlo y ofrecer "Deshacer" unos segundos
+    en: Archiving it and offering "Undo" for a few seconds
+  correcta: true
+  porque:
+    es: No interrumpe y se puede volver.
+    en: It does not interrupt and can be reversed.
+- texto:
+    es: Pedir la contraseña antes de archivar
+    en: Asking for the password before archiving
+  porque:
+    es: No es algo grave.
+    en: It is not serious.
+pistas:
+- es: Es frecuente y tiene arreglo.
+  en: It is frequent and can be put right.
+explicacion:
+  es: '[[deshacer-o-confirmar|Deshacer]] sirve justo cuando ya se ha visto el error.'
+  en: '[[deshacer-o-confirmar|Undo]] works just when the error has been seen.'

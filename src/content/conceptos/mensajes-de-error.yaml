@@ -1,0 +1,9 @@
+nombre: { es: "Mensaje de error", en: "Error message" }
+tipo: metodo
+definicion:
+  es: "Dice qué ha pasado y cómo se arregla, al lado de lo que hay que arreglar y sin culpar."
+  en: "Says what happened and how to fix it, next to what has to be fixed and without blaming."
+relacionados: [prevenir-errores]
+errores:
+  - es: "Mostrar un código o borrar lo que ya se había escrito."
+    en: "Showing a code or deleting what had already been typed."

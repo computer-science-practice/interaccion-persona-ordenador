@@ -1,0 +1,31 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- mensajes-de-error
+enunciado:
+  es: 'Reescribe este mensaje: "ERROR: DATOS NO VÁLIDOS". Sale cuando alguien reserva una pista para un
+    día en el que el polideportivo cierra.'
+  en: 'Rewrite this message: "ERROR: INVALID DATA". It appears when someone books a court for a day when
+    the sports centre is closed.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 8
+  max: 40
+criterios:
+- es: Dice qué ha pasado
+  en: Says what has happened
+- es: Dice qué se puede hacer
+  en: Says what can be done
+- es: Usa palabras corrientes y no culpa
+  en: Uses ordinary words and does not blame
+ejemplo:
+  es: 'El lunes 6 el polideportivo cierra. Elige otro día: el martes 7 quedan pistas desde las 17:00.'
+  en: 'The sports centre is closed on Monday the 6th. Choose another day: on Tuesday the 7th there are
+    courts from 17:00.'
+pistas:
+- es: ¿Qué necesita saber para seguir?
+  en: What do they need to know to carry on?
+explicacion:
+  es: Nombra el motivo y ofrece la salida.
+  en: It names the reason and offers the way out.

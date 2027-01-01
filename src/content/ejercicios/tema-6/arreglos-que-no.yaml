@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- prevenir-errores
+- error-humano
+enunciado:
+  es: 'Cinco pacientes al mes llegan a la consulta que no es: la 1 y la 7 se confunden en el papel de
+    la cita. ¿Qué medida hace menos por evitarlo?'
+  en: 'Five patients a month go to the wrong room: 1 and 7 are confused on the appointment slip. Which
+    measure does least to prevent it?'
+opciones:
+- texto:
+    es: 'Recordar en el papel: "Compruebe bien el número"'
+    en: 'A reminder on the slip: "Check the number carefully"'
+  correcta: true
+  porque:
+    es: Pide cuidado y el parecido sigue.
+    en: It asks for care and the likeness remains.
+- texto:
+    es: Cambiar los nombres de las consultas por letras distintas
+    en: Changing the rooms' names to different letters
+  porque:
+    es: Quita el problema de raíz.
+    en: It removes the problem at the root.
+- texto:
+    es: Poner también el color de la puerta en el papel
+    en: Adding the door's colour to the slip
+  porque:
+    es: Da una segunda pista.
+    en: It gives a second clue.
+- texto:
+    es: 'Escribir el número también con letra: "siete"'
+    en: 'Writing the number in words too: "seven"'
+  porque:
+    es: Quita el parecido.
+    en: It removes the likeness.
+pistas:
+- es: ¿Cuál deja el problema como está?
+  en: Which one leaves the problem as it is?
+explicacion:
+  es: Lo que se parece se confunde. [[prevenir-errores|Pedir cuidado]] es la última opción.
+  en: Things that look alike get confused. [[prevenir-errores|Asking for care]] is the last resort.

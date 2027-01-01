@@ -1,0 +1,9 @@
+nombre: { es: "Desliz", en: "Slip" }
+tipo: definicion
+definicion:
+  es: "Error en el que la intención era buena y falla la acción."
+  en: "An error in which the intention was good and the action fails."
+ejemplo:
+  es: "Pulsar el botón de al lado."
+  en: "Pressing the button next to it."
+relacionados: [lapsus, equivocaciones, costumbre-y-parecido]

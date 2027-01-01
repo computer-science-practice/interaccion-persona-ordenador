@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- errores-de-modo
+enunciado:
+  es: 'Una persona graba sin querer un vídeo en vez de hacer fotos: la cámara se quedó en "Vídeo" y el
+    botón es igual. ¿Qué arreglo es mejor?'
+  en: 'Someone accidentally records a video instead of taking photos: the camera was left on "Video" and
+    the button is the same. Which fix is best?'
+opciones:
+- texto:
+    es: Un texto pequeño con el modo arriba, en una esquina
+    en: A small text with the mode at the top, in a corner
+  porque:
+    es: Está lejos del botón.
+    en: It is far from the button.
+- texto:
+    es: Una pregunta antes de cada foto
+    en: A question before each photo
+  porque:
+    es: Estorba y se contesta sin leer.
+    en: It gets in the way and is answered without reading.
+- texto:
+    es: Que el botón sea rojo y distinto en "Vídeo"
+    en: A red, different button in "Video"
+  correcta: true
+  porque:
+    es: Se ve el modo donde se mira.
+    en: The mode is seen where they are looking.
+- texto:
+    es: Quitar el vídeo de la cámara
+    en: Removing video from the camera
+  porque:
+    es: Evita el error, pero quita algo útil.
+    en: It prevents the error, but removes something useful.
+pistas:
+- es: ¿Hacia dónde mira justo antes de pulsar?
+  en: Where are they looking just before pressing?
+explicacion:
+  es: El [[errores-de-modo|modo]] tiene que verse en el sitio de la acción.
+  en: The [[errores-de-modo|mode]] has to be seen where the action is.

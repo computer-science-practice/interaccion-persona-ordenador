@@ -1,0 +1,46 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- costumbre-y-parecido
+- prevenir-errores
+enunciado:
+  es: Nieves ha anulado la cita de otra persona con el mismo nombre. Propón tres medidas de distinta fuerza
+    (que sea imposible o difícil, que se vea a tiempo, que tenga vuelta atrás) y di cuál harías primero.
+  en: Nieves has cancelled the appointment of another person with the same name. Suggest three measures
+    of different strength (making it impossible or hard, visible in time, reversible) and say which you
+    would do first.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 60
+  max: 130
+criterios:
+- es: Las tres medidas son de tipos distintos
+  en: The three measures are of different kinds
+- es: Ninguna consiste en pedir más cuidado
+  en: None consists of asking for more care
+- es: Dice cuál va primero y por qué
+  en: Says which comes first and why
+- es: Encajan con alguien que gestiona 200 citas al día
+  en: They suit someone who handles 200 appointments a day
+ejemplo:
+  es: 'Difícil: que la lista enseñe siempre los dos apellidos y la edad, y que, si hay dos personas con
+    el mismo nombre, las separe y lo marque: "Hay dos Amparo R.". A tiempo: que el botón diga "Anular
+    la de Amparo Ruiz, 78 años, 9:30", para que se lea lo que se va a hacer. Con vuelta atrás: que la
+    cita anulada se guarde un día y se pueda recuperar con su hora. Empezaría por la última, porque es
+    la más rápida de hacer y sirve también para los errores que no hemos imaginado. Después, los apellidos
+    en la lista, que atacan la causa. No pondría un "¿Seguro?": con 200 citas al día, lo aceptaría sin
+    leer.'
+  en: 'Hard: the list always shows full surnames and age, and if two people share a name, it separates
+    them and marks it: "There are two Amparo R.s". In time: the button says "Cancel Amparo Ruiz''s, aged
+    78, 9:30", so that what is about to happen can be read. Reversible: a cancelled appointment is kept
+    for a day and can be recovered with its time. I would start with the last one, because it is the quickest
+    to make and also works for errors we have not imagined. Then the surnames in the list, which tackle
+    the cause. I would not add an "Are you sure?": with 200 appointments a day, she would accept it without
+    reading.'
+pistas:
+- es: Separa lo que evita de lo que arregla después.
+  en: Separate what prevents from what repairs afterwards.
+explicacion:
+  es: Combina varias lonchas, y cada una tapa los agujeros de otra.
+  en: It combines several slices, and each covers another's holes.

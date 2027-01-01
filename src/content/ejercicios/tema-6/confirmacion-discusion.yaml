@@ -1,0 +1,38 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- deshacer-o-confirmar
+enunciado:
+  es: Un compañero quiere poner "¿Seguro?" antes de enviar cualquier mensaje en un chat, "porque la gente
+    se equivoca". Contesta con razones y propón otra cosa.
+  en: A colleague wants to put "Are you sure?" before sending any message in a chat, "because people make
+    mistakes". Reply with reasons and suggest something else.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 50
+  max: 110
+criterios:
+- es: Explica por qué la confirmación dejará de leerse
+  en: Explains why the confirmation will stop being read
+- es: Propone una alternativa con vuelta atrás
+  en: Suggests a reversible alternative
+- es: Dice en qué caso sí confirmaría
+  en: Says in which case it would confirm
+ejemplo:
+  es: 'El problema es real, pero la pregunta no lo arregla. En un chat se envían cientos de mensajes:
+    al segundo día contestaríamos que sí sin mirar, y además sería más lento. El que se equivoca lo ve
+    justo después de enviar, no antes. Por eso pondría un "Deshacer envío" durante un minuto. Solo confirmaría
+    una cosa: enviar algo a un grupo de más de cien personas, porque es raro y borrarlo no lo arregla.
+    Y entonces diría a cuántas llega.'
+  en: 'The problem is real, but the question does not fix it. In a chat people send hundreds of messages:
+    by the second day we would say yes without looking, and it would also be slower. People see their
+    mistake just after sending, not before. So I would add "Undo send" for a minute. I would only confirm
+    one thing: sending something to a group of more than a hundred people, because it is rare and deleting
+    does not fix it. And then it would say how many it reaches.'
+pistas:
+- es: ¿Cuándo se da cuenta la gente del error?
+  en: When do people notice the error?
+explicacion:
+  es: Reconoce el problema y cambia el momento de la ayuda.
+  en: It accepts the problem and changes when help arrives.

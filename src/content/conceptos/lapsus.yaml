@@ -1,0 +1,9 @@
+nombre: { es: "Lapsus", en: "Lapse" }
+tipo: definicion
+definicion:
+  es: "Error en el que la intención era buena y falla la memoria: se olvida un paso."
+  en: "An error in which the intention was good and memory fails: a step is forgotten."
+ejemplo:
+  es: "Enviar un correo sin el archivo."
+  en: "Sending an email without the file."
+relacionados: [deslices, memoria-de-trabajo]

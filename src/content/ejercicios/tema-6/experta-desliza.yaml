@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- deslices
+enunciado:
+  es: '¿Verdadero o falso? Los deslices son propios de quien empieza: quien tiene experiencia casi no
+    los comete.'
+  en: 'True or false? Slips are typical of beginners: experienced people hardly ever make them.'
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Quién hace las cosas sin pensar?
+  en: Who does things without thinking?
+explicacion:
+  es: 'Es al revés: un [[deslices|desliz]] aparece cuando la acción ya es automática. Quien empieza comete
+    más equivocaciones.'
+  en: 'It is the other way round: a [[deslices|slip]] appears when the action is already automatic. Beginners
+    make more mistakes.'

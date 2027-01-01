@@ -1,0 +1,9 @@
+nombre: { es: "Error humano", en: "Human error" }
+tipo: definicion
+definicion:
+  es: "Hacer, sin querer, algo que no lleva a lo que se buscaba."
+  en: "Unintentionally doing something that does not lead to what was wanted."
+relacionados: [deslices, lapsus, equivocaciones]
+errores:
+  - es: "Quedarse en quién ha sido, sin mirar qué lo ha hecho fácil."
+    en: "Stopping at who did it, without looking at what made it easy."

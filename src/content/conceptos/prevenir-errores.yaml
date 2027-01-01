@@ -1,0 +1,6 @@
+nombre: { es: "Evitar errores", en: "Preventing errors" }
+tipo: metodo
+definicion:
+  es: "Hacerlos imposibles, difíciles, visibles a tiempo o reversibles, en ese orden."
+  en: "Make them impossible, hard, visible in time or reversible, in that order."
+relacionados: [deshacer-o-confirmar, mensajes-de-error]

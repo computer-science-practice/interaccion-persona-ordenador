@@ -1,0 +1,84 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- costumbre-y-parecido
+- errores-de-modo
+- prevenir-errores
+enunciado:
+  es: Una pantalla para poner dosis puede estar en "mg" o en "µg" (mil veces menos). Ahora está en "µg".
+    Señala los dos elementos con un fallo.
+  en: A screen for setting doses can be in "mg" or "µg" (a thousand times less). It is now in "µg". Mark
+    the two elements with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: ordenador
+  nombre: Dosis|Dose
+  fallos: true
+  partes:
+  - tipo: texto
+    id: pac
+    texto: 'Paciente: Hugo S., cama 12|Patient: Hugo S., bed 12'
+  - tipo: fila
+    partes:
+    - tipo: campo
+      id: dosis
+      etiqueta: Dosis|Dose
+      valor: '5'
+    - tipo: campo
+      id: hora
+      etiqueta: Hora|Time
+      valor: '14:00'
+  - tipo: texto
+    id: modo
+    texto: 'Unidad actual: µg (se cambia en Ajustes)|Current unit: µg (changed in Settings)'
+    tam: 11.0
+  - tipo: fila
+    alinea: derecha
+    partes:
+    - tipo: boton
+      id: dar
+      texto: Dar 5 a Hugo S.|Give 5 to Hugo S.
+problemas:
+- id: escondido
+  texto:
+    es: El modo está lejos de donde se actúa o casi no se ve
+    en: The mode is far from the action or hardly visible
+- id: sinunidad
+  texto:
+    es: Falta la unidad justo donde se decide
+    en: The unit is missing just where the decision is made
+- id: paciente
+  texto:
+    es: No dice a quién se le da
+    en: It does not say who it is given to
+elementos:
+- id: modo
+  problema: escondido
+  porque:
+    es: En letra de 11 px y fuera del campo.
+    en: In 11 px type and outside the field.
+- id: dar
+  problema: sinunidad
+  porque:
+    es: '"Dar 5" puede ser 5 mg o 5 µg.'
+    en: '"Give 5" may be 5 mg or 5 µg.'
+- id: pac
+  porque:
+    es: Nombre y cama.
+    en: Name and bed.
+- id: dosis
+  porque:
+    es: El número se lee bien; lo que falta está en el botón y en el modo.
+    en: The number is clear; what is missing is on the button and in the mode.
+- id: hora
+  porque:
+    es: Sin ambigüedad.
+    en: Unambiguous.
+pistas:
+- es: ¿Dónde mira quien pulsa?
+  en: Where is the person looking when they press?
+explicacion:
+  es: Un [[errores-de-modo|error de modo]] aquí multiplica por mil. Lo mejor es escribir la unidad en
+    cada dosis y no tener modo.
+  en: A [[errores-de-modo|mode error]] here multiplies by a thousand. Best of all is writing the unit
+    in every dose and having no mode.

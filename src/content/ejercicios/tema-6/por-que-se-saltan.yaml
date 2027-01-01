@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- saltarse-la-norma
+enunciado:
+  es: Hay que lavarse las manos antes de tocar cada pantalla, pero el lavabo está a 40 metros y casi nadie
+    lo hace. ¿Qué medida ataca la causa?
+  en: Hands must be washed before touching each screen, but the sink is 40 metres away and hardly anyone
+    does. Which measure tackles the cause?
+opciones:
+- texto:
+    es: Poner gel junto a cada pantalla
+    en: Putting gel next to each screen
+  correcta: true
+  porque:
+    es: Cumplir pasa a ser fácil.
+    en: Complying becomes easy.
+- texto:
+    es: Un cartel que recuerde la norma y sus motivos
+    en: A sign recalling the rule and its reasons
+  porque:
+    es: Ya la conocen.
+    en: They already know it.
+- texto:
+    es: Una multa para quien no lo haga
+    en: A fine for those who do not
+  porque:
+    es: El lavabo sigue a 40 metros.
+    en: The sink is still 40 metres away.
+- texto:
+    es: 'Una pregunta en la pantalla: "¿Te has lavado?"'
+    en: 'A question on the screen: "Have you washed?"'
+  porque:
+    es: Dirán que sí.
+    en: They will say yes.
+pistas:
+- es: ¿Por qué no lo hacen?
+  en: Why do they not do it?
+explicacion:
+  es: Si mucha gente [[saltarse-la-norma|se salta una norma]], conviene mirar lo que cuesta cumplirla.
+  en: If many people [[saltarse-la-norma|break a rule]], look at what following it costs.

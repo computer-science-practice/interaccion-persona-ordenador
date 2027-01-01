@@ -1,0 +1,56 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- deslices
+- equivocaciones
+enunciado:
+  es: Las cuatro personas han pulsado "Archivar" y no encuentran el mensaje. ¿Quién ha cometido una equivocación
+    y quién un desliz?
+  en: All four people pressed "Archive" and cannot find the message. Who made a mistake and who made a
+    slip?
+grupos:
+- id: eq
+  nombre:
+    es: Equivocación
+    en: Mistake
+- id: de
+  nombre:
+    es: Desliz
+    en: Slip
+elementos:
+- texto:
+    es: Bruno quería pulsar "Responder", que está al lado
+    en: Bruno wanted to press "Reply", which is next to it
+  grupo: de
+  porque:
+    es: La acción no fue la que quería.
+    en: The action was not the one he wanted.
+- texto:
+    es: Ana creía que archivar era marcarlo como importante
+    en: Ana thought archiving meant marking it as important
+  grupo: eq
+  porque:
+    es: Hizo lo que quería, con una idea falsa.
+    en: She did what she meant to, with a false idea.
+- texto:
+    es: Carla archiva todo por la mañana y este no lo quería archivar
+    en: Carla archives everything in the morning and did not want to archive this one
+  grupo: de
+  porque:
+    es: La costumbre se coló.
+    en: Habit sneaked in.
+- texto:
+    es: David pensó que así su jefa también lo vería
+    en: David thought that way his boss would see it too
+  grupo: eq
+  porque:
+    es: Entendía mal qué hace.
+    en: He misunderstood what it does.
+pistas:
+- es: 'Pregunta a cada cual: "¿Querías pulsar Archivar?".'
+  en: 'Ask each of them: "Did you mean to press Archive?".'
+explicacion:
+  es: 'El mismo botón y dos causas: el [[deslices|desliz]] se arregla separando; la [[equivocaciones|equivocación]],
+    con otro nombre.'
+  en: 'The same button and two causes: the [[deslices|slip]] is fixed by separating; the [[equivocaciones|mistake]],
+    by another name.'

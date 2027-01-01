@@ -1,0 +1,27 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- fallos-en-cadena
+- lapsus
+enunciado:
+  es: Ordena cómo se encadenó este caso, desde lo primero que estaba mal hasta el daño.
+  en: Put in order how this case unfolded, from the first thing that was wrong to the harm.
+pasos:
+- es: Las citas de dos personas con el mismo nombre salen sin el apellido
+  en: The appointments of two people with the same name appear without the surname
+- es: Nieves abre una de las dos para anularla
+  en: Nieves opens one of the two to cancel it
+- es: Suena el teléfono y deja la pantalla abierta
+  en: The phone rings and she leaves the screen open
+- es: Al volver, no recuerda cuál era y pulsa "Anular"
+  en: On coming back, she does not remember which it was and presses "Cancel"
+- es: Una persona llega a su hora y no tiene cita
+  en: Someone arrives on time and has no appointment
+pistas:
+- es: Busca lo que ya estaba mal antes de empezar.
+  en: Find what was already wrong before starting.
+explicacion:
+  es: 'Un fallo latente, una interrupción, un [[lapsus|lapsus]] y el daño: los agujeros [[fallos-en-cadena|se
+    alinean]].'
+  en: 'A latent failure, an interruption, a [[lapsus|lapse]] and the harm: the holes [[fallos-en-cadena|line
+    up]].'

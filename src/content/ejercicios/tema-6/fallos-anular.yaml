@@ -1,0 +1,76 @@
+tipo: encontrar-fallos
+dificultad: media
+conceptos:
+- costumbre-y-parecido
+- deshacer-o-confirmar
+enunciado:
+  es: Nieves quiere anular la cita de las 9:30 y ha salido esta pregunta. Señala los dos elementos que
+    tienen un fallo.
+  en: Nieves wants to cancel the 9:30 appointment and this question has appeared. Mark the two elements
+    that have a fault.
+pantalla:
+  tipo: pantalla
+  aparato: ordenador
+  nombre: Agenda|Schedule
+  fallos: true
+  partes:
+  - tipo: tabla
+    cabeceras:
+    - Hora|Time
+    - Nombre|Name
+    filas:
+    - - '9:30'
+      - Amparo R.
+    - - '9:40'
+      - Amparo R.
+  - tipo: dialogo
+    partes:
+    - tipo: texto
+      id: preg
+      texto: ¿Está seguro?|Are you sure?
+    - tipo: fila
+      alinea: derecha
+      partes:
+      - tipo: boton
+        id: 'no'
+        texto: No|No
+        estilo: secundario
+      - tipo: boton
+        id: dejar
+        texto: Anular|Cancel
+problemas:
+- id: quecosa
+  texto:
+    es: No dice sobre qué se actúa
+    en: It does not say what is being acted on
+- id: dudoso
+  texto:
+    es: No se sabe si anula la cita o la pregunta
+    en: You cannot tell if it cancels the appointment or the question
+- id: color
+  texto:
+    es: El color no avisa del peligro
+    en: The colour does not warn of danger
+elementos:
+- id: preg
+  problema: quecosa
+  porque:
+    es: Hay dos Amparo R. y no dice cuál.
+    en: There are two Amparo R.s and it does not say which.
+- id: dejar
+  problema: dudoso
+  porque:
+    es: '"Anular" puede ser la cita o esta ventana.'
+    en: '"Cancel" may be the appointment or this window.'
+- id: 'no'
+  porque:
+    es: Se entiende como la salida sin cambios.
+    en: It is understood as the way out with no changes.
+pistas:
+- es: Léelo como si no supieras qué has pulsado.
+  en: Read it as if you did not know what you had pressed.
+explicacion:
+  es: 'Mejor: "¿Anular la cita de Amparo R., a las 9:30?", con "Anular la cita" y "Dejarla". Así se [[deshacer-o-confirmar|confirma]]
+    lo que es casi igual a otra cosa.'
+  en: 'Better: "Cancel Amparo R.''s 9:30 appointment?", with "Cancel the appointment" and "Keep it". That
+    is how to [[deshacer-o-confirmar|confirm]] something almost the same as another.'

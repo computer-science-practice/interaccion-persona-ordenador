@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- fallos-en-cadena
+enunciado:
+  es: En el modelo del queso suizo, ¿qué son las lonchas?
+  en: In the Swiss cheese model, what are the slices?
+opciones:
+- texto:
+    es: Las defensas contra el accidente
+    en: The defences against the accident
+  correcta: true
+  porque:
+    es: Cada una tiene agujeros.
+    en: Each one has holes.
+- texto:
+    es: Los pasos que hay que seguir
+    en: The steps to be followed
+  porque:
+    es: No es una receta.
+    en: It is not a recipe.
+- texto:
+    es: Las personas que se equivocaron
+    en: The people who went wrong
+  porque:
+    es: No señala a nadie.
+    en: It does not point at anyone.
+- texto:
+    es: Los accidentes que ya han ocurrido
+    en: The accidents that have already happened
+  porque:
+    es: El accidente es cruzarlas todas.
+    en: The accident is going through them all.
+pistas:
+- es: ¿Qué para un error antes de que haga daño?
+  en: What stops an error before it does harm?
+explicacion:
+  es: Cuando los agujeros [[fallos-en-cadena|se alinean]], pasa.
+  en: When the holes [[fallos-en-cadena|line up]], it gets through.

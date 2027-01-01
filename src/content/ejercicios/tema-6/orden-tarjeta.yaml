@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lapsus
+- prevenir-errores
+enunciado:
+  es: Muchos cajeros devuelven la tarjeta antes de dar el dinero. ¿Por qué?
+  en: Many cash machines return the card before giving the money. Why?
+opciones:
+- texto:
+    es: Porque con el dinero en la mano se olvida lo que queda
+    en: Because with the money in hand, people forget what is left
+  correcta: true
+  porque:
+    es: El objetivo ya está cumplido.
+    en: The goal is already met.
+- texto:
+    es: Porque el dinero necesita tiempo para contarse
+    en: Because the money takes time to count
+  porque:
+    es: Es el mismo tiempo en los dos casos.
+    en: The time is the same in both cases.
+- texto:
+    es: Porque así se tarda más y hay menos cola
+    en: Because it takes longer and there is less of a queue
+  porque:
+    es: No es el motivo.
+    en: That is not the reason.
+- texto:
+    es: Porque la tarjeta pesa menos que los billetes
+    en: Because the card weighs less than the notes
+  porque:
+    es: No influye.
+    en: It is irrelevant.
+pistas:
+- es: ¿A qué ibas al cajero?
+  en: What did you go to the cash machine for?
+explicacion:
+  es: El orden evita el [[lapsus|lapsus]] del último paso.
+  en: The order prevents the [[lapsus|lapse]] of the last step.

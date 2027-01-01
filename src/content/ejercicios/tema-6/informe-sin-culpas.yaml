@@ -1,0 +1,69 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- fallos-en-cadena
+- error-humano
+enunciado:
+  es: Escribe un informe corto de este caso, sin culpar a nadie. Una panadería sirvió pan con nueces a
+    una clienta alérgica. El pedido se apuntó en la tableta, donde "sin nueces" y "con nueces" son dos
+    casillas seguidas; la impresora de la cocina corta las notas largas; y ese día había media plantilla.
+    Di los fallos latentes, el activo y tres medidas.
+  en: Write a short report on this case, blaming nobody. A bakery served nut bread to a customer with
+    an allergy. The order was entered on the tablet, where "no nuts" and "with nuts" are two boxes in
+    a row; the kitchen printer cuts long notes short; and that day half the staff were missing. State
+    the latent failures, the active one and three measures.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 110
+  max: 220
+criterios:
+- es: Cuenta lo ocurrido sin adjetivos ni nombres
+  en: Tells what happened without adjectives or names
+- es: Separa los fallos latentes del activo
+  en: Separates the latent failures from the active one
+- es: Las medidas atacan fallos latentes
+  en: The measures tackle latent failures
+- es: Al menos una hace el error imposible o muy difícil
+  en: At least one makes the error impossible or very hard
+- es: Ninguna medida es "prestar más atención"
+  en: No measure is "paying more attention"
+ejemplo:
+  es: 'Qué pasó: un pedido para una persona alérgica salió con pan de nueces. Ella lo notó al abrir la
+    bolsa y no llegó a comerlo.
+
+    Fallo activo: al tomar el pedido se marcó la casilla de al lado.
+
+    Fallos latentes: las dos casillas están juntas y se escriben casi igual; la nota "alergia a los frutos
+    secos" no cabía en el papel de la cocina y salió cortada, así que nadie pudo detectarlo; y con media
+    plantilla, la misma persona cobraba y preparaba, sin una segunda mirada.
+
+    Medidas: primera, que "alergia" sea una pregunta aparte, y que al marcarla desaparezcan de la pantalla
+    los panes que no puede comer. Segunda, que la alergia salga en la primera línea del papel, sola y
+    en grande, para que nunca se corte. Tercera, que los pedidos con alergia los entregue una persona
+    distinta de quien los prepara; si no hay dos personas, se le dice a quien compra que espere.
+
+    La primera se puede hacer esta semana. En un mes miraremos cuántos pedidos con alergia se han corregido
+    en cocina.'
+  en: 'What happened: an order for someone with an allergy went out with nut bread. She noticed on opening
+    the bag and did not eat it.
+
+    Active failure: when the order was taken, the box next to the right one was ticked.
+
+    Latent failures: the two boxes are next to each other and read almost the same; the note "allergic
+    to nuts" did not fit on the kitchen slip and was cut off, so nobody could spot it; and with half the
+    staff, the same person was charging and preparing, with no second look.
+
+    Measures: first, "allergy" becomes a separate question, and ticking it removes from the screen the
+    breads she cannot eat. Second, the allergy is printed on the first line of the slip, alone and in
+    large type, so that it is never cut off. Third, orders with an allergy are handed over by someone
+    other than the person who prepared them; if there are not two people, the customer is asked to wait.
+
+    The first can be done this week. In a month we will look at how many orders with an allergy were corrected
+    in the kitchen.'
+pistas:
+- es: Pregunta "¿y por qué fue posible?" tres veces seguidas.
+  en: Ask "and why was that possible?" three times in a row.
+explicacion:
+  es: 'Las medidas tapan agujeros distintos: la pantalla, el papel y la revisión.'
+  en: 'The measures cover different holes: the screen, the slip and the check.'

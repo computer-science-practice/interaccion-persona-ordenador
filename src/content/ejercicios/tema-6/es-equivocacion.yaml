@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- equivocaciones
+- mensajes-de-error
+enunciado:
+  es: Una persona pulsa diez veces "Sincronizar" porque cree que así envía el trabajo a su profesora.
+    No se envía. ¿Qué arreglo ataca la causa?
+  en: Someone presses "Sync" ten times because they think it sends the work to their teacher. It is not
+    sent. Which fix tackles the cause?
+opciones:
+- texto:
+    es: Impedir que se pulse más de una vez
+    en: Preventing more than one press
+  porque:
+    es: Seguiría sin enviarse.
+    en: It would still not be sent.
+- texto:
+    es: Poner una papelera para recuperar los trabajos borrados
+    en: Adding a bin to recover deleted work
+  porque:
+    es: No ha borrado nada.
+    en: They have not deleted anything.
+- texto:
+    es: Un botón "Enviar a la profesora" y que "Sincronizar" diga "Guardar copia"
+    en: A "Send to teacher" button, and "Sync" saying "Save a copy"
+  correcta: true
+  porque:
+    es: Las palabras corrigen la idea.
+    en: The words correct the idea.
+- texto:
+    es: Hacer "Sincronizar" más grande para que se acierte
+    en: Making "Sync" bigger so that it is easier to hit
+  porque:
+    es: Ya lo acierta.
+    en: They already hit it.
+pistas:
+- es: ¿Hizo lo que quería hacer?
+  en: Did they do what they meant to?
+explicacion:
+  es: 'Es una [[equivocaciones|equivocación]]: se cura explicando mejor, no con puntería.'
+  en: 'It is a [[equivocaciones|mistake]]: it is cured by explaining better, not by aiming better.'

@@ -1,0 +1,32 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- deslices
+- lapsus
+- equivocaciones
+enunciado:
+  es: Cuenta un error que hayas tenido con una máquina o una aplicación y di de qué tipo es.
+  en: Describe an error you had with a machine or an app and say which type it is.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 60
+criterios:
+- es: Dice qué se quería hacer
+  en: Says what you meant to do
+- es: Dice qué pasó
+  en: Says what happened
+- es: El tipo encaja con lo contado
+  en: The type fits what is described
+ejemplo:
+  es: 'Quería silenciar el grupo de la familia y lo dejé. Los dos botones están juntos y el pulgar cayó
+    en el otro. Es un desliz: sabía lo que quería y falló la mano.'
+  en: 'I wanted to mute the family group and I left it. The two buttons are next to each other and my
+    thumb landed on the other one. It is a slip: I knew what I wanted and my hand failed.'
+pistas:
+- es: ¿Hiciste lo que querías hacer?
+  en: Did you do what you meant to?
+explicacion:
+  es: La clave es separar la intención de la acción.
+  en: The key is to separate the intention from the action.

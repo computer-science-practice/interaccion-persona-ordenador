@@ -1,0 +1,69 @@
+tipo: encontrar-fallos
+dificultad: baja
+conceptos:
+- mensajes-de-error
+enunciado:
+  es: Alguien ha escrito "31/02/2027" y ha pulsado el botón. Señala el elemento con un fallo.
+  en: Someone typed "31/02/2027" and pressed the button. Mark the element with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Renovar carné|Renew card
+  atras: true
+  fallos: true
+  partes:
+  - tipo: campo
+    id: nombre
+    etiqueta: Nombre|Name
+    valor: Hugo Sanz
+  - tipo: campo
+    id: fecha
+    etiqueta: Fecha de la foto|Photo date
+    valor: 31/02/2027
+  - tipo: mensaje
+    id: msg
+    texto: Operación no permitida (cód. 417)|Operation not allowed (code 417)
+    estilo: error
+  - tipo: boton
+    id: ok
+    texto: Renovar|Renew
+    ancho: 268.0
+problemas:
+- id: nodice
+  texto:
+    es: No dice qué ha pasado ni cómo se arregla
+    en: It does not say what happened or how to fix it
+- id: culpa
+  texto:
+    es: Echa la culpa a la persona
+    en: It blames the person
+- id: borra
+  texto:
+    es: Ha borrado lo que se había escrito
+    en: It deleted what had been typed
+elementos:
+- id: msg
+  problema: nodice
+  porque:
+    es: Febrero no tiene 31 días, y el mensaje no lo dice.
+    en: February does not have 31 days, and the message does not say so.
+- id: nombre
+  porque:
+    es: Conserva lo escrito.
+    en: It keeps what was typed.
+- id: fecha
+  porque:
+    es: 'También conserva lo escrito: así se puede corregir.'
+    en: 'It also keeps what was typed: it can be corrected.'
+- id: ok
+  porque:
+    es: Dice lo que hace.
+    en: It says what it does.
+pistas:
+- es: ¿Qué pieza no ayuda a seguir?
+  en: Which part does not help you carry on?
+explicacion:
+  es: 'Un código no es un [[mensajes-de-error|mensaje]]. Mejor: "Febrero no tiene 31 días", junto a la
+    fecha.'
+  en: 'A code is not a [[mensajes-de-error|message]]. Better: "February does not have 31 days", next to
+    the date.'

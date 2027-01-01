@@ -1,0 +1,7 @@
+nombre: { es: "Modelo del queso suizo", en: "Swiss cheese model" }
+tipo: definicion
+definicion:
+  es: "Un accidente ocurre cuando coinciden los agujeros de varias defensas. El fallo activo es el último; los latentes ya estaban."
+  en: "An accident happens when the holes of several defences coincide. The active failure is the last one; the latent ones were already there."
+alias: { es: ["fallo activo, fallo latente"], en: ["active failure, latent failure"] }
+relacionados: [error-humano]

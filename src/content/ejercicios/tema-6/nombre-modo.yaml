@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- errores-de-modo
+enunciado:
+  es: ¿Cómo se llama un estado en el que las mismas teclas o botones hacen otra cosa?
+  en: What do you call a state in which the same keys or buttons do something else?
+respuestas:
+  es:
+  - modo
+  - un modo
+  en:
+  - mode
+  - a mode
+pistas:
+- es: '"… avión", "… silencio".'
+  en: '"Airplane …", "silent …".'
+explicacion:
+  es: Cada [[errores-de-modo|modo]] de más es una ocasión de equivocarse.
+  en: Every extra [[errores-de-modo|mode]] is another chance to go wrong.

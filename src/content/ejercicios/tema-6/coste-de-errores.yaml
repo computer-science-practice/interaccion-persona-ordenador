@@ -1,0 +1,27 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- deshacer-o-confirmar
+- prevenir-errores
+enunciado:
+  es: Una acción se hace 1000 veces al día. Confirmarla cuesta 2 segundos cada vez. Sin confirmar, 5 veces
+    al día hay que deshacer, y deshacer cuesta 20 segundos. ¿Cuántos segundos al día se ahorran con deshacer
+    en vez de confirmar? Escribe solo el número.
+  en: An action is done 1,000 times a day. Confirming it takes 2 seconds each time. Without confirming,
+    it has to be undone 5 times a day, and undoing takes 20 seconds. How many seconds a day are saved
+    by undoing instead of confirming? Write only the number.
+respuestas:
+  es:
+  - '1900'
+  - '1.900'
+  - 1900 s
+  en:
+  - '1900'
+  - 1,900
+  - 1900 s
+pistas:
+- es: 'Confirmar: 1000 × 2. Deshacer: 5 × 20.'
+  en: 'Confirming: 1000 × 2. Undoing: 5 × 20.'
+explicacion:
+  es: 2000 − 100 = 1900. Y eso suponiendo que confirmar evitara los errores. Para lo frecuente, [[deshacer-o-confirmar|deshacer]].
+  en: 2000 − 100 = 1900. And that assumes confirming prevented the errors. For frequent things, [[deshacer-o-confirmar|undo]].

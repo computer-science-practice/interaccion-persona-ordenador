@@ -18,7 +18,7 @@ Versión condensada de cada tema, pensada para repasar.
 
 4. [Percibir y prestar atención](tema-4/)
 5. [Recordar y decidir](tema-5/)
-6. Por qué nos equivocamos
+6. [Por qué nos equivocamos](tema-6/)
 7. Modelos mentales, metáforas y pistas de uso
 
 ## Diseñar la interfaz

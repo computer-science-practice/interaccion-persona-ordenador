@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- mensajes-de-error
+enunciado:
+  es: Al entrar con una contraseña mala, una web puede decir "La contraseña de ana@correo.es no es esa"
+    o "El correo o la contraseña no son correctos". La segunda ayuda menos. ¿Por qué muchas webs la usan?
+  en: On logging in with a wrong password, a website can say "That is not ana@mail.com's password" or
+    "The email or the password is not right". The second helps less. Why do many websites use it?
+opciones:
+- texto:
+    es: La primera le dice a cualquiera que Ana tiene cuenta
+    en: The first tells anyone that Ana has an account
+  correcta: true
+  porque:
+    es: Da un dato de otra persona.
+    en: It gives away a fact about someone else.
+- texto:
+    es: La primera echa la culpa a Ana
+    en: The first blames Ana
+  porque:
+    es: No culpa a nadie.
+    en: It blames nobody.
+- texto:
+    es: La segunda es más corta y cabe mejor en un móvil
+    en: The second is shorter and fits better on a phone
+  porque:
+    es: Son casi iguales de largas.
+    en: They are almost the same length.
+- texto:
+    es: Las buenas normas dicen que no se explique nunca el error
+    en: Good rules say the error must never be explained
+  porque:
+    es: Dicen lo contrario.
+    en: They say the opposite.
+pistas:
+- es: Imagina que quien escribe no es Ana.
+  en: Imagine the person typing is not Ana.
+explicacion:
+  es: A veces un [[mensajes-de-error|mensaje]] dice menos a propósito. Se compensa ofreciendo "He olvidado
+    mi contraseña".
+  en: Sometimes a [[mensajes-de-error|message]] says less on purpose. It is made up for by offering "I
+    forgot my password".

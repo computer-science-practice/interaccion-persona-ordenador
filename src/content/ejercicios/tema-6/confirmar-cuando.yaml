@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- deshacer-o-confirmar
+enunciado:
+  es: ¿Para cuál de estas acciones está bien pedir confirmación?
+  en: For which of these actions is it right to ask for confirmation?
+opciones:
+- texto:
+    es: Mover una tarea a mañana
+    en: Moving a task to tomorrow
+  porque:
+    es: Es frecuente y tiene arreglo.
+    en: It is frequent and can be put right.
+- texto:
+    es: Cerrar una cuenta para siempre
+    en: Closing an account forever
+  correcta: true
+  porque:
+    es: Grave, raro y sin vuelta atrás.
+    en: Serious, rare and irreversible.
+- texto:
+    es: Marcar un mensaje como leído
+    en: Marking a message as read
+  porque:
+    es: Se deshace con un toque.
+    en: It is undone with one touch.
+- texto:
+    es: Abrir la cámara
+    en: Opening the camera
+  porque:
+    es: No hace daño.
+    en: It does no harm.
+pistas:
+- es: 'Las tres condiciones: grave, raro, sin vuelta atrás.'
+  en: 'The three conditions: serious, rare, irreversible.'
+explicacion:
+  es: La [[deshacer-o-confirmar|confirmación]] se gasta si se usa para todo.
+  en: '[[deshacer-o-confirmar|Confirmation]] wears out if it is used for everything.'

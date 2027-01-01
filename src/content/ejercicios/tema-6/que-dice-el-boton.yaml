@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- deshacer-o-confirmar
+enunciado:
+  es: 'Una ventana pregunta: "¿Salir sin guardar los cambios?". ¿Qué botones evitan más errores?'
+  en: 'A window asks: "Leave without saving the changes?". Which buttons prevent the most errors?'
+opciones:
+- texto:
+    es: '"Continuar" y "Volver"'
+    en: '"Continue" and "Go back"'
+  porque:
+    es: ¿Continuar saliendo o escribiendo?
+    en: Continue leaving or writing?
+- texto:
+    es: '"Aceptar" y "Cancelar"'
+    en: '"OK" and "Cancel"'
+  porque:
+    es: ¿Cancelar qué?
+    en: Cancel what?
+- texto:
+    es: '"Sí" y "No"'
+    en: '"Yes" and "No"'
+  porque:
+    es: Hay que leer bien la pregunta.
+    en: The question must be read carefully.
+- texto:
+    es: '"Salir sin guardar" y "Seguir aquí"'
+    en: '"Leave without saving" and "Stay here"'
+  correcta: true
+  porque:
+    es: Se entienden sin leer la pregunta.
+    en: They make sense without reading the question.
+pistas:
+- es: Tapa la pregunta y lee solo los botones.
+  en: Cover the question and read only the buttons.
+explicacion:
+  es: Los botones dicen lo que hacen. Así la [[deshacer-o-confirmar|confirmación]] funciona aunque se
+    lea deprisa.
+  en: Buttons say what they do. That way the [[deshacer-o-confirmar|confirmation]] works even when read
+    in a hurry.

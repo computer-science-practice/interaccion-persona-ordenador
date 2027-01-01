@@ -1,0 +1,71 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- deslices
+- lapsus
+- equivocaciones
+enunciado:
+  es: ¿Contra qué tipo de error sirve sobre todo cada arreglo?
+  en: Which type of error is each fix mainly useful against?
+grupos:
+- id: de
+  nombre:
+    es: Desliz
+    en: Slip
+- id: la
+  nombre:
+    es: Lapsus
+    en: Lapse
+- id: eq
+  nombre:
+    es: Equivocación
+    en: Mistake
+elementos:
+- texto:
+    es: Un aviso si sales con un borrador sin enviar
+    en: A notice if you leave with an unsent draft
+  grupo: la
+  porque:
+    es: Recuerda lo que quedaba.
+    en: It reminds you of what was left.
+- texto:
+    es: Separar "Guardar" de "Borrar"
+    en: Keeping "Save" apart from "Delete"
+  grupo: de
+  porque:
+    es: El dedo no cae en el otro.
+    en: The finger does not land on the other.
+- texto:
+    es: Botones más grandes en una pantalla pequeña
+    en: Bigger buttons on a small screen
+  grupo: de
+  porque:
+    es: Se acierta mejor.
+    en: They are easier to hit.
+- texto:
+    es: Cambiar "Purgar" por "Borrar para siempre"
+    en: Changing "Purge" to "Delete forever"
+  grupo: eq
+  porque:
+    es: Se entiende qué hace.
+    en: You understand what it does.
+- texto:
+    es: Una lista de pasos con los hechos marcados
+    en: A list of steps with the finished ones ticked
+  grupo: la
+  porque:
+    es: Recuerda por dónde se va.
+    en: It remembers where you are.
+- texto:
+    es: Un ejemplo de lo que pasará antes de pulsar
+    en: An example of what will happen before you press
+  grupo: eq
+  porque:
+    es: Corrige la idea.
+    en: It corrects the idea.
+pistas:
+- es: ¿Ayuda a la mano, a la memoria o a entender?
+  en: Does it help the hand, the memory or understanding?
+explicacion:
+  es: 'Saber el tipo dice qué arreglo probar: más puntería no cura una [[equivocaciones|equivocación]].'
+  en: 'Knowing the type tells you which fix to try: better aim does not cure a [[equivocaciones|mistake]].'

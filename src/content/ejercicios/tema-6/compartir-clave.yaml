@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- saltarse-la-norma
+enunciado:
+  es: En un taller todo el mundo usa la misma contraseña porque entrar con la propia lleva dos minutos.
+    ¿Qué es?
+  en: In a workshop everybody uses the same password because logging in with your own takes two minutes.
+    What is this?
+opciones:
+- texto:
+    es: Un error de modo del programa
+    en: A mode error in the program
+  porque:
+    es: No hay dos estados.
+    en: There are not two states.
+- texto:
+    es: Un desliz, porque van deprisa
+    en: A slip, because they are in a hurry
+  porque:
+    es: La acción sale como quieren.
+    en: The action goes as they want.
+- texto:
+    es: Saltarse la norma a propósito
+    en: Breaking the rule on purpose
+  correcta: true
+  porque:
+    es: Saben lo que hacen.
+    en: They know what they are doing.
+- texto:
+    es: Un lapsus, porque olvidan la suya
+    en: A lapse, because they forget their own
+  porque:
+    es: No la han olvidado.
+    en: They have not forgotten it.
+pistas:
+- es: ¿Es sin querer?
+  en: Is it unintentional?
+explicacion:
+  es: '[[saltarse-la-norma|Saltarse la norma]] avisa de que la norma no deja trabajar.'
+  en: '[[saltarse-la-norma|Breaking the rule]] warns that the rule gets in the way of work.'

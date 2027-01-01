@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- fallos-en-cadena
+enunciado:
+  es: Una enfermera da a un paciente la medicina de otro. ¿Qué fallos son latentes y cuál, activo?
+  en: A nurse gives a patient another's medicine. Which failures are latent and which is active?
+grupos:
+- id: ac
+  nombre:
+    es: Activo
+    en: Active
+- id: la
+  nombre:
+    es: Latente
+    en: Latent
+elementos:
+- texto:
+    es: Dos cajas de medicinas son casi iguales desde hace meses
+    en: Two boxes of medicine have been almost identical for months
+  grupo: la
+  porque:
+    es: Ya estaba ahí.
+    en: It was already there.
+- texto:
+    es: El turno es de 14 horas
+    en: The shift is 14 hours long
+  grupo: la
+  porque:
+    es: Aumenta los errores desde antes.
+    en: It had been raising errors before.
+- texto:
+    es: La lámpara del pasillo lleva rota una semana
+    en: The corridor lamp has been broken for a week
+  grupo: la
+  porque:
+    es: Un agujero más, esperando.
+    en: One more hole, waiting.
+- texto:
+    es: Coge la caja que no era
+    en: She picks up the wrong box
+  grupo: ac
+  porque:
+    es: Es la última acción.
+    en: It is the last action.
+pistas:
+- es: ¿Qué estaba mal antes de empezar el día?
+  en: What was wrong before the day began?
+explicacion:
+  es: Castigar por el [[fallos-en-cadena|fallo activo]] deja los latentes para la próxima vez.
+  en: Punishing the [[fallos-en-cadena|active failure]] leaves the latent ones for next time.

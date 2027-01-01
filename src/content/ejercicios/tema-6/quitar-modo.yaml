@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- errores-de-modo
+enunciado:
+  es: Una hoja de cálculo tiene un "modo insertar" y un "modo sobrescribir". Mucha gente borra datos sin
+    querer. ¿Cuál es el mejor arreglo?
+  en: A spreadsheet has an "insert mode" and an "overwrite mode". Many people delete data by accident.
+    Which is the best fix?
+opciones:
+- texto:
+    es: Enseñar el modo con una letra al pie de la ventana
+    en: Showing the mode with a letter at the bottom of the window
+  porque:
+    es: Nadie mira ahí al escribir.
+    en: Nobody looks there while typing.
+- texto:
+    es: Preguntar "¿Sobrescribir?" en cada tecla
+    en: Asking "Overwrite?" at every key
+  porque:
+    es: No se podría trabajar.
+    en: Nobody could work.
+- texto:
+    es: Insertar siempre, y sobrescribir solo lo que se haya seleccionado
+    en: Always insert, and overwrite only what has been selected
+  correcta: true
+  porque:
+    es: Desaparece el modo y se ve qué se va a cambiar.
+    en: The mode disappears and you see what will change.
+- texto:
+    es: Cambiar de modo solo desde los ajustes
+    en: Changing mode only from the settings
+  porque:
+    es: Sigue sin verse en cuál se está.
+    en: You still cannot see which one you are in.
+pistas:
+- es: El mejor modo es el que no existe.
+  en: The best mode is the one that does not exist.
+explicacion:
+  es: '[[errores-de-modo|Menos modos]] es mejor que modos bien señalados.'
+  en: '[[errores-de-modo|Fewer modes]] is better than well-marked modes.'

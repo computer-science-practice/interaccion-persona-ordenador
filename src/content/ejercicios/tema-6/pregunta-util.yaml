@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- error-humano
+enunciado:
+  es: Tres personas se han equivocado esta semana en la misma pantalla. ¿Qué pregunta ayuda más?
+  en: Three people went wrong on the same screen this week. Which question helps most?
+opciones:
+- texto:
+    es: ¿Por qué no leen con más atención?
+    en: Why do they not read more carefully?
+  porque:
+    es: Culpa a las personas.
+    en: It blames the people.
+- texto:
+    es: ¿Cuántas horas de formación han hecho las tres?
+    en: How many hours of training have the three done?
+  porque:
+    es: No explica por qué es siempre ahí.
+    en: It does not explain why it is always there.
+- texto:
+    es: ¿Qué tiene la pantalla que lo hace fácil?
+    en: What is it about the screen that makes it easy?
+  correcta: true
+  porque:
+    es: La causa común es la pantalla.
+    en: The common cause is the screen.
+- texto:
+    es: ¿Quién ha sido, para que no vuelva a pasar?
+    en: Who was it, so that it does not happen again?
+  porque:
+    es: Le pasará a otra persona.
+    en: It will happen to someone else.
+pistas:
+- es: ¿Qué tienen en común los tres casos?
+  en: What do the three cases have in common?
+explicacion:
+  es: Un [[error-humano|error]] que se repite en un sitio habla del sitio.
+  en: An [[error-humano|error]] repeated in one place speaks of the place.

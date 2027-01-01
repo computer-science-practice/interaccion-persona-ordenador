@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- prevenir-errores
+enunciado:
+  es: Para evitar errores, un formulario solo acepta apellidos de letras, sin guiones ni apóstrofos. ¿Qué
+    pasa con "O'Hara" y "García-Lorca"?
+  en: To prevent errors, a form only accepts surnames made of letters, with no hyphens or apostrophes.
+    What about "O'Hara" and "García-Lorca"?
+opciones:
+- texto:
+    es: Tendrían que escribir otro apellido parecido
+    en: They should type another similar surname
+  porque:
+    es: El dato quedaría mal.
+    en: The data would be wrong.
+- texto:
+    es: Es una equivocación de la persona
+    en: It is the person's mistake
+  porque:
+    es: Escribe bien su apellido.
+    en: They spell their surname correctly.
+- texto:
+    es: 'Está bien: es mejor pecar de estricto'
+    en: 'It is fine: better to be too strict'
+  porque:
+    es: Esas personas no pueden seguir.
+    en: Those people cannot continue.
+- texto:
+    es: 'Se rechaza un dato correcto: la regla es el error'
+    en: 'Correct data is rejected: the rule is the error'
+  correcta: true
+  porque:
+    es: Hacer algo imposible exige estar seguro.
+    en: Making something impossible requires being sure.
+pistas:
+- es: ¿Son apellidos de verdad?
+  en: Are they real surnames?
+explicacion:
+  es: '[[prevenir-errores|Hacer imposible]] vale para lo que nunca es correcto, como el 31 de febrero.'
+  en: '[[prevenir-errores|Making impossible]] works for what is never right, such as the 31st of February.'

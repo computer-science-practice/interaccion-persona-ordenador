@@ -1,0 +1,9 @@
+nombre: { es: "Equivocación", en: "Mistake" }
+tipo: definicion
+definicion:
+  es: "Error en el que se hace lo que se quería, pero la idea de lo que pasa es mala."
+  en: "An error in which you do what you meant to, but your idea of what is going on is wrong."
+ejemplo:
+  es: "Pulsar \"Archivar\" creyendo que borra."
+  en: "Pressing \"Archive\" thinking it deletes."
+relacionados: [deslices, error-humano]

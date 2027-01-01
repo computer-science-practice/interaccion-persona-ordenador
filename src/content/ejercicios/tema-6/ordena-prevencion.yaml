@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- prevenir-errores
+enunciado:
+  es: Hay que evitar que se compre un billete de tren para una fecha pasada. Ordena las medidas de la
+    más a la menos eficaz.
+  en: We need to stop people buying a train ticket for a past date. Put the measures in order, from the
+    most to the least effective.
+pasos:
+- es: El calendario no deja tocar los días pasados
+  en: The calendar does not let you touch past days
+- es: Al escribir la fecha, avisa al momento si ya ha pasado
+  en: On typing the date, it says at once if it has passed
+- es: Después de comprar, deja cambiar la fecha gratis
+  en: After buying, it lets you change the date for free
+- es: Un cartel dice "Revise la fecha antes de comprar"
+  en: A sign says "Check the date before buying"
+pistas:
+- es: Imposible, visible a tiempo, reversible, pedir cuidado.
+  en: Impossible, visible in time, reversible, asking for care.
+explicacion:
+  es: 'Es el orden de la [[prevenir-errores|prevención]]: pedir cuidado va al final.'
+  en: 'That is the order of [[prevenir-errores|prevention]]: asking for care comes last.'

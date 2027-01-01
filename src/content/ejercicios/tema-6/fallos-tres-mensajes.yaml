@@ -1,0 +1,71 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- mensajes-de-error
+enunciado:
+  es: Tres campos han fallado. Solo un mensaje está bien. Señala los dos que tienen un fallo y di cuál.
+  en: Three fields have failed. Only one message is right. Mark the two that have a fault and say which.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Alta en la piscina|Pool sign-up
+  atras: true
+  fallos: true
+  partes:
+  - tipo: campo
+    id: edad
+    etiqueta: Edad|Age
+    valor: '200'
+    error: Error de validación|Validation error
+  - tipo: campo
+    id: dni
+    etiqueta: Teléfono|Phone
+    valor: '60012'
+    error: 'Faltan 4 cifras: son 9|4 digits missing: it has 9'
+  - tipo: campo
+    id: mail
+    etiqueta: Correo|Email
+    valor: luis@
+    error: Has vuelto a fallar|You have failed again
+  - tipo: boton
+    id: ok
+    texto: Enviar|Send
+    ancho: 268.0
+problemas:
+- id: nodice
+  texto:
+    es: No dice qué falla ni cómo se arregla
+    en: It does not say what is wrong or how to fix it
+- id: rine
+  texto:
+    es: Riñe en vez de ayudar
+    en: It scolds instead of helping
+- id: lejos
+  texto:
+    es: Está lejos del campo
+    en: It is far from the field
+elementos:
+- id: edad
+  problema: nodice
+  porque:
+    es: '"Error de validación" no explica que 200 no puede ser.'
+    en: '"Validation error" does not explain that 200 cannot be right.'
+- id: mail
+  problema: rine
+  porque:
+    es: 'Podría decir: "Falta lo que va detrás de la arroba".'
+    en: 'It could say: "The part after the @ is missing".'
+- id: dni
+  porque:
+    es: Dice cuántas faltan y cuántas son.
+    en: It says how many are missing and how many there should be.
+- id: ok
+  porque:
+    es: Dice lo que hace.
+    en: It says what it does.
+pistas:
+- es: ¿Cuál de los tres errores te deja arreglarlo?
+  en: Which of the three errors lets you fix it?
+explicacion:
+  es: Un [[mensajes-de-error|mensaje]] puede fallar por vacío o por antipático.
+  en: A [[mensajes-de-error|message]] can fail by being empty or by being unpleasant.

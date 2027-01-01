@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- error-humano
+- fallos-en-cadena
+enunciado:
+  es: 'Tras un accidente, el informe concluye: "Causa: despiste del operario. Medida: recordar que hay
+    que estar atento". ¿Qué es lo más flojo?'
+  en: 'After an accident, the report concludes: "Cause: operator''s carelessness. Measure: reminding people
+    to be attentive". What is weakest about it?'
+opciones:
+- texto:
+    es: Se queda en el fallo activo y no cambia nada más
+    en: It stops at the active failure and changes nothing else
+  correcta: true
+  porque:
+    es: Los latentes siguen ahí.
+    en: The latent ones are still there.
+- texto:
+    es: 'Nada: si hubo un despiste, esa es la causa'
+    en: 'Nothing: if there was carelessness, that is the cause'
+  porque:
+    es: Solo es la última.
+    en: It is only the last one.
+- texto:
+    es: Le falta una multa, que es lo que corrige los despistes
+    en: It lacks a fine, which is what corrects carelessness
+  porque:
+    es: Un desliz no se evita queriendo.
+    en: A slip is not avoided by wanting to.
+- texto:
+    es: Debería decir el nombre del operario para que aprenda
+    en: It should name the operator so that he learns
+  porque:
+    es: Otra persona caerá igual.
+    en: Someone else will fall the same way.
+pistas:
+- es: ¿Qué pasará con el siguiente operario?
+  en: What will happen with the next operator?
+explicacion:
+  es: '"[[error-humano|Error humano]]" es donde empieza la investigación, no donde acaba.'
+  en: '"[[error-humano|Human error]]" is where the investigation starts, not where it ends.'

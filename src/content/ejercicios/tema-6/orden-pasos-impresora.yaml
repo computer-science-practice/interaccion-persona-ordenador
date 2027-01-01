@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- lapsus
+enunciado:
+  es: En una copistería, la gente se deja el original dentro de la máquina. ¿Qué cambio lo evita mejor?
+  en: In a copy shop, people leave the original inside the machine. Which change prevents it best?
+opciones:
+- texto:
+    es: Un pitido largo al encender la máquina
+    en: A long beep when the machine is switched on
+  porque:
+    es: No coincide con el olvido.
+    en: It does not coincide with the forgetting.
+- texto:
+    es: 'Un cartel: "No olvide su original"'
+    en: 'A sign: "Do not forget your original"'
+  porque:
+    es: Se deja de ver a los dos días.
+    en: After two days nobody sees it.
+- texto:
+    es: Una caja de objetos perdidos al lado
+    en: A lost property box next to it
+  porque:
+    es: Ayuda después.
+    en: It helps afterwards.
+- texto:
+    es: No soltar las copias hasta que se saque el original
+    en: Not releasing the copies until the original is taken out
+  correcta: true
+  porque:
+    es: Lo que se busca llega al final.
+    en: What they want comes last.
+pistas:
+- es: ¿Cuándo sienten que han acabado?
+  en: When do they feel they have finished?
+explicacion:
+  es: 'Es el mismo arreglo que el del cajero: contra el [[lapsus|lapsus]] del último paso, cambiar el
+    orden.'
+  en: 'It is the same fix as the cash machine''s: against the last-step [[lapsus|lapse]], change the order.'

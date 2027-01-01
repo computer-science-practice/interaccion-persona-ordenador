@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- fallos-en-cadena
+enunciado:
+  es: Para que salga mal un envío tienen que fallar a la vez tres controles independientes. Cada uno deja
+    pasar 1 error de cada 10. De 1000 envíos mal hechos, ¿cuántos pasan los tres controles, de media?
+    Escribe solo el número.
+  en: For a delivery to go out wrong, three independent checks have to fail at once. Each lets through
+    1 error in 10. Out of 1,000 wrongly prepared deliveries, how many get past all three checks, on average?
+    Write only the number.
+respuestas:
+  es:
+  - '1'
+  en:
+  - '1'
+pistas:
+- es: El primero deja pasar 100; el segundo, de esos 100…
+  en: The first lets 100 through; the second, of those 100…
+explicacion:
+  es: 1000 → 100 → 10 → 1. Varias lonchas con agujeros [[fallos-en-cadena|protegen mucho]] si los agujeros
+    no coinciden.
+  en: 1000 → 100 → 10 → 1. Several slices with holes [[fallos-en-cadena|protect a lot]] if the holes do
+    not coincide.

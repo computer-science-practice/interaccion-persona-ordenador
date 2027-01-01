@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- deshacer-o-confirmar
+enunciado:
+  es: 'Una empresa va a borrar los datos de un servidor: pasa una vez al año, es grave y no se puede deshacer.
+    ¿Qué confirmación protege mejor de un desliz?'
+  en: 'A company is about to delete a server''s data: it happens once a year, is serious and cannot be
+    undone. Which confirmation best protects against a slip?'
+opciones:
+- texto:
+    es: Pedir que se escriba el nombre del servidor
+    en: Asking them to type the server's name
+  correcta: true
+  porque:
+    es: No sale por costumbre.
+    en: It does not come out of habit.
+- texto:
+    es: Una cuenta atrás de diez segundos con "Sí" ya marcado
+    en: A ten-second countdown with "Yes" already selected
+  porque:
+    es: Si no hace nada, se borra.
+    en: If they do nothing, it is deleted.
+- texto:
+    es: Un fondo rojo detrás del "¿Seguro?"
+    en: A red background behind "Are you sure?"
+  porque:
+    es: No dice qué se borra.
+    en: It does not say what is being deleted.
+- texto:
+    es: Tres preguntas seguidas de "¿Seguro?"
+    en: Three "Are you sure?" questions in a row
+  porque:
+    es: Se aceptan las tres sin leer.
+    en: All three are accepted without reading.
+pistas:
+- es: ¿Cuál obliga a pensar en lo que se borra?
+  en: Which one forces them to think about what is being deleted?
+explicacion:
+  es: Lo [[deshacer-o-confirmar|grave, raro y sin vuelta atrás]] merece un gesto que no se haga sin pensar.
+  en: What is [[deshacer-o-confirmar|serious, rare and irreversible]] deserves a gesture that is not made
+    without thinking.

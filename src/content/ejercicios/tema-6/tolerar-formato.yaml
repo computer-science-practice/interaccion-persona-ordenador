@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- prevenir-errores
+enunciado:
+  es: Una web rechaza "600 12 34 56" porque lleva espacios. ¿Qué es lo mejor?
+  en: A website rejects "600 12 34 56" because it has spaces. What is best?
+opciones:
+- texto:
+    es: Decir "Escriba el teléfono sin espacios" bien grande
+    en: Saying "Type the phone number without spaces" in large type
+  porque:
+    es: Da trabajo a la persona sin motivo.
+    en: It gives the person work for no reason.
+- texto:
+    es: Aceptarlo y quitar los espacios por dentro
+    en: Accepting it and removing the spaces internally
+  correcta: true
+  porque:
+    es: La máquina puede hacerlo sola.
+    en: The machine can do it alone.
+- texto:
+    es: Poner el ejemplo "600123456" en el campo
+    en: Putting the example "600123456" in the field
+  porque:
+    es: Ayuda algo, pero seguirá fallando.
+    en: It helps a bit, but will still fail.
+- texto:
+    es: Un mensaje de error más amable
+    en: A kinder error message
+  porque:
+    es: Sigue rechazándolo.
+    en: It still rejects it.
+pistas:
+- es: ¿De verdad es un error?
+  en: Is it really an error?
+explicacion:
+  es: 'Hay errores que solo existen porque el programa es rígido: [[prevenir-errores|aceptarlos]] los
+    elimina.'
+  en: 'Some errors only exist because the program is rigid: [[prevenir-errores|accepting them]] removes
+    them.'

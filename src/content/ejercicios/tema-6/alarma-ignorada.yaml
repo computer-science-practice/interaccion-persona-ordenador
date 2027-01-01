@@ -1,0 +1,61 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- fallos-en-cadena
+- saltarse-la-norma
+- costumbre-y-parecido
+enunciado:
+  es: En una fábrica, una alarma suena 90 veces al día sin motivo. Alguien la tapa con cinta. Un día suena
+    por un escape y nadie la oye. ¿Qué es cada cosa?
+  en: In a factory, an alarm goes off 90 times a day for no reason. Someone covers it with tape. One day
+    it sounds because of a leak and nobody hears it. What is each thing?
+grupos:
+- id: la
+  nombre:
+    es: Fallo latente
+    en: Latent failure
+- id: 'no'
+  nombre:
+    es: Saltarse la norma
+    en: Breaking the rule
+- id: re
+  nombre:
+    es: Resultado
+    en: Result
+elementos:
+- texto:
+    es: Nadie revisa las alarmas que fallan
+    en: Nobody checks the alarms that fail
+  grupo: la
+  porque:
+    es: Otro agujero que llevaba tiempo.
+    en: Another hole that had been there for a while.
+- texto:
+    es: Taparla con cinta, que está prohibido
+    en: Covering it with tape, which is forbidden
+  grupo: 'no'
+  porque:
+    es: Se hace a propósito.
+    en: It is done on purpose.
+- texto:
+    es: La alarma salta sin motivo desde hace meses
+    en: The alarm has been going off for no reason for months
+  grupo: la
+  porque:
+    es: Estaba ahí antes y empuja a lo demás.
+    en: It was there before and drives the rest.
+- texto:
+    es: El escape dura dos horas
+    en: The leak lasts two hours
+  grupo: re
+  porque:
+    es: Es lo que se quería evitar.
+    en: It is what was to be avoided.
+pistas:
+- es: ¿Qué estaba mal antes? ¿Qué se hizo a sabiendas?
+  en: What was wrong before? What was done knowingly?
+explicacion:
+  es: 'La cinta es lo llamativo, pero la causa es una alarma que no sirve: los [[fallos-en-cadena|fallos
+    latentes]] empujan a saltarse normas.'
+  en: 'The tape is what stands out, but the cause is a useless alarm: [[fallos-en-cadena|latent failures]]
+    push people to break rules.'

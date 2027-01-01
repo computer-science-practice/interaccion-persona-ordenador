@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mensajes-de-error
+enunciado:
+  es: ¿Cuál es el mejor mensaje de error?
+  en: Which is the best error message?
+opciones:
+- texto:
+    es: '"Error en el formulario. Revise los datos e inténtelo de nuevo"'
+    en: '"Error in the form. Check the data and try again"'
+  porque:
+    es: No dice dónde.
+    en: It does not say where.
+- texto:
+    es: '"Has escrito mal el código postal. Ten más cuidado"'
+    en: '"You typed the postcode wrong. Be more careful"'
+  porque:
+    es: Riñe y no ayuda.
+    en: It scolds and does not help.
+- texto:
+    es: '"CP_LEN != 5"'
+    en: '"CP_LEN != 5"'
+  porque:
+    es: Solo lo entiende quien lo programó.
+    en: Only its programmer understands it.
+- texto:
+    es: '"El código postal tiene 5 cifras. Has escrito 4"'
+    en: '"The postcode has 5 digits. You typed 4"'
+  correcta: true
+  porque:
+    es: Dice qué pasa y cómo se arregla.
+    en: It says what is wrong and how to fix it.
+pistas:
+- es: ¿Con cuál sabes qué hacer?
+  en: With which one do you know what to do?
+explicacion:
+  es: Un [[mensajes-de-error|mensaje de error]] dice qué ha pasado y cómo se arregla.
+  en: An [[mensajes-de-error|error message]] says what happened and how to fix it.

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- deshacer-o-confirmar
+- costumbre-y-parecido
+enunciado:
+  es: Un programa pregunta "¿Seguro?" al cerrar, al guardar, al imprimir y al borrar. Alguien ha borrado
+    el informe del año y había contestado que sí. ¿Por qué no sirvió la pregunta?
+  en: A program asks "Are you sure?" on closing, saving, printing and deleting. Someone deleted the annual
+    report, having answered yes. Why did the question not help?
+opciones:
+- texto:
+    es: Contestar que sí ya era una costumbre
+    en: Saying yes had become a habit
+  correcta: true
+  porque:
+    es: Sale tanto que nadie la lee.
+    en: It appears so often that nobody reads it.
+- texto:
+    es: Faltaba una segunda pregunta después de la primera
+    en: A second question after the first was missing
+  porque:
+    es: Se contestaría igual.
+    en: It would be answered the same way.
+- texto:
+    es: La pregunta era demasiado larga para leerla
+    en: The question was too long to read
+  porque:
+    es: Son dos palabras.
+    en: It is three words.
+- texto:
+    es: Quien borra un informe no sabe usar un ordenador
+    en: Anyone who deletes a report cannot use a computer
+  porque:
+    es: Es justo quien más lo usa.
+    en: It is precisely who uses it most.
+pistas:
+- es: ¿Cuántas veces al día la ve?
+  en: How many times a day do they see it?
+explicacion:
+  es: La costumbre se cuela en la [[deshacer-o-confirmar|confirmación]]. Con una papelera, el informe
+    volvería.
+  en: Habit sneaks into the [[deshacer-o-confirmar|confirmation]]. With a recycle bin, the report would
+    come back.

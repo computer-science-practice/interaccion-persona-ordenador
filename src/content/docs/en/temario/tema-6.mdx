@@ -1,0 +1,155 @@
+---
+title: 'Topic 6. Why we make mistakes'
+description: 'Types of error, why they are hardly ever the fault of whoever makes them and how to prevent or repair them.'
+sidebar:
+  label: '6. Why we make mistakes'
+  order: 6
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Nieves has cancelled another Amparo's appointment. Both were on the list, one below the other, with a small button alongside. "I shall have to be more careful", she says. But tomorrow there will be two Amparos again, and the button will still be there.
+
+## Types of error
+
+<Explica concepto="error-humano">
+
+
+A **human error** is unintentionally doing something that does not lead to what was wanted. It happens to everyone, including experienced people.
+
+When many people go wrong in the same place, people are not the problem. The useful question is not "who did it?", but "**what made it easy?**".
+
+
+</Explica>
+
+<Explica concepto="deslices">
+
+
+In a **slip**, what you meant to do was right, but **the action goes wrong**: you press the button next to it, type "2072" instead of "2027", put salt in the coffee.
+
+They are typical of people who **know a lot**, because they do things without thinking.
+
+
+</Explica>
+
+<Explica concepto="lapsus">
+
+
+In a **lapse** you also meant to do the right thing, but **memory fails**: you forget a step or where you were. The email goes without the file. The card is left in the cash machine.
+
+They appear above all after an interruption, or when the important part is done and one last step is left.
+
+
+</Explica>
+
+<Explica concepto="equivocaciones">
+
+
+In a **mistake**, the action goes as intended, but **the idea was wrong**. Someone who thinks "Archive" means "Delete" presses it quite deliberately.
+
+It happens when the situation is misunderstood, the wrong rule is applied or knowledge is missing. It is typical of beginners or of people facing something unusual.
+
+| | The intention | What fails |
+|---|---|---|
+| Slip | Good | The action |
+| Lapse | Good | Memory |
+| Mistake | Wrong | The idea of what is going on |
+
+To tell them apart, ask: "Did they do what they meant to do?". If the answer is yes, it is a mistake.
+
+
+</Explica>
+
+<Explica concepto="saltarse-la-norma">
+
+
+**Breaking a rule on purpose** is a different matter: sharing a password because changing user takes three minutes. It is not an error, because you know what you are doing. But it usually points to bad design: the rule gets in the way of the work.
+
+
+</Explica>
+
+## Situations that cause them
+
+<Explica concepto="errores-de-modo">
+
+
+A **mode** is a state in which the same actions do different things. With caps lock on, the same key types a different letter.
+
+A **mode error** is acting as if you were in another one. It is prevented with **fewer modes** or by showing **where the person is looking** which one they are in.
+
+
+</Explica>
+
+<Explica concepto="costumbre-y-parecido">
+
+
+Two very frequent causes of slips:
+
+- **Habit**. A much repeated action sneaks in where it does not belong. Someone who confirms a hundred notices a day also confirms the one they should not.
+- **Likeness**. You act on something that looks the same: the other bottle, the row below, the twin button.
+
+
+</Explica>
+
+<Explica concepto="fallos-en-cadena">
+
+
+A serious accident hardly ever has a single cause. James Reason explained it with slices of **Swiss cheese**. Each defence (a rule, a warning, a check) is a slice with holes. There is an accident only when the holes **line up**.
+
+- The **active failure** is the last one, the one you see: pressing the wrong thing.
+- The **latent failures** had been there for a while: names that are almost the same, a shift that is too long, a warning that always appears.
+
+Fixing only the active one leaves the others waiting.
+
+
+</Explica>
+
+## Preventing and repairing
+
+<Explica concepto="prevenir-errores">
+
+
+In order, from most to least useful:
+
+1. Making the error **impossible**: a calendar where full days cannot be touched.
+2. Making it **hard**: keeping dangerous things apart, telling similar ones apart, accepting both "600 123 456" and "600123456".
+3. Making it **visible in time**: pointing it out in the field, when the person finishes typing it.
+4. Making it possible to **undo**.
+5. Asking people to **be careful**. Hardly any use.
+
+
+</Explica>
+
+<Explica concepto="deshacer-o-confirmar">
+
+
+**Confirming** is asking first: "Are you sure?". **Undoing** is letting people go back afterwards.
+
+Confirming fails against slips, because people say yes out of habit. If it appears often, nobody reads it. **Undoing** is almost always better: it does not interrupt and it works once the error has been seen.
+
+Confirming is kept for what is **serious, rare and cannot be reversed**. Then the question says what is going to happen, and the buttons, what they do: "Cancel Amparo R.'s appointment" and "Keep it", not "Yes" and "No".
+
+
+</Explica>
+
+<Explica concepto="mensajes-de-error">
+
+
+A good **error message** says:
+
+1. **What has happened**, in ordinary words.
+2. **How to fix it**.
+3. And it says so **next to** what has to be fixed, without deleting what was typed and without blaming.
+
+| Bad | Good |
+|---|---|
+| "Error 0x80: invalid input" | "The date has to be after today" |
+| "You entered the phone number wrong" | "The phone number is one digit short: it has 8 and needs 9" |
+
+
+</Explica>
+
+## Practice
+
+- Think of your last error with a device. Did you do what you meant to do? Which type was it?
+- Find an "Are you sure?" that you always answer without reading. How would you change it?

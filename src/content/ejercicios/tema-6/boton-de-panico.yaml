@@ -1,0 +1,50 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- prevenir-errores
+- deshacer-o-confirmar
+- errores-de-modo
+enunciado:
+  es: Una aplicación para gente mayor tiene un botón de emergencia que llama a la familia. Si es muy fácil,
+    se pulsa sin querer; si es difícil, no sirve en una urgencia. Diseña una solución y defiéndela.
+  en: An app for older people has an emergency button that calls the family. If it is too easy, it is
+    pressed by accident; if it is hard, it is no use in an emergency. Design a solution and defend it.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 100
+  max: 190
+criterios:
+- es: Reconoce que los dos errores no cuestan lo mismo
+  en: Recognises that the two errors do not cost the same
+- es: Propone cómo se pulsa y por qué
+  en: Says how it is pressed and why
+- es: Permite anular una llamada por accidente
+  en: Allows an accidental call to be cancelled
+- es: Dice qué se ve y se oye
+  en: Says what is seen and heard
+- es: Piensa en manos torpes, vista o miedo
+  en: Takes into account clumsy hands, eyesight or fear
+ejemplo:
+  es: 'Los dos errores no pesan igual: una llamada de más molesta un minuto; una de menos puede costar
+    una vida. Por eso haría fácil pulsar y fácil anular, no difícil pulsar. El botón es rojo, grande y
+    está siempre en el mismo sitio, también con el móvil bloqueado. Al pulsarlo no pregunta nada: la pantalla
+    se pone roja, el móvil dice en voz alta "Llamo a Marta en 5 segundos" y cuenta hacia atrás, con un
+    botón enorme, "Ha sido sin querer". Si nadie lo toca, llama. Así, quien se cae no tiene que hacer
+    nada más, y quien lo ha pulsado con el bolso lo oye y lo para. No usaría mantenerlo pulsado: con las
+    manos temblorosas o con miedo cuesta mucho. Y si se anula, se queda apuntado, porque tres veces en
+    una semana dicen que el botón está mal colocado, no que la persona sea torpe.'
+  en: 'The two errors do not weigh the same: an extra call is a nuisance for a minute; a missing one may
+    cost a life. So I would make pressing easy and cancelling easy, not pressing hard. The button is red,
+    big and always in the same place, even with the phone locked. Pressing it asks nothing: the screen
+    turns red, the phone says out loud "Calling Marta in 5 seconds" and counts down, with a huge button,
+    "It was an accident". If nobody touches it, it calls. So someone who has fallen has nothing more to
+    do, and someone who pressed it with their handbag hears it and stops it. I would not use press and
+    hold: with shaky hands or in fear it is very hard. And if it is cancelled, it is recorded, because
+    three times in a week means that the button is badly placed, not that the person is clumsy.'
+pistas:
+- es: ¿Cuál de los dos errores es peor?
+  en: Which of the two errors is worse?
+explicacion:
+  es: Cuando no actuar es lo peligroso, lo normal es que la acción siga adelante si nadie la para.
+  en: When not acting is the danger, the action should go ahead unless somebody stops it.

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- prevenir-errores
+- mensajes-de-error
+enunciado:
+  es: En un formulario, ¿cuándo conviene avisar de que al correo le falta la arroba?
+  en: In a form, when is it best to point out that the email is missing its @ sign?
+opciones:
+- texto:
+    es: Al salir de ese campo
+    en: On leaving that field
+  correcta: true
+  porque:
+    es: Ha terminado de escribir y aún lo tiene delante.
+    en: They have finished typing and still have it in front of them.
+- texto:
+    es: Desde la primera letra
+    en: From the first letter
+  porque:
+    es: Aún no ha llegado a la arroba.
+    en: They have not reached the @ yet.
+- texto:
+    es: Un día después, por teléfono
+    en: A day later, by phone
+  porque:
+    es: Demasiado tarde.
+    en: Too late.
+- texto:
+    es: Al final, después de enviar los 20 campos
+    en: At the end, after sending all 20 fields
+  porque:
+    es: Hay que volver a buscarlo.
+    en: They have to go back and find it.
+pistas:
+- es: Ni antes de que se pueda saber ni cuando ya se ha olvidado.
+  en: Neither before it can be known nor when it has been forgotten.
+explicacion:
+  es: El error se [[prevenir-errores|ve a tiempo]] si se avisa al terminar el campo.
+  en: The error is [[prevenir-errores|seen in time]] if it is pointed out when the field is finished.

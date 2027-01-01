@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- prevenir-errores
+enunciado:
+  es: En una reserva de mesa no se puede elegir un día que ya ha pasado. ¿Qué diseño hace el error imposible?
+  en: When booking a table, a day that has already passed cannot be chosen. Which design makes the error
+    impossible?
+opciones:
+- texto:
+    es: Un calendario con los días pasados apagados
+    en: A calendar with past days switched off
+  correcta: true
+  porque:
+    es: No se pueden tocar.
+    en: They cannot be touched.
+- texto:
+    es: Un botón "Deshacer" al terminar
+    en: An "Undo" button at the end
+  porque:
+    es: Arregla, no evita.
+    en: It repairs, it does not prevent.
+- texto:
+    es: 'Un aviso al enviar: "El día ya ha pasado"'
+    en: 'A notice on sending: "That day has passed"'
+  porque:
+    es: Lo avisa tarde.
+    en: It tells you late.
+- texto:
+    es: 'Un texto: "No elija un día pasado"'
+    en: 'A text: "Do not choose a past day"'
+  porque:
+    es: Se puede fallar igual.
+    en: You can still get it wrong.
+pistas:
+- es: ¿En cuál no se puede ni intentar?
+  en: In which one can you not even try?
+explicacion:
+  es: Lo mejor es que [[prevenir-errores|no se pueda]] cometer.
+  en: Best of all is that it [[prevenir-errores|cannot]] be made.

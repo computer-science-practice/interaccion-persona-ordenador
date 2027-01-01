@@ -18,7 +18,7 @@ A full explanation of each topic in the subject.
 
 4. [Perceiving and paying attention](tema-4/)
 5. [Remembering and deciding](tema-5/)
-6. Why we make mistakes
+6. [Why we make mistakes](tema-6/)
 7. Mental models, metaphors and clues for use
 
 ## Designing the interface

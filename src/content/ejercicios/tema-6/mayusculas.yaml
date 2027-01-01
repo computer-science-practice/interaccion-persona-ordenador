@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- errores-de-modo
+enunciado:
+  es: Escribes tu contraseña correcta, pero con las mayúsculas puestas sin saberlo. ¿Qué error es?
+  en: You type your correct password, but with caps lock on without knowing. Which error is it?
+opciones:
+- texto:
+    es: Un fallo latente del teclado
+    en: A latent failure of the keyboard
+  porque:
+    es: El teclado funciona.
+    en: The keyboard works.
+- texto:
+    es: Un error de modo
+    en: A mode error
+  correcta: true
+  porque:
+    es: El teclado estaba en otro estado.
+    en: The keyboard was in another state.
+- texto:
+    es: 'Un lapsus: se ha olvidado la contraseña'
+    en: 'A lapse: the password was forgotten'
+  porque:
+    es: La recuerdas bien.
+    en: You remember it well.
+- texto:
+    es: Una norma que te saltas
+    en: A rule you are breaking
+  porque:
+    es: No hay intención.
+    en: There is no intention.
+pistas:
+- es: La misma tecla hace dos cosas.
+  en: The same key does two things.
+explicacion:
+  es: En un [[errores-de-modo|error de modo]], la acción sería correcta en el otro estado.
+  en: In a [[errores-de-modo|mode error]], the action would be right in the other state.

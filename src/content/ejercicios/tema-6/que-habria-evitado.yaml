@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- deshacer-o-confirmar
+- prevenir-errores
+enunciado:
+  es: 'Un archivo se borró así: Lía quería borrar "fotos-viejas", pulsó encima de "fotos-viajes", salió
+    "¿Borrar?" y contestó que sí. Lo notó diez segundos después. ¿Qué medida la habría salvado, aunque
+    leyera deprisa?'
+  en: 'A file was deleted like this: Lía wanted to delete "photos-old", pressed on "photos-gold", "Delete?"
+    appeared and she said yes. She noticed ten seconds later. Which measure would have saved her, even
+    reading in a hurry?'
+opciones:
+- texto:
+    es: 'Una segunda pregunta: "¿De verdad?"'
+    en: 'A second question: "Really?"'
+  porque:
+    es: Seguía creyendo que era el otro.
+    en: She still believed it was the other one.
+- texto:
+    es: Un "Deshacer" a la vista durante un minuto
+    en: An "Undo" in view for a minute
+  correcta: true
+  porque:
+    es: Ella se dio cuenta a los diez segundos.
+    en: She realised after ten seconds.
+- texto:
+    es: Un texto más largo que explique qué es borrar
+    en: A longer text explaining what deleting is
+  porque:
+    es: Ya sabía qué es borrar.
+    en: She already knew what deleting is.
+- texto:
+    es: Un curso para nombrar mejor los archivos
+    en: A course on naming files better
+  porque:
+    es: No llega a tiempo.
+    en: It does not come in time.
+pistas:
+- es: ¿Cuándo se dio cuenta?
+  en: When did she realise?
+explicacion:
+  es: 'Mientras dura el desliz, la persona cree que lo hace bien: por eso [[deshacer-o-confirmar|deshacer]]
+    gana.'
+  en: 'While a slip lasts, the person believes they are doing it right: that is why [[deshacer-o-confirmar|undo]]
+    wins.'

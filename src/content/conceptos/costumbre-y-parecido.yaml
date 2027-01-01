@@ -1,0 +1,6 @@
+nombre: { es: "Costumbre y parecido", en: "Habit and likeness" }
+tipo: definicion
+definicion:
+  es: "Las dos causas más frecuentes de los deslices: una acción muy repetida o algo casi igual."
+  en: "The two most frequent causes of slips: a much repeated action or something almost the same."
+relacionados: [deslices, semejanza]

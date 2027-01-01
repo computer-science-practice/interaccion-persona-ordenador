@@ -1,0 +1,6 @@
+nombre: { es: "Deshacer antes que confirmar", en: "Undo rather than confirm" }
+tipo: regla
+definicion:
+  es: "Dejar volver atrás es mejor que preguntar antes. Confirmar, solo lo grave, raro y sin vuelta atrás."
+  en: "Letting people go back is better than asking first. Confirm only what is serious, rare and irreversible."
+relacionados: [prevenir-errores, costumbre-y-parecido]

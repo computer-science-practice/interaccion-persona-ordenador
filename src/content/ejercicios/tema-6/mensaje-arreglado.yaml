@@ -1,0 +1,55 @@
+tipo: test
+dificultad: media
+conceptos:
+- mensajes-de-error
+enunciado:
+  es: El campo pide el número de un abono, que tiene 8 cifras. Alguien escribe 7. ¿Qué versión arregla
+    más?
+  en: The field asks for a season ticket number, which has 8 digits. Someone types 7. Which version fixes
+    the most?
+figura:
+  diagrama:
+    tipo: pantalla
+    aparato: movil
+    nombre: Abono|Pass
+    atras: true
+    partes:
+    - tipo: campo
+      etiqueta: Número de abono|Pass number
+      valor: '4821093'
+      error: Dato incorrecto|Wrong data
+    - tipo: boton
+      texto: Seguir|Continue
+      ancho: 268.0
+opciones:
+- texto:
+    es: '"El número de abono introducido es incorrecto. Vuelva a introducirlo"'
+    en: '"The pass number entered is incorrect. Enter it again"'
+  porque:
+    es: No dice qué falla.
+    en: It does not say what is wrong.
+- texto:
+    es: '"¡Ups! Algo no ha ido bien por aquí"'
+    en: '"Oops! Something went wrong here"'
+  porque:
+    es: Es simpático y no ayuda.
+    en: It is friendly and no help.
+- texto:
+    es: '"Validación fallida: len(abono) < 8"'
+    en: '"Validation failed: len(pass) < 8"'
+  porque:
+    es: Es código.
+    en: It is code.
+- texto:
+    es: '"Le falta una cifra: son 8, debajo de tu foto"'
+    en: '"One digit is missing: there are 8, below your photo"'
+  correcta: true
+  porque:
+    es: Qué pasa, cómo se arregla y dónde mirar.
+    en: What is wrong, how to fix it and where to look.
+pistas:
+- es: ¿Con cuál puede seguir sin llamar a nadie?
+  en: With which one can they go on without calling anyone?
+explicacion:
+  es: Un [[mensajes-de-error|mensaje]] útil nombra el problema y la salida.
+  en: A useful [[mensajes-de-error|message]] names the problem and the way out.

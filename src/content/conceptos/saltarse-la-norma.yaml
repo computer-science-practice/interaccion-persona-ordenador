@@ -1,0 +1,6 @@
+nombre: { es: "Saltarse la norma", en: "Breaking the rule" }
+tipo: definicion
+definicion:
+  es: "Incumplir una norma a propósito. No es un error, pero suele señalar que la norma estorba."
+  en: "Deliberately not following a rule. It is not an error, but it usually shows the rule gets in the way."
+relacionados: [error-humano]

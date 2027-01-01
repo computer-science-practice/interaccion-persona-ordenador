@@ -1,0 +1,155 @@
+---
+title: 'Tema 6. Por qué nos equivocamos'
+description: 'Tipos de errores, por qué casi nunca son culpa de quien los comete y cómo se evitan o se arreglan.'
+sidebar:
+  label: '6. Por qué nos equivocamos'
+  order: 6
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Nieves ha anulado la cita de otra Amparo. Las dos salían en la lista, una debajo de otra, con un botón pequeño al lado. "Tendré que fijarme más", dice. Pero mañana volverá a haber dos Amparos, y el botón seguirá ahí.
+
+## Tipos de errores
+
+<Explica concepto="error-humano">
+
+
+Un **error humano** es hacer, sin querer, algo que no lleva a lo que se buscaba. Le pasa a todo el mundo, también a quien tiene experiencia.
+
+Cuando muchas personas se equivocan en el mismo sitio, el problema no son las personas. La pregunta útil no es "¿quién ha sido?", sino "**¿qué lo ha hecho fácil?**".
+
+
+</Explica>
+
+<Explica concepto="deslices">
+
+
+En un **desliz**, lo que se quería hacer estaba bien, pero **la acción sale mal**: se pulsa el botón de al lado, se escribe "2072" en vez de "2027", se echa sal en el café.
+
+Son propios de quien **sabe mucho**, porque hace las cosas sin pensar.
+
+
+</Explica>
+
+<Explica concepto="lapsus">
+
+
+En un **lapsus** también se quería lo correcto, pero **falla la memoria**: se olvida un paso o por dónde se iba. Se envía el correo sin el archivo. Se deja la tarjeta en el cajero.
+
+Aparecen sobre todo tras una interrupción o cuando lo importante ya está hecho y queda un último paso.
+
+
+</Explica>
+
+<Explica concepto="equivocaciones">
+
+
+En una **equivocación**, la acción sale como se quería, pero **la idea era mala**. Quien cree que "Archivar" es "Borrar" lo pulsa con toda intención.
+
+Pasa cuando se entiende mal la situación, se aplica una regla que no toca o falta conocimiento. Es propia de quien empieza o está ante algo raro.
+
+| | La intención | Qué falla |
+|---|---|---|
+| Desliz | Buena | La acción |
+| Lapsus | Buena | La memoria |
+| Equivocación | Mala | La idea de lo que pasa |
+
+Para distinguirlas, pregunta: "¿Hizo lo que quería hacer?". Si la respuesta es sí, es una equivocación.
+
+
+</Explica>
+
+<Explica concepto="saltarse-la-norma">
+
+
+Otra cosa es **saltarse una norma a propósito**: compartir la contraseña porque cambiar de usuario lleva tres minutos. No es un error, porque se sabe lo que se hace. Pero suele señalar un mal diseño: la norma estorba para trabajar.
+
+
+</Explica>
+
+## Situaciones que los provocan
+
+<Explica concepto="errores-de-modo">
+
+
+Un **modo** es un estado en el que las mismas acciones hacen cosas distintas. Con las mayúsculas puestas, la misma tecla escribe otra letra.
+
+Un **error de modo** es actuar como si se estuviera en otro. Se evita con **menos modos** o haciendo que se vea **dónde se está mirando** en cuál se está.
+
+
+</Explica>
+
+<Explica concepto="costumbre-y-parecido">
+
+
+Dos causas muy frecuentes de deslices:
+
+- **La costumbre**. Una acción muy repetida se cuela donde no toca. Quien confirma cien avisos al día confirma también el que no debía.
+- **El parecido**. Se actúa sobre lo que se parece: el otro frasco, la fila de abajo, el botón gemelo.
+
+
+</Explica>
+
+<Explica concepto="fallos-en-cadena">
+
+
+Un accidente grave casi nunca tiene una sola causa. James Reason lo explicó con lonchas de **queso suizo**. Cada defensa (una norma, un aviso, una revisión) es una loncha con agujeros. Solo hay accidente cuando los agujeros **se alinean**.
+
+- El **fallo activo** es el último, el que se ve: pulsar lo que no era.
+- Los **fallos latentes** llevaban tiempo ahí: nombres casi iguales, un turno demasiado largo, un aviso que siempre sale.
+
+Arreglar solo el activo deja los demás esperando.
+
+
+</Explica>
+
+## Evitar y arreglar
+
+<Explica concepto="prevenir-errores">
+
+
+Por orden, de lo que más sirve a lo que menos:
+
+1. Que el error sea **imposible**: un calendario en el que no se pueden tocar los días llenos.
+2. Que sea **difícil**: separar lo peligroso, distinguir lo parecido, aceptar "600 123 456" y "600123456".
+3. Que **se vea a tiempo**: avisar en el campo, al terminar de escribirlo.
+4. Que **se pueda deshacer**.
+5. Pedir a la gente que **tenga cuidado**. Casi no sirve.
+
+
+</Explica>
+
+<Explica concepto="deshacer-o-confirmar">
+
+
+**Confirmar** es preguntar antes: "¿Seguro?". **Deshacer** es dejar volver atrás después.
+
+Confirmar falla contra los deslices, porque se contesta que sí por costumbre. Si sale a menudo, nadie lo lee. **Deshacer** casi siempre es mejor: no interrumpe y sirve cuando ya se ha visto el error.
+
+Confirmar se guarda para lo que es **grave, raro y no tiene vuelta atrás**. Entonces, la pregunta dice qué va a pasar, y los botones, lo que hacen: "Anular la cita de Amparo R." y "Dejarla", no "Sí" y "No".
+
+
+</Explica>
+
+<Explica concepto="mensajes-de-error">
+
+
+Un buen **mensaje de error** dice:
+
+1. **Qué ha pasado**, con palabras corrientes.
+2. **Cómo se arregla**.
+3. Y lo dice **al lado** de lo que hay que arreglar, sin borrar lo que ya se ha escrito y sin echar la culpa.
+
+| Mal | Bien |
+|---|---|
+| "Error 0x80: entrada no válida" | "La fecha tiene que ser posterior a hoy" |
+| "Ha introducido mal el teléfono" | "Al teléfono le falta una cifra: tiene 8 y hacen falta 9" |
+
+
+</Explica>
+
+## Para practicar
+
+- Piensa en tu último error con un aparato. ¿Hiciste lo que querías hacer? ¿Qué tipo era?
+- Busca un "¿Seguro?" que contestes siempre sin leer. ¿Cómo lo cambiarías?

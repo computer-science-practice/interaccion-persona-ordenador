@@ -1,0 +1,83 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- costumbre-y-parecido
+- mensajes-de-error
+- prevenir-errores
+enunciado:
+  es: Rubén quiere enviar 50,00 € a su hermana y ha escrito "50.00" con punto. La aplicación solo acepta
+    coma. Señala los dos elementos con un fallo.
+  en: Rubén wants to send €50.00 to his sister and has typed it as "50 00", with a space. The app only
+    accepts a full stop. Mark the two elements with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Enviar dinero|Send money
+  atras: true
+  fallos: true
+  partes:
+  - tipo: desplegable
+    id: quien
+    etiqueta: Para|To
+    valor: Sara (hermana)|Sara (sister)
+  - tipo: campo
+    id: cant
+    etiqueta: Cantidad|Amount
+    valor: 50.00|50 00
+    error: Formato no válido|Invalid format
+  - tipo: fila
+    alinea: extremos
+    partes:
+    - tipo: boton
+      id: atras
+      texto: Dejarlo|Leave it
+      estilo: secundario
+    - tipo: boton
+      id: ok
+      texto: Enviar a Sara|Send to Sara
+  - tipo: mensaje
+    id: msg
+    texto: No se puede deshacer. Ten cuidado.|It cannot be undone. Be careful.
+    estilo: aviso
+problemas:
+- id: rigido
+  texto:
+    es: Rechaza algo que la máquina podría entender
+    en: It rejects something the machine could understand
+- id: carga
+  texto:
+    es: Pide cuidado en vez de dar una salida
+    en: It asks for care instead of giving a way out
+- id: ambiguo
+  texto:
+    es: El botón no dice lo que hace
+    en: The button does not say what it does
+elementos:
+- id: cant
+  problema: rigido
+  porque:
+    es: '"50.00" solo puede querer decir 50,00. Y el error no dice cómo se arregla.'
+    en: '"50 00" can only mean 50.00. And the error does not say how to fix it.'
+- id: msg
+  problema: carga
+  porque:
+    es: Mejor retener el envío unos minutos y dejar anularlo.
+    en: Better to hold the payment for a few minutes and let him cancel it.
+- id: quien
+  porque:
+    es: Dice quién es y qué relación tiene.
+    en: It says who it is and how they are related.
+- id: atras
+  porque:
+    es: Dice que no pasa nada.
+    en: It says nothing will happen.
+- id: ok
+  porque:
+    es: Nombra la acción y a quién.
+    en: It names the action and the person.
+pistas:
+- es: Uno trata mal un dato correcto; otro carga el trabajo en la persona.
+  en: One mistreats correct data; another loads the work onto the person.
+explicacion:
+  es: '[[prevenir-errores|Prevenir]] es aceptar lo que se entiende y dejar volver atrás.'
+  en: '[[prevenir-errores|Preventing]] means accepting what can be understood and letting people go back.'

@@ -22,3 +22,4 @@ Exams include two of them, at the end, and they do not count either.
 
 4. [Perceiving and paying attention](tema-4/) · [exam](tema-4/examen/)
 5. [Remembering and deciding](tema-5/) · [exam](tema-5/examen/)
+6. [Why we make mistakes](tema-6/) · [exam](tema-6/examen/)

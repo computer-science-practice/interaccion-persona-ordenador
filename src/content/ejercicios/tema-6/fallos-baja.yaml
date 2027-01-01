@@ -1,0 +1,85 @@
+tipo: encontrar-fallos
+dificultad: media
+conceptos:
+- deshacer-o-confirmar
+- costumbre-y-parecido
+enunciado:
+  es: Una aplicación de cocina enseña esto al mantener pulsada una receta. "Borrar" la quita para siempre
+    y sin preguntar. Señala los dos elementos con un fallo.
+  en: A cooking app shows this when a recipe is held down. "Delete" removes it forever, without asking.
+    Mark the two elements with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Gazpacho|Gazpacho
+  atras: true
+  medidas: true
+  fallos: true
+  partes:
+  - tipo: fila
+    partes:
+    - tipo: boton
+      id: edit
+      texto: Editar|Edit
+      alto: 44.0
+      ancho: 120.0
+      estilo: secundario
+    - tipo: boton
+      id: borrar
+      texto: Borrar|Delete
+      alto: 44.0
+      ancho: 120.0
+      estilo: secundario
+  - tipo: texto
+    id: nota
+    texto: 'Última vez: martes|Last time: Tuesday'
+  - tipo: icono
+    id: fav
+    icono: estrella
+    texto: Favorita|Favourite
+  - tipo: mensaje
+    id: aviso
+    texto: Ten cuidado de no borrar sin querer|Be careful not to delete by accident
+    estilo: aviso
+problemas:
+- id: gemelo
+  texto:
+    es: Hace algo sin vuelta atrás y es igual que lo de al lado
+    en: It does something irreversible and looks the same as its neighbour
+- id: cuidado
+  texto:
+    es: Pide cuidado en vez de evitar el error
+    en: It asks for care instead of preventing the error
+- id: pequeno
+  texto:
+    es: Es demasiado pequeño para el dedo
+    en: It is too small for a finger
+elementos:
+- id: borrar
+  problema: gemelo
+  porque:
+    es: Mismo tamaño y estilo que "Editar", y pegado a él.
+    en: Same size and style as "Edit", and right beside it.
+- id: aviso
+  problema: cuidado
+  porque:
+    es: Sería mejor poder deshacer.
+    en: Being able to undo would be better.
+- id: edit
+  porque:
+    es: No hace daño y se acierta bien.
+    en: It does no harm and is easy to hit.
+- id: nota
+  porque:
+    es: Da un dato útil.
+    en: It gives a useful fact.
+- id: fav
+  porque:
+    es: Lleva su nombre al lado.
+    en: It has its name next to it.
+pistas:
+- es: Una cosa se parece demasiado a otra; otra traslada el trabajo a la persona.
+  en: One thing looks too much like another; another hands the work to the person.
+explicacion:
+  es: El [[costumbre-y-parecido|parecido]] provoca el desliz, y "ten cuidado" no lo evita.
+  en: '[[costumbre-y-parecido|Likeness]] causes the slip, and "be careful" does not prevent it.'

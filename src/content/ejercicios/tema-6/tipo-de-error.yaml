@@ -1,0 +1,72 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- deslices
+- lapsus
+- equivocaciones
+enunciado:
+  es: ¿Qué tipo de error es cada uno?
+  en: Which type of error is each one?
+grupos:
+- id: de
+  nombre:
+    es: Desliz
+    en: Slip
+- id: la
+  nombre:
+    es: Lapsus
+    en: Lapse
+- id: eq
+  nombre:
+    es: Equivocación
+    en: Mistake
+elementos:
+- texto:
+    es: Saca el dinero del cajero y se deja la tarjeta
+    en: He takes the money from the cash machine and leaves the card
+  grupo: la
+  porque:
+    es: Olvida el último paso.
+    en: He forgets the last step.
+- texto:
+    es: Interrumpida, olvida echar la levadura al pan
+    en: Interrupted, she forgets to add the yeast to the bread
+  grupo: la
+  porque:
+    es: Falla la memoria.
+    en: Memory fails.
+- texto:
+    es: Mete la sartén en el microondas porque cree que se puede
+    en: She puts the pan in the microwave because she thinks it is allowed
+  grupo: eq
+  porque:
+    es: Le falta un conocimiento.
+    en: She lacks a piece of knowledge.
+- texto:
+    es: Pulsa "Silenciar" convencido de que así cuelga
+    en: He presses "Mute", convinced that it hangs up
+  grupo: eq
+  porque:
+    es: Hizo lo que quería; la idea era mala.
+    en: He did what he meant to; the idea was wrong.
+- texto:
+    es: Escribe "gamil" en vez de "gmail"
+    en: She types "gamil" instead of "gmail"
+  grupo: de
+  porque:
+    es: Sabía cómo se escribe.
+    en: She knew how it is spelt.
+- texto:
+    es: Quiere pulsar "Responder" y el dedo cae en "Reenviar"
+    en: They want to press "Reply" and the finger lands on "Forward"
+  grupo: de
+  porque:
+    es: La idea era buena; falla la acción.
+    en: The idea was right; the action fails.
+pistas:
+- es: ¿Hizo lo que quería hacer? Si no, ¿falló la mano o la memoria?
+  en: Did they do what they meant to? If not, did the hand or the memory fail?
+explicacion:
+  es: '[[deslices|Desliz]]: la acción. [[lapsus|Lapsus]]: la memoria. [[equivocaciones|Equivocación]]:
+    la idea.'
+  en: '[[deslices|Slip]]: the action. [[lapsus|Lapse]]: the memory. [[equivocaciones|Mistake]]: the idea.'

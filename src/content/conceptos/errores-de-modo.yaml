@@ -1,0 +1,9 @@
+nombre: { es: "Error de modo", en: "Mode error" }
+tipo: definicion
+definicion:
+  es: "Actuar como si el sistema estuviera en otro estado, en el que la misma acción hace otra cosa."
+  en: "Acting as if the system were in another state, in which the same action does something else."
+ejemplo:
+  es: "Escribir la contraseña con las mayúsculas puestas."
+  en: "Typing a password with caps lock on."
+relacionados: [deslices]

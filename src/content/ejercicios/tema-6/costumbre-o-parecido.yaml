@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- costumbre-y-parecido
+enunciado:
+  es: ¿Qué ha provocado cada desliz?
+  en: What caused each slip?
+grupos:
+- id: co
+  nombre:
+    es: La costumbre
+    en: Habit
+- id: pa
+  nombre:
+    es: El parecido
+    en: Likeness
+elementos:
+- texto:
+    es: El sábado coge el camino del trabajo, aunque iba a la playa
+    en: On Saturday he takes the road to work, although he was going to the beach
+  grupo: co
+  porque:
+    es: Hace lo de siempre.
+    en: He does what he always does.
+- texto:
+    es: Escribe la contraseña antigua, que usó durante tres años
+    en: She types the old password, which she used for three years
+  grupo: co
+  porque:
+    es: La acción repetida se cuela.
+    en: The repeated action sneaks in.
+- texto:
+    es: Borra "informe-v2" cuando quería borrar "informe-v1"
+    en: He deletes "report-v2" when he meant to delete "report-v1"
+  grupo: pa
+  porque:
+    es: Los nombres se parecen.
+    en: The names look alike.
+- texto:
+    es: 'Se echa crema de manos creyendo coger la de la cara: los tubos son iguales'
+    en: 'She puts on hand cream meaning to take the face one: the tubes are identical'
+  grupo: pa
+  porque:
+    es: Dos cosas casi iguales.
+    en: Two things almost the same.
+pistas:
+- es: ¿Lo ha hecho mil veces o se ha confundido de objeto?
+  en: Have they done it a thousand times, or taken the wrong object?
+explicacion:
+  es: La [[costumbre-y-parecido|costumbre y el parecido]] están detrás de casi todos los deslices.
+  en: '[[costumbre-y-parecido|Habit and likeness]] are behind almost all slips.'

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lapsus
+- prevenir-errores
+enunciado:
+  es: Escribes "te adjunto la factura" y pulsas "Enviar" sin haber puesto el archivo. ¿Qué ayuda más?
+  en: You write "I attach the invoice" and press "Send" without having added the file. What helps most?
+opciones:
+- texto:
+    es: Que pregunte siempre "¿Has puesto el archivo?"
+    en: Always asking "Have you added the file?"
+  porque:
+    es: Se contestará sin leer.
+    en: It will be answered without reading.
+- texto:
+    es: Un botón "Enviar" más pequeño
+    en: A smaller "Send" button
+  porque:
+    es: No recuerda nada.
+    en: It reminds you of nothing.
+- texto:
+    es: Un curso sobre cómo adjuntar archivos
+    en: A course on how to attach files
+  porque:
+    es: Ya sabes hacerlo.
+    en: You already know how.
+- texto:
+    es: Que pregunte solo si el texto habla de un archivo
+    en: Asking only if the text mentions a file
+  correcta: true
+  porque:
+    es: Aparece cuando hace falta.
+    en: It appears when it is needed.
+pistas:
+- es: Es un olvido, no falta de conocimiento.
+  en: It is forgetting, not lack of knowledge.
+explicacion:
+  es: Contra un [[lapsus|lapsus]], un recordatorio en el momento justo.
+  en: Against a [[lapsus|lapse]], a reminder at the right moment.
