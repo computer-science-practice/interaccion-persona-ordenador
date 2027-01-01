@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- decidir-rapido
+enunciado:
+  es: Alguien busca cómo devolver unas botas en una web. ¿Qué hace lo más probable?
+  en: Someone is looking for how to return some boots on a website. What are they most likely to do?
+opciones:
+- texto:
+    es: Leer primero la ayuda y después la página
+    en: Read the help first and then the page
+  porque:
+    es: La ayuda se mira al final, si se mira.
+    en: Help comes last, if at all.
+- texto:
+    es: Apuntar las opciones y elegir la mejor
+    en: Write down the options and choose the best
+  porque:
+    es: Solo en decisiones importantes.
+    en: Only for important decisions.
+- texto:
+    es: Leer la página entera y comparar todos los enlaces
+    en: Read the whole page and compare all the links
+  porque:
+    es: Casi nadie lo hace.
+    en: Hardly anyone does.
+- texto:
+    es: Pulsar lo primero que parece servir
+    en: Press the first thing that seems to work
+  correcta: true
+  porque:
+    es: Y volver atrás si falla.
+    en: And go back if it fails.
+pistas:
+- es: ¿Qué harías tú con prisa?
+  en: What would you do in a hurry?
+explicacion:
+  es: '[[decidir-rapido|Se coge la primera que vale]]. El diseño tiene que contar con ello.'
+  en: '[[decidir-rapido|People take the first one that will do]]. The design has to allow for it.'

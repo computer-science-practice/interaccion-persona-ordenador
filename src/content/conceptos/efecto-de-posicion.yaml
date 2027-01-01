@@ -1,0 +1,6 @@
+nombre: { es: "Efecto de posición", en: "Serial position effect" }
+tipo: definicion
+definicion:
+  es: "De una lista se recuerdan mejor el principio y el final."
+  en: "From a list, the beginning and the end are remembered best."
+relacionados: [memoria-de-trabajo]

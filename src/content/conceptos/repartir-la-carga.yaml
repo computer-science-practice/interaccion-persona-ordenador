@@ -1,0 +1,6 @@
+nombre: { es: "Bajar la carga", en: "Lowering the load" }
+tipo: metodo
+definicion:
+  es: "Quitar lo que no hace falta, dejar a la vista lo que habría que recordar y repartir en pasos que se entiendan solos."
+  en: "Remove what is not needed, keep in view what would have to be remembered and spread it over steps that make sense on their own."
+relacionados: [carga-cognitiva]

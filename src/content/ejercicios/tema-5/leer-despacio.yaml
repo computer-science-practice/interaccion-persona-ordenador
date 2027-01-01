@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- decidir-rapido
+enunciado:
+  es: El aviso "Al pulsar Aceptar se borran sus datos" tiene seis líneas. En las pruebas, la gente pulsa
+    "Aceptar" sin leer. ¿Qué arreglo cuenta con cómo se decide?
+  en: The notice "Pressing OK deletes your data" is six lines long. In tests, people press "OK" without
+    reading. Which fix allows for how people decide?
+opciones:
+- texto:
+    es: Añadir "Lea con atención" en la primera línea
+    en: Adding "Read carefully" in the first line
+  porque:
+    es: Tampoco se lee.
+    en: That is not read either.
+- texto:
+    es: Poner las seis líneas en mayúsculas
+    en: Putting the six lines in capitals
+  porque:
+    es: Cuesta más leerlas.
+    en: They are harder to read.
+- texto:
+    es: Repetir el aviso dos veces seguidas
+    en: Repeating the notice twice in a row
+  porque:
+    es: Se acepta dos veces.
+    en: It is accepted twice.
+- texto:
+    es: Que el botón diga "Borrar mis datos"
+    en: Having the button say "Delete my data"
+  correcta: true
+  porque:
+    es: Lo que se lee es el botón.
+    en: What gets read is the button.
+pistas:
+- es: ¿Qué es lo único que miran seguro?
+  en: What is the one thing they surely look at?
+explicacion:
+  es: Si [[decidir-rapido|se decide rápido]], lo importante va en lo que se pulsa.
+  en: If people [[decidir-rapido|decide quickly]], what matters goes on what they press.

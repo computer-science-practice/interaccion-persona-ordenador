@@ -1,0 +1,6 @@
+nombre: { es: "Valor por defecto", en: "Default value" }
+tipo: definicion
+definicion:
+  es: "Lo que queda si no se toca nada. Casi todo el mundo lo deja, así que tiene que convenir a la persona."
+  en: "What remains if nothing is touched. Almost everyone leaves it, so it has to suit the person."
+relacionados: [decidir-rapido]

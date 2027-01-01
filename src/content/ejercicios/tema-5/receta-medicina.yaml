@@ -1,0 +1,53 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- carga-cognitiva
+- reconocer-antes-que-recordar
+- agrupar-en-bloques
+enunciado:
+  es: 'Amparo sale de la consulta con cuatro medicinas nuevas: una cada ocho horas, otra al acostarse,
+    otra solo si le duele y otra durante siete días. Diseña lo que la aplicación le enseña para que no
+    tenga que recordarlo.'
+  en: 'Amparo leaves the surgery with four new medicines: one every eight hours, another at bedtime, another
+    only if she is in pain and another for seven days. Design what the app shows her so that she does
+    not have to remember it.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 100
+  max: 200
+criterios:
+- es: Ordena por lo que toca ahora, no por medicina
+  en: Orders by what is due now, not by medicine
+- es: Trata aparte la que es solo si duele
+  en: Treats the one only for pain separately
+- es: Explica cómo sabe que ya ha tomado una
+  en: Explains how she knows she has already taken one
+- es: 'Tiene en cuenta a Amparo: letra, palabras, pocas pantallas'
+  en: 'Takes Amparo into account: type size, words, few screens'
+- es: Dice qué pasa si se le olvida una
+  en: Says what happens if she misses one
+ejemplo:
+  es: 'La pantalla dice solo lo que toca: "Ahora, 15:00: la cápsula blanca, con agua", con una foto de
+    la caja y un botón grande, "Ya la he tomado". Así no tiene que recordar los nombres: reconoce la caja.
+    Debajo, en pequeño pero legible, lo que queda hoy, agrupado en mediodía, noche y al acostarse, no
+    por medicina. La que es solo para el dolor va aparte, siempre en el mismo sitio, con el botón "Me
+    duele", que dice si ya puede tomar otra y, si no, a qué hora. La de siete días lleva la cuenta escrita,
+    "día 3 de 7", y desaparece al acabar. Si a las 15:30 no ha pulsado, suena otra vez. Si se le pasa,
+    no la riñe ni le deja decidir a ciegas: enseña la indicación que escribió quien se la recetó y el
+    teléfono del centro. Y lo puede llevar en papel, porque a veces se queda sin batería.'
+  en: 'The screen says only what is due: "Now, 15:00: the white capsule, with water", with a photo of
+    the box and a big button, "I have taken it". So she does not have to remember the names: she recognises
+    the box. Below, smaller but readable, what is left today, grouped into midday, evening and bedtime,
+    not by medicine. The one only for pain is separate, always in the same place, with the button "I am
+    in pain", which says whether she can take another and, if not, at what time. The seven-day one shows
+    the count, "day 3 of 7", and disappears when it ends. If she has not pressed by 15:30, it sounds again.
+    If she misses one, it does not tell her off or leave her to guess: it shows the instruction written
+    by whoever prescribed it and the centre''s phone number. And she can take it on paper, because sometimes
+    her battery runs out.'
+pistas:
+- es: A las tres de la tarde, ¿qué pregunta se hace ella?
+  en: At three in the afternoon, what does she ask herself?
+explicacion:
+  es: Convierte cuatro reglas que recordar en una sola cosa que hacer ahora.
+  en: It turns four rules to remember into a single thing to do now.

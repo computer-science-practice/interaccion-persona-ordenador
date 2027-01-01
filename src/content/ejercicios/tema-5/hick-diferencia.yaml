@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- ley-de-hick
+enunciado:
+  es: Con `T = 100 × log2(n + 1)`, en milisegundos, un menú pasa de 7 a 31 opciones conocidas. ¿Cuántos
+    milisegundos más se tarda en elegir? Escribe solo el número.
+  en: With `T = 100 × log2(n + 1)`, in milliseconds, a menu goes from 7 to 31 known options. How many
+    more milliseconds does choosing take? Write only the number.
+respuestas:
+  es:
+  - '200'
+  - 200 ms
+  en:
+  - '200'
+  - 200 ms
+pistas:
+- es: 'Calcula los dos: `log2(8)` y `log2(32)`.'
+  en: 'Work out both: `log2(8)` and `log2(32)`.'
+explicacion:
+  es: '300 ms y 500 ms: 200 más, aunque hay más de cuatro veces más opciones. Así crece la [[ley-de-hick|ley
+    de Hick]].'
+  en: '300 ms and 500 ms: 200 more, although there are more than four times the options. That is how [[ley-de-hick|Hick''s
+    law]] grows.'

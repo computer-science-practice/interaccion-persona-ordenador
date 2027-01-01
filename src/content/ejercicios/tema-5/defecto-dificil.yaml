@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- valor-por-defecto
+enunciado:
+  es: Al imprimir, la oficina gasta mucho papel. Se propone que salga a dos caras si no se cambia. Un
+    5% de los documentos tiene que ir a una cara y entonces se repite la copia. ¿Qué es lo más acertado?
+  en: The office wastes a lot of paper when printing. It is proposed to print double-sided unless changed.
+    5% of documents must be single-sided, and then the copy is made again. What is the best choice?
+opciones:
+- texto:
+    es: 'Sin valor por defecto: preguntar cada vez'
+    en: 'No default: asking each time'
+  porque:
+    es: Molesta al 95% por algo poco grave.
+    en: It bothers 95% over something minor.
+- texto:
+    es: A dos caras y sin poder cambiarlo
+    en: Double-sided with no way to change it
+  porque:
+    es: El 5% no puede trabajar.
+    en: The 5% cannot work.
+- texto:
+    es: A dos caras, con la opción a la vista al imprimir
+    en: Double-sided, with the option in view when printing
+  correcta: true
+  porque:
+    es: Conviene al 95% y el resto lo ve a tiempo.
+    en: It suits 95%, and the rest see it in time.
+- texto:
+    es: A una cara, porque hay quien la necesita
+    en: Single-sided, because some people need it
+  porque:
+    es: Se decide por el 5%.
+    en: That decides for the 5%.
+pistas:
+- es: ¿A cuántos les va bien y cómo de grave es fallar?
+  en: How many does it suit, and how serious is a mistake?
+explicacion:
+  es: 'El [[valor-por-defecto|valor por defecto]] se decide con dos datos: a cuántos conviene y qué cuesta
+    equivocarse.'
+  en: 'The [[valor-por-defecto|default value]] is decided with two facts: how many it suits and what a
+    mistake costs.'

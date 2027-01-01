@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- memoria-de-trabajo
+- efecto-de-posicion
+enunciado:
+  es: 'Una voz automática dice: "Para citas pulse 1; para resultados, 2; para recetas, 3; para urgencias,
+    4; para otros, 5". Amparo olvida el número antes de pulsar. ¿Qué cambio ayuda más?'
+  en: 'An automatic voice says: "For appointments press 1; for results, 2; for prescriptions, 3; for emergencies,
+    4; for anything else, 5". Amparo forgets the number before pressing. Which change helps most?'
+opciones:
+- texto:
+    es: Decir la lista más deprisa para que quepa en la memoria
+    en: Saying the list faster so that it fits in memory
+  porque:
+    es: Cuesta más entenderla.
+    en: It is harder to understand.
+- texto:
+    es: Menos opciones, y poder pulsar en cuanto se oye la suya
+    en: Fewer options, and being able to press as soon as she hears hers
+  correcta: true
+  porque:
+    es: No hay que guardar nada hasta el final.
+    en: Nothing has to be held until the end.
+- texto:
+    es: Añadir al final un resumen con las cinco opciones
+    en: Adding a summary of the five options at the end
+  porque:
+    es: Otra vez cinco cosas.
+    en: Five things again.
+- texto:
+    es: Decir primero el número y después para qué sirve
+    en: Saying the number first and then what it is for
+  porque:
+    es: Hay que retener cada número sin saber si interesa.
+    en: You have to hold each number without knowing whether you want it.
+pistas:
+- es: De oído no hay nada a la vista.
+  en: By ear, nothing is in view.
+explicacion:
+  es: Cuando se escucha, la [[memoria-de-trabajo|memoria de trabajo]] sí es el límite.
+  en: When listening, [[memoria-de-trabajo|working memory]] really is the limit.

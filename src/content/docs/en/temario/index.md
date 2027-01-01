@@ -17,7 +17,7 @@ A full explanation of each topic in the subject.
 ## People
 
 4. [Perceiving and paying attention](tema-4/)
-5. Remembering and deciding
+5. [Remembering and deciding](tema-5/)
 6. Why we make mistakes
 7. Mental models, metaphors and clues for use
 

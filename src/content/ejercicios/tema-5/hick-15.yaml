@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- ley-de-hick
+enunciado:
+  es: Con `T = 200 × log2(n + 1)`, en milisegundos, ¿cuánto se tarda en elegir entre 15 opciones conocidas?
+    Escribe solo el número.
+  en: With `T = 200 × log2(n + 1)`, in milliseconds, how long does it take to choose between 15 known
+    options? Write only the number.
+respuestas:
+  es:
+  - '800'
+  - 800 ms
+  en:
+  - '800'
+  - 800 ms
+pistas:
+- es: 15 + 1 = 16, que es 2 × 2 × 2 × 2.
+  en: 15 + 1 = 16, which is 2 × 2 × 2 × 2.
+explicacion:
+  es: '`log2(16) = 4`, y 200 × 4 = 800 ms, según la [[ley-de-hick|ley de Hick]].'
+  en: '`log2(16) = 4`, and 200 × 4 = 800 ms, by [[ley-de-hick|Hick''s law]].'

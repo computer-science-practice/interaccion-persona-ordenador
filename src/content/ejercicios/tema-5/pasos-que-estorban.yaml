@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- repartir-la-carga
+enunciado:
+  es: Para comparar tres tarifas de luz, una web enseña cada una en una pantalla. ¿Qué problema tiene?
+  en: To compare three electricity tariffs, a website shows each on its own screen. What is the problem?
+opciones:
+- texto:
+    es: 'Ninguno: repartir siempre baja la carga'
+    en: 'None: spreading always lowers the load'
+  porque:
+    es: No, si hay que recordar.
+    en: Not if you have to remember.
+- texto:
+    es: Cada pantalla tiene demasiado texto
+    en: Each screen has too much text
+  porque:
+    es: No se dice.
+    en: It does not say so.
+- texto:
+    es: Tres pantallas son siempre demasiadas
+    en: Three screens are always too many
+  porque:
+    es: Depende de la tarea.
+    en: It depends on the task.
+- texto:
+    es: Obliga a recordar las anteriores
+    en: It forces you to remember the previous ones
+  correcta: true
+  porque:
+    es: Comparar pide verlas juntas.
+    en: Comparing needs them together.
+pistas:
+- es: ¿Qué lleva en la cabeza al llegar a la tercera?
+  en: What is in your head when you reach the third?
+explicacion:
+  es: '[[repartir-la-carga|Repartir]] ayuda solo si cada paso se entiende solo.'
+  en: '[[repartir-la-carga|Spreading]] helps only if each step makes sense on its own.'

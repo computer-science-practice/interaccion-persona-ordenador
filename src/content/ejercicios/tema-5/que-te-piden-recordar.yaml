@@ -1,0 +1,31 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- reconocer-antes-que-recordar
+enunciado:
+  es: Di algo que una web o un aparato te obligue a recordar y cómo podría enseñártelo.
+  en: Name something a website or device makes you remember, and how it could show it to you.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 60
+criterios:
+- es: Dice qué hay que recordar y dónde
+  en: Says what has to be remembered and where
+- es: Propone un arreglo concreto
+  en: Proposes a specific fix
+- es: El arreglo lo pone a la vista o hace que no haga falta
+  en: The fix puts it in view or makes it unnecessary
+ejemplo:
+  es: El aparcamiento de mi trabajo pide en la máquina el número de plaza, y cuando llego a pagar ya no
+    lo sé. Podría pedirme la matrícula, que sí me sé, o enseñar una foto de los coches que están dentro.
+  en: The car park at my work asks for the space number at the machine, and by the time I go to pay I
+    no longer know it. It could ask for my number plate, which I do know, or show a photo of the cars
+    inside.
+pistas:
+- es: Códigos, fechas, números de referencia.
+  en: Codes, dates, reference numbers.
+explicacion:
+  es: Cambia recordar por reconocer o por un dato que ya se sabe.
+  en: It replaces recalling with recognising or with something already known.

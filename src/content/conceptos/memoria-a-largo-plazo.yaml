@@ -1,0 +1,6 @@
+nombre: { es: "Memoria a largo plazo", en: "Long-term memory" }
+tipo: definicion
+definicion:
+  es: "Guarda lo aprendido. Cuesta meter cosas y a veces cuesta encontrarlas."
+  en: "Holds what has been learnt. It is hard to put things in and sometimes hard to find them."
+relacionados: [memoria-de-trabajo, reconocer-antes-que-recordar]

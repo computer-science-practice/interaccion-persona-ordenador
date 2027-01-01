@@ -1,0 +1,9 @@
+nombre: { es: "Memoria de trabajo", en: "Working memory" }
+tipo: definicion
+definicion:
+  es: "Guarda lo que se está usando ahora: unas cuatro cosas sueltas, durante unos segundos."
+  en: "Holds what is being used now: about four separate things, for a few seconds."
+relacionados: [agrupar-en-bloques, memoria-a-largo-plazo]
+errores:
+  - es: "Limitar un menú a siete opciones \"por la memoria\": las opciones se ven, no se recuerdan."
+    en: "Limiting a menu to seven options \"because of memory\": the options are seen, not recalled."

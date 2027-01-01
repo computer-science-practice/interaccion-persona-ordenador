@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- memoria-de-trabajo
+enunciado:
+  es: ¿Verdadero o falso? Como solo caben unas pocas cosas en la memoria de trabajo, un menú a la vista
+    no puede tener más de siete opciones.
+  en: True or false? Since only a few things fit in working memory, a menu in view cannot have more than
+    seven options.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Hay que recordar las opciones o están delante?
+  en: Do you have to remember the options, or are they in front of you?
+explicacion:
+  es: Las opciones se ven, así que no ocupan [[memoria-de-trabajo|memoria de trabajo]]. Un menú largo
+    puede ser malo, pero por otros motivos.
+  en: The options are in view, so they take up no [[memoria-de-trabajo|working memory]]. A long menu may
+    be bad, but for other reasons.

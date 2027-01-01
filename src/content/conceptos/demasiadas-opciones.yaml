@@ -1,0 +1,6 @@
+nombre: { es: "Demasiadas opciones", en: "Too many options" }
+tipo: definicion
+definicion:
+  es: "Con muchas opciones difíciles de comparar se puede acabar sin elegir o con dudas."
+  en: "With many options that are hard to compare, people may end up not choosing or in doubt."
+relacionados: [ley-de-hick, decidir-rapido]

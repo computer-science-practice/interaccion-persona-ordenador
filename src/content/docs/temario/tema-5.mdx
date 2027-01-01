@@ -1,0 +1,173 @@
+---
+title: 'Tema 5. Recordar y decidir'
+description: 'Cuánto cabe en la cabeza a la vez, por qué reconocer es más fácil que recordar y qué nos empuja al decidir.'
+sidebar:
+  label: '5. Recordar y decidir'
+  order: 5
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Rubén llama para cambiar una cita. Le dicen un código de doce letras y cifras, y la aplicación se lo pide tres pantallas después. Ya no lo recuerda. No es mala memoria: es una memoria normal a la que se le pide demasiado.
+
+## Recordar
+
+<Explica concepto="memoria-de-trabajo">
+
+
+La **memoria de trabajo** guarda lo que se está usando ahora mismo: el número que se va a marcar, la frase que se está leyendo. Tiene dos límites:
+
+- **Cabe poco.** Unas **cuatro** cosas sueltas a la vez.
+- **Dura poco.** Unos segundos, si no se repite. Y una interrupción la vacía.
+
+Se cita mucho "siete, más o menos dos", de un artículo de George Miller de 1956. Los estudios posteriores dan un número menor, alrededor de cuatro, cuando no se puede repetir ni agrupar. En los dos casos hablan de **recordar**, no de ver: un menú con doce opciones a la vista no le pide a nadie que las recuerde.
+
+
+</Explica>
+
+<Explica concepto="agrupar-en-bloques">
+
+
+Lo que cuenta no son las cifras sueltas, sino los **bloques** con sentido. `2 0 2 7` son cuatro cosas; "2027" es una.
+
+Por eso conviene partir los números largos, aceptar que se escriban con espacios y ofrecer códigos cortos.
+
+
+</Explica>
+
+<Explica concepto="memoria-a-largo-plazo">
+
+
+La **memoria a largo plazo** guarda lo aprendido: caras, palabras, cómo se monta en bici. No se le conoce un límite, pero tiene dos pegas: cuesta **meter** cosas y a veces cuesta **encontrarlas**.
+
+Se guarda mejor lo que se repite, lo que tiene sentido y lo que se une a algo que ya se sabía. Quien usa un programa una vez al año lo empieza casi de cero.
+
+
+</Explica>
+
+<Explica concepto="reconocer-antes-que-recordar">
+
+
+- **Recordar** es sacar algo de la memoria sin ayuda: "¿cómo se llamaba esa orden?".
+- **Reconocer** es verlo y saber que es eso: "ah, esa".
+
+Reconocer es mucho más fácil. De ahí una regla del diseño: **enseñar en vez de pedir que se recuerde**. Los últimos destinos, la cita anterior, una lista de nombres que se completa al escribir.
+
+
+</Explica>
+
+<Explica concepto="efecto-de-posicion">
+
+
+De una lista se recuerda mejor **el principio** y **el final**. Lo del medio se pierde. Es el **efecto de posición**.
+
+Sirve para saber dónde poner lo importante cuando se oye, se lee de corrido o hay que recordarlo después.
+
+
+</Explica>
+
+## Lo que cuesta pensar
+
+<Explica concepto="carga-cognitiva">
+
+
+La **carga cognitiva** es el esfuerzo mental que pide algo. Una parte es **propia de la tarea**: elegir un seguro es difícil. Otra parte la **añade la interfaz**: entender una palabra rara, recordar un dato de otra pantalla, buscar un botón.
+
+La primera no se puede quitar del todo. La segunda sobra entera.
+
+
+</Explica>
+
+<Explica concepto="repartir-la-carga">
+
+
+Tres maneras de bajar la carga:
+
+1. **Quitar** lo que no hace falta.
+2. **Dejar fuera de la cabeza** lo que se pueda ver: un resumen, una lista con lo hecho, un cálculo ya hecho.
+3. **Repartir** en pasos, si cada paso se entiende solo.
+
+Partir en pasos no siempre ayuda. Si para el paso 4 hay que recordar lo del 1, es peor que una sola pantalla.
+
+
+</Explica>
+
+## Decidir
+
+<Explica concepto="ley-de-hick">
+
+
+La **ley de Hick** dice que, cuantas más opciones hay, más se tarda en elegir. Pero no crece en línea recta:
+
+`T = b × log2(n + 1)`
+
+donde `n` es el número de opciones igual de probables y `b` se mide para cada caso.
+
+**Ejemplo.** Con `b = 150` ms, elegir entre 3 opciones lleva `150 × log2(4) = 300` ms. Entre 7, `150 × log2(8) = 450` ms. Más del doble de opciones, y solo la mitad más de tiempo.
+
+Vale para opciones **conocidas y ordenadas**, en las que ya se sabe qué se quiere. Si hay que leerlas una por una, el tiempo crece con cada una.
+
+
+</Explica>
+
+<Explica concepto="demasiadas-opciones">
+
+
+Con muchas opciones parecidas no solo se tarda: a veces **no se elige nada**, o se elige y se queda con la duda. No ocurre siempre. Ocurre más cuando las opciones son difíciles de comparar y no se sabe bien qué se quiere.
+
+Ayuda agrupar, dejar filtrar, recomendar una y decir por qué.
+
+
+</Explica>
+
+<Explica concepto="decidir-rapido">
+
+
+Casi nunca se busca la mejor opción. Se coge **la primera que vale**. En una pantalla, la gente no lee todo: prueba lo que parece servir y, si falla, vuelve atrás.
+
+Casi todas las decisiones del día son así, **rápidas y automáticas**. Pensar despacio cansa y se guarda para cuando algo no encaja. Un diseño que solo funciona si se lee con cuidado no funciona.
+
+
+</Explica>
+
+<Explica concepto="valor-por-defecto">
+
+
+El **valor por defecto** es lo que queda si no se toca nada. Casi todo el mundo lo deja como está: por comodidad, porque parece lo recomendado o porque no lo ve.
+
+Es la decisión de diseño con más fuerza. Tiene que ser **lo que más conviene a la persona**. Si no hay nada que convenga a la mayoría, mejor dejarlo vacío y preguntar.
+
+
+</Explica>
+
+<Explica concepto="sesgos-al-decidir">
+
+
+Un **sesgo** es una desviación que se repite al juzgar o decidir. Algunos que afectan a las interfaces:
+
+- **Anclaje**: el primer número que se ve sirve de referencia para los demás. "Antes 90 €" hace que 60 € parezca poco.
+- **Marco**: cómo se cuenta cambia la elección. "Funciona en 90 de cada 100" suena mejor que "falla en 10 de cada 100", y es lo mismo.
+- **Aversión a la pérdida**: perder 10 € duele más de lo que alegra ganar 10 €.
+
+Conocerlos sirve para no engañar sin querer. El tema 14 trata de quien engaña queriendo.
+
+
+</Explica>
+
+<Explica concepto="influencia-social">
+
+
+Al decidir miramos a los demás:
+
+- **Imitación**: hacemos lo que vemos hacer, sobre todo si dudamos y si son personas como nosotros. "Lo han elegido 8 de cada 10 pacientes".
+- **Participación**: cuidamos más lo que hemos ayudado a hacer, y seguimos mejor una decisión que hemos tomado.
+
+Decir lo que hacen los demás ayuda si es **verdad** y viene a cuento. Si no, es un engaño.
+
+
+</Explica>
+
+## Para practicar
+
+- Cuenta los datos que te pide recordar una web de compras entre una pantalla y otra.
+- Busca tres valores por defecto en tu móvil. ¿A quién le convienen?

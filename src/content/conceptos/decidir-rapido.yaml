@@ -1,0 +1,6 @@
+nombre: { es: "Coger la primera que vale", en: "Taking the first one that will do" }
+tipo: definicion
+definicion:
+  es: "Casi nunca se busca la mejor opción: se prueba la primera que parece servir, sin leer todo."
+  en: "People hardly ever look for the best option: they try the first one that seems to work, without reading everything."
+relacionados: [demasiadas-opciones]

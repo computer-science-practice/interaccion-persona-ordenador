@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- valor-por-defecto
+enunciado:
+  es: La gente se olvida de muchas citas. La aplicación puede avisar el día antes, gratis, al teléfono
+    que ya tiene. ¿Cómo debería venir la opción?
+  en: People forget many appointments. The app can send a free reminder the day before, to the phone number
+    it already has. How should the option be set?
+opciones:
+- texto:
+    es: Encendida, y sin que se pueda apagar
+    en: On, with no way to turn it off
+  porque:
+    es: Hay quien no lo quiere.
+    en: Some people do not want it.
+- texto:
+    es: Encendida, y fácil de apagar
+    en: On, and easy to turn off
+  correcta: true
+  porque:
+    es: Conviene a casi todo el mundo.
+    en: It suits almost everyone.
+- texto:
+    es: Apagada, con una pregunta cada vez que se abre
+    en: Off, with a question every time it opens
+  porque:
+    es: Molesta siempre.
+    en: It is always a nuisance.
+- texto:
+    es: Apagada, con una explicación en los ajustes
+    en: Off, with an explanation in the settings
+  porque:
+    es: Casi nadie la encontraría.
+    en: Hardly anyone would find it.
+pistas:
+- es: ¿Qué elegiría la mayoría si lo pensara?
+  en: What would most people choose if they thought about it?
+explicacion:
+  es: El [[valor-por-defecto|valor por defecto]] se elige pensando en la persona, y se puede cambiar.
+  en: The [[valor-por-defecto|default value]] is chosen with the person in mind, and can be changed.

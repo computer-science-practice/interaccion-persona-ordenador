@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- reconocer-antes-que-recordar
+- repartir-la-carga
+enunciado:
+  es: Una aplicación enseña un código de reserva y lo pide tres pantallas después. ¿Qué es lo mejor?
+  en: An app shows a booking code and asks for it three screens later. What is best?
+opciones:
+- texto:
+    es: 'No pedirlo: la aplicación ya lo sabe'
+    en: 'Not asking for it: the app already knows it'
+  correcta: true
+  porque:
+    es: Nada que recordar.
+    en: Nothing to remember.
+- texto:
+    es: Avisar de que conviene aprendérselo de memoria
+    en: Warning that it should be learnt by heart
+  porque:
+    es: Traslada el trabajo a la persona.
+    en: It shifts the work to the person.
+- texto:
+    es: Pedirlo en mayúsculas para que sea más fácil
+    en: Asking for it in capitals to make it easier
+  porque:
+    es: Da igual.
+    en: It makes no difference.
+- texto:
+    es: Enseñarlo en letra más grande la primera vez
+    en: Showing it in larger type the first time
+  porque:
+    es: Hay que recordarlo igual.
+    en: It still has to be remembered.
+pistas:
+- es: ¿Quién tiene el dato?
+  en: Who has the data?
+explicacion:
+  es: Mejor que ayudar a recordar es que [[reconocer-antes-que-recordar|no haga falta]].
+  en: Better than helping people remember is [[reconocer-antes-que-recordar|not needing to]].

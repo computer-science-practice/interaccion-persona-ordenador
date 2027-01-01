@@ -1,0 +1,71 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- carga-cognitiva
+- repartir-la-carga
+enunciado:
+  es: ¿Qué hace cada cambio con la carga?
+  en: What does each change do to the load?
+grupos:
+- id: qu
+  nombre:
+    es: La quita
+    en: Removes it
+- id: mu
+  nombre:
+    es: Solo la cambia de sitio
+    en: Only moves it
+- id: au
+  nombre:
+    es: La aumenta
+    en: Increases it
+elementos:
+- texto:
+    es: Se deja de preguntar la provincia, que sale del código postal
+    en: The province is no longer asked for, since the postcode gives it
+  grupo: qu
+  porque:
+    es: Un dato menos.
+    en: One piece of data less.
+- texto:
+    es: 'La persona ya no rellena el papel: se lo dicta a quien atiende'
+    en: 'The person no longer fills in the paper: they dictate it to the clerk'
+  grupo: mu
+  porque:
+    es: El trabajo lo hace otra persona.
+    en: Somebody else does the work.
+- texto:
+    es: El total se calcula solo
+    en: The total is worked out automatically
+  grupo: qu
+  porque:
+    es: Nadie suma.
+    en: Nobody adds up.
+- texto:
+    es: Las abreviaturas sustituyen a las palabras
+    en: Abbreviations replace the words
+  grupo: au
+  porque:
+    es: Hay que aprenderlas.
+    en: They have to be learnt.
+- texto:
+    es: Las instrucciones pasan de la pantalla a un PDF
+    en: The instructions move from the screen to a PDF
+  grupo: mu
+  porque:
+    es: Hay que leerlas igual, y además buscarlas.
+    en: They still have to be read, and found as well.
+- texto:
+    es: Los botones cambian de sitio en cada pantalla
+    en: The buttons change place on each screen
+  grupo: au
+  porque:
+    es: Hay que buscarlos siempre.
+    en: They always have to be looked for.
+pistas:
+- es: ¿Desaparece el esfuerzo o lo hace otro?
+  en: Does the effort disappear, or does someone else do it?
+explicacion:
+  es: 'No todo lo que parece simple [[repartir-la-carga|quita carga]]: a veces se la pasa a otra persona.'
+  en: 'Not everything that looks simple [[repartir-la-carga|removes load]]: sometimes it hands it to someone
+    else.'

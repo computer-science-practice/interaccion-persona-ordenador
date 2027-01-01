@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sesgos-al-decidir
+enunciado:
+  es: 'Dos mensajes para que la gente pague a tiempo: A, "Si pagas antes del día 5, ahorras 10 €". B,
+    "Si pagas después del día 5, pierdes 10 €". Pagar antes cuesta 90 € y después 100 € en los dos. ¿Qué
+    es cierto?'
+  en: 'Two messages to get people to pay on time: A, "If you pay before the 5th, you save €10". B, "If
+    you pay after the 5th, you lose €10". Paying before costs €90 and after €100 in both. Which is true?'
+opciones:
+- texto:
+    es: B es más caro que A, y por eso la gente paga antes
+    en: B is more expensive than A, so people pay earlier
+  porque:
+    es: Cuestan lo mismo.
+    en: They cost the same.
+- texto:
+    es: No puede haber diferencia, porque los números son iguales
+    en: There can be no difference, because the numbers are the same
+  porque:
+    es: El marco influye.
+    en: The frame has an effect.
+- texto:
+    es: Es la misma oferta, y B suele empujar más
+    en: It is the same offer, and B usually pushes harder
+  correcta: true
+  porque:
+    es: Perder pesa más que ganar.
+    en: Losing weighs more than gaining.
+- texto:
+    es: A es más honesto que B, porque B miente en el precio
+    en: A is more honest than B, because B lies about the price
+  porque:
+    es: Los dos dicen la verdad.
+    en: Both tell the truth.
+pistas:
+- es: Compara lo que se paga en cada caso.
+  en: Compare what is paid in each case.
+explicacion:
+  es: Aquí se juntan el marco y la aversión a la pérdida, dos [[sesgos-al-decidir|sesgos]].
+  en: Framing and loss aversion, two [[sesgos-al-decidir|biases]], meet here.

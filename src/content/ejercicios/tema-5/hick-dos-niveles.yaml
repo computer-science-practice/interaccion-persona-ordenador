@@ -1,0 +1,26 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- ley-de-hick
+enunciado:
+  es: Hay 63 opciones conocidas. Con `T = 150 × log2(n + 1)`, en milisegundos, elegir en un solo menú
+    de 63 cuesta 900 ms. Si se hacen dos menús seguidos de 7 opciones, ¿cuánto cuesta elegir, sumando
+    los dos? Escribe solo el número.
+  en: There are 63 known options. With `T = 150 × log2(n + 1)`, in milliseconds, choosing from a single
+    menu of 63 takes 900 ms. With two menus in a row, of 7 options each, how long does choosing take,
+    adding both? Write only the number.
+respuestas:
+  es:
+  - '900'
+  - 900 ms
+  en:
+  - '900'
+  - 900 ms
+pistas:
+- es: Calcula un menú de 7 y multiplica por dos.
+  en: Work out one menu of 7 and multiply by two.
+explicacion:
+  es: 'Cada uno cuesta 150 × 3 = 450 ms: 900 en total, lo mismo, y aún falta mover la mano dos veces.
+    Por la [[ley-de-hick|ley de Hick]], partir un menú conocido no ahorra tiempo de decisión.'
+  en: 'Each takes 150 × 3 = 450 ms: 900 in total, the same, and there is still the hand to move twice.
+    By [[ley-de-hick|Hick''s law]], splitting a known menu saves no decision time.'

@@ -1,0 +1,6 @@
+nombre: { es: "Sesgos al decidir", en: "Decision biases" }
+tipo: definicion
+definicion:
+  es: "Desviaciones que se repiten al juzgar: anclaje, marco, aversión a la pérdida."
+  en: "Deviations that repeat when judging: anchoring, framing, loss aversion."
+relacionados: [influencia-social, valor-por-defecto]

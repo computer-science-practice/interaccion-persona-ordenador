@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- valor-por-defecto
+enunciado:
+  es: Un formulario médico pregunta si se tiene alergia a algún medicamento. ¿Qué debería venir marcado?
+  en: A medical form asks whether you are allergic to any medicine. What should be ticked in advance?
+opciones:
+- texto:
+    es: '"Sí", para ir sobre seguro'
+    en: '"Yes", to be on the safe side'
+  porque:
+    es: Mucha gente lo dejaría sin serlo.
+    en: Many would leave it without being so.
+- texto:
+    es: 'Nada: hay que contestar'
+    en: 'Nothing: it must be answered'
+  correcta: true
+  porque:
+    es: Un "No" que nadie ha leído es peligroso.
+    en: A "No" that nobody has read is dangerous.
+- texto:
+    es: La respuesta de la última persona
+    en: The last person's answer
+  porque:
+    es: No tiene que ver.
+    en: It is irrelevant.
+- texto:
+    es: '"No", porque es lo más frecuente'
+    en: '"No", because it is the most common'
+  porque:
+    es: Quien tenga alergia puede no darse cuenta.
+    en: Someone with an allergy may not notice.
+pistas:
+- es: ¿Qué pasa si nadie lo toca?
+  en: What happens if nobody touches it?
+explicacion:
+  es: Cuando equivocarse es grave, mejor sin [[valor-por-defecto|valor por defecto]].
+  en: When a mistake is serious, it is better to have no [[valor-por-defecto|default value]].

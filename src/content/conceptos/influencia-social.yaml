@@ -1,0 +1,6 @@
+nombre: { es: "Influencia social", en: "Social influence" }
+tipo: definicion
+definicion:
+  es: "Al decidir se imita a los demás y se cuida más aquello en lo que se ha participado."
+  en: "When deciding, people imitate others and take better care of what they took part in."
+relacionados: [sesgos-al-decidir]

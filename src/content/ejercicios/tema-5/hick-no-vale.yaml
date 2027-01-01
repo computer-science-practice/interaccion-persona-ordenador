@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-hick
+enunciado:
+  es: Una lista tiene 200 apellidos sin ordenar. ¿Por qué no sirve la ley de Hick para saber cuánto se
+    tarda en encontrar uno?
+  en: A list has 200 surnames in no order. Why is Hick's law no use for knowing how long it takes to find
+    one?
+opciones:
+- texto:
+    es: Porque los apellidos no son opciones
+    en: Because surnames are not options
+  porque:
+    es: Sí lo son.
+    en: They are.
+- texto:
+    es: Porque hay que leerlos uno a uno
+    en: Because you have to read them one by one
+  correcta: true
+  porque:
+    es: El tiempo crece con cada apellido.
+    en: Time grows with each surname.
+- texto:
+    es: Porque con 200 opciones siempre se tarda lo mismo
+    en: Because with 200 options it always takes the same
+  porque:
+    es: Depende de dónde esté.
+    en: It depends on where it is.
+- texto:
+    es: Porque la ley solo vale hasta siete opciones, las que caben en la memoria
+    en: Because the law only works up to seven options, those that fit in memory
+  porque:
+    es: No tiene ese límite.
+    en: It has no such limit.
+pistas:
+- es: ¿Se puede saltar a la zona buena?
+  en: Can you jump to the right area?
+explicacion:
+  es: La [[ley-de-hick|ley]] supone opciones conocidas y ordenadas.
+  en: The [[ley-de-hick|law]] assumes known, ordered options.

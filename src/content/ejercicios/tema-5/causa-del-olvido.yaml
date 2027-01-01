@@ -1,0 +1,66 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- memoria-de-trabajo
+- agrupar-en-bloques
+- reconocer-antes-que-recordar
+enunciado:
+  es: ¿Qué idea del tema explica cada arreglo?
+  en: Which idea from the topic explains each fix?
+grupos:
+- id: bl
+  nombre:
+    es: Agrupar en bloques
+    en: Chunking
+- id: re
+  nombre:
+    es: Reconocer antes que recordar
+    en: Recognition rather than recall
+- id: de
+  nombre:
+    es: Valor por defecto
+    en: Default value
+elementos:
+- texto:
+    es: La fecha de ida ya es hoy
+    en: The departure date is already today
+  grupo: de
+  porque:
+    es: Queda puesta si no se toca.
+    en: It stays if untouched.
+- texto:
+    es: El número de la tarjeta se escribe de cuatro en cuatro
+    en: The card number is typed in groups of four
+  grupo: bl
+  porque:
+    es: Menos cosas que retener.
+    en: Fewer things to hold.
+- texto:
+    es: Al escribir "Val", salen las ciudades que empiezan así
+    en: On typing "Val", the towns that start that way appear
+  grupo: re
+  porque:
+    es: Se elige al verla.
+    en: You choose on seeing it.
+- texto:
+    es: El idioma es el del teléfono
+    en: The language is the phone's
+  grupo: de
+  porque:
+    es: Acierta casi siempre, sin preguntar.
+    en: It is almost always right, without asking.
+- texto:
+    es: El carro enseña la foto de cada producto
+    en: The basket shows a photo of each product
+  grupo: re
+  porque:
+    es: Se sabe qué es sin leer la referencia.
+    en: You know what it is without reading the reference.
+pistas:
+- es: ¿Junta cifras, enseña algo o ya viene puesto?
+  en: Does it group digits, show something, or come already set?
+explicacion:
+  es: 'Tres formas de ahorrar memoria: [[agrupar-en-bloques|bloques]], [[reconocer-antes-que-recordar|reconocer]]
+    y [[valor-por-defecto|valor por defecto]].'
+  en: 'Three ways of saving memory: [[agrupar-en-bloques|chunks]], [[reconocer-antes-que-recordar|recognition]]
+    and [[valor-por-defecto|default value]].'

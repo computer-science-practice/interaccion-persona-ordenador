@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- memoria-de-trabajo
+enunciado:
+  es: ¿Qué hace más fácil perder lo que se tenía en la memoria de trabajo?
+  en: What makes it easiest to lose what you had in working memory?
+opciones:
+- texto:
+    es: Que alguien te pregunte algo
+    en: Somebody asking you something
+  correcta: true
+  porque:
+    es: Ocupa el sitio con otra cosa.
+    en: It fills the space with something else.
+- texto:
+    es: Dejarlo escrito en la pantalla
+    en: Leaving it written on the screen
+  porque:
+    es: Entonces no hace falta recordarlo.
+    en: Then there is no need to remember it.
+- texto:
+    es: Partirlo en bloques
+    en: Splitting it into chunks
+  porque:
+    es: Así ocupa menos.
+    en: That way it takes up less.
+- texto:
+    es: Repetirlo en voz baja
+    en: Repeating it under your breath
+  porque:
+    es: Así se conserva.
+    en: That keeps it.
+pistas:
+- es: ¿Qué pasa si te llaman mientras cuentas?
+  en: What happens if someone calls you while you are counting?
+explicacion:
+  es: La [[memoria-de-trabajo|memoria de trabajo]] dura segundos y se vacía con una interrupción.
+  en: '[[memoria-de-trabajo|Working memory]] lasts seconds and empties with an interruption.'

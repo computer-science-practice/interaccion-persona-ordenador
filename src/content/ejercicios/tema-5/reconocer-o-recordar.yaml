@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- reconocer-antes-que-recordar
+enunciado:
+  es: ¿Qué pide cada situación?
+  en: What does each situation ask for?
+grupos:
+- id: re
+  nombre:
+    es: Reconocer
+    en: Recognising
+- id: co
+  nombre:
+    es: Recordar
+    en: Recalling
+elementos:
+- texto:
+    es: Escribir la referencia de un pedido que hiciste en enero
+    en: Typing the reference of an order you made in January
+  grupo: co
+  porque:
+    es: Hay que sacarla de la memoria.
+    en: You have to get it out of memory.
+- texto:
+    es: Pulsar la foto de la última película que dejaste a medias
+    en: Pressing the picture of the last film you left unfinished
+  grupo: re
+  porque:
+    es: La tienes delante.
+    en: It is in front of you.
+- texto:
+    es: Elegir tu parada en una lista
+    en: Choosing your stop from a list
+  grupo: re
+  porque:
+    es: La ves y sabes que es esa.
+    en: You see it and know that is the one.
+- texto:
+    es: Escribir una orden sin ninguna ayuda
+    en: Typing a command with no help
+  grupo: co
+  porque:
+    es: Nada te la enseña.
+    en: Nothing shows it to you.
+pistas:
+- es: ¿Está a la vista lo que buscas?
+  en: Is what you want in view?
+explicacion:
+  es: '[[reconocer-antes-que-recordar|Reconocer]] cuesta mucho menos.'
+  en: '[[reconocer-antes-que-recordar|Recognising]] is much easier.'

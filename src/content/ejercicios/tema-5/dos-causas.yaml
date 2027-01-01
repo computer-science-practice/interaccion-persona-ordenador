@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- decidir-rapido
+- efecto-de-posicion
+enunciado:
+  es: Un cuestionario en papel tiene 30 países en una lista sin ordenar. El primero, Albania, sale elegido
+    muchas más veces de lo que corresponde. ¿Qué lo explica mejor?
+  en: A paper questionnaire has 30 countries in an unordered list. The first, Albania, is chosen far more
+    often than it should be. What explains it best?
+opciones:
+- texto:
+    es: Cuatro países caben en la memoria de trabajo y los demás no
+    en: Four countries fit in working memory and the rest do not
+  porque:
+    es: Los países se ven.
+    en: The countries are in view.
+- texto:
+    es: La ley de Hick dice que se elige siempre la primera opción
+    en: Hick's law says that the first option is always chosen
+  porque:
+    es: Habla de tiempo.
+    en: It is about time.
+- texto:
+    es: Hay quien marca el primero para acabar antes
+    en: Some people tick the first to finish sooner
+  correcta: true
+  porque:
+    es: No buscan el suyo.
+    en: They do not look for theirs.
+- texto:
+    es: El principio de una lista se recuerda mejor que el medio
+    en: The beginning of a list is remembered better than the middle
+  porque:
+    es: 'Aquí nadie tiene que recordar: está delante.'
+    en: 'Nobody has to remember here: it is in front of them.'
+pistas:
+- es: ¿Hay que recordar algo?
+  en: Does anything have to be remembered?
+explicacion:
+  es: Es [[decidir-rapido|decidir rápido]], no el [[efecto-de-posicion|efecto de posición]], que trata
+    de recordar.
+  en: It is [[decidir-rapido|deciding quickly]], not the [[efecto-de-posicion|serial position effect]],
+    which is about remembering.

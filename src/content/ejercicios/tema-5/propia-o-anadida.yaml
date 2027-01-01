@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- carga-cognitiva
+enunciado:
+  es: Un simulador enseña a pilotar. Alguien propone quitar la mitad de los instrumentos "para bajar la
+    carga". ¿Cuándo es un error?
+  en: A simulator teaches people to fly. Someone suggests removing half the instruments "to lower the
+    load". When is that a mistake?
+opciones:
+- texto:
+    es: Si la pantalla es lo bastante grande para todos
+    en: If the screen is big enough for all of them
+  porque:
+    es: El tamaño no lo decide.
+    en: Size does not decide it.
+- texto:
+    es: 'Siempre: los simuladores tienen que ser difíciles'
+    en: 'Always: simulators have to be hard'
+  porque:
+    es: Al principio se puede simplificar.
+    en: They can be simplified at first.
+- texto:
+    es: Si mirarlos es justo lo que hay que aprender
+    en: If watching them is exactly what has to be learnt
+  correcta: true
+  porque:
+    es: Esa carga es de la tarea.
+    en: That load belongs to the task.
+- texto:
+    es: 'Nunca: menos carga siempre es mejor'
+    en: 'Never: less load is always better'
+  porque:
+    es: No, si se quita lo que se aprende.
+    en: Not if you remove what is being learnt.
+pistas:
+- es: '¿De quién es esa carga: de la tarea o de la interfaz?'
+  en: 'Whose load is it: the task''s or the interface''s?'
+explicacion:
+  es: De la [[carga-cognitiva|carga]] se quita la que añade la interfaz, no el propio trabajo.
+  en: Of the [[carga-cognitiva|load]], remove what the interface adds, not the work itself.

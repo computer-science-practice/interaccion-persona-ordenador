@@ -1,0 +1,9 @@
+nombre: { es: "Agrupar en bloques", en: "Chunking" }
+tipo: metodo
+definicion:
+  es: "Juntar cifras o palabras en grupos con sentido para que ocupen menos en la memoria de trabajo."
+  en: "Joining digits or words into meaningful groups so that they take up less working memory."
+ejemplo:
+  es: "\"2027\" es un bloque; 2, 0, 2, 7 son cuatro."
+  en: "\"2027\" is one chunk; 2, 0, 2, 7 are four."
+relacionados: [memoria-de-trabajo, proximidad]

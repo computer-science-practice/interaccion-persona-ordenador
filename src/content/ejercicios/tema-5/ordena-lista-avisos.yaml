@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- efecto-de-posicion
+enunciado:
+  es: Por teléfono se dicen cuatro cosas antes de una prueba. Lo más grave es "venga en ayunas"; lo siguiente,
+    "traiga la tarjeta". ¿Dónde se ponen?
+  en: Four things are said over the phone before a test. The most serious is "come without having eaten";
+    the next, "bring your card". Where do they go?
+opciones:
+- texto:
+    es: 'En cualquier sitio: por teléfono todo se recuerda igual'
+    en: 'Anywhere: over the phone everything is remembered equally'
+  porque:
+    es: La posición cuenta.
+    en: Position matters.
+- texto:
+    es: Las dos en el centro, para que queden juntas
+    en: Both in the middle, to keep them together
+  porque:
+    es: El centro es lo peor.
+    en: The middle is the worst.
+- texto:
+    es: En el segundo y en el tercero, los del centro
+    en: Second and third, in the middle
+  porque:
+    es: Son los que se pierden.
+    en: Those are the ones that are lost.
+- texto:
+    es: En el primer lugar y en el último
+    en: First and last
+  correcta: true
+  porque:
+    es: Son los sitios que mejor se recuerdan.
+    en: Those are the places remembered best.
+pistas:
+- es: ¿Qué partes de una lista se quedan?
+  en: Which parts of a list stick?
+explicacion:
+  es: El [[efecto-de-posicion|efecto de posición]] ayuda a ordenar lo que se oye. Un mensaje escrito después
+    ayuda aún más.
+  en: The [[efecto-de-posicion|serial position effect]] helps order what is heard. A written message afterwards
+    helps even more.

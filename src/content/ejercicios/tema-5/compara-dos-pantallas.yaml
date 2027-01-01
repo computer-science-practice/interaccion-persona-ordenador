@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- carga-cognitiva
+- repartir-la-carga
+enunciado:
+  es: Para pedir una hipoteca, la pantalla A tiene 24 campos juntos. La B tiene seis pasos, cada uno con
+    sus 4 campos sobre un solo asunto y un resumen que se puede corregir. ¿Por qué suele ser mejor B,
+    si los campos son los mismos?
+  en: To apply for a mortgage, screen A has 24 fields together. B has six steps, each with 4 fields about
+    a single subject and a summary that can be corrected. Why is B usually better, if the fields are the
+    same?
+opciones:
+- texto:
+    es: Cada paso se entiende solo y el resumen evita recordar
+    en: Each step makes sense alone and the summary saves remembering
+  correcta: true
+  porque:
+    es: Reparte sin añadir memoria.
+    en: It spreads without adding memory.
+- texto:
+    es: Porque seis es menos que siete, lo que cabe en la memoria
+    en: Because six is less than seven, which is what fits in memory
+  porque:
+    es: Los pasos no hay que recordarlos.
+    en: The steps do not have to be remembered.
+- texto:
+    es: Porque hay menos datos que escribir en total
+    en: Because there is less data to type in total
+  porque:
+    es: Son 24 en los dos.
+    en: There are 24 in both.
+- texto:
+    es: Porque partir en pasos siempre es mejor
+    en: Because splitting into steps is always better
+  porque:
+    es: No, si hay que comparar o recordar.
+    en: Not if you have to compare or remember.
+pistas:
+- es: ¿Qué hay que llevar en la cabeza de un paso a otro?
+  en: What do you have to carry in your head from one step to the next?
+explicacion:
+  es: 'Es [[repartir-la-carga|repartir bien]]: un asunto por paso y lo hecho, a la vista.'
+  en: 'That is [[repartir-la-carga|spreading well]]: one subject per step and what is done kept in view.'

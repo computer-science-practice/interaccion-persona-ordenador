@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- memoria-de-trabajo
+enunciado:
+  es: Según los estudios más recientes, ¿cuántas cosas sueltas caben más o menos en la memoria de trabajo?
+  en: According to more recent studies, about how many separate things fit in working memory?
+opciones:
+- texto:
+    es: '7'
+    en: '7'
+  porque:
+    es: Es el número de Miller, de 1956; los estudios posteriores lo bajan.
+    en: That is Miller's number, from 1956; later studies lower it.
+- texto:
+    es: No hay límite
+    en: There is no limit
+  porque:
+    es: Eso se dice de la memoria a largo plazo.
+    en: That is said of long-term memory.
+- texto:
+    es: '12'
+    en: '12'
+  porque:
+    es: Son demasiadas.
+    en: That is too many.
+- texto:
+    es: '4'
+    en: '4'
+  correcta: true
+  porque:
+    es: Si no se repiten ni se agrupan.
+    en: If they are not repeated or grouped.
+pistas:
+- es: Menos de lo que se suele citar.
+  en: Fewer than is usually quoted.
+explicacion:
+  es: 'La [[memoria-de-trabajo|memoria de trabajo]] es muy pequeña: por eso hay que dejar las cosas a
+    la vista.'
+  en: '[[memoria-de-trabajo|Working memory]] is very small: that is why things should be left in view.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- sesgos-al-decidir
+enunciado:
+  es: Una página para donar propone 20, 50 y 100 €. Al cambiarlo por 100, 50 y 20 €, la media sube. ¿Qué
+    sesgo lo explica mejor?
+  en: A donation page suggests €20, €50 and €100. When this is changed to €100, €50 and €20, the average
+    rises. Which bias explains it best?
+opciones:
+- texto:
+    es: El efecto de posición
+    en: The serial position effect
+  porque:
+    es: Habla de recordar, y aquí están a la vista.
+    en: That is about remembering, and here they are in view.
+- texto:
+    es: La ley de Hick
+    en: Hick's law
+  porque:
+    es: Siguen siendo tres opciones.
+    en: There are still three options.
+- texto:
+    es: La aversión a la pérdida
+    en: Loss aversion
+  porque:
+    es: Lo que se pierde es lo mismo.
+    en: What is lost is the same.
+- texto:
+    es: El anclaje
+    en: Anchoring
+  correcta: true
+  porque:
+    es: El 100 pasa a ser la referencia.
+    en: The 100 becomes the reference.
+pistas:
+- es: ¿Qué número se ve primero?
+  en: Which number is seen first?
+explicacion:
+  es: El primer número sirve de [[sesgos-al-decidir|ancla]].
+  en: The first number works as an [[sesgos-al-decidir|anchor]].

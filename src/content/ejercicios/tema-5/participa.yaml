@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- influencia-social
+enunciado:
+  es: Un instituto quiere que el alumnado cumpla las normas de la biblioteca. ¿Qué usa la participación?
+  en: A school wants students to follow the library rules. Which one uses participation?
+opciones:
+- texto:
+    es: Que las escriban en clase y las voten
+    en: Having them write and vote on them in class
+  correcta: true
+  porque:
+    es: Se cuida más lo que se ha decidido.
+    en: You look after what you have decided.
+- texto:
+    es: Quitar las normas que molesten
+    en: Removing the rules that are a nuisance
+  porque:
+    es: Así no se cumplen más.
+    en: That does not make them followed more.
+- texto:
+    es: Poner un cartel más grande con las normas
+    en: Putting up a bigger sign with the rules
+  porque:
+    es: Solo las anuncia.
+    en: It only announces them.
+- texto:
+    es: Decir que otros institutos las cumplen
+    en: Saying that other schools follow them
+  porque:
+    es: Eso es imitación.
+    en: That is imitation.
+pistas:
+- es: ¿En cuál hacen ellos algo?
+  en: In which one do they do something?
+explicacion:
+  es: La [[influencia-social|participación]] y la imitación son dos caminos distintos.
+  en: '[[influencia-social|Participation]] and imitation are two different paths.'

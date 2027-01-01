@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- influencia-social
+enunciado:
+  es: Una web de reservas dice "15 personas miran este hotel". El número sale al azar. ¿Qué hay que hacer?
+  en: A booking website says "15 people are looking at this hotel". The number is random. What should
+    be done?
+opciones:
+- texto:
+    es: 'Dejarlo: mucha gente lo encuentra útil'
+    en: 'Leaving it: many people find it useful'
+  porque:
+    es: Les engaña.
+    en: It misleads them.
+- texto:
+    es: Cambiarlo por "muchas personas"
+    en: Changing it to "many people"
+  porque:
+    es: Tampoco se sabe.
+    en: That is not known either.
+- texto:
+    es: 'Quitarlo: la influencia social solo vale si es verdad'
+    en: 'Removing it: social influence is only fair if it is true'
+  correcta: true
+  porque:
+    es: Es un engaño.
+    en: It is deception.
+- texto:
+    es: Poner un número más bajo para que sea creíble
+    en: Using a lower number to make it believable
+  porque:
+    es: Sigue siendo falso.
+    en: It is still false.
+pistas:
+- es: ¿De dónde sale el dato?
+  en: Where does the figure come from?
+explicacion:
+  es: 'Decir lo que hacen los demás [[influencia-social|influye]] mucho: por eso tiene que ser cierto.'
+  en: 'Saying what others do [[influencia-social|influences]] a lot: that is why it has to be true.'

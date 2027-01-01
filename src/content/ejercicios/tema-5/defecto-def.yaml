@@ -1,0 +1,25 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- valor-por-defecto
+enunciado:
+  es: ¿Cómo se llama la opción que queda puesta si la persona no toca nada?
+  en: What do you call the option that remains set if the person touches nothing?
+respuestas:
+  es:
+  - valor por defecto
+  - por defecto
+  - valor predeterminado
+  - predeterminado
+  - opción por defecto
+  en:
+  - default
+  - default value
+  - default option
+  - the default
+pistas:
+- es: Viene "de fábrica".
+  en: It comes "from the factory".
+explicacion:
+  es: El [[valor-por-defecto|valor por defecto]] decide por casi todo el mundo.
+  en: The [[valor-por-defecto|default value]] decides for almost everyone.

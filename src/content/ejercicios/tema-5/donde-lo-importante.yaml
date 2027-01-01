@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- efecto-de-posicion
+enunciado:
+  es: Una contestadora lee seis avisos seguidos. ¿Cuáles se recuerdan peor?
+  en: An answering machine reads six messages in a row. Which are remembered worst?
+opciones:
+- texto:
+    es: Todos por igual
+    en: All equally
+  porque:
+    es: La posición cuenta.
+    en: Position matters.
+- texto:
+    es: El primero
+    en: The first
+  porque:
+    es: Es de los que mejor se recuerdan.
+    en: It is one of the best remembered.
+- texto:
+    es: Los del medio
+    en: Those in the middle
+  correcta: true
+  porque:
+    es: El principio y el final se quedan mejor.
+    en: The beginning and the end stick better.
+- texto:
+    es: El último
+    en: The last
+  porque:
+    es: Está recién oído.
+    en: It has just been heard.
+pistas:
+- es: Piensa en una lista de la compra dicha en voz alta.
+  en: Think of a shopping list read out loud.
+explicacion:
+  es: Es el [[efecto-de-posicion|efecto de posición]].
+  en: It is the [[efecto-de-posicion|serial position effect]].

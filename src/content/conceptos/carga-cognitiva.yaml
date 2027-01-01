@@ -1,0 +1,6 @@
+nombre: { es: "Carga cognitiva", en: "Cognitive load" }
+tipo: definicion
+definicion:
+  es: "El esfuerzo mental que pide algo: una parte es de la tarea y otra la añade la interfaz."
+  en: "The mental effort something demands: one part belongs to the task and another is added by the interface."
+relacionados: [repartir-la-carga, memoria-de-trabajo]

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- influencia-social
+enunciado:
+  es: Delante de dos restaurantes desconocidos, una familia entra en el que tiene gente. ¿Qué actúa?
+  en: In front of two unknown restaurants, a family goes into the one with people in it. What is at work?
+opciones:
+- texto:
+    es: La participación
+    en: Participation
+  porque:
+    es: No han ayudado a hacer nada.
+    en: They have not helped make anything.
+- texto:
+    es: El anclaje
+    en: Anchoring
+  porque:
+    es: No hay un número de referencia.
+    en: There is no reference number.
+- texto:
+    es: La ley de Hick
+    en: Hick's law
+  porque:
+    es: Solo hay dos opciones.
+    en: There are only two options.
+- texto:
+    es: La imitación
+    en: Imitation
+  correcta: true
+  porque:
+    es: Si dudamos, hacemos lo que hacen otros.
+    en: When unsure, we do what others do.
+pistas:
+- es: ¿En qué se fijan para decidir?
+  en: What do they look at to decide?
+explicacion:
+  es: La [[influencia-social|influencia social]] pesa más cuando no se sabe qué elegir.
+  en: '[[influencia-social|Social influence]] weighs more when people do not know what to choose.'

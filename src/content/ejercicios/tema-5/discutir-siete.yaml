@@ -1,0 +1,50 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- memoria-de-trabajo
+- ley-de-hick
+enunciado:
+  es: 'Una persona con más experiencia que tú dice en una reunión: "Ningún menú puede tener más de siete
+    opciones, es una ley de la psicología". Escribe lo que contestarías, con respeto y con razones, y
+    di qué regla usarías en su lugar.'
+  en: 'Someone more experienced than you says in a meeting: "No menu can have more than seven options,
+    it is a law of psychology". Write what you would reply, respectfully and with reasons, and say which
+    rule you would use instead.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 90
+  max: 170
+criterios:
+- es: Explica de dónde sale el número
+  en: Explains where the number comes from
+- es: Distingue recordar de ver
+  en: Distinguishes recalling from seeing
+- es: Da un caso en que sí importa el límite
+  en: Gives a case where the limit does matter
+- es: Propone una regla que se pueda usar
+  en: Proposes a usable rule
+- es: El tono permite seguir trabajando juntos
+  en: The tone allows them to go on working together
+ejemplo:
+  es: 'Creo que ese siete viene de un artículo de Miller de 1956 sobre cuántas cosas recordamos un momento,
+    y estudios posteriores lo dejan en unas cuatro. Pero habla de recordar, y en un menú las opciones
+    están a la vista: nadie tiene que guardarlas en la cabeza. Donde sí me preocuparía es en el menú del
+    teléfono, que se oye y hay que retenerlo; ahí yo no pasaría de cuatro. Para este menú os propongo
+    mirar otras cosas: que los nombres no se confundan, que estén en un orden que la gente espere y que
+    lo más usado quede arriba. Si con doce opciones la gente encuentra lo suyo a la primera, están bien
+    las doce. Y si no estamos de acuerdo, lo probamos con cinco personas esta semana, que es más rápido
+    que discutirlo.'
+  en: 'I think that seven comes from a 1956 article by Miller about how many things we hold in mind for
+    a moment, and later studies put it at around four. But it is about recalling, and in a menu the options
+    are in view: nobody has to keep them in their head. Where I would worry is the phone menu, which is
+    heard and has to be held in mind; there I would not go beyond four. For this menu I suggest looking
+    at other things: names that are not confused, an order people expect and the most used at the top.
+    If with twelve options people find theirs first time, twelve is fine. And if we do not agree, let''s
+    try it with five people this week, which is quicker than arguing.'
+pistas:
+- es: Empieza por lo que tiene de cierto.
+  en: Start with what is true in it.
+explicacion:
+  es: Concede el dato, corrige a qué se aplica y ofrece una forma de comprobarlo.
+  en: It grants the fact, corrects what it applies to and offers a way to check.

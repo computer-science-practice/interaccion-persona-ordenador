@@ -1,0 +1,55 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- sesgos-al-decidir
+enunciado:
+  es: ¿Qué sesgo actúa en cada caso?
+  en: Which bias is at work in each case?
+grupos:
+- id: an
+  nombre:
+    es: Anclaje
+    en: Anchoring
+- id: ma
+  nombre:
+    es: Marco
+    en: Framing
+- id: pe
+  nombre:
+    es: Aversión a la pérdida
+    en: Loss aversion
+elementos:
+- texto:
+    es: Un plato de 60 € hace que el de 25 € parezca barato
+    en: A €60 dish makes the €25 one look cheap
+  grupo: an
+  porque:
+    es: El primer precio es la referencia.
+    en: The first price is the reference.
+- texto:
+    es: Cuesta más dar de baja algo gratis que no haberlo pedido nunca
+    en: It is harder to give up something free than never to have asked for it
+  grupo: pe
+  porque:
+    es: Dejarlo se siente como perder.
+    en: Leaving it feels like losing.
+- texto:
+    es: '"Sobreviven 9 de cada 10" frente a "muere 1 de cada 10"'
+    en: '"9 in 10 survive" against "1 in 10 dies"'
+  grupo: ma
+  porque:
+    es: El dato es idéntico.
+    en: The figure is identical.
+- texto:
+    es: '"Yogur 95% sin grasa" en vez de "con un 5% de grasa"'
+    en: '"95% fat-free yogurt" instead of "with 5% fat"'
+  grupo: ma
+  porque:
+    es: Lo mismo, contado de otra manera.
+    en: The same thing, told differently.
+pistas:
+- es: ¿Una referencia, una forma de contarlo o algo que se pierde?
+  en: A reference, a way of telling it, or something lost?
+explicacion:
+  es: 'Son [[sesgos-al-decidir|sesgos]]: le pasan a todo el mundo.'
+  en: 'They are [[sesgos-al-decidir|biases]]: they happen to everyone.'

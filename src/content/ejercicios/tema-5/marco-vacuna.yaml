@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- sesgos-al-decidir
+enunciado:
+  es: Una hoja informativa dice "esta prueba falla en 2 de cada 100 personas"; otra, "acierta en 98 de
+    cada 100". La segunda convence más. ¿Cómo lo contaría quien quiere informar y no empujar?
+  en: One leaflet says "this test fails in 2 out of 100 people"; another, "it works in 98 out of 100".
+    The second is more convincing. How would someone who wants to inform, not push, put it?
+opciones:
+- texto:
+    es: Diría que no hay datos, para no influir
+    en: It would say there is no data, so as not to influence
+  porque:
+    es: Es mentira.
+    en: That is a lie.
+- texto:
+    es: Solo el primero, para asustar un poco
+    en: Only the first, to scare people a little
+  porque:
+    es: También empuja.
+    en: It pushes too.
+- texto:
+    es: Solo el segundo, que anima más
+    en: Only the second, which is more encouraging
+  porque:
+    es: Empuja.
+    en: It pushes.
+- texto:
+    es: Daría los dos números juntos
+    en: Giving both figures together
+  correcta: true
+  porque:
+    es: Así el marco no decide.
+    en: That way the frame does not decide.
+pistas:
+- es: El dato es el mismo visto por los dos lados.
+  en: It is the same figure seen from both sides.
+explicacion:
+  es: El [[sesgos-al-decidir|marco]] no se puede quitar, pero se puede equilibrar.
+  en: '[[sesgos-al-decidir|Framing]] cannot be removed, but it can be balanced.'

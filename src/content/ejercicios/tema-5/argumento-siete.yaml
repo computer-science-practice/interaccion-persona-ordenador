@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- memoria-de-trabajo
+- ley-de-hick
+enunciado:
+  es: '"Hemos partido el menú de 12 opciones en dos pantallas porque en la memoria solo caben siete."
+    ¿Qué falla?'
+  en: '"We have split the 12-option menu into two screens because only seven fit in memory." What is wrong?'
+opciones:
+- texto:
+    es: 'Nada: dos pantallas de seis son siempre mejores'
+    en: 'Nothing: two screens of six are always better'
+  porque:
+    es: Hay un paso más.
+    en: There is one more step.
+- texto:
+    es: El límite son cuatro, así que tenían que partirlo en tres
+    en: The limit is four, so they should have split it in three
+  porque:
+    es: El límite es de recordar, no de ver.
+    en: The limit is for recalling, not seeing.
+- texto:
+    es: La memoria de trabajo es mayor en quien usa ordenadores
+    en: Working memory is larger in people who use computers
+  porque:
+    es: No hay motivo para decirlo.
+    en: There is no reason to say so.
+- texto:
+    es: Las 12 se ven; ahora sí hay que recordar qué había en la otra
+    en: All 12 were in view; now you do have to remember what was on the other screen
+  correcta: true
+  porque:
+    es: Se ha añadido carga de memoria.
+    en: Memory load has been added.
+pistas:
+- es: '¿Cuándo hay que usar la memoria: antes o después del cambio?'
+  en: 'When is memory needed: before or after the change?'
+explicacion:
+  es: El límite de la [[memoria-de-trabajo|memoria de trabajo]] es la regla peor aplicada en los menús.
+  en: The limit of [[memoria-de-trabajo|working memory]] is the most misapplied rule in menus.

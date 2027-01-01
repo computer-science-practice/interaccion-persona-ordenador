@@ -1,0 +1,77 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- valor-por-defecto
+- reconocer-antes-que-recordar
+enunciado:
+  es: Rubén ha llegado a la última pantalla para pedir la cita de su hijo. Quería solo la cita. Señala
+    los dos elementos que tienen un fallo.
+  en: Rubén has reached the last screen for booking his son's appointment. He only wanted the appointment.
+    Mark the two elements that have a fault.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Confirmar|Confirm
+  atras: true
+  fallos: true
+  partes:
+  - tipo: texto
+    id: res
+    texto: Leo, martes 14, 9:30, enfermería|Leo, Tuesday 14, 9:30, nursing
+  - tipo: campo
+    id: cod
+    etiqueta: Escribe el código del primer paso|Type the code from the first step
+  - tipo: casilla
+    id: aviso
+    texto: Avisarme el día antes|Remind me the day before
+    marcada: true
+  - tipo: casilla
+    id: publi
+    texto: Recibir ofertas de farmacias|Get offers from chemists
+    marcada: true
+  - tipo: boton
+    id: ok
+    texto: Pedir la cita|Book it
+    ancho: 268.0
+problemas:
+- id: recordar
+  texto:
+    es: Pide recordar algo que el sistema ya sabe
+    en: It asks you to recall something the system already knows
+- id: defecto
+  texto:
+    es: El valor por defecto no le conviene a la persona
+    en: The default value does not suit the person
+- id: vista
+  texto:
+    es: No se ve lo que se ha elegido
+    en: What was chosen is not in view
+elementos:
+- id: cod
+  problema: recordar
+  porque:
+    es: 'El código lo dio la aplicación: no hace falta pedirlo.'
+    en: 'The app gave the code: there is no need to ask for it.'
+- id: publi
+  problema: defecto
+  porque:
+    es: No lo ha pedido y conviene a las farmacias, no a él.
+    en: He did not ask for it, and it suits the chemists, not him.
+- id: res
+  porque:
+    es: Deja a la vista lo elegido.
+    en: It keeps the choice in view.
+- id: aviso
+  porque:
+    es: También viene marcada, pero le conviene y es sobre su cita.
+    en: It is ticked too, but it suits him and is about his appointment.
+- id: ok
+  porque:
+    es: Dice lo que va a pasar.
+    en: It says what will happen.
+pistas:
+- es: 'Hay dos casillas marcadas: ¿a quién le conviene cada una?'
+  en: 'There are two ticked boxes: whom does each suit?'
+explicacion:
+  es: El mismo [[valor-por-defecto|valor por defecto]] puede ser una ayuda o una trampa.
+  en: The same kind of [[valor-por-defecto|default value]] can be a help or a trap.

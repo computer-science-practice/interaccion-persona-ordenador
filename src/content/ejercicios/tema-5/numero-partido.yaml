@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- agrupar-en-bloques
+enunciado:
+  es: ¿Por qué se lee mejor un número de teléfono escrito "600 123 456"?
+  en: Why is a phone number easier to read when written "600 123 456"?
+opciones:
+- texto:
+    es: Porque son tres bloques en vez de nueve cifras
+    en: Because it is three chunks instead of nine digits
+  correcta: true
+  porque:
+    es: Cabe en la memoria de trabajo.
+    en: It fits in working memory.
+- texto:
+    es: Porque así se guarda en la memoria a largo plazo
+    en: Because that way it goes into long-term memory
+  porque:
+    es: Para eso hay que repetirlo.
+    en: For that you have to repeat it.
+- texto:
+    es: Porque tiene menos cifras que sin espacios
+    en: Because it has fewer digits than without spaces
+  porque:
+    es: Tiene las mismas.
+    en: It has the same.
+- texto:
+    es: Porque los espacios hacen el número más corto
+    en: Because the spaces make the number shorter
+  porque:
+    es: Lo alargan.
+    en: They make it longer.
+pistas:
+- es: Cuenta los grupos.
+  en: Count the groups.
+explicacion:
+  es: '[[agrupar-en-bloques|Agrupar]] no quita datos: los hace ocupar menos.'
+  en: '[[agrupar-en-bloques|Chunking]] does not remove data: it makes it take up less room.'

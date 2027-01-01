@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ley-de-hick
+enunciado:
+  es: ¿Qué dice la ley de Hick?
+  en: What does Hick's law say?
+opciones:
+- texto:
+    es: Nadie puede recordar más de siete opciones
+    en: Nobody can remember more than seven options
+  porque:
+    es: Habla de elegir, no de recordar.
+    en: It is about choosing, not recalling.
+- texto:
+    es: Con más distancia se tarda más en llegar
+    en: With more distance it takes longer to arrive
+  porque:
+    es: Esa es la de Fitts.
+    en: That is Fitts's.
+- texto:
+    es: Con más opciones se tarda más en elegir
+    en: With more options it takes longer to choose
+  correcta: true
+  porque:
+    es: Aunque cada vez crece menos.
+    en: Although it grows less and less.
+- texto:
+    es: Un menú no debe tener nunca más de cuatro opciones
+    en: A menu must never have more than four options
+  porque:
+    es: No da ningún límite.
+    en: It gives no limit.
+pistas:
+- es: Es sobre elegir.
+  en: It is about choosing.
+explicacion:
+  es: La [[ley-de-hick|ley de Hick]] habla del tiempo de decisión; la de Fitts, del de llegar.
+  en: '[[ley-de-hick|Hick''s law]] is about decision time; Fitts''s, about reaching time.'

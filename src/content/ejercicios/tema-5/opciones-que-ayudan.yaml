@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- demasiadas-opciones
+enunciado:
+  es: Una tienda de pinturas tiene 900 colores y vende bien. Una de seguros tiene 9 pólizas y la gente
+    se va sin elegir. ¿Por qué 900 no agobian y 9 sí?
+  en: A paint shop has 900 colours and sells well. An insurance one has 9 policies and people leave without
+    choosing. Why are 900 not overwhelming, and 9 are?
+opciones:
+- texto:
+    es: Porque 9 es un número más difícil que 900 para decidir
+    en: Because 9 is a harder number than 900 for deciding
+  porque:
+    es: El número solo no lo explica.
+    en: The number alone does not explain it.
+- texto:
+    es: Porque la gente conoce de memoria los 900 colores
+    en: Because people know the 900 colours by heart
+  porque:
+    es: Nadie los conoce.
+    en: Nobody does.
+- texto:
+    es: Porque la pintura es más barata, y eso es lo único que influye
+    en: Because paint is cheaper, and that is the only thing that matters
+  porque:
+    es: Influye, pero no es lo único.
+    en: It matters, but it is not the only thing.
+- texto:
+    es: Los colores se comparan de un vistazo; las pólizas, no
+    en: Colours are compared at a glance; policies are not
+  correcta: true
+  porque:
+    es: Cuenta lo que cuesta comparar.
+    en: What counts is how hard comparing is.
+pistas:
+- es: ¿Qué hace falta leer en cada caso?
+  en: What do you need to read in each case?
+explicacion:
+  es: '[[demasiadas-opciones|Demasiadas opciones]] no es un número: depende de si se pueden comparar y
+    de si se sabe lo que se quiere.'
+  en: '[[demasiadas-opciones|Too many options]] is not a number: it depends on whether they can be compared
+    and whether you know what you want.'

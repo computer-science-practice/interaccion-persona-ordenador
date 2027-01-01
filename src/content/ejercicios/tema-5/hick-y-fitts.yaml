@@ -1,0 +1,61 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- ley-de-hick
+- ley-de-fitts
+enunciado:
+  es: ¿Qué ley explica mejor cada mejora?
+  en: Which law best explains each improvement?
+grupos:
+- id: hi
+  nombre:
+    es: Hick
+    en: Hick
+- id: fi
+  nombre:
+    es: Fitts
+    en: Fitts
+elementos:
+- texto:
+    es: En la caja solo salen los tres productos más vendidos
+    en: The till only shows the three best-selling products
+  grupo: hi
+  porque:
+    es: Menos opciones.
+    en: Fewer options.
+- texto:
+    es: Toda la fila se puede pulsar, no solo el nombre
+    en: The whole row can be pressed, not just the name
+  grupo: fi
+  porque:
+    es: El objetivo es más ancho.
+    en: The target is wider.
+- texto:
+    es: El menú sale justo donde se ha pulsado
+    en: The menu appears right where you pressed
+  grupo: fi
+  porque:
+    es: Casi no hay distancia.
+    en: There is hardly any distance.
+- texto:
+    es: El botón de disparar la foto crece y baja hacia el pulgar
+    en: The shutter button grows and moves down towards the thumb
+  grupo: fi
+  porque:
+    es: Más grande y más cerca.
+    en: Bigger and closer.
+- texto:
+    es: Un mando pasa de 40 botones a 8
+    en: A remote goes from 40 buttons to 8
+  grupo: hi
+  porque:
+    es: Hay menos entre los que elegir.
+    en: There are fewer to choose from.
+pistas:
+- es: ¿Ahorra pensar o ahorra mover la mano?
+  en: Does it save thinking or moving the hand?
+explicacion:
+  es: '[[ley-de-hick|Hick]] habla de decidir; [[ley-de-fitts|Fitts]], de llegar. Una buena pantalla cuida
+    las dos cosas.'
+  en: '[[ley-de-hick|Hick]] is about deciding; [[ley-de-fitts|Fitts]], about reaching. A good screen takes
+    care of both.'

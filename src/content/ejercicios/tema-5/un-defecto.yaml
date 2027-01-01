@@ -1,0 +1,30 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- valor-por-defecto
+enunciado:
+  es: Nombra un valor por defecto de algo que uses. ¿A quién le conviene?
+  en: Name a default value in something you use. Whom does it suit?
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 60
+criterios:
+- es: Es un valor que queda si no se toca nada
+  en: It is a value that stays if nothing is touched
+- es: 'Dice a quién conviene: a la persona, a la empresa o a las dos'
+  en: 'Says whom it suits: the person, the company or both'
+- es: Da una razón
+  en: Gives a reason
+ejemplo:
+  es: La aplicación de vídeos pone sola el capítulo siguiente. A veces me viene bien, pero sobre todo
+    le conviene a la empresa, porque paso más rato viendo. Yo lo tengo apagado, y me costó encontrar dónde.
+  en: The video app plays the next episode by itself. Sometimes it suits me, but above all it suits the
+    company, because I spend longer watching. I have it turned off, and it took me a while to find where.
+pistas:
+- es: Mira los ajustes que nunca has tocado.
+  en: Look at the settings you have never touched.
+explicacion:
+  es: Distingue a quién sirve la opción que ya viene puesta.
+  en: It tells whom the preset option serves.

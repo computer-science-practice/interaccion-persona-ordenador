@@ -1,0 +1,10 @@
+nombre: { es: "Ley de Hick", en: "Hick's law" }
+tipo: ley
+definicion:
+  es: "El tiempo para elegir crece con el número de opciones, pero cada vez menos."
+  en: "The time to choose grows with the number of options, but less and less."
+ejemplo:
+  es: "`T = b × log2(n + 1)`. Con b = 150 ms, 3 opciones son 300 ms y 7, 450 ms."
+  en: "`T = b × log2(n + 1)`. With b = 150 ms, 3 options take 300 ms and 7 take 450 ms."
+alias: { es: ["ley de Hick-Hyman"], en: ["Hick-Hyman law"] }
+relacionados: [demasiadas-opciones, ley-de-fitts]

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- memoria-a-largo-plazo
+- reconocer-antes-que-recordar
+enunciado:
+  es: Una aplicación para pagar un impuesto se usa una vez al año. El equipo propone un curso corto el
+    primer año "y ya lo sabrán". ¿Por qué es mala idea?
+  en: An app for paying a tax is used once a year. The team suggests a short course in the first year
+    "and then they will know". Why is it a bad idea?
+opciones:
+- texto:
+    es: La memoria de trabajo se llena con el curso y no se vacía
+    en: Working memory fills up with the course and does not empty
+  porque:
+    es: Se vacía en segundos.
+    en: It empties in seconds.
+- texto:
+    es: Sin repetirlo, al año siguiente casi no quedará nada
+    en: Without repetition, hardly anything will be left by the next year
+  correcta: true
+  porque:
+    es: La memoria a largo plazo necesita repetición.
+    en: Long-term memory needs repetition.
+- texto:
+    es: La memoria a largo plazo solo guarda cuatro cosas
+    en: Long-term memory only holds four things
+  porque:
+    es: Ese límite es de la otra.
+    en: That limit belongs to the other.
+- texto:
+    es: Un curso nunca sirve para aprender un programa
+    en: A course is never useful for learning a program
+  porque:
+    es: Sirve si luego se usa a menudo.
+    en: It is, if it is then used often.
+pistas:
+- es: ¿Qué recuerdas de algo que hiciste una vez hace un año?
+  en: What do you remember of something you did once a year ago?
+explicacion:
+  es: Lo que se usa poco tiene que [[reconocer-antes-que-recordar|entenderse al verlo]], siempre.
+  en: What is seldom used has to [[reconocer-antes-que-recordar|make sense on sight]], always.

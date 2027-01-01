@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- carga-cognitiva
+enunciado:
+  es: ¿Qué esfuerzo es de la tarea y cuál lo añade la interfaz?
+  en: Which effort belongs to the task and which is added by the interface?
+grupos:
+- id: ta
+  nombre:
+    es: De la tarea
+    en: The task's
+- id: ii
+  nombre:
+    es: De la interfaz
+    en: The interface's
+elementos:
+- texto:
+    es: Buscar dónde está "Guardar"
+    en: Looking for where "Save" is
+  grupo: ii
+  porque:
+    es: No tiene que ver con lo que se hace.
+    en: It has nothing to do with what is being done.
+- texto:
+    es: Entender si te conviene una hipoteca
+    en: Understanding whether a mortgage suits you
+  grupo: ta
+  porque:
+    es: El asunto es complicado.
+    en: The matter is complicated.
+- texto:
+    es: Decidir a qué colegio llevar a una hija
+    en: Deciding which school to send a daughter to
+  grupo: ta
+  porque:
+    es: Es difícil con cualquier pantalla.
+    en: It is difficult with any screen.
+- texto:
+    es: Adivinar qué significa "Proc. pend. val."
+    en: Guessing what "Proc. pend. val." means
+  grupo: ii
+  porque:
+    es: Bastaba con escribirlo bien.
+    en: Writing it properly would have been enough.
+- texto:
+    es: Apuntar en un papel un dato de la pantalla anterior
+    en: Writing down something from the previous screen on paper
+  grupo: ii
+  porque:
+    es: La aplicación ya lo tenía.
+    en: The app already had it.
+pistas:
+- es: ¿Seguiría ahí con una pantalla perfecta?
+  en: Would it still be there with a perfect screen?
+explicacion:
+  es: De la [[carga-cognitiva|carga cognitiva]], la que añade la interfaz sobra.
+  en: Of the [[carga-cognitiva|cognitive load]], the part added by the interface is unnecessary.

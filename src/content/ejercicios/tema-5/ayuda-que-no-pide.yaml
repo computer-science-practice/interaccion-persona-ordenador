@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- repartir-la-carga
+enunciado:
+  es: En el último paso de una compra, ¿qué evita tener que recordar?
+  en: In the last step of a purchase, what saves people from having to remember?
+opciones:
+- texto:
+    es: Un botón para volver a empezar
+    en: A button to start again
+  porque:
+    es: Obliga a repetir.
+    en: It forces them to repeat.
+- texto:
+    es: Un texto que diga "recuerde su pedido"
+    en: A text saying "remember your order"
+  porque:
+    es: Lo pide.
+    en: It asks for it.
+- texto:
+    es: Una cuenta atrás
+    en: A countdown
+  porque:
+    es: Añade prisa.
+    en: It adds pressure.
+- texto:
+    es: Un resumen con lo elegido
+    en: A summary of what was chosen
+  correcta: true
+  porque:
+    es: Está a la vista.
+    en: It is in view.
+pistas:
+- es: ¿Cuál deja el dato fuera de la cabeza?
+  en: Which one keeps the data out of the head?
+explicacion:
+  es: Dejar a la vista es una forma de [[repartir-la-carga|bajar la carga]].
+  en: Keeping things in view is one way of [[repartir-la-carga|lowering the load]].

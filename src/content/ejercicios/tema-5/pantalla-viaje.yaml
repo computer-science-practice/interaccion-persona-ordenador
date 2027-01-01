@@ -1,0 +1,53 @@
+tipo: test
+dificultad: media
+conceptos:
+- reconocer-antes-que-recordar
+enunciado:
+  es: En esta pantalla se escribe el nombre de la parada. La mayoría repite siempre las mismas dos. ¿Qué
+    cambio pide menos memoria?
+  en: On this screen you type the name of the stop. Most people always use the same two. Which change
+    asks for least memory?
+figura:
+  diagrama:
+    tipo: pantalla
+    aparato: movil
+    nombre: Autobús|Bus
+    partes:
+    - tipo: campo
+      etiqueta: Parada|Stop
+      ejemplo: Nombre exacto|Exact name
+    - tipo: boton
+      texto: Ver horarios|See times
+      ancho: 268.0
+opciones:
+- texto:
+    es: Añadir una hoja de ayuda con las 400 paradas
+    en: Adding a help sheet with the 400 stops
+  porque:
+    es: Hay que ir a buscarlo.
+    en: You have to go and look for it.
+- texto:
+    es: Aceptar solo el número de la parada
+    en: Accepting only the stop number
+  porque:
+    es: Aún más difícil de recordar.
+    en: Even harder to recall.
+- texto:
+    es: Mostrar "Tus paradas" encima, para pulsarlas
+    en: Showing "Your stops" above, ready to press
+  correcta: true
+  porque:
+    es: Se reconocen.
+    en: They are recognised.
+- texto:
+    es: Poner el ejemplo en negrita
+    en: Putting the example in bold
+  porque:
+    es: Sigue habiendo que recordar el nombre.
+    en: The name still has to be recalled.
+pistas:
+- es: Ver en vez de escribir.
+  en: Seeing instead of typing.
+explicacion:
+  es: Las últimas elegidas son el mejor ejemplo de [[reconocer-antes-que-recordar|reconocer]].
+  en: The latest choices are the best example of [[reconocer-antes-que-recordar|recognition]].

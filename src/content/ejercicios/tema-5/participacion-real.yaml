@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- influencia-social
+enunciado:
+  es: Un ayuntamiento quiere que la gente use una aplicación para avisar de averías. Tiene tres datos
+    ciertos. ¿Cuál convence por imitación?
+  en: A town council wants people to use an app for reporting faults. It has three true facts. Which one
+    persuades by imitation?
+opciones:
+- texto:
+    es: '"El 97% de las calles está en buen estado"'
+    en: '"97% of the streets are in good condition"'
+  porque:
+    es: Habla de calles.
+    en: That is about streets.
+- texto:
+    es: '"Tú votas qué calle se arregla antes"'
+    en: '"You vote on which street is fixed first"'
+  porque:
+    es: Eso es participación.
+    en: That is participation.
+- texto:
+    es: '"En tu barrio la usan ya 340 vecinos"'
+    en: '"340 of your neighbours already use it"'
+  correcta: true
+  porque:
+    es: Son personas parecidas y cercanas.
+    en: They are similar, nearby people.
+- texto:
+    es: '"Cada avería tiene un número y se puede seguir"'
+    en: '"Each fault has a number and can be tracked"'
+  porque:
+    es: Es una ventaja, no lo que hacen otros.
+    en: That is an advantage, not what others do.
+pistas:
+- es: ¿Cuál habla de lo que hacen otras personas?
+  en: Which one talks about what other people do?
+explicacion:
+  es: La [[influencia-social|imitación]] funciona mejor con gente como una.
+  en: '[[influencia-social|Imitation]] works best with people like oneself.'

@@ -1,0 +1,6 @@
+nombre: { es: "Reconocer antes que recordar", en: "Recognition rather than recall" }
+tipo: regla
+definicion:
+  es: "Es más fácil saber que algo es lo que se busca al verlo que sacarlo de la memoria. Por eso conviene enseñar las opciones."
+  en: "It is easier to know something is what you want on seeing it than to get it out of memory. So show the options."
+relacionados: [memoria-a-largo-plazo, menus-de-seleccion]

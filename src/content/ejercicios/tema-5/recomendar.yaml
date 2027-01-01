@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- demasiadas-opciones
+enunciado:
+  es: Una tienda vende 38 cafeteras parecidas y mucha gente se va sin comprar. ¿Qué ayuda más?
+  en: A shop sells 38 similar coffee makers and many people leave without buying. What helps most?
+opciones:
+- texto:
+    es: Añadir otras diez para que haya donde elegir
+    en: Adding another ten so there is more to choose from
+  porque:
+    es: Más de lo mismo.
+    en: More of the same.
+- texto:
+    es: Ordenarlas al azar en cada visita
+    en: Ordering them at random on each visit
+  porque:
+    es: Ni siquiera se encuentra la que se vio.
+    en: You cannot even find the one you saw.
+- texto:
+    es: Enseñar los 38 precios y ningún otro dato
+    en: Showing the 38 prices and nothing else
+  porque:
+    es: Cuesta más compararlas.
+    en: It makes them harder to compare.
+- texto:
+    es: Preguntar para cuántos es y enseñar tres, con su porqué
+    en: Asking how many it is for and showing three, with the reason
+  correcta: true
+  porque:
+    es: Reduce y da un criterio.
+    en: It narrows down and gives a criterion.
+pistas:
+- es: El problema es comparar.
+  en: The problem is comparing.
+explicacion:
+  es: 'Contra [[demasiadas-opciones|demasiadas opciones]]: agrupar, filtrar y recomendar diciendo por
+    qué.'
+  en: 'Against [[demasiadas-opciones|too many options]]: group, filter and recommend, saying why.'

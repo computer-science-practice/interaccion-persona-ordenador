@@ -1,0 +1,173 @@
+---
+title: 'Topic 5. Remembering and deciding'
+description: 'How much fits in your head at once, why recognising is easier than recalling and what pushes us when we decide.'
+sidebar:
+  label: '5. Remembering and deciding'
+  order: 5
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Rubén calls to change an appointment. He is given a code of twelve letters and digits, and the app asks for it three screens later. He no longer remembers it. It is not a bad memory: it is a normal memory being asked for too much.
+
+## Remembering
+
+<Explica concepto="memoria-de-trabajo">
+
+
+**Working memory** holds what is being used right now: the number about to be dialled, the sentence being read. It has two limits:
+
+- **It holds little.** About **four** separate things at once.
+- **It does not last.** A few seconds, if not repeated. And an interruption empties it.
+
+"Seven, plus or minus two" is often quoted, from a 1956 article by George Miller. Later studies give a smaller number, around four, when it is not possible to repeat or group. In both cases they are about **recalling**, not seeing: a menu with twelve options in view does not ask anyone to remember them.
+
+
+</Explica>
+
+<Explica concepto="agrupar-en-bloques">
+
+
+What counts is not the separate digits, but the meaningful **chunks**. `2 0 2 7` is four things; "2027" is one.
+
+That is why you should split long numbers, let people type them with spaces and offer short codes.
+
+
+</Explica>
+
+<Explica concepto="memoria-a-largo-plazo">
+
+
+**Long-term memory** holds what has been learnt: faces, words, how to ride a bike. It has no known limit, but it has two drawbacks: it is hard to **put** things in and sometimes hard to **find** them.
+
+Things are kept better if they are repeated, make sense and are tied to something already known. Someone who uses a program once a year starts almost from scratch.
+
+
+</Explica>
+
+<Explica concepto="reconocer-antes-que-recordar">
+
+
+- **Recalling** is getting something out of memory without help: "what was that command called?".
+- **Recognising** is seeing it and knowing that is it: "ah, that one".
+
+Recognising is much easier. Hence a design rule: **show instead of asking people to recall**. The latest destinations, the previous appointment, a list of names that fills in as you type.
+
+
+</Explica>
+
+<Explica concepto="efecto-de-posicion">
+
+
+From a list, **the beginning** and **the end** are remembered best. The middle is lost. This is the **serial position effect**.
+
+It tells you where to put what matters when it is heard, read straight through or has to be remembered later.
+
+
+</Explica>
+
+## The cost of thinking
+
+<Explica concepto="carga-cognitiva">
+
+
+**Cognitive load** is the mental effort something demands. One part **belongs to the task**: choosing insurance is difficult. Another part is **added by the interface**: understanding a strange word, remembering something from another screen, looking for a button.
+
+The first cannot be removed completely. The second is all unnecessary.
+
+
+</Explica>
+
+<Explica concepto="repartir-la-carga">
+
+
+Three ways of lowering the load:
+
+1. **Remove** what is not needed.
+2. **Keep out of the head** whatever can be seen: a summary, a list of what is done, a sum already worked out.
+3. **Spread** it over steps, if each step makes sense on its own.
+
+Splitting into steps does not always help. If step 4 needs you to remember step 1, it is worse than a single screen.
+
+
+</Explica>
+
+## Deciding
+
+<Explica concepto="ley-de-hick">
+
+
+**Hick's law** says that the more options there are, the longer it takes to choose. But it does not grow in a straight line:
+
+`T = b × log2(n + 1)`
+
+where `n` is the number of equally likely options and `b` is measured in each case.
+
+**Example.** With `b = 150` ms, choosing between 3 options takes `150 × log2(4) = 300` ms. Between 7, `150 × log2(8) = 450` ms. More than twice the options, and only half as much time again.
+
+It holds for **known, ordered** options, when you already know what you want. If you have to read them one by one, the time grows with each of them.
+
+
+</Explica>
+
+<Explica concepto="demasiadas-opciones">
+
+
+With many similar options it does not just take longer: sometimes people **choose nothing**, or choose and are left in doubt. It does not always happen. It happens more when the options are hard to compare and people are not sure what they want.
+
+Grouping, filtering, and recommending one and saying why all help.
+
+
+</Explica>
+
+<Explica concepto="decidir-rapido">
+
+
+People hardly ever look for the best option. They take **the first one that will do**. On a screen, people do not read everything: they try what seems to work and, if it fails, go back.
+
+Almost all daily decisions are like this, **fast and automatic**. Slow thinking is tiring and is kept for when something does not fit. A design that only works if it is read carefully does not work.
+
+
+</Explica>
+
+<Explica concepto="valor-por-defecto">
+
+
+The **default value** is what remains if nothing is touched. Almost everyone leaves it as it is: for convenience, because it looks like the recommended one or because they do not see it.
+
+It is the most powerful design decision. It has to be **what suits the person best**. If nothing suits most people, it is better to leave it empty and ask.
+
+
+</Explica>
+
+<Explica concepto="sesgos-al-decidir">
+
+
+A **bias** is a deviation that repeats itself when we judge or decide. Some that affect interfaces:
+
+- **Anchoring**: the first number we see is the reference for the others. "Was €90" makes €60 look cheap.
+- **Framing**: how it is told changes the choice. "Works in 90 out of 100" sounds better than "fails in 10 out of 100", and it is the same.
+- **Loss aversion**: losing €10 hurts more than gaining €10 pleases.
+
+Knowing them helps you avoid misleading people by accident. Topic 14 is about those who do it on purpose.
+
+
+</Explica>
+
+<Explica concepto="influencia-social">
+
+
+When deciding we look at others:
+
+- **Imitation**: we do what we see done, especially if we are unsure and they are people like us. "Chosen by 8 out of 10 patients".
+- **Participation**: we take better care of what we helped to make, and stick better to a decision we made ourselves.
+
+Saying what others do helps if it is **true** and relevant. Otherwise, it is deception.
+
+
+</Explica>
+
+## Practice
+
+- Count the pieces of data a shopping website asks you to remember from one screen to the next.
+- Find three default values on your phone. Whom do they suit?

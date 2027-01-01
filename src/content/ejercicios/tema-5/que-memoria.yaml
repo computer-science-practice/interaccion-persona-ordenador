@@ -1,0 +1,54 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- memoria-de-trabajo
+- memoria-a-largo-plazo
+enunciado:
+  es: ¿Qué memoria usa cada caso?
+  en: Which memory does each case use?
+grupos:
+- id: tr
+  nombre:
+    es: De trabajo
+    en: Working
+- id: la
+  nombre:
+    es: A largo plazo
+    en: Long-term
+elementos:
+- texto:
+    es: Saber montar en bici
+    en: Knowing how to ride a bike
+  grupo: la
+  porque:
+    es: No se olvida al día siguiente.
+    en: It is not forgotten the next day.
+- texto:
+    es: Saber la tabla del 7
+    en: Knowing the 7 times table
+  grupo: la
+  porque:
+    es: Se aprendió hace años.
+    en: It was learnt years ago.
+- texto:
+    es: Retener un código de seis cifras mientras cambias de ventana
+    en: Holding a six-digit code while you change windows
+  grupo: tr
+  porque:
+    es: Se usa ahora y se olvida.
+    en: It is used now and forgotten.
+- texto:
+    es: Llevar la cuenta de los huevos que ya has echado
+    en: Keeping count of the eggs you have already added
+  grupo: tr
+  porque:
+    es: Solo importa en este momento.
+    en: It only matters right now.
+pistas:
+- es: ¿Es para ahora o se aprendió hace tiempo?
+  en: Is it for now or was it learnt long ago?
+explicacion:
+  es: La [[memoria-de-trabajo|de trabajo]] es pequeña y breve; la otra, [[memoria-a-largo-plazo|a largo
+    plazo]], dura.
+  en: '[[memoria-de-trabajo|Working memory]] is small and brief; the other, [[memoria-a-largo-plazo|long-term]],
+    lasts.'

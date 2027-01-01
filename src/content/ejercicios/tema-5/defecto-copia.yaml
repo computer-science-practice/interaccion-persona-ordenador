@@ -1,0 +1,43 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- valor-por-defecto
+- influencia-social
+enunciado:
+  es: 'Una aplicación de fotos tiene que decidir si guarda una copia en internet: encendida, apagada o
+    preguntando la primera vez. Elige y justifícalo, contando con que casi nadie cambia lo que viene puesto.'
+  en: 'A photo app has to decide whether to keep a copy online: on, off or asking the first time. Choose
+    and justify it, bearing in mind that hardly anyone changes what is preset.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 60
+  max: 120
+criterios:
+- es: Elige una de las tres
+  en: Chooses one of the three
+- es: Dice qué gana y qué arriesga la persona
+  en: Says what the person gains and risks
+- es: Tiene en cuenta que casi nadie lo cambiará
+  en: Takes into account that hardly anyone will change it
+- es: Dice cómo lo explicaría en una frase
+  en: Says how it would be explained in one sentence
+ejemplo:
+  es: 'Preguntaría la primera vez, sin nada marcado. Si viniera encendida, mucha gente tendría fotos íntimas
+    en internet sin saberlo; si viniera apagada, muchas las perderían al romperse el móvil, y tampoco
+    lo sabrían. Las dos cosas son graves y no hay una que convenga a casi todo el mundo, así que aquí
+    vale la pena una interrupción. Diría: "¿Guardamos también tus fotos en internet? Así no las pierdes
+    si pierdes el móvil. Solo las ves tú". Con dos botones iguales, "Sí, guardarlas" y "No, solo en el
+    móvil", y una línea que diga dónde se cambia.'
+  en: 'I would ask the first time, with nothing ticked. If it came switched on, many people would have
+    private photos online without knowing; if it came switched off, many would lose them when their phone
+    broke, and they would not know either. Both are serious and neither suits almost everyone, so here
+    an interruption is worth it. I would say: "Shall we keep your photos online too? That way you don''t
+    lose them if you lose your phone. Only you can see them". With two equal buttons, "Yes, keep them"
+    and "No, only on the phone", and a line saying where to change it.'
+pistas:
+- es: '¿Qué es peor: que se pierdan o que estén donde no se sabe?'
+  en: 'What is worse: losing them or having them somewhere unknown?'
+explicacion:
+  es: Con dos riesgos serios, preguntar una vez es mejor que decidir a escondidas.
+  en: With two serious risks, asking once is better than deciding behind their backs.

@@ -35,7 +35,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 ### People
 
 4. [Perceiving and paying attention](temario/tema-4/) · [summary](resumen/tema-4/) · [exercises](ejercicios/tema-4/) · [exam](ejercicios/tema-4/examen/)
-5. Remembering and deciding
+5. [Remembering and deciding](temario/tema-5/) · [summary](resumen/tema-5/) · [exercises](ejercicios/tema-5/) · [exam](ejercicios/tema-5/examen/)
 6. Why we make mistakes
 7. Mental models, metaphors and clues for use
 

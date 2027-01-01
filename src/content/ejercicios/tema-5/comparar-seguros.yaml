@@ -1,0 +1,44 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- repartir-la-carga
+- demasiadas-opciones
+enunciado:
+  es: Diseña con palabras una pantalla para que alguien elija entre seis tarifas de móvil sin agobiarse.
+    Di qué se pregunta, qué se ve y en qué orden.
+  en: Design in words a screen for choosing between six phone tariffs without feeling overwhelmed. Say
+    what is asked, what is seen and in what order.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 60
+  max: 130
+criterios:
+- es: Reduce o agrupa las opciones con un criterio
+  en: Narrows down or groups the options using a criterion
+- es: Lo que se compara se ve junto
+  en: What is compared is seen together
+- es: Recomienda una y dice por qué
+  en: Recommends one and says why
+- es: Se pueden ver las demás
+  en: The others can still be seen
+ejemplo:
+  es: 'Primero, una sola pregunta: "¿Cuántos gigas gastaste el mes pasado?", con el número ya puesto si
+    se sabe. Después enseñaría tres tarifas en columnas, con los mismos cuatro datos en cada una y en
+    el mismo orden: gigas, precio al mes, permanencia y qué pasa si te pasas. Así se comparan en línea,
+    sin recordar nada. La que más encaja llevaría la etiqueta "Te encaja: gastas 9 GB y tiene 12". Las
+    otras tres quedarían tras "Ver las seis", porque esconderlas del todo daría desconfianza. No pondría
+    letra pequeña: si hay permanencia, es uno de los cuatro datos.'
+  en: 'First, a single question: "How many gigabytes did you use last month?", with the number already
+    filled in if known. Then I would show three tariffs in columns, with the same four facts in each and
+    in the same order: gigabytes, monthly price, minimum term and what happens if you go over. That way
+    they are compared along a line, with nothing to remember. The best match would carry the label "Fits
+    you: you use 9 GB and it has 12". The other three would be behind "See all six", because hiding them
+    completely would cause distrust. I would use no small print: if there is a minimum term, it is one
+    of the four facts.'
+pistas:
+- es: ¿Con qué dato se descartan la mitad?
+  en: Which fact rules out half of them?
+explicacion:
+  es: Un criterio, los mismos datos alineados y una recomendación con motivo.
+  en: One criterion, the same facts aligned and a recommendation with a reason.

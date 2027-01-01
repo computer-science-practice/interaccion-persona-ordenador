@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- reconocer-antes-que-recordar
+- carga-cognitiva
+enunciado:
+  es: Ordena estas formas de pedir un medicamento repetido de la que menos memoria pide a la que más.
+  en: Put these ways of asking for a repeat prescription in order, from the one that needs least memory
+    to the one that needs most.
+pasos:
+- es: 'Un botón: "Lo mismo que el mes pasado", con los nombres a la vista'
+  en: 'One button: "Same as last month", with the names in view'
+- es: Una lista de todos los medicamentos de la persona, para marcar
+  en: A list of all the person's medicines, to tick
+- es: Un campo que completa el nombre cuando se escriben tres letras
+  en: A field that completes the name when three letters are typed
+- es: Un campo en el que hay que escribir el nombre exacto
+  en: A field where the exact name must be typed
+pistas:
+- es: ¿Cuánto hay que traer en la cabeza?
+  en: How much do you have to bring in your head?
+explicacion:
+  es: De reconocer sin buscar a [[reconocer-antes-que-recordar|recordar]] letra por letra.
+  en: From recognising without searching to [[reconocer-antes-que-recordar|recalling]] letter by letter.
