@@ -1,0 +1,69 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- percibir
+- operar
+- entender
+- robusto
+enunciado:
+  es: ¿Qué criterio se incumple?
+  en: Which criterion is failed?
+grupos:
+- id: uno
+  nombre:
+    es: 1.3.1 Estructura de verdad
+    en: 1.3.1 Real structure
+- id: dos
+  nombre:
+    es: 2.1.1 Teclado
+    en: 2.1.1 Keyboard
+- id: tres
+  nombre:
+    es: 3.3.1 El error se identifica
+    en: 3.3.1 The error is identified
+- id: cuatro
+  nombre:
+    es: 4.1.2 Nombre, tipo y estado
+    en: 4.1.2 Name, type and state
+elementos:
+- texto:
+    es: '"Hay errores en el formulario", sin decir cuáles'
+    en: '"There are errors in the form", without saying which'
+  grupo: tres
+  porque:
+    es: No se sabe qué campo.
+    en: There is no telling which field.
+- texto:
+    es: Un título hecho con letra grande y nada más
+    en: A heading made with large type and nothing else
+  grupo: uno
+  porque:
+    es: Por dentro no es un título.
+    en: Inside, it is not a heading.
+- texto:
+    es: Un mapa que solo se mueve arrastrando con el ratón
+    en: A map that only moves by dragging with the mouse
+  grupo: dos
+  porque:
+    es: Tampoco hay teclado.
+    en: No keyboard either.
+- texto:
+    es: Un menú que solo se abre al pasar el ratón
+    en: A menu that only opens on mouse hover
+  grupo: dos
+  porque:
+    es: Sin ratón no se abre.
+    en: It does not open without a mouse.
+- texto:
+    es: Un icono de lupa que el lector lee solo como "botón"
+    en: A magnifying glass icon the reader reads just as "button"
+  grupo: cuatro
+  porque:
+    es: Falta el nombre.
+    en: The name is missing.
+pistas:
+- es: El primer número dice el principio.
+  en: The first number gives the principle.
+explicacion:
+  es: Con el [[criterios|número]] se encuentra el texto oficial en un momento.
+  en: With the [[criterios|number]] you find the official text in a moment.

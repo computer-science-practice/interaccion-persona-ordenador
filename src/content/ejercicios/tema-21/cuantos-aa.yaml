@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- niveles
+enunciado:
+  es: La WCAG 2.2 tiene 31 criterios A y 24 AA. ¿Cuántos hay que cumplir para el nivel AA? Escribe solo
+    el número.
+  en: WCAG 2.2 has 31 A criteria and 24 AA ones. How many must be met for level AA? Write only the number.
+respuestas:
+  es:
+  - '55'
+  en:
+  - '55'
+pistas:
+- es: Se suman.
+  en: They add up.
+explicacion:
+  es: 31 + 24 = 55. Muchas páginas no tienen vídeo ni formularios, y esos criterios [[niveles|se cumplen
+    solos]].
+  en: 31 + 24 = 55. Many pages have no video or forms, and those criteria are [[niveles|met by default]].

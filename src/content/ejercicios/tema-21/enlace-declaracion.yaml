@@ -1,0 +1,19 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- declaracion
+enunciado:
+  es: En una web pública española, ¿cómo se llama el enlace a la declaración, que está en todas las páginas?
+  en: On a Spanish public website, what is the link to the statement, found on every page, called?
+respuestas:
+  es:
+  - Accesibilidad
+  en:
+  - Accesibilidad
+  - accessibility
+pistas:
+- es: Es la palabra del tema.
+  en: It is this topic's word.
+explicacion:
+  es: Lo dice el [[declaracion|Real Decreto 1112/2018]].
+  en: '[[declaracion|Real Decreto 1112/2018]] says so.'

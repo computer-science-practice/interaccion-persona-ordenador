@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- entender
+enunciado:
+  es: ¿Por qué tiene que decir la página, por dentro, en qué idioma está?
+  en: Why does the page have to say, internally, what language it is in?
+opciones:
+- texto:
+    es: Para que se vea una bandera
+    en: So that a flag is shown
+  porque:
+    es: Nadie lo ve.
+    en: Nobody sees it.
+- texto:
+    es: Para que pese menos
+    en: So that it weighs less
+  porque:
+    es: No influye.
+    en: No effect.
+- texto:
+    es: Para que el lector de pantalla la pronuncie bien
+    en: So that the screen reader pronounces it properly
+  correcta: true
+  porque:
+    es: Si no, lee español con voz inglesa.
+    en: Otherwise it reads Spanish with an English voice.
+- texto:
+    es: Para que solo entren personas que hablan ese idioma
+    en: So that only speakers of that language come in
+  porque:
+    es: Entra cualquiera.
+    en: Anyone can.
+pistas:
+- es: '¿Con qué voz se lee "pan": española o inglesa?'
+  en: 'In which voice is "pan" read: Spanish or English?'
+explicacion:
+  es: Criterio [[entender|3.1.1]], y se arregla en un minuto.
+  en: Criterion [[entender|3.1.1]], and it is fixed in a minute.

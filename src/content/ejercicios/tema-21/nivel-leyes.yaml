@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- niveles
+- norma-europea
+enunciado:
+  es: ¿Qué nivel se busca para cumplir las leyes europeas?
+  en: Which level is the target for meeting European laws?
+opciones:
+- texto:
+    es: A
+    en: A
+  porque:
+    es: Es solo lo mínimo.
+    en: That is only the minimum.
+- texto:
+    es: AAA
+    en: AAA
+  porque:
+    es: Ni el W3C pide cumplirlo entero.
+    en: Not even the W3C asks for it in full.
+- texto:
+    es: AA
+    en: AA
+  correcta: true
+  porque:
+    es: A más AA.
+    en: A plus AA.
+- texto:
+    es: B
+    en: B
+  porque:
+    es: No existe.
+    en: It does not exist.
+pistas:
+- es: El de en medio.
+  en: The middle one.
+explicacion:
+  es: '[[niveles|AA]] incluye todos los A.'
+  en: '[[niveles|AA]] includes all the A ones.'

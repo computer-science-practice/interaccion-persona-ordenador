@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- niveles
+- conformidad
+enunciado:
+  es: Una página cumple los 24 criterios AA y 30 de los 31 A. ¿Qué nivel cumple?
+  en: A page meets the 24 AA criteria and 30 of the 31 A ones. Which level does it meet?
+opciones:
+- texto:
+    es: AA
+    en: AA
+  porque:
+    es: Hace falta todo el A.
+    en: All of A is needed.
+- texto:
+    es: A
+    en: A
+  porque:
+    es: Falta uno.
+    en: One is missing.
+- texto:
+    es: Ninguno
+    en: None
+  correcta: true
+  porque:
+    es: Falta uno del nivel A, que es la base.
+    en: One from level A, the base, is missing.
+- texto:
+    es: AA con una nota que avise del criterio que falta
+    en: AA with a note about the missing criterion
+  porque:
+    es: No hay niveles "casi".
+    en: There are no "almost" levels.
+pistas:
+- es: Los niveles se suman desde abajo.
+  en: Levels add up from below.
+explicacion:
+  es: Se puede decir en la [[declaracion|declaración]] que cumple en parte.
+  en: The [[declaracion|statement]] can say it conforms partially.

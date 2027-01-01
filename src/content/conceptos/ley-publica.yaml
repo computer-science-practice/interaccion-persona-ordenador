@@ -1,0 +1,6 @@
+nombre: { es: "Real Decreto 1112/2018", en: "Real Decreto 1112/2018" }
+tipo: ley
+definicion:
+  es: "Obliga a que las webs y aplicaciones del sector público español sean accesibles."
+  en: "Requires Spanish public sector websites and apps to be accessible."
+relacionados: [declaracion, norma-europea]

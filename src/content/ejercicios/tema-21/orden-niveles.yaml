@@ -1,0 +1,20 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- niveles
+enunciado:
+  es: Ordena los niveles del menos al más exigente.
+  en: Put the levels in order from least to most demanding.
+pasos:
+- es: A
+  en: A
+- es: AA
+  en: AA
+- es: AAA
+  en: AAA
+pistas:
+- es: Más letras, más exigencia.
+  en: More letters, more demanding.
+explicacion:
+  es: 'Y [[niveles|se suman]]: cada uno incluye los anteriores.'
+  en: 'And they [[niveles|add up]]: each includes the earlier ones.'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cuatro-principios
+enunciado:
+  es: ¿Qué palabra no es uno de los cuatro principios?
+  en: Which word is not one of the four principles?
+opciones:
+- texto:
+    es: Bonito
+    en: Pretty
+  correcta: true
+  porque:
+    es: No se exige.
+    en: Not required.
+- texto:
+    es: Perceptible
+    en: Perceivable
+  porque:
+    es: Es el primero.
+    en: It is the first.
+- texto:
+    es: Robusto
+    en: Robust
+  porque:
+    es: Es el cuarto.
+    en: It is the fourth.
+- texto:
+    es: Operable
+    en: Operable
+  porque:
+    es: Es el segundo.
+    en: It is the second.
+pistas:
+- es: Faltaría "comprensible".
+  en: '"Understandable" would be missing.'
+explicacion:
+  es: '[[cuatro-principios|Perceptible, operable, comprensible y robusto]].'
+  en: '[[cuatro-principios|Perceivable, operable, understandable and robust]].'

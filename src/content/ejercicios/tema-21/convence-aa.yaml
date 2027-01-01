@@ -1,0 +1,43 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- niveles
+- norma-no-basta
+enunciado:
+  es: 'Una compañera dice: "Cumplimos el nivel A, que es lo básico; con eso vale". Explícale en un párrafo
+    por qué no basta, con dos ejemplos de criterios AA.'
+  en: 'A colleague says: "We meet level A, which is the basics; that''s enough". Explain to her in a paragraph
+    why it is not, with two examples of AA criteria.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 60
+  max: 150
+criterios:
+- es: Dice qué pide la ley
+  en: Says what the law asks for
+- es: Da dos ejemplos AA correctos
+  en: Gives two correct AA examples
+- es: Explica a quién afecta cada uno
+  en: Explains who each one affects
+- es: El tono es de compañera
+  en: The tone is that of a colleague
+ejemplo:
+  es: 'El nivel A es un buen comienzo, pero se queda corto. Con solo A podríamos tener letra gris clarita:
+    el contraste de 4,5 a 1 es AA, y sin él mi padre no lee los precios. Y podríamos quitar el borde del
+    foco, porque que se vea también es AA: quien usa teclado llegaría a todos los botones sin saber en
+    cuál está. Además la ley nos pide AA. Lo bueno es que muchos de esos criterios son decisiones de una
+    vez: dos colores, un borde, la barra de abajo. Si te parece, miramos hoy los que tocan los colores,
+    que son los que más se ven.'
+  en: 'Level A is a good start, but it falls short. With A alone we could have pale grey text: contrast
+    of 4.5 to 1 is AA, and without it my father cannot read the prices. And we could remove the focus
+    outline, because its being visible is AA too: someone using a keyboard would reach every button without
+    knowing which one they are on. Besides, the law asks us for AA. The good news is that many of those
+    criteria are one-off decisions: two colours, an outline, the bottom bar. If you like, let''s look
+    today at the ones about colour, which show the most.'
+pistas:
+- es: El contraste y el foco visible son AA.
+  en: Contrast and visible focus are AA.
+explicacion:
+  es: Convence con personas y con lo poco que cuesta, no solo con la ley.
+  en: It persuades with people and with how little it costs, not just with the law.

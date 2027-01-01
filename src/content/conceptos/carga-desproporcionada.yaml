@@ -1,0 +1,9 @@
+nombre: { es: "Carga desproporcionada", en: "Disproportionate burden" }
+tipo: ley
+definicion:
+  es: "Excepción justificada, solo para el contenido concreto que costaría demasiado."
+  en: "A justified exception, only for the specific content that would cost too much."
+relacionados: [desde-el-principio]
+errores:
+  - es: "Usarla como \"no teníamos tiempo\"."
+    en: "Using it as \"we had no time\"."

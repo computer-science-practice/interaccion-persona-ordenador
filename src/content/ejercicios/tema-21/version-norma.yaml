@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- norma-europea
+- wcag
+enunciado:
+  es: En 2024 una empresa cumplía la EN 301 549 de entonces, que recogía la WCAG 2.1. Sale la versión
+    de 2026, con la 2.2. ¿Qué tiene que revisar?
+  en: In 2024 a company met the EN 301 549 of the time, which took in WCAG 2.1. The 2026 version, with
+    2.2, comes out. What does it have to review?
+opciones:
+- texto:
+    es: Los criterios añadidos
+    en: The criteria that were added
+  correcta: true
+  porque:
+    es: Los de antes siguen igual.
+    en: The earlier ones are unchanged.
+- texto:
+    es: Solo el contraste, que es lo que cambia entre versiones
+    en: Only contrast, which is what changes between versions
+  porque:
+    es: No ha cambiado.
+    en: It has not changed.
+- texto:
+    es: Todo, porque los criterios se cambiaron todos
+    en: Everything, because all the criteria changed
+  porque:
+    es: Solo se añaden.
+    en: They are only added.
+- texto:
+    es: Nada, porque quien cumple la 2.1 cumple la 2.2
+    en: Nothing, because whoever meets 2.1 meets 2.2
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+pistas:
+- es: ¿Qué hace cada versión con las anteriores?
+  en: What does each version do with the earlier ones?
+explicacion:
+  es: Cada versión [[wcag|contiene]] la anterior, no al revés.
+  en: Each version [[wcag|contains]] the previous one, not the reverse.

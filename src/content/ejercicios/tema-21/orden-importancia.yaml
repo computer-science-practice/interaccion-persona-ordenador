@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- niveles
+- operar
+- percibir
+enunciado:
+  es: Hay cuatro fallos en una web pública y poco tiempo. Ordénalos del que se arregla primero al último.
+  en: A public website has four faults and there is little time. Put them in order from first to last
+    to fix.
+pasos:
+- es: Con teclado no se puede enviar la solicitud
+  en: The application cannot be sent with the keyboard
+- es: El contraste de las ayudas del formulario es de 3,9:1
+  en: The contrast of the form's help text is 3.9:1
+- es: Un criterio AAA que no se cumple en una página antigua
+  en: An AAA criterion not met on an old page
+- es: El equipo preferiría otro azul
+  en: The team would prefer another blue
+pistas:
+- es: ¿Impide, estorba, es opcional o es gusto?
+  en: Does it block, hinder, is it optional or a matter of taste?
+explicacion:
+  es: Primero lo que [[niveles|deja fuera]]; lo último no es accesibilidad.
+  en: First whatever [[niveles|leaves people out]]; the last is not accessibility.

@@ -1,0 +1,6 @@
+nombre: { es: "Criterio de las WCAG", en: "WCAG success criterion" }
+tipo: definicion
+definicion:
+  es: "Frase que se cumple o no. Su número dice principio, pauta y criterio."
+  en: "A sentence that is met or not. Its number says principle, guideline and criterion."
+relacionados: [cuatro-principios, niveles]

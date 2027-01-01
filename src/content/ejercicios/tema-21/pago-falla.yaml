@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- conformidad
+enunciado:
+  es: Una tienda cumple AA en todas las páginas menos en la de pago. ¿Cumple el proceso de comprar?
+  en: A shop meets AA on all pages except the payment one. Does the buying process conform?
+opciones:
+- texto:
+    es: Sí, si avisa en la portada
+    en: Yes, if it warns on the front page
+  porque:
+    es: Avisar no quita la barrera.
+    en: A warning does not remove the barrier.
+- texto:
+    es: Sí, porque la página de pago la hace otra empresa distinta
+    en: Yes, because another company makes the payment page
+  porque:
+    es: Forma parte del proceso.
+    en: It is part of the process.
+- texto:
+    es: 'No: un proceso cumple entero o no cumple'
+    en: 'No: a process conforms as a whole or not at all'
+  correcta: true
+  porque:
+    es: Nadie compra sin pagar.
+    en: Nobody buys without paying.
+- texto:
+    es: 'Sí: la mayoría cumple'
+    en: 'Yes: most of it conforms'
+  porque:
+    es: No se cuenta por mayoría.
+    en: It is not a majority vote.
+pistas:
+- es: ¿Puede Iria acabar la compra?
+  en: Can Iria finish the purchase?
+explicacion:
+  es: Lo que cuenta es [[conformidad|llegar al final]].
+  en: What counts is [[conformidad|reaching the end]].

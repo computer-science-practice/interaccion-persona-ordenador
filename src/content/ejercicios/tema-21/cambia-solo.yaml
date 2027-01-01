@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- entender
+enunciado:
+  es: Un desplegable "Elige provincia" lleva a otra página en cuanto cambia. ¿Por qué es un problema con
+    teclado?
+  en: A "Choose province" drop-down goes to another page as soon as it changes. Why is that a problem
+    with a keyboard?
+opciones:
+- texto:
+    es: Porque la otra página puede tardar bastante en cargarse
+    en: Because the other page may take a while to load
+  porque:
+    es: No es lo que falla.
+    en: That is not what fails.
+- texto:
+    es: Porque el teclado no abre desplegables
+    en: Because the keyboard does not open drop-downs
+  porque:
+    es: Sí los abre.
+    en: It does.
+- texto:
+    es: Al bajar por la lista con las flechas, salta en la primera
+    en: Going down the list with the arrows, it jumps at the first one
+  correcta: true
+  porque:
+    es: Nunca se llega a la que se quiere.
+    en: You never reach the one you want.
+- texto:
+    es: Porque las provincias son muchas
+    en: Because there are many provinces
+  porque:
+    es: No es eso.
+    en: That is not it.
+pistas:
+- es: Piensa qué hace la flecha de bajar.
+  en: Think about what the down arrow does.
+explicacion:
+  es: 'Se pone un botón "Ver": criterio [[entender|3.2.2]].'
+  en: 'You add a "See" button: criterion [[entender|3.2.2]].'

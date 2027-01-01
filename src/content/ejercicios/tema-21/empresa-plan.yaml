@@ -1,0 +1,78 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- ley-empresas
+- declaracion
+- carga-desproporcionada
+enunciado:
+  es: 'Una tienda de muebles por internet, con 40 empleados, recibe una queja: "No puedo comprar con mi
+    lector de pantalla". Escribe la respuesta a la clienta y el plan interno.'
+  en: 'An online furniture shop with 40 staff receives a complaint: "I can''t buy with my screen reader".
+    Write the reply to the customer and the internal plan.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 130
+  max: 270
+criterios:
+- es: La respuesta pide perdón y resuelve hoy
+  en: The reply apologises and solves it today
+- es: El plan empieza por el proceso de compra
+  en: The plan starts with the buying process
+- es: Dice qué obliga la ley
+  en: Says what the law requires
+- es: Cuenta con ella sin abusar
+  en: Involves her without taking advantage
+- es: Tiene fechas
+  en: It has dates
+ejemplo:
+  es: 'A la clienta:
+
+    "Hola, Carmen: tienes razón, y lo siento. He mirado la página de pago y uno de los botones no tiene
+    nombre, así que tu lector no puede decirlo. Si quieres, hoy mismo te hacemos el pedido por teléfono
+    o por este correo, al mismo precio y sin gastos. Lo arreglamos esta semana y te escribo cuando esté.
+    ¿Nos dices en qué otro sitio te quedaste parada?"
+
+    Plan interno:
+
+    1. Esta semana: nombre de los botones de la cesta y del pago, y los errores del formulario. Sin esto,
+    nadie con lector puede comprar.
+
+    2. En un mes: recorrer la compra entera con teclado y con lector, desde la portada hasta el recibo.
+    Si un paso falla, falla todo el proceso.
+
+    3. En dos meses: pagar a tres personas que usan productos de apoyo para probarla. Si Carmen quiere
+    ser una, se le paga como a las demás.
+
+    4. Desde ya: una página de accesibilidad con lo que falla y cómo pedir ayuda.
+
+    La Ley 11/2023 nos obliga: vendemos por internet y, con 40 personas, no somos una microempresa. No
+    es una carga desproporcionada: el primer arreglo son dos horas.'
+  en: 'To the customer:
+
+    "Hi Carmen, you''re right, and I''m sorry. I''ve looked at the payment page and one of the buttons
+    has no name, so your reader can''t say it. If you like, we can place your order today by phone or
+    by this email, at the same price and with no charges. We''ll fix it this week and I''ll write when
+    it''s done. Could you tell us where else you got stuck?"
+
+    Internal plan:
+
+    1. This week: names for the basket and payment buttons, and the form''s errors. Without this, nobody
+    with a reader can buy.
+
+    2. Within a month: go through the whole purchase with a keyboard and a reader, from the front page
+    to the receipt. If one step fails, the whole process fails.
+
+    3. Within two months: pay three people who use assistive products to test it. If Carmen wants to be
+    one, she is paid like the others.
+
+    4. From now on: an accessibility page with what fails and how to ask for help.
+
+    Ley 11/2023 binds us: we sell online and, with 40 people, we are not a microenterprise. It is not
+    a disproportionate burden: the first fix takes two hours.'
+pistas:
+- es: ¿Qué necesita ella hoy? ¿Y la siguiente persona?
+  en: What does she need today? And the next person?
+explicacion:
+  es: 'Resuelve el caso y quita la causa: las dos cosas.'
+  en: 'It settles the case and removes the cause: both.'

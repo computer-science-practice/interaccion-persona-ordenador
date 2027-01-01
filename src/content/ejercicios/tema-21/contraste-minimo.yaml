@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- percibir
+enunciado:
+  es: ¿Qué contraste mínimo pide el nivel AA al texto normal?
+  en: What minimum contrast does level AA ask for in normal text?
+opciones:
+- texto:
+    es: '7:1'
+    en: '7:1'
+  porque:
+    es: Es el del AAA.
+    en: That is the AAA one.
+- texto:
+    es: '3:1'
+    en: '3:1'
+  porque:
+    es: Ese es para letra grande y bordes.
+    en: That is for large text and borders.
+- texto:
+    es: '21:1'
+    en: '21:1'
+  porque:
+    es: 'Negro sobre blanco: el máximo.'
+    en: 'Black on white: the maximum.'
+- texto:
+    es: 4,5:1
+    en: 4.5:1
+  correcta: true
+  porque:
+    es: Criterio 1.4.3.
+    en: Criterion 1.4.3.
+pistas:
+- es: Lo viste en el tema 10.
+  en: You saw it in topic 10.
+explicacion:
+  es: '[[percibir|1.4.3]], uno de los que más se incumplen.'
+  en: '[[percibir|1.4.3]], one of the most commonly failed.'

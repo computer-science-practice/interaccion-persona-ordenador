@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- carga-desproporcionada
+enunciado:
+  es: ¿Cuál es el uso correcto de la carga desproporcionada en un ayuntamiento pequeño?
+  en: Which is the correct use of disproportionate burden in a small town hall?
+opciones:
+- texto:
+    es: Ponerla en la declaración sin explicar los motivos, para ir más deprisa
+    en: Putting it in the statement without giving reasons, to save time
+  porque:
+    es: Hay que justificarla.
+    en: It has to be justified.
+- texto:
+    es: Justificar que no transcribe 9000 actas antiguas y hacer accesible el resto
+    en: Justifying not transcribing 9,000 old records and making the rest accessible
+  correcta: true
+  porque:
+    es: Contenido concreto, con motivo.
+    en: Specific content, with a reason.
+- texto:
+    es: No hacer accesible nada porque hay poco personal
+    en: Making nothing accessible because there are few staff
+  porque:
+    es: Solo vale para un contenido concreto.
+    en: It only applies to specific content.
+- texto:
+    es: Aplicarla al formulario de impuestos, que es complicado
+    en: Applying it to the tax form, which is complicated
+  porque:
+    es: Es un trámite básico que tiene que poder usarse.
+    en: It is a basic procedure that must be usable.
+pistas:
+- es: Concreta, justificada y solo lo necesario.
+  en: Specific, justified and only as needed.
+explicacion:
+  es: Y aun así, si alguien pide un acta, [[declaracion|hay que contestarle]].
+  en: And even so, if someone asks for a record, [[declaracion|they must be answered]].

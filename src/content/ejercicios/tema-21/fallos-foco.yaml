@@ -1,0 +1,80 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- operar
+- lo-nuevo
+- percibir
+enunciado:
+  es: Página de una tienda, con las medidas puestas. Alguien maneja la página con el dedo y con el teclado.
+    Señala los dos elementos que incumplen un criterio AA.
+  en: A shop's page, with measurements shown. Someone uses the page with a finger and the keyboard. Mark
+    the two elements that fail an AA criterion.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Zapatillas|Trainers
+  medidas: true
+  contraste: true
+  fallos: true
+  partes:
+  - tipo: texto
+    id: pre
+    texto: Hoy, 39 €|Today, €39
+  - tipo: fila
+    partes:
+    - tipo: boton
+      id: me
+      texto: −
+      alto: 18.0
+      ancho: 18.0
+    - tipo: boton
+      id: ma
+      texto: +
+      alto: 44.0
+      ancho: 44.0
+  - tipo: texto
+    id: env
+    texto: Envío gratis|Free delivery
+    color: '#b0b0b0'
+  - tipo: boton
+    id: ana
+    texto: Añadir a la cesta|Add to basket
+    ancho: 268.0
+problemas:
+- id: tamano24
+  texto:
+    es: Se toca y mide menos de 24 px (2.5.8)
+    en: It is touched and measures less than 24 px (2.5.8)
+- id: contraste
+  texto:
+    es: No llega a 4,5:1 (1.4.3)
+    en: It does not reach 4.5:1 (1.4.3)
+elementos:
+- id: me
+  problema: tamano24
+  porque:
+    es: 18 px, pegado al otro.
+    en: 18 px, right next to the other.
+- id: env
+  problema: contraste
+  porque:
+    es: Gris demasiado claro.
+    en: Too light a grey.
+- id: pre
+  porque:
+    es: Casi negro sobre blanco.
+    en: Almost black on white.
+- id: ma
+  porque:
+    es: 44 px.
+    en: 44 px.
+- id: ana
+  porque:
+    es: Grande y con contraste.
+    en: Large and with contrast.
+pistas:
+- es: Un tamaño y un color.
+  en: A size and a colour.
+explicacion:
+  es: 'Los dos se [[criterios|miden]]: no son opiniones.'
+  en: 'Both are [[criterios|measured]]: they are not opinions.'

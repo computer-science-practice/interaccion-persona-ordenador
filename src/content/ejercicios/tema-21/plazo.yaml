@@ -1,0 +1,23 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- declaracion
+- ley-publica
+enunciado:
+  es: Iria pide a un ayuntamiento un bando en un formato que pueda leer. ¿Cuántos días hábiles hay para
+    contestarle? Escribe solo el número.
+  en: Iria asks a town hall for an edict in a format she can read. How many working days are there to
+    reply? Write only the number.
+respuestas:
+  es:
+  - '20'
+  - 20 días
+  en:
+  - '20'
+  - 20 days
+pistas:
+- es: Unas cuatro semanas.
+  en: About four weeks.
+explicacion:
+  es: Lo dice el [[declaracion|Real Decreto 1112/2018]].
+  en: '[[declaracion|Real Decreto 1112/2018]] says so.'

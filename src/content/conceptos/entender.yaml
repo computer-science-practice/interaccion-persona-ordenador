@@ -1,0 +1,6 @@
+nombre: { es: "Criterios para entender", en: "Criteria for understanding" }
+tipo: regla
+definicion:
+  es: "Idioma de la página, etiquetas, nada que cambie sin avisar y errores que se explican."
+  en: "Page language, labels, nothing changing without warning and errors that are explained."
+relacionados: [etiquetas, mensajes-de-error]

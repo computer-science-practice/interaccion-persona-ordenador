@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- norma-no-basta
+enunciado:
+  es: ¿Qué significa que la norma es "el suelo"?
+  en: What does it mean that the standard is "the floor"?
+opciones:
+- texto:
+    es: Que no importa
+    en: That it does not matter
+  porque:
+    es: Es obligatoria.
+    en: It is compulsory.
+- texto:
+    es: Que es lo mínimo, y se puede hacer mejor
+    en: That it is the minimum, and you can do better
+  correcta: true
+  porque:
+    es: Después se prueba con personas.
+    en: Afterwards you test with people.
+- texto:
+    es: Que solo se aplica a los pies de página
+    en: That it only applies to page footers
+  porque:
+    es: No.
+    en: No.
+- texto:
+    es: Que cuando se cumple entera ya no queda nada que mejorar
+    en: That once fully met there is nothing left to improve
+  porque:
+    es: Queda probar.
+    en: There is testing left.
+pistas:
+- es: ¿Se construye hacia arriba o se acaba ahí?
+  en: Do you build upwards or stop there?
+explicacion:
+  es: Cumplir no es lo mismo que [[norma-no-basta|ser fácil]].
+  en: Conforming is not the same as [[norma-no-basta|being easy]].

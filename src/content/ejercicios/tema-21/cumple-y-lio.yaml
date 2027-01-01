@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- norma-no-basta
+enunciado:
+  es: Una web cumple AA. En las pruebas, tres de cinco personas con lector de pantalla no consiguen pedir
+    cita. ¿Qué se concluye?
+  en: A website meets AA. In tests, three out of five people with a screen reader fail to book an appointment.
+    What is the conclusion?
+opciones:
+- texto:
+    es: Que las personas no sabían usar el lector
+    en: The people did not know how to use the reader
+  porque:
+    es: Nada lo dice.
+    en: Nothing says so.
+- texto:
+    es: 'Cumple la norma, pero no es usable: hay que rediseñar'
+    en: 'It meets the standard, but is not usable: it needs redesigning'
+  correcta: true
+  porque:
+    es: Las dos cosas pueden ser verdad.
+    en: Both can be true.
+- texto:
+    es: Que la norma está mal y no sirve
+    en: The standard is wrong and useless
+  porque:
+    es: Quita barreras; no lo mide todo.
+    en: It removes barriers; it does not measure everything.
+- texto:
+    es: Que la revisión tuvo que estar mal hecha, porque cumplir es lo mismo que poder usarla
+    en: The review must have been wrong, because conforming is the same as being usable
+  porque:
+    es: No es lo mismo.
+    en: It is not the same.
+pistas:
+- es: ¿Puede una casa cumplir la ley y ser incómoda?
+  en: Can a house meet the law and be uncomfortable?
+explicacion:
+  es: El suelo no es [[norma-no-basta|toda la casa]].
+  en: The floor is not [[norma-no-basta|the whole house]].

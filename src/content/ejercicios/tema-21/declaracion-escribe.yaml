@@ -1,0 +1,57 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- declaracion
+- ley-publica
+enunciado:
+  es: 'Escribe un trozo de la declaración de accesibilidad de un polideportivo municipal con dos fallos
+    conocidos: el plano no se puede usar con teclado y los vídeos antiguos no tienen subtítulos.'
+  en: 'Write part of the accessibility statement of a municipal sports centre with two known faults: the
+    map cannot be used with a keyboard and the old videos have no captions.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 160
+criterios:
+- es: Dice qué falla, sin rodeos
+  en: Says plainly what fails
+- es: Da otra manera de conseguir lo mismo
+  en: Gives another way to get the same
+- es: Pone fecha o motivo
+  en: Gives a date or a reason
+- es: Dice cómo avisar
+  en: Says how to report
+ejemplo:
+  es: 'Esta web cumple en parte el nivel AA de las WCAG. Última revisión: 12 de enero de 2027.
+
+    Qué no funciona todavía:
+
+    - El plano de las instalaciones solo se puede mover con el ratón (criterio 2.1.1). Mientras lo cambiamos,
+    en abril, tienes la lista de pistas con sus entradas y rampas en "Cómo llegar".
+
+    - Nueve vídeos de antes de 2020 no tienen subtítulos (criterio 1.2.2). Los dos de normas de la piscina
+    los tendrán en febrero. Los demás son de fiestas pasadas: si necesitas alguno, pídelo y te mandamos
+    el texto.
+
+    Si encuentras otra barrera, escríbenos a este formulario, llama o pásate por el mostrador. Te contestamos
+    en 20 días hábiles como mucho.'
+  en: 'This website partially meets WCAG level AA. Last review: 12 January 2027.
+
+    What does not work yet:
+
+    - The map of the facilities can only be moved with the mouse (criterion 2.1.1). While we change it,
+    in April, you have the list of courts with their entrances and ramps under "Getting here".
+
+    - Nine videos from before 2020 have no captions (criterion 1.2.2). The two on swimming pool rules
+    will have them in February. The rest are from past festivals: if you need one, ask and we will send
+    you the text.
+
+    If you find another barrier, write to us with this form, ring or come to the desk. We will reply within
+    20 working days at most.'
+pistas:
+- es: ¿Qué hace hoy quien se encuentra con el fallo?
+  en: What does someone who meets the fault do today?
+explicacion:
+  es: Cada fallo lleva una salida para hoy, no solo una disculpa.
+  en: Each fault comes with a way out for today, not just an apology.

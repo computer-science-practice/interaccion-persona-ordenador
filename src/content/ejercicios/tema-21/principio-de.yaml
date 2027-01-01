@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- cuatro-principios
+enunciado:
+  es: ¿De qué principio es cada cosa?
+  en: Which principle does each thing belong to?
+grupos:
+- id: pe
+  nombre:
+    es: Perceptible
+    en: Perceivable
+- id: op
+  nombre:
+    es: Operable
+    en: Operable
+- id: co
+  nombre:
+    es: Comprensible
+    en: Understandable
+elementos:
+- texto:
+    es: Un error que dice cómo arreglarlo
+    en: An error that says how to fix it
+  grupo: co
+  porque:
+    es: Se entiende.
+    en: It is understood.
+- texto:
+    es: Una foto con texto alternativo
+    en: A photo with alternative text
+  grupo: pe
+  porque:
+    es: Se puede oír.
+    en: It can be heard.
+- texto:
+    es: Un límite de tiempo que se puede alargar
+    en: A time limit that can be extended
+  grupo: op
+  porque:
+    es: Da tiempo a hacerlo.
+    en: It gives time to do it.
+- texto:
+    es: Un vídeo con subtítulos
+    en: A video with captions
+  grupo: pe
+  porque:
+    es: Llega por la vista.
+    en: It arrives through sight.
+- texto:
+    es: Un menú que se abre con el teclado
+    en: A menu that opens with the keyboard
+  grupo: op
+  porque:
+    es: Se puede manejar.
+    en: It can be handled.
+pistas:
+- es: ¿Llega, se maneja o se entiende?
+  en: Does it arrive, can it be handled or is it understood?
+explicacion:
+  es: El cuarto, [[robusto|robusto]], va de cómo está hecho por dentro.
+  en: The fourth, [[robusto|robust]], is about how it is made inside.

@@ -1,0 +1,72 @@
+tipo: encontrar-fallos
+dificultad: media
+conceptos:
+- percibir
+enunciado:
+  es: Señala los dos elementos que no llegan al contraste que pide el nivel AA.
+  en: Mark the two elements that do not reach the contrast level AA asks for.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Concierto|Concert
+  contraste: true
+  medidas: true
+  fallos: true
+  partes:
+  - tipo: titulo
+    id: tit
+    texto: Cuarteto de viento|Wind quartet
+  - tipo: texto
+    id: fec
+    texto: Sábado, 20:00|Saturday, 8 pm
+    color: '#8a8a8a'
+  - tipo: texto
+    id: lug
+    texto: Auditorio de Valdeloma|Valdeloma Hall
+    color: '#595959'
+  - tipo: texto
+    id: pre
+    texto: 'Entrada: 12 €|Ticket: €12'
+    color: '#c9a227'
+  - tipo: boton
+    id: com
+    texto: Comprar|Buy
+    ancho: 268.0
+problemas:
+- id: contraste
+  texto:
+    es: No llega a 4,5:1
+    en: It does not reach 4.5:1
+- id: tamano24
+  texto:
+    es: Se toca y mide menos de 24 px
+    en: It is touched and measures less than 24 px
+elementos:
+- id: fec
+  problema: contraste
+  porque:
+    es: Gris claro sobre blanco.
+    en: Light grey on white.
+- id: pre
+  problema: contraste
+  porque:
+    es: Dorado sobre blanco.
+    en: Gold on white.
+- id: tit
+  porque:
+    es: Casi negro.
+    en: Almost black.
+- id: lug
+  porque:
+    es: Este gris es lo bastante oscuro.
+    en: This grey is dark enough.
+- id: com
+  porque:
+    es: Blanco sobre azul oscuro.
+    en: White on dark blue.
+pistas:
+- es: Mira el número de cada uno, no la primera impresión.
+  en: Look at the number for each, not your first impression.
+explicacion:
+  es: Es el criterio [[percibir|1.4.3]].
+  en: It is criterion [[percibir|1.4.3]].

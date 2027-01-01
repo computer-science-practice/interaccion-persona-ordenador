@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- robusto
+enunciado:
+  es: Iria toca "Guardar". En la pantalla sale "Cambios guardados" arriba, tres segundos. Ella no oye
+    nada. ¿Qué criterio falta?
+  en: Iria touches "Save". "Changes saved" appears at the top of the screen for three seconds. She hears
+    nothing. Which criterion is missing?
+opciones:
+- texto:
+    es: '2.4.3: orden'
+    en: '2.4.3: order'
+  porque:
+    es: El foco no se ha movido.
+    en: The focus has not moved.
+- texto:
+    es: '1.2.2: subtítulos'
+    en: '1.2.2: captions'
+  porque:
+    es: Es de los vídeos.
+    en: That is for videos.
+- texto:
+    es: '4.1.3: el aviso se anuncia sin mover el foco'
+    en: '4.1.3: the notice is announced without moving the focus'
+  correcta: true
+  porque:
+    es: El lector tiene que enterarse.
+    en: The reader has to be told.
+- texto:
+    es: '1.4.3: habría que ponerle más contraste al aviso'
+    en: '1.4.3: the notice should have more contrast'
+  porque:
+    es: Ella no lo ve.
+    en: She cannot see it.
+pistas:
+- es: ¿Quién se ha enterado de que se guardó?
+  en: Who found out it was saved?
+explicacion:
+  es: Es la [[retroalimentacion|respuesta del sistema]], pero para [[robusto|todos]].
+  en: It is the [[retroalimentacion|system's feedback]], but for [[robusto|everyone]].

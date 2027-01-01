@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- operar
+enunciado:
+  es: Una persona usa teclado. Abre el calendario de una web, y por más que pulsa Tab o Escape no sale
+    de él. ¿Qué criterio se incumple y qué nivel es?
+  en: A person uses a keyboard. They open a website's calendar, and however often they press Tab or Escape
+    they cannot leave it. Which criterion is failed and what level is it?
+opciones:
+- texto:
+    es: 2.1.2, nivel AAA
+    en: 2.1.2, level AAA
+  porque:
+    es: Es de los mínimos.
+    en: It is one of the minimum ones.
+- texto:
+    es: 2.4.4, nivel A
+    en: 2.4.4, level A
+  porque:
+    es: Es el de los enlaces.
+    en: That is the links one.
+- texto:
+    es: 2.1.2, nivel A
+    en: 2.1.2, level A
+  correcta: true
+  porque:
+    es: El teclado se queda atrapado.
+    en: The keyboard is trapped.
+- texto:
+    es: 1.3.1, nivel AA
+    en: 1.3.1, level AA
+  porque:
+    es: Es el de la estructura, y es A.
+    en: That is the structure one, and it is A.
+pistas:
+- es: Lo único que puede hacer es cerrar la página.
+  en: All they can do is close the page.
+explicacion:
+  es: Un solo fallo así [[operar|impide usar todo lo demás]].
+  en: A single fault like this [[operar|prevents using everything else]].

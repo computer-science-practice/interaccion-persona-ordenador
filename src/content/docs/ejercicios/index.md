@@ -46,3 +46,4 @@ En los exámenes salen dos, al final, y tampoco cuentan.
 ## Diseñar para todos
 
 20. [Diversidad y diseño universal](tema-20/) · [examen](tema-20/examen/)
+21. [Las normas de accesibilidad](tema-21/) · [examen](tema-21/examen/)

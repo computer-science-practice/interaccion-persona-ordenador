@@ -1,0 +1,6 @@
+nombre: { es: "Nombre, tipo y estado", en: "Name, type and state" }
+tipo: regla
+definicion:
+  es: "Cada control los da por dentro, y los avisos se anuncian."
+  en: "Every control gives them internally, and notices are announced."
+relacionados: [como-lee-un-lector]

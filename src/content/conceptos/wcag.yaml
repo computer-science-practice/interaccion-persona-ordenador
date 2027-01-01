@@ -1,0 +1,7 @@
+nombre: { es: "WCAG", en: "WCAG" }
+tipo: definicion
+definicion:
+  es: "Pautas del W3C para que el contenido web sea accesible. La versión 2.2 es de 2023."
+  en: "W3C guidelines for making web content accessible. Version 2.2 is from 2023."
+alias: { es: ["pautas de accesibilidad para el contenido web"], en: ["Web Content Accessibility Guidelines"] }
+relacionados: [cuatro-principios, accesibilidad]

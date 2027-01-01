@@ -1,0 +1,6 @@
+nombre: { es: "Los cuatro principios de las WCAG", en: "The four WCAG principles" }
+tipo: regla
+definicion:
+  es: "Perceptible, operable, comprensible y robusto."
+  en: "Perceivable, operable, understandable and robust."
+relacionados: [wcag, criterios]

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- lo-nuevo
+enunciado:
+  es: En el paso 2 de una compra se escribe la dirección de envío. En el paso 4 la piden otra vez para
+    la factura. ¿Qué pide la 2.2?
+  en: In step 2 of a purchase you type the delivery address. In step 4 it is asked for again for the invoice.
+    What does 2.2 ask for?
+opciones:
+- texto:
+    es: Que los campos sean más grandes
+    en: That the fields are larger
+  porque:
+    es: No es el problema.
+    en: That is not the problem.
+- texto:
+    es: Que se quite la factura
+    en: That the invoice is removed
+  porque:
+    es: Hace falta.
+    en: It is needed.
+- texto:
+    es: Que salga ya puesta o se pueda elegir
+    en: That it is already filled in or can be chosen
+  correcta: true
+  porque:
+    es: Criterio 3.3.7.
+    en: Criterion 3.3.7.
+- texto:
+    es: Que el paso 4 vaya antes que el paso 2
+    en: That step 4 goes before step 2
+  porque:
+    es: Se pediría dos veces igual.
+    en: It would still be asked twice.
+pistas:
+- es: ¿Quién sabe ya la dirección?
+  en: Who already knows the address?
+explicacion:
+  es: '"La misma que la de envío" es [[lo-nuevo|una casilla]].'
+  en: '"Same as delivery" is [[lo-nuevo|one checkbox]].'

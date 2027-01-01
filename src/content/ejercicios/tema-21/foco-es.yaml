@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- operar
+enunciado:
+  es: ¿Qué es el foco?
+  en: What is the focus?
+opciones:
+- texto:
+    es: La parte más importante de la página
+    en: The most important part of the page
+  porque:
+    es: Puede estar en cualquier control.
+    en: It can be on any control.
+- texto:
+    es: El punto al que mira la mayoría de la gente cuando entra
+    en: The point most people look at when they arrive
+  porque:
+    es: Eso es lo que [[saltar-a-la-vista|salta a la vista]].
+    en: That is what [[saltar-a-la-vista|stands out]].
+- texto:
+    es: La luz de la pantalla
+    en: The brightness of the screen
+  porque:
+    es: No.
+    en: No.
+- texto:
+    es: El sitio donde está el teclado en ese momento
+    en: Where the keyboard is at that moment
+  correcta: true
+  porque:
+    es: Lo que se activaría con Intro.
+    en: What Enter would activate.
+pistas:
+- es: Pulsa Tab y mira qué se mueve.
+  en: Press Tab and see what moves.
+explicacion:
+  es: 'Tiene que [[operar|verse]]: criterio 2.4.7.'
+  en: 'It has to be [[operar|visible]]: criterion 2.4.7.'

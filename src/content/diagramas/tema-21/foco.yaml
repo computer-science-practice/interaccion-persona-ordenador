@@ -1,0 +1,14 @@
+tipo: pantalla
+aparato: movil
+nombre: Tus datos|Your details
+atras: true
+partes:
+- tipo: campo
+  etiqueta: Nombre|Name
+  valor: Iria
+- tipo: campo
+  etiqueta: Correo|Email
+  foco: true
+- tipo: boton
+  texto: Seguir|Continue
+  ancho: 268.0

@@ -60,7 +60,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 ### Designing for everyone
 
 20. [Diversity and universal design](temario/tema-20/) · [summary](resumen/tema-20/) · [exercises](ejercicios/tema-20/) · [exam](ejercicios/tema-20/examen/)
-21. Accessibility standards
+21. [Accessibility standards](temario/tema-21/) · [summary](resumen/tema-21/) · [exercises](ejercicios/tema-21/) · [exam](ejercicios/tema-21/examen/)
 22. Reviewing the accessibility of a website
 
 ### Evaluating

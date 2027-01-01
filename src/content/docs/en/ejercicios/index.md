@@ -46,3 +46,4 @@ Exams include two of them, at the end, and they do not count either.
 ## Designing for everyone
 
 20. [Diversity and universal design](tema-20/) · [exam](tema-20/examen/)
+21. [Accessibility standards](tema-21/) · [exam](tema-21/examen/)

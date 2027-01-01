@@ -1,0 +1,6 @@
+nombre: { es: "Norma EN 301 549", en: "EN 301 549 standard" }
+tipo: ley
+definicion:
+  es: "Norma europea de accesibilidad en la que se apoyan las leyes. Incluye las WCAG."
+  en: "European accessibility standard that the laws rely on. It includes the WCAG."
+relacionados: [wcag, ley-publica, ley-empresas]

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- criterios
+- norma-no-basta
+enunciado:
+  es: 'En un informe de accesibilidad pone: "La web incumple las WCAG porque el menú tiene nueve apartados".
+    ¿Es correcto?'
+  en: 'An accessibility report says: "The website fails the WCAG because the menu has nine sections".
+    Is that right?'
+opciones:
+- texto:
+    es: 'No: ningún criterio limita los apartados'
+    en: 'No: no criterion limits the sections'
+  correcta: true
+  porque:
+    es: Puede ser una mejora, pero no un incumplimiento.
+    en: It may be an improvement, but not a failure.
+- texto:
+    es: Sí, es nivel AAA
+    en: Yes, it is level AAA
+  porque:
+    es: No existe ese criterio.
+    en: That criterion does not exist.
+- texto:
+    es: Sí, porque cualquier cosa que cueste usar incumple las pautas
+    en: Yes, because anything hard to use fails the guidelines
+  porque:
+    es: Solo lo que dice un criterio.
+    en: Only what a criterion states.
+- texto:
+    es: 'Sí: la memoria de trabajo aguanta cuatro'
+    en: 'Yes: working memory holds four'
+  porque:
+    es: El menú está a la vista.
+    en: The menu is in view.
+pistas:
+- es: ¿Qué número pondrías al lado?
+  en: Which number would you put next to it?
+explicacion:
+  es: 'Sin [[criterios|número]], es una opinión: se escribe aparte.'
+  en: 'Without a [[criterios|number]], it is an opinion: written separately.'

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- niveles
+- conformidad
+enunciado:
+  es: 'Un informe dice: "La web cumple el 95% de los criterios, así que es casi accesible". ¿Qué falla?'
+  en: 'A report says: "The website meets 95% of the criteria, so it is almost accessible". What is wrong?'
+opciones:
+- texto:
+    es: 'Nada: 95% es un sobresaliente'
+    en: 'Nothing: 95% is an excellent mark'
+  porque:
+    es: No es un examen.
+    en: It is not an exam.
+- texto:
+    es: Que los porcentajes solo se usan en la versión 2.0
+    en: Percentages are only used in version 2.0
+  porque:
+    es: En ninguna.
+    en: In none.
+- texto:
+    es: Un solo criterio que falla puede impedir usarla
+    en: A single failed criterion can make it unusable
+  correcta: true
+  porque:
+    es: Por ejemplo, el del teclado.
+    en: The keyboard one, for instance.
+- texto:
+    es: Que tendría que llegar al 96%
+    en: It should reach 96%
+  porque:
+    es: No hay un porcentaje.
+    en: There is no percentage.
+pistas:
+- es: Un puente al que le falta el 5%.
+  en: A bridge missing 5% of it.
+explicacion:
+  es: Se mira [[conformidad|qué falla y a quién deja fuera]], no cuánto.
+  en: You look at [[conformidad|what fails and who it leaves out]], not how much.

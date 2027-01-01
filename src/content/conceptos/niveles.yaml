@@ -1,0 +1,6 @@
+nombre: { es: "Niveles A, AA y AAA", en: "Levels A, AA and AAA" }
+tipo: definicion
+definicion:
+  es: "De lo mínimo a lo mejor. Se suman: para AA hay que cumplir los A y los AA."
+  en: "From the minimum to the best. They add up: for AA you have to meet the A and the AA ones."
+relacionados: [criterios, conformidad]

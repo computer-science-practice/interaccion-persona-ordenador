@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-empresas
+enunciado:
+  es: ¿Cuál de estas empresas de servicios está exenta de la Ley 11/2023?
+  en: Which of these service companies is exempt from Ley 11/2023?
+opciones:
+- texto:
+    es: Una compañía de teléfonos
+    en: A phone company
+  porque:
+    es: Está en la lista.
+    en: It is on the list.
+- texto:
+    es: Un banco con 400 empleados
+    en: A bank with 400 staff
+  porque:
+    es: No es micro.
+    en: Not micro.
+- texto:
+    es: Una tienda por internet de 3 personas que factura 200 000 € al año
+    en: An online shop with 3 people and €200,000 turnover a year
+  correcta: true
+  porque:
+    es: Es una microempresa de servicios.
+    en: It is a service microenterprise.
+- texto:
+    es: Una tienda por internet de 80 personas que solo vende en su provincia
+    en: An online shop with 80 people that sells only in its province
+  porque:
+    es: El tamaño la incluye.
+    en: Its size includes it.
+pistas:
+- es: Menos de 10 personas y hasta 2 millones.
+  en: Fewer than 10 people and up to 2 million.
+explicacion:
+  es: Exenta no quiere decir que [[ley-empresas|no convenga]].
+  en: Exempt does not mean it is [[ley-empresas|not worthwhile]].

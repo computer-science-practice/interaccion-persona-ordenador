@@ -1,0 +1,23 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- lo-nuevo
+- operar
+enunciado:
+  es: En el nivel AA, ¿cuántos píxeles de lado mide como mínimo lo que se toca, si no está separado? Escribe
+    solo el número.
+  en: At level AA, how many pixels a side does a touch target measure at least, if not well spaced? Write
+    only the number.
+respuestas:
+  es:
+  - '24'
+  - 24 px
+  en:
+  - '24'
+  - 24 px
+pistas:
+- es: Lo viste en el tema 13.
+  en: You saw it in topic 13.
+explicacion:
+  es: 'Criterio [[lo-nuevo|2.5.8]]. Para el pulgar conviene más: 44 o 48.'
+  en: 'Criterion [[lo-nuevo|2.5.8]]. For the thumb, more is better: 44 or 48.'

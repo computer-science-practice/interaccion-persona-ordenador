@@ -1,0 +1,75 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- percibir
+- operar
+- norma-no-basta
+enunciado:
+  es: Página de una panadería. Entre corchetes, el texto alternativo de cada foto. Señala los tres elementos
+    con fallo.
+  en: A bakery's page. The alternative text of each photo is in brackets. Mark the three elements with
+    a fault.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Panadería|Bakery
+  fallos: true
+  partes:
+  - tipo: texto
+    id: uno
+    texto: '[foto: Barra de pan de centeno, 2,10 €]|[photo: Rye loaf, €2.10]'
+  - tipo: texto
+    id: dos
+    texto: '[foto: IMG_0042.jpg]|[photo: IMG_0042.jpg]'
+  - tipo: enlace
+    id: aqu
+    texto: Pincha aquí|Click here
+  - tipo: enlace
+    id: hor
+    texto: Horario de la tienda|Shop opening hours
+  - tipo: texto
+    id: col
+    texto: Lo que está en rojo lleva gluten|Items in red contain gluten
+problemas:
+- id: alternativa
+  texto:
+    es: El texto alternativo no dice nada (1.1.1)
+    en: The alternative text says nothing (1.1.1)
+- id: enlace
+  texto:
+    es: No se sabe a dónde lleva (2.4.4)
+    en: There is no telling where it leads (2.4.4)
+- id: color
+  texto:
+    es: Solo lo dice el color (1.4.1)
+    en: Only the colour says it (1.4.1)
+elementos:
+- id: dos
+  problema: alternativa
+  porque:
+    es: 'Lo que se ve en la foto: "Tarta de manzana".'
+    en: 'What the photo shows: "Apple tart".'
+- id: aqu
+  problema: enlace
+  porque:
+    es: '"Encargar una tarta".'
+    en: '"Order a cake".'
+- id: col
+  problema: color
+  porque:
+    es: Además, la palabra "Gluten" al lado.
+    en: The word "Gluten" next to it as well.
+- id: uno
+  porque:
+    es: Dice lo que aporta la foto.
+    en: It says what the photo contributes.
+- id: hor
+  porque:
+    es: Se entiende solo.
+    en: It is understood on its own.
+pistas:
+- es: Lee cada cosa sin ver la página.
+  en: Read each thing without seeing the page.
+explicacion:
+  es: 'El alternativo existe, pero [[norma-no-basta|no sirve]]: cuenta como fallo.'
+  en: 'The alternative exists, but [[norma-no-basta|is useless]]: it counts as a fault.'

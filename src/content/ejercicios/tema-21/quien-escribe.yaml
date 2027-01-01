@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- wcag
+enunciado:
+  es: ¿Quién escribe las WCAG?
+  en: Who writes the WCAG?
+opciones:
+- texto:
+    es: Una empresa de ordenadores
+    en: A computer company
+  porque:
+    es: No es de una empresa.
+    en: It does not belong to a company.
+- texto:
+    es: El W3C
+    en: The W3C
+  correcta: true
+  porque:
+    es: La organización que hace los estándares de la web.
+    en: The organisation that makes the web's standards.
+- texto:
+    es: La Organización Mundial de la Salud
+    en: The World Health Organization
+  porque:
+    es: Da datos sobre discapacidad.
+    en: It gives data on disability.
+- texto:
+    es: El gobierno de España
+    en: The Spanish government
+  porque:
+    es: Las usa en sus leyes, pero no las escribe.
+    en: It uses them in its laws, but does not write them.
+pistas:
+- es: También cuida HTML y otros estándares.
+  en: It also looks after HTML and other standards.
+explicacion:
+  es: Por eso las [[wcag|WCAG]] valen en todo el mundo.
+  en: That is why the [[wcag|WCAG]] are valid worldwide.

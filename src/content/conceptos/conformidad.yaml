@@ -1,0 +1,6 @@
+nombre: { es: "Conformidad", en: "Conformance" }
+tipo: definicion
+definicion:
+  es: "Cumplir todos los criterios de un nivel en la página entera y en todo el proceso."
+  en: "Meeting all the criteria of a level on the whole page and throughout the process."
+relacionados: [niveles, declaracion]

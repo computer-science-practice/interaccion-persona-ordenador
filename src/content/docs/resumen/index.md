@@ -42,7 +42,7 @@ Versión condensada de cada tema, pensada para repasar.
 ## Diseñar para todos
 
 20. [Diversidad y diseño universal](tema-20/)
-21. Las normas de accesibilidad
+21. [Las normas de accesibilidad](tema-21/)
 22. Revisar la accesibilidad de una web
 
 ## Evaluar

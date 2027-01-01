@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- lo-nuevo
+enunciado:
+  es: Una web no deja pegar la contraseña y pide las letras 2, 5 y 9. ¿Qué criterio nuevo de la 2.2 incumple
+    si no hay otra manera de entrar?
+  en: A website does not allow pasting the password and asks for letters 2, 5 and 9. Which new 2.2 criterion
+    does it fail if there is no other way in?
+opciones:
+- texto:
+    es: 2.5.7, arrastrar
+    en: 2.5.7, dragging
+  porque:
+    es: Nada se arrastra.
+    en: Nothing is dragged.
+- texto:
+    es: 3.3.8, entrar sin un examen de memoria
+    en: 3.3.8, signing in without a memory test
+  correcta: true
+  porque:
+    es: Obliga a recordar y a contar letras.
+    en: It forces you to remember and count letters.
+- texto:
+    es: 2.4.11, que el foco no quede tapado por una barra
+    en: 2.4.11, focus not covered by a bar
+  porque:
+    es: No se tapa nada.
+    en: Nothing is covered.
+- texto:
+    es: 3.2.6, la ayuda en su sitio
+    en: 3.2.6, help in its place
+  porque:
+    es: No se habla de la ayuda.
+    en: Help is not mentioned.
+pistas:
+- es: ¿Qué trabajo hace la cabeza?
+  en: What work does the mind do?
+explicacion:
+  es: Bastaría con dejar [[lo-nuevo|pegar]] o con la huella.
+  en: Allowing [[lo-nuevo|pasting]] or a fingerprint would be enough.

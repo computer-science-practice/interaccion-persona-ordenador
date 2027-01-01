@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- operar
+enunciado:
+  es: ¿Cumple el criterio 2.2.1, sobre los límites de tiempo?
+  en: Does it meet criterion 2.2.1, on time limits?
+grupos:
+- id: si
+  nombre:
+    es: Cumple
+    en: Meets
+- id: 'no'
+  nombre:
+    es: No cumple
+    en: Fails
+elementos:
+- texto:
+    es: Una subasta en directo que acaba a las 18:00
+    en: A live auction that ends at 6 pm
+  grupo: si
+  porque:
+    es: El tiempo es parte de lo que es.
+    en: Time is part of what it is.
+- texto:
+    es: Antes de empezar se puede desactivar el límite
+    en: The limit can be turned off before starting
+  grupo: si
+  porque:
+    es: Quitar vale.
+    en: Turning off counts.
+- texto:
+    es: Un contador que se ve muy bien, pero no se puede parar
+    en: A counter that is very visible but cannot be stopped
+  grupo: 'no'
+  porque:
+    es: Verlo no da más tiempo.
+    en: Seeing it does not give more time.
+- texto:
+    es: Avisa cuando queda un minuto y se alarga pulsando una tecla, las veces que haga falta
+    en: It warns when a minute is left and is extended by pressing a key, as many times as needed
+  grupo: si
+  porque:
+    es: Alargar vale.
+    en: Extending counts.
+- texto:
+    es: La sesión se cierra a los cinco minutos sin avisar
+    en: The session closes after five minutes without warning
+  grupo: 'no'
+  porque:
+    es: Ni quitar, ni ajustar, ni alargar.
+    en: No turning off, adjusting or extending.
+pistas:
+- es: Quitar, ajustar o alargar; o que el tiempo sea lo esencial.
+  en: Turn off, adjust or extend; or time being essential.
+explicacion:
+  es: Los criterios tienen [[operar|excepciones]] con sentido.
+  en: Criteria have [[operar|exceptions]] that make sense.

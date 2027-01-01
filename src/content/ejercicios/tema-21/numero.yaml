@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- criterios
+enunciado:
+  es: En el criterio 2.4.7, ¿qué número es el del principio?
+  en: In criterion 2.4.7, which number is the principle?
+respuestas:
+  es:
+  - '2'
+  - el 2
+  - dos
+  en:
+  - '2'
+  - two
+  - the 2
+pistas:
+- es: Va de lo grande a lo pequeño.
+  en: It goes from large to small.
+explicacion:
+  es: Principio 2 (operable), pauta 4, [[criterios|criterio]] 7.
+  en: Principle 2 (operable), guideline 4, [[criterios|criterion]] 7.

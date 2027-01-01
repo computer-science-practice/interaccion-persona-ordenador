@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- operar
+enunciado:
+  es: Un diseñador quita el borde del foco "porque afea". ¿A quién deja sin saber dónde está?
+  en: A designer removes the focus outline "because it's ugly". Who is left not knowing where they are?
+opciones:
+- texto:
+    es: A nadie, porque el navegador vuelve a ponerlo él solo
+    en: Nobody, because the browser puts it back by itself
+  porque:
+    es: Si se quita, se queda sin él.
+    en: If it is removed, it is gone.
+- texto:
+    es: A quien ve la pantalla y usa teclado o pulsador
+    en: Those who see the screen and use a keyboard or switch
+  correcta: true
+  porque:
+    es: Ya no ven qué van a activar.
+    en: They can no longer see what they will activate.
+- texto:
+    es: A quien usa ratón
+    en: Mouse users
+  porque:
+    es: Ve el puntero.
+    en: They see the pointer.
+- texto:
+    es: A quien usa lector de pantalla y no ve
+    en: Those who use a screen reader and cannot see
+  porque:
+    es: A esa persona se lo dice el lector.
+    en: The reader tells them.
+pistas:
+- es: ¿Quién lo mira?
+  en: Who looks at it?
+explicacion:
+  es: Se puede rediseñar, pero [[operar|no quitar]].
+  en: It can be redesigned, but [[operar|not removed]].

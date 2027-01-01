@@ -1,0 +1,6 @@
+nombre: { es: "La norma no basta", en: "The standard is not enough" }
+tipo: regla
+definicion:
+  es: "Se puede cumplir todo y ser difícil de usar: hay que probar con personas."
+  en: "Everything can be met and still be hard to use: you have to test with people."
+relacionados: [nada-sin-nosotras]

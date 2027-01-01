@@ -1,0 +1,6 @@
+nombre: { es: "Criterios para percibir", en: "Criteria for perceiving" }
+tipo: regla
+definicion:
+  es: "Texto alternativo, subtítulos, estructura real, color acompañado, contraste y texto que crece."
+  en: "Alternative text, captions, real structure, colour accompanied, contrast and text that grows."
+relacionados: [contraste, color-nunca-solo]

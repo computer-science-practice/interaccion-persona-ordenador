@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- declaracion
+enunciado:
+  es: ¿Qué declaración de accesibilidad es más útil?
+  en: Which accessibility statement is most useful?
+opciones:
+- texto:
+    es: '"Última revisión: 2016."'
+    en: '"Last review: 2016."'
+  porque:
+    es: Se pone al día cada año.
+    en: It is updated every year.
+- texto:
+    es: '"El mapa no va con teclado; lo arreglamos en mayo. Mientras, llama."'
+    en: '"The map does not work by keyboard; we will fix it in May. Meanwhile, ring."'
+  correcta: true
+  porque:
+    es: Dice qué falla, cuándo y qué hacer.
+    en: It says what fails, when and what to do.
+- texto:
+    es: '"Esta web cumple todo."'
+    en: '"This website meets everything."'
+  porque:
+    es: Sin revisión no se sabe.
+    en: Without a review nobody knows.
+- texto:
+    es: '"Nos importa mucho la accesibilidad, que es uno de nuestros valores."'
+    en: '"We care deeply about accessibility, which is one of our values."'
+  porque:
+    es: No dice nada que se pueda comprobar.
+    en: It says nothing that can be checked.
+pistas:
+- es: ¿Con cuál sabrías qué hacer?
+  en: With which would you know what to do?
+explicacion:
+  es: '[[declaracion|Qué cumple, qué no y cómo quejarse]].'
+  en: '[[declaracion|What it meets, what it does not and how to complain]].'

@@ -1,0 +1,6 @@
+nombre: { es: "Lo nuevo de las WCAG 2.2", en: "What is new in WCAG 2.2" }
+tipo: regla
+definicion:
+  es: "Alternativa al arrastre, 24 px, foco sin tapar, ayuda en el mismo sitio, no pedir dos veces y entrar sin memoria."
+  en: "Alternative to dragging, 24 px, focus not covered, help in the same place, not asking twice and signing in without memory."
+relacionados: [donde-se-toca, gestos]

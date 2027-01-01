@@ -1,0 +1,56 @@
+tipo: test
+dificultad: baja
+conceptos:
+- operar
+enunciado:
+  es: Alguien pulsa Intro en esta pantalla. ¿Qué se activa?
+  en: Someone presses Enter on this screen. What is activated?
+figura:
+  diagrama:
+    tipo: pantalla
+    aparato: movil
+    nombre: Tu pedido|Your order
+    atras: true
+    partes:
+    - tipo: boton
+      texto: Seguir comprando|Keep shopping
+      estilo: secundario
+      ancho: 268.0
+    - tipo: boton
+      texto: Pagar|Pay
+      ancho: 268.0
+      foco: true
+    - tipo: enlace
+      texto: Vaciar la cesta|Empty the basket
+opciones:
+- texto:
+    es: Pagar
+    en: Pay
+  correcta: true
+  porque:
+    es: Lleva el borde del foco.
+    en: It has the focus outline.
+- texto:
+    es: Seguir comprando
+    en: Keep shopping
+  porque:
+    es: No tiene el foco.
+    en: It does not have the focus.
+- texto:
+    es: Nada
+    en: Nothing
+  porque:
+    es: Hay un control con foco.
+    en: One control has the focus.
+- texto:
+    es: Vaciar la cesta
+    en: Empty the basket
+  porque:
+    es: Tampoco.
+    en: Nor does this.
+pistas:
+- es: Busca el borde doble.
+  en: Look for the double outline.
+explicacion:
+  es: Sin [[operar|borde]], habría que adivinarlo.
+  en: Without the [[operar|outline]], you would have to guess.

@@ -1,0 +1,76 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- criterios
+- percibir
+- operar
+- entender
+- robusto
+enunciado:
+  es: Elige la pantalla "Pedir cita" (elegir día, hora y confirmar). Escribe ocho requisitos concretos
+    para quien la va a programar, con el número de su criterio.
+  en: Take the "Book an appointment" screen (choose day, time and confirm). Write eight specific requirements
+    for whoever will program it, with the number of their criterion.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 250
+criterios:
+- es: Son ocho y se pueden comprobar
+  en: There are eight and they can be checked
+- es: Los números corresponden
+  en: The numbers match
+- es: Hay de los cuatro principios
+  en: All four principles appear
+- es: Hablan de esta pantalla, no en general
+  en: They are about this screen, not general
+ejemplo:
+  es: '1. El calendario se recorre con las flechas y se elige con Intro (2.1.1), y se sale con Escape
+    (2.1.2).
+
+    2. El día elegido se marca con un borde y la palabra "Elegido", no solo con color (1.4.1).
+
+    3. Cada hora mide 44 px; nunca menos de 24 (2.5.8).
+
+    4. El lector dice "Martes 4, 3 huecos, botón" y, al elegirlo, "pulsado" (4.1.2).
+
+    5. Al elegir un día no se cambia de página: las horas salen debajo (3.2.2) y el lector oye "3 horas
+    libres" sin que se mueva el foco (4.1.3).
+
+    6. El foco se ve siempre, con un borde de 3 px, y la barra de "Confirmar" no lo tapa (2.4.7 y 2.4.11).
+
+    7. Si alguien coge la hora antes, el mensaje dice cuál y ofrece las dos más cercanas (3.3.1 y 3.3.3).
+
+    8. Las horas ocupadas se leen: texto gris oscuro, con 4,5:1 (1.4.3), y la palabra "Ocupada".
+
+    Además, la pantalla no caduca. Si hubiera que soltar la hora a los diez minutos, avisa y se alarga
+    con un toque (2.2.1).'
+  en: '1. You move around the calendar with the arrows and choose with Enter (2.1.1), and leave with Escape
+    (2.1.2).
+
+    2. The chosen day is marked with an outline and the word "Chosen", not just with colour (1.4.1).
+
+    3. Each time slot measures 44 px; never less than 24 (2.5.8).
+
+    4. The reader says "Tuesday 4, 3 slots, button" and, when chosen, "pressed" (4.1.2).
+
+    5. Choosing a day does not change the page: the times appear below (3.2.2) and the reader hears "3
+    free times" without the focus moving (4.1.3).
+
+    6. The focus is always visible, with a 3 px outline, and the "Confirm" bar does not cover it (2.4.7
+    and 2.4.11).
+
+    7. If someone takes the time first, the message says which one and offers the two nearest (3.3.1 and
+    3.3.3).
+
+    8. Taken times can be read: dark grey text, with 4.5:1 (1.4.3), and the word "Taken".
+
+    In addition, the screen does not expire. If the slot had to be released after ten minutes, it warns
+    and is extended with one touch (2.2.1).'
+pistas:
+- es: Recorre la pantalla con teclado, con lector, con el dedo y cuando algo falla.
+  en: Go through the screen with a keyboard, with a reader, with a finger and when something fails.
+explicacion:
+  es: Cada frase se puede comprobar con un sí o un no.
+  en: Each sentence can be checked with a yes or a no.

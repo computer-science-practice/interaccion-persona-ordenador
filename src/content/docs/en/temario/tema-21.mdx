@@ -1,0 +1,216 @@
+---
+title: 'Topic 21. Accessibility standards'
+description: 'The WCAG from the inside: four principles, three levels and the most commonly failed criteria, and what the laws in Spain and Europe require.'
+sidebar:
+  label: '21. Accessibility standards'
+  order: 21
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+"Make it accessible" cannot be checked. "Text has a contrast of at least 4.5 to 1" can. A standard turns a good intention into a list of things that are met or not met.
+
+## The WCAG
+
+<Explica concepto="wcag">
+
+
+The **WCAG** (Web Content Accessibility Guidelines) are written by the **W3C**, the organisation that makes the web's standards. Three versions are in use:
+
+| Version | Year | What it adds |
+|---|---|---|
+| 2.0 | 2008 | The base |
+| 2.1 | 2018 | Mobile, low vision, understanding |
+| 2.2 | 2023 | More for the keyboard, the finger and memory |
+
+Each version **adds** criteria and leaves the earlier ones as they were. Only one was removed, 4.1.1, which was no longer useful. That is why whoever meets 2.2 also meets 2.1 and 2.0.
+
+
+</Explica>
+
+<Explica concepto="cuatro-principios">
+
+
+Everything hangs from four principles:
+
+1. **Perceivable**: the information arrives through some sense the person has.
+2. **Operable**: it can be handled with whatever each person uses.
+3. **Understandable**: what it says and what it does are understood.
+4. **Robust**: it works with different browsers and assistive products.
+
+If one fails, the other three are no use: a button that can be seen, is understood and is well made, but cannot be reached with the keyboard, cannot be used.
+
+
+</Explica>
+
+<Explica concepto="criterios">
+
+
+Each principle has **guidelines** (13 in all) and each guideline, **success criteria**: sentences that are either met or not. The number says it all: **1.4.3** is principle 1, guideline 4, criterion 3.
+
+Version 2.2 has 86 criteria. You do not learn them by heart: you look them up. Here are the ones that come up most.
+
+
+</Explica>
+
+<Explica concepto="niveles">
+
+
+Each criterion has a level:
+
+- **A**: the minimum. If it fails, some people cannot do anything.
+- **AA**: what the laws ask for.
+- **AAA**: the best. The W3C warns that it cannot always be met in full.
+
+Levels **add up**: AA means all the A ones (31) and all the AA ones (24), 55 in total.
+
+
+</Explica>
+
+## The ones that come up most
+
+<Explica concepto="percibir">
+
+
+| Criterion | Level | What it asks for |
+|---|---|---|
+| 1.1.1 | A | Meaningful images have **alternative text** |
+| 1.2.2 | A | Recorded videos have **captions** |
+| 1.3.1 | A | Headings, lists and labels **really are** so inside, not only in looks |
+| 1.4.1 | A | Colour **does not go alone** |
+| 1.4.3 | AA | Text contrast: **4.5:1**, or 3:1 if large |
+| 1.4.4 | AA | Text grows to **200%** without losing anything |
+| 1.4.10 | AA | At 320 px wide there is no need to scroll **in two directions** |
+| 1.4.11 | AA | Field borders and necessary icons: **3:1** |
+
+
+</Explica>
+
+<Explica concepto="operar">
+
+
+| Criterion | Level | What it asks for |
+|---|---|---|
+| 2.1.1 | A | Everything can be done **with the keyboard** |
+| 2.1.2 | A | The keyboard does not get **trapped**: you can leave everywhere |
+| 2.2.1 | A | A time limit can be **turned off, adjusted or extended** |
+| 2.4.3 | A | The order when pressing Tab **makes sense** |
+| 2.4.4 | A | You know where each **link** leads |
+| 2.4.7 | AA | You can **see where** the focus **is** |
+| 2.5.3 | A | The internal name contains the **visible text** |
+| 2.5.8 | AA | Whatever you touch measures at least **24 × 24 px**, or is well spaced |
+
+The **focus** is where the keyboard is: what would be activated by pressing Enter. It is marked with an outline, and removing it "because it's ugly" leaves many people in the dark.
+
+<Diagrama nombre="tema-21/foco" />
+
+
+</Explica>
+
+<Explica concepto="entender">
+
+
+| Criterion | Level | What it asks for |
+|---|---|---|
+| 3.1.1 | A | The page says what **language** it is in, so that the reader reads it properly |
+| 3.2.2 | A | Choosing an option **does not change page** without warning |
+| 3.3.1 | A | The error says **which field** and **what is wrong**, in text |
+| 3.3.2 | A | Each field has its **label** |
+| 3.3.3 | AA | And it says **how to fix it**, if that is known |
+
+
+</Explica>
+
+<Explica concepto="robusto">
+
+
+| Criterion | Level | What it asks for |
+|---|---|---|
+| 4.1.2 | A | Each control has a **name, type and state** the reader can read |
+| 4.1.3 | AA | A notice such as "Saved" **is announced** without moving the focus |
+
+It is what Iria heard in [[como-lee-un-lector|topic 20]].
+
+
+</Explica>
+
+<Explica concepto="lo-nuevo">
+
+
+Version 2.2 brought nine criteria. Six are A or AA:
+
+- **2.4.11**: a fixed bar does not **completely cover** what has the focus.
+- **2.5.7**: whatever is dragged can also be done **without dragging**.
+- **2.5.8**: the 24 px.
+- **3.2.6**: **help** always in the same place.
+- **3.3.7**: not asking for the same thing **twice** in the same process.
+- **3.3.8**: signing in **without a memory test**: the password can be pasted or there is another way.
+
+
+</Explica>
+
+<Explica concepto="conformidad">
+
+
+A page **conforms** to a level if it meets all its criteria, **as a whole**: "all except the menu" does not count. And if it is part of a process, **the whole process** conforms: a shop where everything is fine except the payment does not conform.
+
+
+</Explica>
+
+## The laws
+
+<Explica concepto="norma-europea">
+
+
+European laws do not copy the WCAG: they rely on a European standard, **EN 301 549**, which includes them and adds programs, apps, documents and devices. The 2026 version takes in WCAG 2.2; the earlier ones, 2.1. In practice, the target is **WCAG, level AA**.
+
+
+</Explica>
+
+<Explica concepto="ley-publica">
+
+
+In Spain, **Real Decreto 1112/2018** binds the **public sector**: ministries, regions, town halls, health centres, the courts. It covers websites **and apps**, including documents for download. The Valdeloma app comes under it. It requires accessibility to be reviewed **when designing**, before publishing and from time to time.
+
+
+</Explica>
+
+<Explica concepto="ley-empresas">
+
+
+**Ley 11/2023** brings the European accessibility directive into Spanish law and also binds **companies**, since 28 June 2025: online shops, banks, e-books, telephony, travel tickets, computers, phones and cash machines. **Microenterprises that provide services** (fewer than 10 people and up to 2 million euros a year) are exempt.
+
+
+</Explica>
+
+<Explica concepto="declaracion">
+
+
+A public website in Spain has a link, **"Accesibilidad"** (accessibility), on all its pages. It leads to the **accessibility statement**: what it meets, what it does not and why, and how to complain. It is updated at least **once a year**. If someone asks for information in a format they can use, there are **20 working days** to reply.
+
+A statement that says "fully compliant" without a review is worse than one that admits three faults.
+
+
+</Explica>
+
+<Explica concepto="carga-desproporcionada">
+
+
+The law allows an exception: when making something accessible would be a **disproportionate burden**. That does not mean "we had no time". It has to be **justified**, it applies only to that content, and the rest is made accessible.
+
+
+</Explica>
+
+<Explica concepto="norma-no-basta">
+
+
+Meeting the standard is the **floor**. A website can meet everything and be a muddle: text that is correct but endless, twenty presses of Tab to the button. And alternative text can be there and be useless: "image1.jpg". That is why afterwards you test with people.
+
+
+</Explica>
+
+## Practice
+
+- Look for the accessibility link on your town hall's website. How old is the statement?
+- Choose a criterion from 2.4 and check whether the website you use most meets it.

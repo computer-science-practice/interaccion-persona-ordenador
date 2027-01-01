@@ -1,0 +1,7 @@
+nombre: { es: "Criterios para operar", en: "Criteria for operating" }
+tipo: regla
+definicion:
+  es: "Todo con teclado, sin quedar atrapado, con el foco a la vista y tiempo suficiente."
+  en: "Everything by keyboard, without getting trapped, with visible focus and enough time."
+alias: { es: ["foco"], en: ["focus"] }
+relacionados: [movimiento, pixel-de-css]

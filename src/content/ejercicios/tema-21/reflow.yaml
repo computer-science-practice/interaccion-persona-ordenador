@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- percibir
+enunciado:
+  es: Una tabla de horarios se hace más grande que la pantalla de 320 px y hay que mover la página a los
+    lados y arriba y abajo para leer un párrafo normal. ¿Qué se incumple?
+  en: A timetable becomes larger than the 320 px screen, and you have to scroll the page sideways and
+    up and down to read a normal paragraph. What is failed?
+opciones:
+- texto:
+    es: 2.1.1, porque para moverse hacia los lados hace falta un ratón
+    en: 2.1.1, because scrolling sideways needs a mouse
+  porque:
+    es: Se puede con las flechas.
+    en: It can be done with the arrows.
+- texto:
+    es: '1.4.10: el párrafo tendría que caber a lo ancho'
+    en: '1.4.10: the paragraph should fit the width'
+  correcta: true
+  porque:
+    es: La tabla puede moverse en su recuadro; el texto, no.
+    en: The table may scroll in its own box; the text may not.
+- texto:
+    es: Nada, porque las tablas son una excepción
+    en: Nothing, because tables are an exception
+  porque:
+    es: La excepción es para la tabla, no para el resto.
+    en: The exception is for the table, not the rest.
+- texto:
+    es: 1.4.3, contraste
+    en: 1.4.3, contrast
+  porque:
+    es: No es de color.
+    en: It is not about colour.
+pistas:
+- es: ¿En cuántas direcciones se lee el párrafo?
+  en: In how many directions is the paragraph read?
+explicacion:
+  es: Lo ancho se queda [[percibir|en su recuadro]].
+  en: What is wide stays [[percibir|in its own box]].

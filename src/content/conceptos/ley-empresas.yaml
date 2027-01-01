@@ -1,0 +1,6 @@
+nombre: { es: "Ley 11/2023", en: "Ley 11/2023" }
+tipo: ley
+definicion:
+  es: "Lleva la obligación a tiendas en internet, bancos y otros productos y servicios desde el 28 de junio de 2025."
+  en: "Extends the obligation to online shops, banks and other products and services from 28 June 2025."
+relacionados: [norma-europea, carga-desproporcionada]

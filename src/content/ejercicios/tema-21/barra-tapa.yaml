@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- lo-nuevo
+- operar
+enunciado:
+  es: Una web tiene una barra fija de 120 px abajo. Al pulsar Tab, el foco llega a un enlace que queda
+    entero detrás de la barra. ¿Qué criterio se incumple?
+  en: A website has a fixed 120 px bar at the bottom. On pressing Tab, the focus reaches a link that is
+    entirely behind the bar. Which criterion is failed?
+opciones:
+- texto:
+    es: 2.5.8, tamaño
+    en: 2.5.8, size
+  porque:
+    es: No se habla de su tamaño.
+    en: Its size is not mentioned.
+- texto:
+    es: 2.4.11, el foco no queda tapado del todo
+    en: 2.4.11, focus is not completely covered
+  correcta: true
+  porque:
+    es: La barra lo esconde entero.
+    en: The bar hides it entirely.
+- texto:
+    es: 'Ninguno: el foco existe'
+    en: 'None: the focus exists'
+  porque:
+    es: Existe, pero no se ve.
+    en: It exists, but cannot be seen.
+- texto:
+    es: 1.4.4, que el texto pueda crecer al doble de su tamaño
+    en: 1.4.4, text growing to twice its size
+  porque:
+    es: No se ha agrandado nada.
+    en: Nothing has been enlarged.
+pistas:
+- es: ¿Dónde está el foco y quién lo esconde?
+  en: Where is the focus and what is hiding it?
+explicacion:
+  es: Basta con que la página [[lo-nuevo|suba]] lo justo.
+  en: It is enough for the page to [[lo-nuevo|scroll up]] a little.

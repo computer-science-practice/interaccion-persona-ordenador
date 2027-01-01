@@ -1,0 +1,6 @@
+nombre: { es: "Declaración de accesibilidad", en: "Accessibility statement" }
+tipo: definicion
+definicion:
+  es: "Página que dice qué se cumple, qué no y cómo quejarse. Se revisa al menos cada año."
+  en: "A page saying what is met, what is not and how to complain. It is reviewed at least every year."
+relacionados: [ley-publica]

@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- criterios
+- niveles
+enunciado:
+  es: Ordena los pasos para saber si un fallo es obligatorio arreglarlo en una web pública.
+  en: Put in order the steps to find out whether a public website is obliged to fix a fault.
+pasos:
+- es: Describir el fallo con palabras sencillas
+  en: Describe the fault in simple words
+- es: Buscar qué criterio trata de eso
+  en: Find which criterion deals with it
+- es: Leer el texto del criterio y sus excepciones
+  en: Read the criterion's text and its exceptions
+- es: Mirar su nivel
+  en: Look at its level
+- es: Si es A o AA, hay que arreglarlo
+  en: If it is A or AA, it has to be fixed
+pistas:
+- es: El nivel se mira cuando ya se sabe el criterio.
+  en: You look at the level once you know the criterion.
+explicacion:
+  es: 'Casi todos los [[criterios|criterios]] tienen excepciones: se leen antes de acusar.'
+  en: 'Almost all [[criterios|criteria]] have exceptions: read them before accusing.'

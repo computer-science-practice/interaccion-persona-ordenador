@@ -1,0 +1,73 @@
+tipo: encontrar-fallos
+dificultad: media
+conceptos:
+- entender
+- percibir
+enunciado:
+  es: Un formulario. Señala los dos elementos que incumplen un criterio.
+  en: A form. Mark the two elements that fail a criterion.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Regístrate|Sign up
+  atras: true
+  fallos: true
+  partes:
+  - tipo: campo
+    id: cor
+    etiqueta: Correo|Email
+    valor: iria@
+    error: Falta lo que va después de la @|The part after @ is missing
+  - tipo: campo
+    id: tel
+    ejemplo: Teléfono|Phone
+  - tipo: campo
+    id: cod
+    etiqueta: Código postal|Postcode
+    valor: '4600'
+    error: Error 12|Error 12
+  - tipo: casilla
+    id: con
+    texto: He leído las condiciones|I have read the terms
+  - tipo: boton
+    id: env
+    texto: Crear la cuenta|Create account
+    ancho: 268.0
+problemas:
+- id: etiqueta
+  texto:
+    es: No tiene etiqueta fuera del campo (3.3.2)
+    en: It has no label outside the field (3.3.2)
+- id: error
+  texto:
+    es: El error no dice qué pasa (3.3.1)
+    en: The error does not say what is wrong (3.3.1)
+elementos:
+- id: tel
+  problema: etiqueta
+  porque:
+    es: Al escribir, el ejemplo desaparece.
+    en: When you type, the example disappears.
+- id: cod
+  problema: error
+  porque:
+    es: '"El código postal tiene 5 cifras y has puesto 4".'
+    en: '"A postcode has 5 digits and you typed 4".'
+- id: cor
+  porque:
+    es: Dice qué falta.
+    en: It says what is missing.
+- id: con
+  porque:
+    es: Tiene su texto al lado.
+    en: It has its text next to it.
+- id: env
+  porque:
+    es: Dice lo que hace.
+    en: It says what it does.
+pistas:
+- es: Uno pierde el nombre; otro habla en clave.
+  en: One loses its name; the other speaks in code.
+explicacion:
+  es: 'Los dos son de nivel [[entender|A]]: lo mínimo.'
+  en: 'Both are level [[entender|A]]: the minimum.'

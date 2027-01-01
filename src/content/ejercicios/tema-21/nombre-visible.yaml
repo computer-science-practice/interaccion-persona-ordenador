@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- operar
+enunciado:
+  es: Un botón enseña "Buscar", pero por dentro se llama "Lupa". ¿Qué criterio incumple?
+  en: A button shows "Search", but internally it is called "Magnifier". Which criterion does it fail?
+opciones:
+- texto:
+    es: 3.1.1, idioma
+    en: 3.1.1, language
+  porque:
+    es: Los dos están en español.
+    en: Both are in the same language.
+- texto:
+    es: 1.4.3, contraste
+    en: 1.4.3, contrast
+  porque:
+    es: No se habla de colores.
+    en: Colours are not mentioned.
+- texto:
+    es: Ninguno, porque por dentro el botón ya tiene un nombre
+    en: None, because internally the button already has a name
+  porque:
+    es: Tiene, pero no coincide.
+    en: It has one, but it does not match.
+- texto:
+    es: 2.5.3, el nombre contiene el texto que se ve
+    en: 2.5.3, the name contains the visible text
+  correcta: true
+  porque:
+    es: Quien dice "Pulsa Buscar" no lo encuentra.
+    en: Whoever says "Press Search" does not find it.
+pistas:
+- es: ¿Qué dirá quien maneja el móvil con la voz?
+  en: What will someone controlling the phone by voice say?
+explicacion:
+  es: Lo que [[operar|se ve]] y lo que se oye tienen que ser lo mismo.
+  en: What is [[operar|seen]] and what is heard have to be the same.

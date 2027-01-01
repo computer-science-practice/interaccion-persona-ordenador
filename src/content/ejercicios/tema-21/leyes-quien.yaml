@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- ley-publica
+- ley-empresas
+enunciado:
+  es: ¿Qué norma española obliga a cada uno?
+  en: Which Spanish law binds each one?
+grupos:
+- id: pu
+  nombre:
+    es: Real Decreto 1112/2018
+    en: Real Decreto 1112/2018
+- id: em
+  nombre:
+    es: Ley 11/2023
+    en: Ley 11/2023
+elementos:
+- texto:
+    es: Una tienda de ropa por internet con 50 empleados
+    en: An online clothes shop with 50 staff
+  grupo: em
+  porque:
+    es: Comercio electrónico.
+    en: E-commerce.
+- texto:
+    es: La aplicación de un banco
+    en: A bank's app
+  grupo: em
+  porque:
+    es: Servicios bancarios.
+    en: Banking services.
+- texto:
+    es: Un libro electrónico
+    en: An e-book
+  grupo: em
+  porque:
+    es: Está en la lista.
+    en: It is on the list.
+- texto:
+    es: La web de un ayuntamiento
+    en: A town hall's website
+  grupo: pu
+  porque:
+    es: Sector público.
+    en: Public sector.
+- texto:
+    es: La aplicación de un centro de salud público
+    en: A public health centre's app
+  grupo: pu
+  porque:
+    es: También las aplicaciones.
+    en: Apps too.
+pistas:
+- es: ¿Es de todos o es una empresa?
+  en: Is it public or a company?
+explicacion:
+  es: Entre las dos cubren [[ley-empresas|casi todo lo de cada día]].
+  en: Between them they cover [[ley-empresas|almost everything everyday]].

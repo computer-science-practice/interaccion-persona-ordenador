@@ -1,0 +1,29 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- entender
+enunciado:
+  es: 'Un formulario dice: "Fecha no válida". La persona ha escrito "31/4". Escribe un mensaje que cumpla
+    3.3.1 y 3.3.3.'
+  en: 'A form says: "Invalid date". The person typed "31/4". Write a message that meets 3.3.1 and 3.3.3.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 8
+  max: 35
+criterios:
+- es: Dice qué campo es
+  en: Says which field it is
+- es: Dice qué pasa
+  en: Says what is wrong
+- es: Dice cómo arreglarlo
+  en: Says how to fix it
+ejemplo:
+  es: '"Fecha de la cita: abril tiene 30 días. ¿Querías decir el 30/4 o el 1/5?"'
+  en: '"Appointment date: April has 30 days. Did you mean 30/4 or 1/5?"'
+pistas:
+- es: ¿Cuántos días tiene abril?
+  en: How many days are there in April?
+explicacion:
+  es: Da dos salidas probables en lugar de una regla.
+  en: It gives two likely ways out instead of a rule.

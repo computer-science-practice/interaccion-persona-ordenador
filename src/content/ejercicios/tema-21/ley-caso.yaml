@@ -1,0 +1,63 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- ley-publica
+- ley-empresas
+enunciado:
+  es: ¿Qué obliga a cada caso?
+  en: What binds each case?
+grupos:
+- id: pu
+  nombre:
+    es: Real Decreto 1112/2018
+    en: Real Decreto 1112/2018
+- id: em
+  nombre:
+    es: Ley 11/2023
+    en: Ley 11/2023
+- id: ni
+  nombre:
+    es: Ninguna de las dos
+    en: Neither
+elementos:
+- texto:
+    es: Los impresos en PDF que se descargan de un ministerio
+    en: PDF forms downloaded from a ministry
+  grupo: pu
+  porque:
+    es: Los documentos entran.
+    en: Documents are included.
+- texto:
+    es: Una web que vende billetes de autobús entre ciudades, con 200 empleados
+    en: A website selling intercity bus tickets, with 200 staff
+  grupo: em
+  porque:
+    es: Transporte y comercio electrónico.
+    en: Transport and e-commerce.
+- texto:
+    es: Un cajero automático nuevo
+    en: A new cash machine
+  grupo: em
+  porque:
+    es: Está en la lista de productos.
+    en: It is on the product list.
+- texto:
+    es: El blog personal de una vecina sobre setas
+    en: A neighbour's personal blog about mushrooms
+  grupo: ni
+  porque:
+    es: Ni pública ni vende nada.
+    en: Neither public nor selling anything.
+- texto:
+    es: La aplicación de la universidad pública de tu provincia
+    en: Your province's public university app
+  grupo: pu
+  porque:
+    es: Sector público.
+    en: Public sector.
+pistas:
+- es: ¿Pública, empresa de la lista o particular?
+  en: Public, a listed company or private?
+explicacion:
+  es: Aunque no obligue, el blog [[norma-no-basta|puede hacerlo bien]].
+  en: Even if not obliged, the blog [[norma-no-basta|can do it well]].

@@ -1,0 +1,32 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- percibir
+enunciado:
+  es: 'En la web del centro de salud hay una foto: la puerta de entrada, con una rampa a la izquierda.
+    Escribe su texto alternativo y di qué has dejado fuera.'
+  en: 'On the health centre''s website there is a photo: the front door, with a ramp on the left. Write
+    its alternative text and say what you left out.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 12
+  max: 50
+criterios:
+- es: Dice lo que le sirve a quien va a ir
+  en: Says what is useful to someone going there
+- es: Es corto
+  en: It is short
+- es: No empieza por "Imagen de"
+  en: It does not start with "Image of"
+ejemplo:
+  es: '"Entrada del centro, en la calle Mayor, con rampa a la izquierda de la puerta." Dejo fuera el color
+    de la fachada y el cielo.'
+  en: '"The centre''s entrance, in the high street, with a ramp to the left of the door." I leave out
+    the colour of the front and the sky.'
+pistas:
+- es: ¿Para qué está ahí la foto?
+  en: What is the photo there for?
+explicacion:
+  es: La rampa es justo el dato que alguien puede necesitar.
+  en: The ramp is exactly the information someone may need.
