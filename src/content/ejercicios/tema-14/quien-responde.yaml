@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- decir-que-no
+enunciado:
+  es: '"Yo solo dibujo lo que me piden." ¿Cuál es la mejor respuesta?'
+  en: '"I only draw what I am asked to." Which is the best answer?'
+opciones:
+- texto:
+    es: Hay que marcharse de la empresa a la primera petición
+    en: You should leave the company at the first request
+  porque:
+    es: Antes se puede hablar.
+    en: You can talk first.
+- texto:
+    es: Hay que hacerlo mal a propósito, para que no funcione
+    en: You should do it badly on purpose, so that it does not work
+  porque:
+    es: Engaña a otra persona.
+    en: It deceives someone else.
+- texto:
+    es: Quien dibuja sabe el efecto, y puede avisar y proponer
+    en: Whoever draws knows the effect, and can warn and suggest
+  correcta: true
+  porque:
+    es: Es parte del trabajo.
+    en: It is part of the job.
+- texto:
+    es: 'Es verdad: solo responde quien manda'
+    en: 'True: only the boss is responsible'
+  porque:
+    es: Responde más, pero no solo.
+    en: More so, but not alone.
+pistas:
+- es: ¿Quién entiende mejor lo que hará la gente?
+  en: Who best understands what people will do?
+explicacion:
+  es: '[[decir-que-no|Explicar, proponer y dejarlo por escrito]].'
+  en: '[[decir-que-no|Explain, suggest and put it in writing]].'

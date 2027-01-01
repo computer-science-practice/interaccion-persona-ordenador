@@ -29,7 +29,7 @@ Versión condensada de cada tema, pensada para repasar.
 11. [Textos y formularios](tema-11/)
 12. [Menús, navegación y búsqueda](tema-12/)
 13. [Diseñar para móvil y para cualquier pantalla](tema-13/)
-14. Diseño honesto: los patrones engañosos
+14. [Diseño honesto: los patrones engañosos](tema-14/)
 
 ## Diseñar con las personas
 

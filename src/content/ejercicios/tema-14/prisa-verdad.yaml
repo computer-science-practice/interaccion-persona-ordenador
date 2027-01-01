@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- prisa-falsa
+enunciado:
+  es: Una web dice "Quedan 2 plazas" y es verdad. ¿Es un patrón engañoso?
+  en: A website says "2 places left" and it is true. Is it a deceptive pattern?
+opciones:
+- texto:
+    es: 'Sí: no se debe decir nunca cuántas quedan'
+    en: 'Yes: you should never say how many are left'
+  porque:
+    es: Ocultarlo sería peor.
+    en: Hiding it would be worse.
+- texto:
+    es: 'No: es información útil para decidir'
+    en: 'No: it is useful information for deciding'
+  correcta: true
+  porque:
+    es: Y no cambia al recargar.
+    en: And it does not change on reloading.
+- texto:
+    es: Sí, porque mete prisa
+    en: Yes, because it creates urgency
+  porque:
+    es: La prisa es real.
+    en: The urgency is real.
+- texto:
+    es: Solo si está en rojo
+    en: Only if it is in red
+  porque:
+    es: El color no lo hace mentira.
+    en: Colour does not make it a lie.
+pistas:
+- es: ¿Le ayuda saberlo a quien lo lee?
+  en: Does knowing it help the reader?
+explicacion:
+  es: Lo malo es la [[prisa-falsa|prisa falsa]], no la información.
+  en: What is wrong is [[prisa-falsa|false urgency]], not information.

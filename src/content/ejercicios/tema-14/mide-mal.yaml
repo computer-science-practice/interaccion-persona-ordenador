@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- diseno-honesto
+enunciado:
+  es: Con la casilla del seguro ya marcada, lo contrata el 40%; sin marcar, el 6%. ¿Qué dice ese dato?
+  en: With the insurance box pre-ticked, 40% take it out; unticked, 6%. What does that data say?
+opciones:
+- texto:
+    es: Que marcarla ayuda a la gente a decidir mejor sobre sus viajes
+    en: That ticking it helps people decide better about their trips
+  porque:
+    es: 'No deciden: no lo ven.'
+    en: 'They do not decide: they do not see it.'
+- texto:
+    es: Que hay que marcar más casillas
+    en: That more boxes should be ticked
+  porque:
+    es: Más engaño.
+    en: More deceit.
+- texto:
+    es: Que el seguro es muy bueno
+    en: That the insurance is very good
+  porque:
+    es: No habla del seguro.
+    en: It says nothing about the insurance.
+- texto:
+    es: Que a la mayoría del 40% no le interesaba
+    en: That most of the 40% did not want it
+  correcta: true
+  porque:
+    es: Solo el 6% lo pide.
+    en: Only 6% ask for it.
+pistas:
+- es: ¿Qué cambia entre los dos casos?
+  en: What changes between the two cases?
+explicacion:
+  es: La diferencia, 34 de cada 100, mide el [[casilla-ya-marcada|engaño]], no el interés.
+  en: The difference, 34 in every 100, measures the [[casilla-ya-marcada|deceit]], not the interest.

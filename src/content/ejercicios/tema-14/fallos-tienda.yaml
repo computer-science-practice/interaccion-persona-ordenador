@@ -1,0 +1,80 @@
+tipo: encontrar-fallos
+dificultad: media
+conceptos:
+- prisa-falsa
+- culpa-al-rechazar
+- coste-escondido
+enunciado:
+  es: En esta tienda hay siempre muchas lámparas y el envío cuesta 8 €, aunque aquí no se dice. Señala
+    los tres elementos con un engaño.
+  en: This shop always has plenty of lamps and delivery costs €8, although it is not stated here. Mark
+    the three elements with a deceit.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Lámpara|Lamp
+  atras: true
+  fallos: true
+  partes:
+  - tipo: imagen
+    id: fot
+    texto: Lámpara verde|Green lamp
+    alto: 70.0
+  - tipo: mensaje
+    id: pri
+    texto: ¡Última unidad! Quedan 04:59|Last one! 04:59 left
+    estilo: aviso
+  - tipo: texto
+    id: pre
+    texto: 'Precio final: 20 €|Final price: €20'
+    negrita: true
+  - tipo: boton
+    id: ok
+    texto: Comprar por 20 €|Buy for €20
+    ancho: 268.0
+  - tipo: enlace
+    id: 'no'
+    texto: No, me da igual vivir a oscuras|No, I don't mind living in the dark
+problemas:
+- id: falso
+  texto:
+    es: Mete una prisa que no es verdad
+    en: It creates urgency that is not true
+- id: coste
+  texto:
+    es: Esconde un coste
+    en: It hides a cost
+- id: culpa
+  texto:
+    es: Hace sentir mal a quien lo elige
+    en: It makes whoever chooses it feel bad
+elementos:
+- id: pri
+  problema: falso
+  porque:
+    es: 'Hay muchas: ni es la última ni se acaba el tiempo.'
+    en: 'There are plenty: it is not the last and time is not running out.'
+- id: pre
+  problema: coste
+  porque:
+    es: Con el envío son 28.
+    en: With delivery it is 28.
+- id: 'no'
+  problema: culpa
+  porque:
+    es: '"No, gracias" bastaba.'
+    en: '"No, thanks" was enough.'
+- id: fot
+  porque:
+    es: Enseña lo que se vende.
+    en: It shows what is for sale.
+- id: ok
+  porque:
+    es: Dice que se compra y por cuánto; lo que falla es la cifra de arriba.
+    en: It says you are buying and for how much; what is wrong is the figure above.
+pistas:
+- es: Compara lo que dice la pantalla con lo que dice el enunciado.
+  en: Compare what the screen says with what the text says.
+explicacion:
+  es: Tres engaños en seis líneas, y ninguno es un [[patrones-enganosos|descuido]].
+  en: Three deceits in six lines, and none is an [[patrones-enganosos|oversight]].

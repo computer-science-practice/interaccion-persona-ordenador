@@ -1,0 +1,56 @@
+tipo: test
+dificultad: media
+conceptos:
+- salida-dificil
+- diseno-honesto
+enunciado:
+  es: ¿Qué dato falta en esta pantalla para que la oferta sea honesta?
+  en: What information is missing from this screen for the offer to be honest?
+figura:
+  diagrama:
+    tipo: pantalla
+    aparato: movil
+    nombre: Gimnasia en casa|Home workouts
+    partes:
+    - tipo: titulo
+      texto: Un mes gratis|One month free
+    - tipo: texto
+      texto: Más de 300 clases con música.|Over 300 classes with music.
+    - tipo: campo
+      etiqueta: Número de la tarjeta|Card number
+    - tipo: boton
+      texto: Empezar gratis|Start for free
+      ancho: 268.0
+opciones:
+- texto:
+    es: Cuántas personas se han apuntado ya este mes
+    en: How many people have already joined this month
+  porque:
+    es: No cambia la decisión.
+    en: It does not change the decision.
+- texto:
+    es: El nombre de quien da las clases
+    en: The name of whoever gives the classes
+  porque:
+    es: Estaría bien, pero no es el engaño.
+    en: Nice to have, but that is not the deceit.
+- texto:
+    es: Cuánto costará después y cuándo se cobra
+    en: How much it will cost afterwards and when it is charged
+  correcta: true
+  porque:
+    es: Si piden la tarjeta, es por algo.
+    en: If they ask for the card, there is a reason.
+- texto:
+    es: La marca de la tarjeta
+    en: The card's brand
+  porque:
+    es: La sabe la persona.
+    en: The person knows it.
+pistas:
+- es: ¿Para qué quieren una tarjeta si es gratis?
+  en: Why do they want a card if it is free?
+explicacion:
+  es: '"Después, 12 € al mes. Te avisaremos tres días antes": [[diseno-honesto|honesto]] y en una línea.'
+  en: '"After that, €12 a month. We will warn you three days before": [[diseno-honesto|honest]] and in
+    one line.'

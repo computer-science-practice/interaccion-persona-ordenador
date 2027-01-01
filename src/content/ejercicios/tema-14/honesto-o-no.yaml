@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- diseno-honesto
+- persuadir-o-enganar
+enunciado:
+  es: ¿Es honesto cada diseño?
+  en: Is each design honest?
+grupos:
+- id: si
+  nombre:
+    es: Honesto
+    en: Honest
+- id: 'no'
+  nombre:
+    es: Engañoso
+    en: Deceptive
+elementos:
+- texto:
+    es: '"Si pagas el año entero, te sale un 15% más barato"'
+    en: '"If you pay for the whole year, it is 15% cheaper"'
+  grupo: si
+  porque:
+    es: Verdad, y se puede no hacer.
+    en: True, and you can choose not to.
+- texto:
+    es: '"Tu prueba acaba el viernes. Después, 9 € al mes" con un botón para anular'
+    en: '"Your trial ends on Friday. After that, €9 a month" with a button to cancel'
+  grupo: si
+  porque:
+    es: Avisa antes y deja salir.
+    en: It warns beforehand and lets you out.
+- texto:
+    es: Una cuenta atrás que vuelve a 10:00 al recargar
+    en: A countdown that goes back to 10:00 on reloading
+  grupo: 'no'
+  porque:
+    es: Es mentira.
+    en: It is a lie.
+- texto:
+    es: El precio sin impuestos, hasta el último paso
+    en: The price without tax, until the last step
+  grupo: 'no'
+  porque:
+    es: Esconde el coste.
+    en: It hides the cost.
+- texto:
+    es: Opiniones escritas por la propia tienda
+    en: Reviews written by the shop itself
+  grupo: 'no'
+  porque:
+    es: Parecen de clientes.
+    en: They look like customers' reviews.
+pistas:
+- es: ¿Lo sabe y puede decir que no?
+  en: Do they know and can they say no?
+explicacion:
+  es: El [[diseno-honesto|diseño honesto]] también vende.
+  en: '[[diseno-honesto|Honest design]] sells too.'

@@ -20,8 +20,8 @@ opciones:
     es: No sabrá si ha llegado.
     en: They will not know if it arrived.
 - texto:
-    es: Se borra y pide que se escriba otra vez
-    en: It is deleted and asks for it to be written again
+    es: Se borra, y pide por favor que se escriba entero otra vez
+    en: It is deleted, and asks please for it to be written out again
   porque:
     es: Castiga a la persona.
     en: It punishes the person.

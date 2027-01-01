@@ -1,0 +1,46 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- persuadir-o-enganar
+enunciado:
+  es: 'Aplica las tres preguntas a esto: una web de viajes dice "Otras 30 personas han reservado este
+    hotel esta semana". ¿Persuade o engaña?'
+  en: 'Apply the three questions to this: a travel website says "30 other people booked this hotel this
+    week". Does it persuade or deceive?'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 50
+  max: 120
+criterios:
+- es: Aplica las tres preguntas
+  en: Applies the three questions
+- es: Dice de qué depende
+  en: Says what it depends on
+- es: Llega a una conclusión
+  en: Reaches a conclusion
+ejemplo:
+  es: 'Depende de si es verdad. Si lo es: la persona sabe lo que pasa, puede reservar otro hotel con el
+    mismo esfuerzo y, si le contaran cómo se calcula el número, le parecería bien. Persuade, y además
+    informa.
+
+    Si el número es inventado, o cuenta a quien solo miró, falla la primera pregunta: cree algo que no
+    es. Y fallaría la tercera, porque al saberlo se enfadaría.
+
+    Hay un caso intermedio: es verdad, pero sale en rojo, parpadea y tapa las fechas. Entonces ya no informa,
+    mete prisa. Yo lo dejaría en letra normal, con el dato comprobable.'
+  en: 'It depends on whether it is true. If it is: the person knows what is happening, can book another
+    hotel with the same effort and, if told how the number is worked out, would be fine with it. It persuades,
+    and informs too.
+
+    If the number is made up, or counts those who only looked, it fails the first question: they believe
+    something untrue. And it would fail the third, because they would be angry to find out.
+
+    There is a case in between: it is true, but it is in red, flashes and covers the dates. Then it no
+    longer informs, it creates urgency. I would leave it in normal type, with a figure that can be checked.'
+pistas:
+- es: ¿Y si es verdad? ¿Y si no?
+  en: What if it is true? What if it is not?
+explicacion:
+  es: Responde "depende" y dice de qué, que es mejor que un sí o un no.
+  en: It answers "it depends" and says on what, which is better than a yes or a no.

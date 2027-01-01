@@ -1,0 +1,6 @@
+nombre: { es: "Enganchar", en: "Hooking" }
+tipo: definicion
+definicion:
+  es: "Usar la costumbre para que la persona se quede más tiempo del que quería."
+  en: "Using habit to make people stay longer than they wanted."
+relacionados: [paginas-o-sin-fin]

@@ -1,0 +1,6 @@
+nombre: { es: "Normas contra el engaño", en: "Rules against deceit" }
+tipo: ley
+definicion:
+  es: "El RGPD, el Reglamento de Servicios Digitales y la ley de consumidores prohíben varios de estos diseños."
+  en: "The GDPR, the Digital Services Act and consumer law forbid several of these designs."
+relacionados: [patrones-enganosos, pedir-lo-justo]

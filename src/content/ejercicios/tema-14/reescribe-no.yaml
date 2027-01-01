@@ -1,0 +1,31 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- culpa-al-rechazar
+- tono
+enunciado:
+  es: Un aviso ofrece clases de natación. Los botones son "¡Me apunto!" y "No, prefiero ahogarme". Reescribe
+    los dos.
+  en: A notice offers swimming lessons. The buttons are "Sign me up!" and "No, I'd rather drown". Rewrite
+    both.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 5
+  max: 35
+criterios:
+- es: El "no" es neutro
+  en: The "no" is neutral
+- es: Cada botón dice lo que hace
+  en: Each button says what it does
+- es: Ninguno presiona
+  en: Neither puts on pressure
+ejemplo:
+  es: '"Ver horarios y precios" y "Ahora no". Así, el primero no compromete a nada y el segundo no juzga.'
+  en: '"See times and prices" and "Not now". The first commits to nothing and the second does not judge.'
+pistas:
+- es: ¿Qué le dirías a una amiga que no quiere ir?
+  en: What would you say to a friend who does not want to go?
+explicacion:
+  es: Cambia la presión por información.
+  en: It swaps pressure for information.

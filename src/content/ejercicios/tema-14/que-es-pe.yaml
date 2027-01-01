@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- patrones-enganosos
+enunciado:
+  es: ¿Qué distingue un patrón engañoso de un mal diseño?
+  en: What distinguishes a deceptive pattern from a bad design?
+opciones:
+- texto:
+    es: Que solo sale en el móvil, porque la pantalla es más pequeña
+    en: It only appears on phones, because the screen is smaller
+  porque:
+    es: Sale en todas partes.
+    en: It appears everywhere.
+- texto:
+    es: Que es más feo
+    en: It is uglier
+  porque:
+    es: Suele estar muy cuidado.
+    en: It is usually very polished.
+- texto:
+    es: Que beneficia a quien lo hizo, a costa de la persona
+    en: It benefits whoever made it, at the person's expense
+  correcta: true
+  porque:
+    es: Está hecho para eso.
+    en: It was made for that.
+- texto:
+    es: Que no funciona
+    en: It does not work
+  porque:
+    es: Funciona demasiado bien.
+    en: It works too well.
+pistas:
+- es: ¿Quién sale ganando?
+  en: Who comes out ahead?
+explicacion:
+  es: Un fallo no beneficia a nadie; un [[patrones-enganosos|patrón engañoso]], sí.
+  en: A fault benefits nobody; a [[patrones-enganosos|deceptive pattern]] does.

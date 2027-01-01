@@ -1,0 +1,17 @@
+# Tema 14. Diseño honesto: los patrones engañosos.
+
+# Cuántos ejercicios de cada nivel se sortean en la página de práctica.
+practica:
+  baja: 3
+  media: 4
+  alta: 3
+
+# Examen: preguntas de cada nivel del tema y de repaso de temas anteriores.
+examen:
+  baja: 2
+  media: 2
+  alta: 2
+  anteriores: 2
+
+# De los de justificar por escrito, que en los exámenes salen al final y no cuentan para la nota.
+escribir: { baja: 1, media: 1, alta: 1 }

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- normas-contra-el-engano
+- salida-dificil
+enunciado:
+  es: Alguien aceptó recibir publicidad con un toque en la aplicación. ¿Qué forma de retirarlo cumple
+    "tan fácil como darlo"?
+  en: Someone agreed to receive advertising with one touch in the app. Which way of withdrawing complies
+    with "as easy as giving it"?
+opciones:
+- texto:
+    es: Un interruptor en la misma aplicación
+    en: A switch in the same app
+  correcta: true
+  porque:
+    es: Un toque, en el mismo sitio.
+    en: One touch, in the same place.
+- texto:
+    es: Llamar gratis a un teléfono las 24 horas
+    en: Ringing a free phone line 24 hours a day
+  porque:
+    es: Gratis, pero no igual de fácil.
+    en: Free, but not as easy.
+- texto:
+    es: Borrar la cuenta entera
+    en: Deleting the whole account
+  porque:
+    es: Obliga a perder lo demás.
+    en: It forces them to lose everything else.
+- texto:
+    es: Un correo con copia del DNI, contestado en 30 días
+    en: An email with a copy of their ID, answered within 30 days
+  porque:
+    es: Mucho más difícil.
+    en: Much harder.
+pistas:
+- es: Mismo sitio y mismo esfuerzo.
+  en: Same place and same effort.
+explicacion:
+  es: Es una regla que se puede [[normas-contra-el-engano|contar en toques]].
+  en: It is a rule that can be [[normas-contra-el-engano|counted in touches]].

@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- patrones-enganosos
+enunciado:
+  es: Harry Brignull les puso nombre en inglés en 2010. ¿Qué dos palabras usó?
+  en: Harry Brignull named them in 2010. Which two words did he use?
+respuestas:
+  es:
+  - dark patterns
+  - dark pattern
+  en:
+  - dark patterns
+  - dark pattern
+pistas:
+- es: '"Patrones oscuros".'
+  en: The opposite of "light", plus "patterns".
+explicacion:
+  es: Hoy se dice también "[[patrones-enganosos|patrones engañosos]]", que explica mejor qué hacen.
+  en: Today "[[patrones-enganosos|deceptive patterns]]" is also used, which explains better what they
+    do.

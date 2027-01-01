@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- palabras-tramposas
+- textos-de-la-interfaz
+enunciado:
+  es: 'Pregunta: "¿Seguro que quieres cancelar tu pedido?". Botones: "Cancelar" y "Aceptar". ¿Qué pareja
+    lo arregla?'
+  en: 'Question: "Are you sure you want to cancel your order?". Buttons: "Cancel" and "OK". Which pair
+    fixes it?'
+opciones:
+- texto:
+    es: '"Aceptar" y "Aceptar"'
+    en: '"OK" and "OK"'
+  porque:
+    es: Aún peor.
+    en: Even worse.
+- texto:
+    es: '"Cancelar el pedido" y "Mantener el pedido"'
+    en: '"Cancel the order" and "Keep the order"'
+  correcta: true
+  porque:
+    es: Cada uno se entiende solo.
+    en: Each makes sense by itself.
+- texto:
+    es: '"Sí" y "Cancelar"'
+    en: '"Yes" and "Cancel"'
+  porque:
+    es: Los dos pueden querer decir que sí.
+    en: Both may mean yes.
+- texto:
+    es: '"Cancelar la cancelación del pedido" y "Cancelar"'
+    en: '"Cancel the order cancellation" and "Cancel"'
+  porque:
+    es: Un trabalenguas.
+    en: A tongue-twister.
+pistas:
+- es: Lee los botones sin la pregunta.
+  en: Read the buttons without the question.
+explicacion:
+  es: Puede ser un descuido o una [[palabras-tramposas|trampa]]; el arreglo es el mismo.
+  en: It may be an oversight or a [[palabras-tramposas|trick]]; the fix is the same.

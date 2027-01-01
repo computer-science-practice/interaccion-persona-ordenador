@@ -1,0 +1,23 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- boton-trampa
+- normas-contra-el-engano
+enunciado:
+  es: 'Aceptar las cookies cuesta 1 toque. Rechazarlas: "Configurar", apagar 6 interruptores y "Guardar".
+    ¿Cuántos toques más cuesta decir que no? Escribe solo el número.'
+  en: 'Accepting cookies takes 1 touch. Rejecting them: "Settings", turning off 6 switches and "Save".
+    How many more touches does saying no take? Write only the number.'
+respuestas:
+  es:
+  - '7'
+  - 7 toques
+  en:
+  - '7'
+  - 7 touches
+pistas:
+- es: 1 + 6 + 1, y resta el que cuesta aceptar.
+  en: 1 + 6 + 1, then subtract the one it takes to accept.
+explicacion:
+  es: Son 8 contra 1. Contar toques es una manera rápida de medir los [[boton-trampa|botones desiguales]].
+  en: It is 8 against 1. Counting touches is a quick way of measuring [[boton-trampa|unequal buttons]].

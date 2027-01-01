@@ -1,0 +1,6 @@
+nombre: { es: "Disfraces", en: "Disguises" }
+tipo: definicion
+definicion:
+  es: "Algo que parece otra cosa: un anuncio con forma de botón, una opinión inventada."
+  en: "Something that looks like something else: an advert shaped like a button, a made-up review."
+relacionados: [significantes, influencia-social]

@@ -1,0 +1,70 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- patrones-enganosos
+- coste-escondido
+- insistir
+- disfraces
+- prisa-falsa
+enunciado:
+  es: ¿Qué patrón es el principal en cada caso?
+  en: Which is the main pattern in each case?
+grupos:
+- id: co
+  nombre:
+    es: Coste escondido
+    en: Hidden cost
+- id: pr
+  nombre:
+    es: Prisa falsa
+    en: False urgency
+- id: di
+  nombre:
+    es: Disfraz
+    en: Disguise
+- id: in
+  nombre:
+    es: Insistir
+    en: Nagging
+elementos:
+- texto:
+    es: '"Desde 9 €", y solo hay a 24'
+    en: '"From €9", and only €24 ones are available'
+  grupo: co
+  porque:
+    es: El precio de verdad sale después.
+    en: The real price comes later.
+- texto:
+    es: Una carta con aspecto de multa que vende un seguro
+    en: A letter that looks like a fine and sells insurance
+  grupo: di
+  porque:
+    es: Parece oficial.
+    en: It looks official.
+- texto:
+    es: Un vídeo pagado que se presenta como consejo de una amiga
+    en: A paid video presented as a friend's advice
+  grupo: di
+  porque:
+    es: No dice que es publicidad.
+    en: It does not say it is advertising.
+- texto:
+    es: '"14 personas miran este piso ahora", con un número al azar'
+    en: '"14 people are looking at this flat now", with a random number'
+  grupo: pr
+  porque:
+    es: Mete prisa con un dato inventado.
+    en: It creates urgency with a made-up figure.
+- texto:
+    es: '"¿Activamos los avisos?", cada lunes desde hace un año'
+    en: '"Shall we turn on notifications?", every Monday for a year'
+  grupo: in
+  porque:
+    es: Ya dijo que no.
+    en: They already said no.
+pistas:
+- es: ¿Engaña sobre el precio, el tiempo o lo que es, o cansa?
+  en: Does it deceive about the price, the time or what it is, or does it wear you out?
+explicacion:
+  es: A veces se juntan varios; busca [[patrones-enganosos|el que más pesa]].
+  en: Sometimes several come together; look for [[patrones-enganosos|the one that weighs most]].

@@ -1,0 +1,66 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- diseno-honesto
+- persuadir-o-enganar
+- enganchar
+enunciado:
+  es: Escribe las cinco reglas de diseño honesto de una tienda por internet, de forma que se puedan comprobar
+    mirando la pantalla. Explica después la que más costará cumplir.
+  en: Write an online shop's five rules of honest design, so that they can be checked by looking at the
+    screen. Then explain which will be hardest to keep.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 100
+  max: 200
+criterios:
+- es: Son cinco y concretas
+  en: There are five and they are specific
+- es: Cada una se puede comprobar
+  en: Each can be checked
+- es: Cubren dinero, datos y salida
+  en: They cover money, data and leaving
+- es: Explica la difícil con un caso
+  en: Explains the hard one with a case
+ejemplo:
+  es: '1. El primer precio que se ve es el último que se paga, con envío e impuestos.
+
+    2. Ninguna casilla que cueste dinero o use datos viene marcada.
+
+    3. Decir que no cuesta los mismos toques que decir que sí, y los dos botones miden lo mismo.
+
+    4. Solo decimos "quedan pocas" o "hasta el domingo" si el sistema lo lee del almacén o de la fecha.
+    Nadie lo escribe a mano.
+
+    5. Lo que se contrata en la web se anula en la web, en la página donde está el contrato.
+
+
+    La más difícil será la primera. El envío depende de la dirección, y en la portada aún no la sabemos.
+    Además, pareceremos más caros que quien lo esconde. Lo resolvería enseñando "Desde 24 €, envío a la
+    península incluido" y pidiendo el código postal a quien quiera el precio exacto. Habrá semanas en
+    que vendamos menos y alguien proponga quitarla "solo por Navidad". Por eso está escrita: para no volver
+    a discutirla cada vez.'
+  en: '1. The first price seen is the last one paid, with delivery and tax.
+
+    2. No box that costs money or uses data comes ticked.
+
+    3. Saying no takes as many touches as saying yes, and both buttons are the same size.
+
+    4. We only say "few left" or "until Sunday" if the system reads it from the warehouse or the date.
+    Nobody types it by hand.
+
+    5. What is taken out on the website is cancelled on the website, on the page where the contract is.
+
+
+    The hardest will be the first. Delivery depends on the address, and on the home page we do not know
+    it yet. Besides, we will look more expensive than those who hide it. I would solve it by showing "From
+    €24, mainland delivery included" and asking for the postcode of anyone wanting the exact price. There
+    will be weeks when we sell less and someone suggests dropping it "just for Christmas". That is why
+    it is written down: so as not to argue about it each time.'
+pistas:
+- es: Una regla que no se puede comprobar no es una regla.
+  en: A rule that cannot be checked is not a rule.
+explicacion:
+  es: Son reglas que otra persona podría comprobar sin preguntar qué querían decir.
+  en: They are rules someone else could check without asking what they meant.

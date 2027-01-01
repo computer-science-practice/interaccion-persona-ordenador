@@ -1,0 +1,6 @@
+nombre: { es: "Botones desiguales", en: "Unequal buttons" }
+tipo: definicion
+definicion:
+  es: "Una opción muy visible y la otra escondida, pequeña o ausente."
+  en: "One option very visible and the other hidden, small or missing."
+relacionados: [jerarquia-visual, accion-principal]

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- casilla-ya-marcada
+- valor-por-defecto
+enunciado:
+  es: Una aplicación trae marcada la opción "Avisarme si alguien entra en mi cuenta". ¿Es una casilla
+    engañosa?
+  en: An app comes with "Warn me if someone gets into my account" ticked. Is it a deceptive box?
+opciones:
+- texto:
+    es: Sí, porque nadie lo ha pedido por escrito
+    en: Yes, because nobody asked for it in writing
+  porque:
+    es: No usa datos para otra cosa ni cobra.
+    en: It neither uses data for anything else nor charges.
+- texto:
+    es: No, porque las casillas nunca engañan
+    en: No, because boxes never deceive
+  porque:
+    es: Las hay que sí.
+    en: Some do.
+- texto:
+    es: 'No: protege a la persona y se puede quitar'
+    en: 'No: it protects the person and can be removed'
+  correcta: true
+  porque:
+    es: Le parecería bien al explicárselo.
+    en: They would be fine with it once explained.
+- texto:
+    es: 'Sí: toda casilla ya marcada es un engaño'
+    en: 'Yes: any pre-ticked box is a deceit'
+  porque:
+    es: Depende de a quién beneficia y de si es un permiso o un gasto.
+    en: It depends on who benefits and on whether it is a permission or a cost.
+pistas:
+- es: ¿A quién beneficia?
+  en: Who benefits?
+explicacion:
+  es: 'El [[valor-por-defecto|valor por defecto]] es una herramienta: lo que cuenta es para quién trabaja.'
+  en: 'The [[valor-por-defecto|default value]] is a tool: what matters is whom it works for.'

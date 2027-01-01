@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- diseno-honesto
+enunciado:
+  es: Con una trampa compran 80 de cada 1000 visitas; sin ella, 50. Cada venta deja 40 €. Con trampa se
+    devuelve la mitad, y sin ella, el 4%; cada devolución cuesta 55 €. ¿Cuánto deja cada diseño?
+  en: With a trick, 80 of every 1,000 visits buy; without it, 50. Each sale brings in €40. With the trick,
+    half are returned, and without it, 4%; each return costs €55. How much does each design bring in?
+opciones:
+- texto:
+    es: Lo mismo los dos
+    en: The same for both
+  porque:
+    es: Calcula las devoluciones.
+    en: Work out the returns.
+- texto:
+    es: 3200 € con trampa y 2000 € sin ella
+    en: €3,200 with the trick and €2,000 without it
+  porque:
+    es: Faltan las devoluciones.
+    en: Returns are missing.
+- texto:
+    es: 1000 € con trampa y 1890 € sin ella
+    en: €1,000 with the trick and €1,890 without it
+  correcta: true
+  porque:
+    es: 3200 − 2200 y 2000 − 110.
+    en: 3,200 − 2,200 and 2,000 − 110.
+- texto:
+    es: 1890 € con trampa y 1000 € sin ella
+    en: €1,890 with the trick and €1,000 without it
+  porque:
+    es: Al revés.
+    en: The wrong way round.
+pistas:
+- es: 80 ventas y 40 devoluciones; 50 ventas y 2 devoluciones.
+  en: 80 sales and 40 returns; 50 sales and 2 returns.
+explicacion:
+  es: Medir solo las ventas esconde lo que cuesta [[diseno-honesto|engañar]].
+  en: Measuring only sales hides what [[diseno-honesto|deceiving]] costs.

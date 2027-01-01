@@ -1,0 +1,30 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- patrones-enganosos
+enunciado:
+  es: Describe un patrón engañoso que hayas visto, di de qué tipo es y a quién beneficia.
+  en: Describe a deceptive pattern you have seen, say which type it is and who benefits.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 60
+criterios:
+- es: Cuenta qué se veía
+  en: Tells what could be seen
+- es: Le pone nombre
+  en: Names it
+- es: Dice quién gana
+  en: Says who gains
+ejemplo:
+  es: 'Al comprar un billete de autobús, "Cancelación flexible, 3 €" venía marcado. Es una casilla ya
+    marcada. Gana la empresa: casi nadie la habría pedido, y yo la pagué sin verla.'
+  en: 'When I bought a coach ticket, "Flexible cancellation, €3" came ticked. It is a pre-ticked box.
+    The company gains: hardly anyone would have asked for it, and I paid without seeing it.'
+pistas:
+- es: Mira la última compra que hiciste por internet.
+  en: Look at the last purchase you made online.
+explicacion:
+  es: Describe antes de juzgar.
+  en: It describes before judging.

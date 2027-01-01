@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- normas-contra-el-engano
+enunciado:
+  es: ¿En qué norma se apoya cada queja?
+  en: Which rule supports each complaint?
+grupos:
+- id: da
+  nombre:
+    es: Protección de datos
+    en: Data protection
+- id: co
+  nombre:
+    es: Ley de consumidores
+    en: Consumer law
+elementos:
+- texto:
+    es: '"El botón decía ''Siguiente'' y resultó que compraba"'
+    en: '"The button said ''Next'' and it turned out to buy"'
+  grupo: co
+  porque:
+    es: Tenía que decir que se paga.
+    en: It had to say that you pay.
+- texto:
+    es: '"Me apunté por la web y solo dejan darse de baja en persona"'
+    en: '"I joined on the website and they only let you leave in person"'
+  grupo: co
+  porque:
+    es: Se termina de la misma forma en que se hizo.
+    en: It ends in the same way it was made.
+- texto:
+    es: '"Me mandan publicidad porque no desmarqué una casilla"'
+    en: '"They send me adverts because I did not untick a box"'
+  grupo: da
+  porque:
+    es: Uso de datos sin un sí de verdad.
+    en: Use of data without a real yes.
+- texto:
+    es: '"Me cobraron un seguro que venía marcado"'
+    en: '"They charged me for insurance that came ticked"'
+  grupo: co
+  porque:
+    es: Un pago añadido sin un sí expreso.
+    en: An extra payment without an express yes.
+- texto:
+    es: '"Di permiso con un toque y para retirarlo piden una carta"'
+    en: '"I gave permission with one touch and to withdraw it they ask for a letter"'
+  grupo: da
+  porque:
+    es: Tiene que ser igual de fácil.
+    en: It must be just as easy.
+pistas:
+- es: ¿La queja va de datos o de dinero y contratos?
+  en: Is the complaint about data or about money and contracts?
+explicacion:
+  es: Cada [[normas-contra-el-engano|norma]] cubre una parte.
+  en: Each [[normas-contra-el-engano|rule]] covers a part.

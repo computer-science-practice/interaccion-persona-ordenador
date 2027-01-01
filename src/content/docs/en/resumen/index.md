@@ -29,7 +29,7 @@ A condensed version of each topic, for revision.
 11. [Texts and forms](tema-11/)
 12. [Menus, navigation and search](tema-12/)
 13. [Designing for mobile and for any screen](tema-13/)
-14. Honest design: deceptive patterns
+14. [Honest design: deceptive patterns](tema-14/)
 
 ## Designing with people
 

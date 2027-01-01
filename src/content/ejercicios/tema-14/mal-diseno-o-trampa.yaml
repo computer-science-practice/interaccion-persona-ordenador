@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- patrones-enganosos
+enunciado:
+  es: 'En la web de un ayuntamiento cuesta encontrar cómo borrar la cuenta: está en "Otros trámites".
+    En la de una tienda, en "Ajustes avanzados", detrás de cuatro preguntas para convencerte. ¿Qué las
+    distingue?'
+  en: 'On a town council''s website it is hard to find how to delete your account: it is under "Other
+    procedures". On a shop''s, it is under "Advanced settings", behind four questions to persuade you.
+    What sets them apart?'
+opciones:
+- texto:
+    es: La tienda es mejor, porque al menos pregunta
+    en: The shop is better, because at least it asks
+  porque:
+    es: Pregunta para frenar.
+    en: It asks in order to hold you back.
+- texto:
+    es: 'Nada: las dos engañan igual'
+    en: 'Nothing: both deceive equally'
+  porque:
+    es: El resultado se parece, el motivo no.
+    en: The result is similar, the reason is not.
+- texto:
+    es: El ayuntamiento es peor, porque es público
+    en: The council is worse, because it is public
+  porque:
+    es: Está mal, pero no es un engaño.
+    en: It is bad, but not a deceit.
+- texto:
+    es: A la tienda le conviene y ha puesto obstáculos
+    en: The shop benefits and has put up obstacles
+  correcta: true
+  porque:
+    es: 'El ayuntamiento no gana nada: está mal ordenado.'
+    en: 'The council gains nothing: it is badly organised.'
+pistas:
+- es: ¿Quién gana si no lo encuentras?
+  en: Who gains if you do not find it?
+explicacion:
+  es: Las dos hay que arreglarlas, pero solo una es un [[patrones-enganosos|patrón engañoso]].
+  en: Both need fixing, but only one is a [[patrones-enganosos|deceptive pattern]].

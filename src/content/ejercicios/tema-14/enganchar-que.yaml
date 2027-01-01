@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- enganchar
+enunciado:
+  es: ¿Cuál de estos diseños está pensado para que la persona se quede más de lo que quería?
+  en: Which of these designs is meant to make people stay longer than they wanted?
+opciones:
+- texto:
+    es: Un índice al principio de un artículo largo
+    en: A table of contents at the start of a long article
+  porque:
+    es: Ayuda a ir a lo que se busca.
+    en: It helps you go to what you want.
+- texto:
+    es: '"Ya lo has visto todo"'
+    en: '"You have seen everything"'
+  porque:
+    es: Invita a parar.
+    en: It invites you to stop.
+- texto:
+    es: El vídeo siguiente empieza solo en 3 segundos
+    en: The next video starts by itself in 3 seconds
+  correcta: true
+  porque:
+    es: Parar cuesta un esfuerzo; seguir, no.
+    en: Stopping takes effort; going on does not.
+- texto:
+    es: Una barra que dice cuánto falta
+    en: A bar saying how much is left
+  porque:
+    es: Informa.
+    en: It informs.
+pistas:
+- es: ¿Qué pasa si no haces nada?
+  en: What happens if you do nothing?
+explicacion:
+  es: '[[enganchar|Enganchar]]: el valor por defecto es seguir.'
+  en: '[[enganchar|Hooking]]: the default is to go on.'

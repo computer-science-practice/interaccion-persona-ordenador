@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- insistir
+enunciado:
+  es: Una aplicación pide que la puntúes cada vez que la abres. Las opciones son "Sí" y "Ahora no". ¿Qué
+    falta?
+  en: An app asks you to rate it every time you open it. The options are "Yes" and "Not now". What is
+    missing?
+opciones:
+- texto:
+    es: Una explicación de por qué ayudan tanto las buenas notas
+    en: An explanation of why good ratings help so much
+  porque:
+    es: Sigue sin poderse decir que no.
+    en: You still cannot say no.
+- texto:
+    es: Otra pregunta más
+    en: One more question
+  porque:
+    es: Sobra la que hay.
+    en: The one there is already too much.
+- texto:
+    es: Un botón más grande de "Sí"
+    en: A bigger "Yes" button
+  porque:
+    es: Empuja más.
+    en: It pushes harder.
+- texto:
+    es: Un "No" que se respete
+    en: A "No" that is respected
+  correcta: true
+  porque:
+    es: Para no volver a preguntar.
+    en: So that it does not ask again.
+pistas:
+- es: ¿Cómo dejaría de salir?
+  en: How could you make it stop?
+explicacion:
+  es: Preguntar una vez es pedir; [[insistir|insistir]] es cansar.
+  en: Asking once is asking; [[insistir|nagging]] is wearing people out.

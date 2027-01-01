@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- enganchar
+- persuadir-o-enganar
+enunciado:
+  es: ¿Qué cambio reduce que la gente se quede enganchada sin quitarle nada?
+  en: Which change stops people getting hooked without taking anything from them?
+opciones:
+- texto:
+    es: Un vídeo cada vez más corto
+    en: Shorter and shorter videos
+  porque:
+    es: Engancha más.
+    en: It hooks more.
+- texto:
+    es: Contar en grande los minutos que otra gente pasa dentro
+    en: Showing in large type the minutes others spend inside
+  porque:
+    es: Presión social.
+    en: Social pressure.
+- texto:
+    es: Un "Ya estás al día" y el siguiente vídeo, a mano
+    en: A "You are up to date" and the next video only on request
+  correcta: true
+  porque:
+    es: Seguir es una decisión.
+    en: Going on is a decision.
+- texto:
+    es: Cerrar la aplicación a los diez minutos
+    en: Closing the app after ten minutes
+  porque:
+    es: Decide por ella.
+    en: It decides for them.
+pistas:
+- es: Cambia lo que pasa si no se hace nada.
+  en: Change what happens if nothing is done.
+explicacion:
+  es: Lo contrario de [[enganchar|enganchar]] es ofrecer un buen sitio donde parar.
+  en: The opposite of [[enganchar|hooking]] is offering a good place to stop.

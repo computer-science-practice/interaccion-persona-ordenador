@@ -1,0 +1,65 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- decir-que-no
+- diseno-honesto
+- normas-contra-el-engano
+enunciado:
+  es: Te piden que la casilla "Quiero el seguro de cancelación, 5 €" venga marcada, porque en las pruebas
+    las ventas de seguros subieron del 6% al 40%. Escribe el mensaje a tu responsable.
+  en: You are asked to have the box "I want cancellation insurance, €5" pre-ticked, because in tests insurance
+    sales rose from 6% to 40%. Write the message to your manager.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 110
+  max: 210
+criterios:
+- es: Entiende lo que quiere conseguir
+  en: Understands what they want to achieve
+- es: Explica qué mide de verdad el 40%
+  en: Explains what the 40% really measures
+- es: Nombra el riesgo legal sin exagerar
+  en: Names the legal risk without overstating it
+- es: Propone otra manera, con algo que probar
+  en: Suggests another way, with something to test
+- es: El tono es de colaboración
+  en: The tone is collaborative
+ejemplo:
+  es: 'Hola, Elena. He visto los números del seguro y entiendo las ganas de ponerlo ya: pasar del 6% al
+    40% es mucho dinero.
+
+    Lo que me preocupa es de dónde sale esa diferencia. Cuando la casilla está vacía, lo pide el 6%. Los
+    otros 34 no han cambiado de idea: no la han visto. Lo descubrirán en el cargo del banco.
+
+    Además, la ley de consumidores dice que un pago añadido necesita un sí expreso, y que si venía marcado
+    hay que devolverlo cuando lo pidan. Así que una parte de esas ventas son devoluciones que aún no han
+    llegado. No soy abogado; convendría que lo mirara el equipo legal.
+
+    Creo que el seguro se vende mal porque no se entiende. Propongo probar esto durante dos semanas: la
+    casilla vacía y, al lado, "Si no puedes viajar, te devolvemos los 48 €. Cuesta 5 €". Con el precio
+    real del billete, para que se vea para qué sirve. Si sube al 12 o al 15%, son ventas que se quedan.
+
+    ¿Te parece si te enseño las dos pantallas mañana? Te lo dejo por escrito para que lo tengas a mano.'
+  en: 'Hi, Elena. I have seen the insurance figures and I understand the wish to launch it now: going
+    from 6% to 40% is a lot of money.
+
+    What worries me is where that difference comes from. When the box is empty, 6% ask for it. The other
+    34 have not changed their minds: they did not see it. They will find out from the bank charge.
+
+    Also, consumer law says that an extra payment needs an express yes, and that if it came ticked it
+    has to be refunded on request. So part of those sales are returns that have not arrived yet. I am
+    not a lawyer; the legal team should look at it.
+
+    I think the insurance sells badly because it is not understood. I suggest testing this for two weeks:
+    the box empty and, next to it, "If you cannot travel, we give you back the €48. It costs €5". With
+    the ticket''s real price, so that people see what it is for. If it rises to 12 or 15%, those are sales
+    that stay.
+
+    Shall I show you both screens tomorrow? I am leaving this in writing so that you have it to hand.'
+pistas:
+- es: Empieza por lo que tu responsable quiere.
+  en: Start with what your manager wants.
+explicacion:
+  es: 'No acusa: explica el número, avisa del riesgo y trae una prueba hecha.'
+  en: 'It does not accuse: it explains the figure, warns of the risk and brings a ready-made test.'

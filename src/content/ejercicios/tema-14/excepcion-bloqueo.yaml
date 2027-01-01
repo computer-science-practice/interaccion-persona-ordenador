@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- salida-dificil
+- control-de-la-persona
+enunciado:
+  es: Una web pide confirmar dos veces antes de borrar todas las fotos de diez años. ¿Es una salida difícil
+    engañosa?
+  en: A website asks for confirmation twice before deleting ten years' worth of photos. Is it a deceptive
+    hard exit?
+opciones:
+- texto:
+    es: No, porque borrar fotos no importa
+    en: No, because deleting photos does not matter
+  porque:
+    es: 'Importa mucho: por eso frena.'
+    en: 'It matters a lot: that is why it holds you back.'
+- texto:
+    es: 'Sí: cualquier paso de más es un engaño'
+    en: 'Yes: any extra step is a deceit'
+  porque:
+    es: Depende de a quién protege.
+    en: It depends on whom it protects.
+- texto:
+    es: Sí, porque la baja de otras webs tiene un solo paso
+    en: Yes, because other websites need a single step
+  porque:
+    es: Aquí se pierde algo para siempre.
+    en: Here something is lost forever.
+- texto:
+    es: 'No: el freno protege a la persona, no a la empresa'
+    en: 'No: the brake protects the person, not the company'
+  correcta: true
+  porque:
+    es: No se puede recuperar.
+    en: It cannot be recovered.
+pistas:
+- es: ¿Para quién es el freno?
+  en: Whom is the brake for?
+explicacion:
+  es: Los mismos dos pasos pueden [[salida-dificil|retener]] o [[deshacer-o-confirmar|proteger]].
+  en: The same two steps can [[salida-dificil|hold you back]] or [[deshacer-o-confirmar|protect you]].

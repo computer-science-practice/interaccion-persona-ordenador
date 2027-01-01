@@ -1,0 +1,76 @@
+tipo: encontrar-fallos
+dificultad: media
+conceptos:
+- culpa-al-rechazar
+- palabras-tramposas
+- insistir
+enunciado:
+  es: Alguien quiere anular su suscripción a una web de música. Señala los dos elementos con un engaño.
+  en: Someone wants to cancel their subscription to a music website. Mark the two elements with a deceit.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Anular|Cancel
+  atras: true
+  fallos: true
+  partes:
+  - tipo: titulo
+    id: tit
+    texto: ¿Anulas tu suscripción?|Cancel your subscription?
+  - tipo: texto
+    id: fec
+    texto: Podrás escuchar hasta el 30 de abril.|You can listen until 30 April.
+  - tipo: boton
+    id: can
+    texto: Cancelar|Cancel
+    ancho: 268.0
+  - tipo: boton
+    id: odi
+    texto: 'Anular: odio la música|Cancel it: I hate music'
+    ancho: 268.0
+    estilo: secundario
+  - tipo: enlace
+    id: ayu
+    texto: Tengo un problema y quiero ayuda|I have a problem and want help
+problemas:
+- id: ambiguo
+  texto:
+    es: No se sabe cuál de las dos cosas hace
+    en: You cannot tell which of the two things it does
+- id: culpa
+  texto:
+    es: Hace sentir mal a quien lo elige
+    en: It makes whoever chooses it feel bad
+- id: precio
+  texto:
+    es: Esconde un coste
+    en: It hides a cost
+elementos:
+- id: can
+  problema: ambiguo
+  porque:
+    es: ¿Cancela la suscripción o la anulación?
+    en: Does it cancel the subscription or the cancellation?
+- id: odi
+  problema: culpa
+  porque:
+    es: Se puede anular y que guste la música.
+    en: You can cancel and like music.
+- id: tit
+  porque:
+    es: La pregunta es clara.
+    en: The question is clear.
+- id: fec
+  porque:
+    es: Dice qué pasa después.
+    en: It says what happens next.
+- id: ayu
+  porque:
+    es: Ofrece ayuda sin obligar.
+    en: It offers help without forcing.
+pistas:
+- es: Lee los dos botones como si fueran la única frase.
+  en: Read both buttons as if they were the only sentence.
+explicacion:
+  es: '"Anular la suscripción" y "Seguir suscrito": así no hay [[palabras-tramposas|duda]].'
+  en: '"End my subscription" and "Stay subscribed": that leaves no [[palabras-tramposas|doubt]].'

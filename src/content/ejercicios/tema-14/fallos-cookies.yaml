@@ -1,0 +1,86 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- boton-trampa
+- palabras-tramposas
+- casilla-ya-marcada
+enunciado:
+  es: Aviso de privacidad de un periódico. Señala los tres elementos con un engaño.
+  en: A newspaper's privacy notice. Mark the three elements with a deceit.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Tu privacidad|Your privacy
+  fallos: true
+  partes:
+  - tipo: texto
+    id: exp
+    texto: Usamos cookies para recordar tu sesión y para enseñarte publicidad.|We use cookies to remember
+      your session and to show you adverts.
+  - tipo: interruptor
+    id: pub
+    texto: Publicidad a tu medida|Tailored adverts
+    marcada: true
+  - tipo: interruptor
+    id: ses
+    texto: Recordar mi sesión (necesaria)|Remember my session (necessary)
+    marcada: true
+  - tipo: boton
+    id: ace
+    texto: Aceptar todo|Accept all
+    ancho: 268.0
+  - tipo: texto
+    id: rec
+    texto: Seguir sin aceptar|Continue without accepting
+    color: '#b0b0b0'
+    tam: 10.0
+  - tipo: enlace
+    id: mas
+    texto: No dejar de no compartir mis datos|Do not stop not sharing my data
+problemas:
+- id: defecto
+  texto:
+    es: Da por aceptado un uso que no es necesario
+    en: It takes as accepted a use that is not necessary
+- id: escondido
+  texto:
+    es: Esconde la opción de decir que no
+    en: It hides the option of saying no
+- id: confuso
+  texto:
+    es: La frase no se entiende
+    en: The sentence makes no sense
+elementos:
+- id: pub
+  problema: defecto
+  porque:
+    es: 'La publicidad no es necesaria: tiene que venir apagada.'
+    en: 'Advertising is not necessary: it has to come turned off.'
+- id: rec
+  problema: escondido
+  porque:
+    es: Gris, pequeño y sin aspecto de poderse tocar.
+    en: Grey, small and not looking touchable.
+- id: mas
+  problema: confuso
+  porque:
+    es: Tres negaciones.
+    en: Three negatives.
+- id: exp
+  porque:
+    es: Dice para qué, en palabras corrientes.
+    en: It says what for, in ordinary words.
+- id: ses
+  porque:
+    es: Es necesaria para funcionar y lo dice.
+    en: It is necessary for it to work and it says so.
+- id: ace
+  porque:
+    es: El botón en sí es claro; el engaño es lo que le falta al otro.
+    en: The button itself is clear; the deceit is in what the other lacks.
+pistas:
+- es: De los dos interruptores, solo uno es un engaño.
+  en: Of the two switches, only one is a deceit.
+explicacion:
+  es: Lo necesario puede venir encendido; lo demás espera un [[casilla-ya-marcada|sí]].
+  en: What is necessary may come turned on; the rest waits for a [[casilla-ya-marcada|yes]].

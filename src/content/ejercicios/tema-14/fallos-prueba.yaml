@@ -1,0 +1,87 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- diseno-honesto
+- salida-dificil
+- textos-de-la-interfaz
+enunciado:
+  es: Al acabar el mes gratis se cobran 15 € al mes. Esta pantalla lo cuenta. Señala los dos elementos
+    que hacen que no sea honesta.
+  en: When the free month ends, €15 a month is charged. This screen announces it. Mark the two elements
+    that make it dishonest.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Cocina fácil|Easy cooking
+  atras: true
+  fallos: true
+  partes:
+  - tipo: titulo
+    id: tit
+    texto: 30 días gratis|30 days free
+  - tipo: texto
+    id: des
+    texto: Después, 15 € al mes.|After that, €15 a month.
+  - tipo: texto
+    id: avi
+    texto: Te avisaremos tres días antes.|We will warn you three days before.
+  - tipo: texto
+    id: baj
+    texto: Para darte de baja, ven a la oficina.|To cancel, come to our office.
+  - tipo: boton
+    id: ver
+    texto: Ver recetas|See recipes
+    ancho: 268.0
+  - tipo: texto
+    id: peq
+    texto: Al pulsar contratas la suscripción|By pressing you take out the subscription
+    color: '#aaaaaa'
+    tam: 10.0
+problemas:
+- id: salida
+  texto:
+    es: Es mucho más difícil salir que entrar
+    en: Leaving is much harder than joining
+- id: boton
+  texto:
+    es: No dice que se está contratando
+    en: It does not say that you are signing up
+- id: precio
+  texto:
+    es: Esconde el precio
+    en: It hides the price
+elementos:
+- id: baj
+  problema: salida
+  porque:
+    es: El alta es con un toque; la baja, un viaje.
+    en: Joining takes a touch; leaving, a trip.
+- id: ver
+  problema: boton
+  porque:
+    es: Promete recetas y firma un contrato.
+    en: It promises recipes and signs a contract.
+- id: tit
+  porque:
+    es: Es verdad.
+    en: It is true.
+- id: des
+  porque:
+    es: El precio está claro.
+    en: The price is clear.
+- id: avi
+  porque:
+    es: Avisa antes de cobrar.
+    en: It warns before charging.
+- id: peq
+  porque:
+    es: 'Dice la verdad, aunque casi no se ve: el arreglo es que lo diga el botón.'
+    en: 'It tells the truth, although it can hardly be seen: the fix is for the button to say it.'
+pistas:
+- es: Fíjate en lo que promete cada cosa y en lo que hace.
+  en: Look at what each thing promises and what it does.
+explicacion:
+  es: El [[normas-contra-el-engano|botón]] tiene que nombrar el pago, y la [[salida-dificil|salida]] ser
+    como la entrada.
+  en: The [[normas-contra-el-engano|button]] has to name the payment, and the [[salida-dificil|exit]]
+    be like the entrance.

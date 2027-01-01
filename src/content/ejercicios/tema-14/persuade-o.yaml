@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- persuadir-o-enganar
+enunciado:
+  es: 'Una tienda pone: "Con 8 € más, el envío es gratis", y es cierto. ¿Qué es?'
+  en: 'A shop says: "Spend €8 more for free delivery", and it is true. What is it?'
+opciones:
+- texto:
+    es: 'Persuasión: se sabe y se puede no hacer'
+    en: 'Persuasion: it is known and can be ignored'
+  correcta: true
+  porque:
+    es: Cumple las tres preguntas.
+    en: It passes the three questions.
+- texto:
+    es: Un engaño, porque quiere que gastes más
+    en: A deceit, because it wants you to spend more
+  porque:
+    es: Querer vender no es engañar.
+    en: Wanting to sell is not deceiving.
+- texto:
+    es: Un coste escondido, porque el envío no estaba
+    en: A hidden cost, because delivery was not mentioned
+  porque:
+    es: Lo está diciendo.
+    en: It is being stated.
+- texto:
+    es: Prisa falsa
+    en: False urgency
+  porque:
+    es: No hay ningún plazo.
+    en: There is no deadline.
+pistas:
+- es: Repasa las tres preguntas.
+  en: Go through the three questions.
+explicacion:
+  es: La línea no está en vender, sino en [[persuadir-o-enganar|cómo]].
+  en: The line is not about selling, but about [[persuadir-o-enganar|how]].

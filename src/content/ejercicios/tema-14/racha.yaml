@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- enganchar
+enunciado:
+  es: 'Una aplicación de idiomas avisa: "Vas a perder tu racha de 90 días". Alguien entra con fiebre a
+    las 23:55. ¿Qué cambio respeta más a la persona?'
+  en: 'A language app warns: "You are about to lose your 90-day streak". Someone opens it with a fever
+    at 23:55. Which change is more respectful?'
+opciones:
+- texto:
+    es: Avisar más veces, para que no se le pase
+    en: Warning more often, so that they do not forget
+  porque:
+    es: Más presión.
+    en: More pressure.
+- texto:
+    es: Empezar la racha en 100, para animar
+    en: Starting the streak at 100, to encourage
+  porque:
+    es: Es falso.
+    en: It is false.
+- texto:
+    es: Días de descanso que no rompen nada
+    en: Rest days that break nothing
+  correcta: true
+  porque:
+    es: Aprender no es no fallar.
+    en: Learning is not about never missing.
+- texto:
+    es: Vender la racha perdida por 3 €, para quien la quiera recuperar
+    en: Selling back the lost streak for €3, for those who want it
+  porque:
+    es: Cobra por la angustia.
+    en: It charges for anxiety.
+pistas:
+- es: ¿A quién ayuda que entre hoy?
+  en: Who benefits from them opening it today?
+explicacion:
+  es: Una costumbre puede ayudar; deja de hacerlo cuando solo [[enganchar|da miedo]] parar.
+  en: A habit can help; it no longer does when people are only [[enganchar|afraid]] to stop.

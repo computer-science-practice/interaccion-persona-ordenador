@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coste-escondido
+enunciado:
+  es: Una entrada cuesta 20 € en la portada, y en el último paso, 26 € por "gastos". ¿Cómo se llama?
+  en: A ticket costs €20 on the home page and €26 at the last step because of "fees". What is it called?
+opciones:
+- texto:
+    es: Persuadir
+    en: Persuading
+  porque:
+    es: 'No avisa: la persona no lo sabía.'
+    en: 'It gives no warning: the person did not know.'
+- texto:
+    es: Insistir
+    en: Nagging
+  porque:
+    es: No repite nada.
+    en: Nothing is repeated.
+- texto:
+    es: Coste escondido
+    en: Hidden cost
+  correcta: true
+  porque:
+    es: Sale cuando cuesta echarse atrás.
+    en: It appears when it is hard to turn back.
+- texto:
+    es: Casilla ya marcada
+    en: Pre-ticked box
+  porque:
+    es: No hay ninguna casilla.
+    en: There is no box.
+pistas:
+- es: ¿En qué momento se entera la persona?
+  en: When does the person find out?
+explicacion:
+  es: El [[diseno-honesto|diseño honesto]] enseña los 26 desde el principio.
+  en: '[[diseno-honesto|Honest design]] shows the 26 from the start.'

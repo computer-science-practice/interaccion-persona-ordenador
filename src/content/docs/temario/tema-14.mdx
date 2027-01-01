@@ -1,0 +1,176 @@
+---
+title: 'Tema 14. Diseño honesto: los patrones engañosos'
+description: 'Cuando la interfaz engaña queriendo: casillas ya marcadas, prisas falsas y bajas imposibles. Cómo se reconocen, qué dice la ley y cómo se hace lo mismo con honestidad.'
+sidebar:
+  label: '14. Diseño honesto: los patrones engañosos'
+  order: 14
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Amparo solo quería probar una revista un mes gratis. Pulsó el botón grande. Tres meses después descubre que paga 12 € al mes, y que para darse de baja hay que llamar por la mañana a un número que nadie coge. No se equivocó ella. La pantalla estaba hecha para eso.
+
+Todo lo que has aprendido sobre cómo percibe y decide la gente sirve para ayudar. También sirve para engañar.
+
+## Dónde está la línea
+
+<Explica concepto="patrones-enganosos">
+
+
+Un **patrón engañoso** es un diseño que lleva a la persona a hacer algo que **no quería** o que **no habría elegido si lo hubiera entendido**, en beneficio de quien lo hizo. Harry Brignull les puso nombre en 2010: "dark patterns".
+
+No es un fallo de diseño. Un fallo perjudica a todos; esto **funciona** para quien lo puso.
+
+
+</Explica>
+
+<Explica concepto="persuadir-o-enganar">
+
+
+Convencer no está mal. Tres preguntas separan **persuadir** de **engañar**:
+
+1. ¿La persona **sabe** lo que está pasando?
+2. ¿Puede decir que no **igual de fácil**?
+3. Si se lo explicaras después, ¿**le parecería bien**?
+
+"Ahorras 20 € al año si pagas de una vez" persuade: es verdad y se puede no hacer. Esconder el pago mensual, engaña.
+
+
+</Explica>
+
+## Los más comunes
+
+<Explica concepto="casilla-ya-marcada">
+
+
+**Casilla ya marcada.** Aprovecha la fuerza del [[valor-por-defecto|valor por defecto]]: "☑ Añadir seguro, 6 €", "☑ Quiero recibir ofertas". Quien no lo ve, acepta.
+
+
+</Explica>
+
+<Explica concepto="boton-trampa">
+
+
+**Botones desiguales.** La opción que interesa a la empresa es un botón grande; la otra, un enlace gris y pequeño, o no está. Es la jerarquía visual al servicio de quien no es la persona.
+
+<Diagrama nombre="tema-14/botones" />
+
+
+</Explica>
+
+<Explica concepto="coste-escondido">
+
+
+**Coste escondido.** El precio sube al final: "gastos de gestión", "servicio", "limpieza". Ya se ha gastado tiempo y cuesta dar marcha atrás.
+
+
+</Explica>
+
+<Explica concepto="salida-dificil">
+
+
+**Fácil entrar, difícil salir.** Alta con un toque; baja por teléfono, en horario de oficina y tras cuatro "¿Seguro?". Su pareja es la **prueba gratis que se convierte en pago** sin avisar.
+
+
+</Explica>
+
+<Explica concepto="culpa-al-rechazar">
+
+
+**Culpa al decir que no.** El botón de rechazar insulta o avergüenza: "No, gracias, prefiero pagar más".
+
+
+</Explica>
+
+<Explica concepto="prisa-falsa">
+
+
+**Prisa o escasez falsas.** Una cuenta atrás que vuelve a empezar al recargar; "¡Solo queda 1!" cuando quedan cientos. Si es **verdad**, es información útil. El engaño está en que sea mentira.
+
+
+</Explica>
+
+<Explica concepto="palabras-tramposas">
+
+
+**Palabras que confunden.** "Desmarca si no quieres dejar de recibir ofertas." O un botón "Cancelar" en la pantalla de cancelar: ¿cancela la suscripción o cancela la cancelación?
+
+
+</Explica>
+
+<Explica concepto="disfraces">
+
+
+**Disfraces.** Un anuncio con forma de botón "Descargar", una noticia pagada que no lo dice, opiniones inventadas. Parece una cosa y es otra.
+
+
+</Explica>
+
+<Explica concepto="insistir">
+
+
+**Insistir.** La misma pregunta una y otra vez hasta que la persona dice que sí por cansancio. "Ahora no" es la única salida: nunca "No".
+
+
+</Explica>
+
+<Explica concepto="enganchar">
+
+
+**Enganchar.** Listas sin fin, vídeos que empiezan solos, rachas que se pierden. No se engaña con un dato, pero se usa la costumbre para que la persona se quede **más tiempo del que quería**.
+
+
+</Explica>
+
+## Qué dice la ley
+
+<Explica concepto="normas-contra-el-engano">
+
+
+Varias normas europeas y españolas los prohíben, cada una en lo suyo:
+
+| Qué | Dónde |
+|---|---|
+| Las casillas ya marcadas **no valen como consentimiento** para usar datos personales | Reglamento general de protección de datos (RGPD) |
+| Retirar ese consentimiento tiene que ser **tan fácil como darlo** | RGPD, artículo 7 |
+| Las plataformas en línea no pueden diseñar sus interfaces para **engañar o manipular** | Reglamento de Servicios Digitales, artículo 25 |
+| Los pagos añadidos necesitan un **sí expreso**; si venían marcados, se devuelven | Ley española de consumidores, artículo 60 bis |
+| El botón de comprar dice claramente que hay que **pagar** | La misma ley, artículo 98 |
+| Un contrato se puede terminar **de la misma forma** en que se hizo | La misma ley, artículo 62 |
+
+Esto orienta a quien diseña; no es un consejo legal. Las normas cambian: mira siempre el texto vigente.
+
+
+</Explica>
+
+## Hacerlo bien
+
+<Explica concepto="diseno-honesto">
+
+
+El **diseño honesto** consigue lo mismo sin trampas:
+
+- **El precio entero**, desde el principio.
+- **Nada marcado** que cueste dinero o datos.
+- **Sí y No** con el mismo tamaño y el mismo esfuerzo.
+- **Avisar antes** de cobrar cuando se acaba una prueba.
+- **Baja** en el mismo sitio que el alta.
+
+También es buen negocio a la larga: una trampa sube las ventas de este mes y las quejas, las devoluciones y la desconfianza de los siguientes. Por eso medir solo "cuántos pulsan" engaña también a la empresa.
+
+
+</Explica>
+
+<Explica concepto="decir-que-no">
+
+
+¿Y si te piden hacerlo? Explica **qué pierde la empresa** (reclamaciones, multas, mala fama), propón **otra manera** de conseguir lo mismo y deja **por escrito** lo que has avisado. La responsabilidad es de quien decide, pero también de quien dibuja.
+
+
+</Explica>
+
+## Para practicar
+
+- Busca cómo te darías de baja de algo que pagas. Cuenta los pasos y compáralos con los del alta.
+- Mira el aviso de cookies de tres webs. ¿En cuántas cuesta lo mismo decir que no?

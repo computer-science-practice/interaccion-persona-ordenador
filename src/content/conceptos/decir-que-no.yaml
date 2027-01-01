@@ -1,0 +1,6 @@
+nombre: { es: "Decir que no", en: "Saying no" }
+tipo: metodo
+definicion:
+  es: "Ante un encargo engañoso: explicar qué se pierde, proponer otra manera y dejarlo por escrito."
+  en: "Faced with a deceptive request: explain what is lost, suggest another way and leave it in writing."
+relacionados: [diseno-honesto]

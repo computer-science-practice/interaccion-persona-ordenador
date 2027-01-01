@@ -1,0 +1,7 @@
+nombre: { es: "Culpa al rechazar", en: "Guilt for refusing" }
+tipo: definicion
+definicion:
+  es: "El texto de la opción \"no\" avergüenza a quien la elige."
+  en: "The text of the \"no\" option shames whoever chooses it."
+alias: { es: ["confirmshaming"], en: ["confirmshaming"] }
+relacionados: [tono]

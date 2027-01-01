@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- boton-trampa
+- persuadir-o-enganar
+enunciado:
+  es: 'Un diseño no miente en nada: dice el precio, el plazo y cómo anular. Pero lo de anular está en
+    letra gris de 9 píxeles al final. ¿Puede ser engañoso?'
+  en: 'A design tells no lies: it gives the price, the term and how to cancel. But the part about cancelling
+    is in 9-pixel grey type at the bottom. Can it be deceptive?'
+opciones:
+- texto:
+    es: 'No: la culpa es de quien no lee hasta el final'
+    en: 'No: it is the fault of those who do not read to the end'
+  porque:
+    es: El diseño decide qué se lee.
+    en: The design decides what is read.
+- texto:
+    es: 'No: si está escrito, es honesto'
+    en: 'No: if it is written down, it is honest'
+  porque:
+    es: Escrito no es visto.
+    en: Written is not seen.
+- texto:
+    es: Sí, porque el gris está prohibido
+    en: Yes, because grey is forbidden
+  porque:
+    es: No lo está.
+    en: It is not.
+- texto:
+    es: 'Sí: está dicho, pero hecho para que no se vea'
+    en: 'Yes: it is stated, but made not to be seen'
+  correcta: true
+  porque:
+    es: 'Falla la primera pregunta: no lo sabe.'
+    en: 'It fails the first question: they do not know.'
+pistas:
+- es: ¿Lo sabe la persona, de verdad?
+  en: Does the person really know?
+explicacion:
+  es: Se engaña también con la [[boton-trampa|jerarquía]], sin una sola mentira.
+  en: You can also deceive with [[boton-trampa|hierarchy]], without a single lie.

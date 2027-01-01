@@ -1,0 +1,176 @@
+---
+title: 'Topic 14. Honest design: deceptive patterns'
+description: 'When an interface deceives on purpose: ticked boxes, false urgency and impossible cancellations. How to recognise them, what the law says and how to do the same honestly.'
+sidebar:
+  label: '14. Honest design: deceptive patterns'
+  order: 14
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Amparo only wanted to try a magazine free for a month. She pressed the big button. Three months later she finds that she is paying €12 a month, and that to cancel she has to ring, in the morning, a number nobody answers. She did not make a mistake. The screen was made for that.
+
+Everything you have learnt about how people perceive and decide can be used to help. It can also be used to deceive.
+
+## Where the line is
+
+<Explica concepto="patrones-enganosos">
+
+
+A **deceptive pattern** is a design that leads people to do something they **did not want** or **would not have chosen had they understood it**, for the benefit of whoever made it. Harry Brignull named them in 2010: "dark patterns".
+
+It is not a design fault. A fault harms everyone; this **works** for whoever put it there.
+
+
+</Explica>
+
+<Explica concepto="persuadir-o-enganar">
+
+
+There is nothing wrong with convincing. Three questions separate **persuading** from **deceiving**:
+
+1. Does the person **know** what is happening?
+2. Can they say no **just as easily**?
+3. If you explained it to them afterwards, **would they be fine with it**?
+
+"You save €20 a year by paying at once" persuades: it is true and you can choose not to. Hiding the monthly payment deceives.
+
+
+</Explica>
+
+## The most common
+
+<Explica concepto="casilla-ya-marcada">
+
+
+**Pre-ticked box.** It uses the power of the [[valor-por-defecto|default value]]: "☑ Add insurance, €6", "☑ I want to receive offers". Whoever does not see it accepts.
+
+
+</Explica>
+
+<Explica concepto="boton-trampa">
+
+
+**Unequal buttons.** The option that suits the company is a large button; the other, a small grey link, or it is missing. It is visual hierarchy at the service of someone other than the person.
+
+<Diagrama nombre="tema-14/botones" />
+
+
+</Explica>
+
+<Explica concepto="coste-escondido">
+
+
+**Hidden cost.** The price goes up at the end: "handling fee", "service", "cleaning". Time has already been spent and it is hard to turn back.
+
+
+</Explica>
+
+<Explica concepto="salida-dificil">
+
+
+**Easy in, hard out.** Signing up takes one touch; cancelling is by phone, in office hours and after four "Are you sure?". Its partner is the **free trial that turns into a payment** without warning.
+
+
+</Explica>
+
+<Explica concepto="culpa-al-rechazar">
+
+
+**Guilt for saying no.** The reject button insults or shames: "No thanks, I prefer to pay more".
+
+
+</Explica>
+
+<Explica concepto="prisa-falsa">
+
+
+**False urgency or scarcity.** A countdown that starts again on reloading; "Only 1 left!" when there are hundreds. If it is **true**, it is useful information. The deceit lies in its being a lie.
+
+
+</Explica>
+
+<Explica concepto="palabras-tramposas">
+
+
+**Confusing words.** "Untick if you do not want to stop receiving offers." Or a "Cancel" button on the cancellation screen: does it cancel the subscription or cancel the cancellation?
+
+
+</Explica>
+
+<Explica concepto="disfraces">
+
+
+**Disguises.** An advert shaped like a "Download" button, a paid article that does not say so, made-up reviews. It looks like one thing and is another.
+
+
+</Explica>
+
+<Explica concepto="insistir">
+
+
+**Nagging.** The same question over and over until the person says yes out of tiredness. "Not now" is the only way out: never "No".
+
+
+</Explica>
+
+<Explica concepto="enganchar">
+
+
+**Hooking.** Endless lists, videos that start by themselves, streaks that are lost. Nobody is deceived with a fact, but habit is used to make people stay **longer than they wanted**.
+
+
+</Explica>
+
+## What the law says
+
+<Explica concepto="normas-contra-el-engano">
+
+
+Several European and Spanish rules forbid them, each in its own field:
+
+| What | Where |
+|---|---|
+| Pre-ticked boxes **are not valid consent** for using personal data | General Data Protection Regulation (GDPR) |
+| Withdrawing that consent must be **as easy as giving it** | GDPR, article 7 |
+| Online platforms may not design their interfaces to **deceive or manipulate** | Digital Services Act, article 25 |
+| Extra payments need an **express yes**; if they came ticked, they are refunded | Spanish consumer law, article 60 bis |
+| The buy button clearly says that you have to **pay** | The same law, article 98 |
+| A contract can be ended **in the same way** it was made | The same law, article 62 |
+
+This is guidance for designers; it is not legal advice. Rules change: always look at the text in force.
+
+
+</Explica>
+
+## Doing it properly
+
+<Explica concepto="diseno-honesto">
+
+
+**Honest design** achieves the same without tricks:
+
+- **The whole price**, from the start.
+- **Nothing ticked** that costs money or data.
+- **Yes and No** with the same size and the same effort.
+- **A warning before** charging when a trial ends.
+- **Cancelling** in the same place as signing up.
+
+It is also good business in the long run: a trick raises this month's sales, and the complaints, refunds and mistrust of the following ones. That is why measuring only "how many press" deceives the company too.
+
+
+</Explica>
+
+<Explica concepto="decir-que-no">
+
+
+And if you are asked to do it? Explain **what the company loses** (complaints, fines, bad reputation), suggest **another way** of achieving the same and leave what you warned about **in writing**. The responsibility lies with whoever decides, but also with whoever draws it.
+
+
+</Explica>
+
+## Practice
+
+- Find out how you would cancel something you pay for. Count the steps and compare them with those for signing up.
+- Look at the cookie notices of three websites. In how many does saying no take the same effort?

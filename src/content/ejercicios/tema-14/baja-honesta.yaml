@@ -1,0 +1,59 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- salida-dificil
+- diseno-honesto
+enunciado:
+  es: Una revista digital quiere que menos gente se dé de baja. Propón tres medidas honestas y una que
+    rechazas, con el motivo de cada una.
+  en: A digital magazine wants fewer people to cancel. Suggest three honest measures and one you reject,
+    with a reason for each.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 150
+criterios:
+- es: Propone tres medidas
+  en: Suggests three measures
+- es: Las tres pasan las tres preguntas
+  en: All three pass the three questions
+- es: Rechaza una y dice por qué
+  en: Rejects one and says why
+- es: Deja la baja fácil
+  en: Keeps cancelling easy
+ejemplo:
+  es: 'Primera: ofrecer una pausa de uno a tres meses. Mucha gente no quiere irse, quiere descansar, y
+    pausar cuesta los mismos toques que anular.
+
+    Segunda: preguntar por qué, después de la baja y en una línea opcional. Así sabremos qué arreglar
+    sin retener a nadie.
+
+    Tercera: una vez al mes, un correo corto con lo mejor que no has leído. Quien lo lee sabe qué está
+    pagando; quien no, decide con datos.
+
+    Rechazo pedir una llamada para darse de baja. Bajarían las bajas del mes, pero por cansancio: la gente
+    sigue pagando algo que no quiere, lo devuelve al banco y lo cuenta. Además, si se apuntaron por la
+    web, tienen derecho a irse por la web.
+
+    La baja queda donde están los datos de la suscripción, con un botón que pone "Anular la suscripción".'
+  en: 'First: offer a pause of one to three months. Many people do not want to leave, they want a rest,
+    and pausing takes as many touches as cancelling.
+
+    Second: ask why, after they cancel and in one optional line. That way we will know what to fix without
+    holding anyone back.
+
+    Third: once a month, a short email with the best pieces they have not read. Those who read it know
+    what they are paying for; those who do not decide with data.
+
+    I reject requiring a phone call to cancel. Cancellations would fall this month, but out of tiredness:
+    people go on paying for something they do not want, return the charge at the bank and tell others.
+    Besides, if they joined on the website, they are entitled to leave on the website.
+
+    Cancelling stays where the subscription details are, with a button that says "End my subscription".'
+pistas:
+- es: ¿Por qué se va la gente de verdad?
+  en: Why do people really leave?
+explicacion:
+  es: Trabaja sobre los motivos en vez de sobre los obstáculos.
+  en: It works on the reasons rather than on obstacles.

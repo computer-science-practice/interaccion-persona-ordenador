@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- culpa-al-rechazar
+- tono
+enunciado:
+  es: ¿Qué texto para rechazar un curso es neutro?
+  en: Which text for refusing a course is neutral?
+opciones:
+- texto:
+    es: '"Perder esta oportunidad única y seguir igual que hasta ahora"'
+    en: '"Miss this unique chance and stay just as I am"'
+  porque:
+    es: Culpa, y larga.
+    en: Guilt, and long.
+- texto:
+    es: '"No, ya lo sé todo"'
+    en: '"No, I already know everything"'
+  porque:
+    es: Burla.
+    en: Mockery.
+- texto:
+    es: '"No, gracias"'
+    en: '"No, thanks"'
+  correcta: true
+  porque:
+    es: Ni premia ni castiga.
+    en: It neither rewards nor punishes.
+- texto:
+    es: '"No quiero mejorar mi futuro"'
+    en: '"I don''t want to improve my future"'
+  porque:
+    es: Culpa.
+    en: Guilt.
+pistas:
+- es: ¿Lo dirías tú de ti?
+  en: Would you say it about yourself?
+explicacion:
+  es: Quien dice que no merece el [[culpa-al-rechazar|mismo respeto]].
+  en: Those who say no deserve the [[culpa-al-rechazar|same respect]].

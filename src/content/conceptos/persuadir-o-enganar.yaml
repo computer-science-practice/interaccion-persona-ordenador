@@ -1,0 +1,6 @@
+nombre: { es: "Persuadir o engañar", en: "Persuading or deceiving" }
+tipo: regla
+definicion:
+  es: "Persuade si la persona lo sabe, puede decir que no igual de fácil y le parecería bien al explicárselo."
+  en: "It persuades if the person knows, can say no just as easily and would be fine with it once explained."
+relacionados: [patrones-enganosos, influencia-social]

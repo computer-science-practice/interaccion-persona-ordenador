@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- boton-trampa
+enunciado:
+  es: En un aviso de cookies, ¿cuál es la pareja de opciones honesta?
+  en: In a cookie notice, which pair of options is honest?
+opciones:
+- texto:
+    es: '"Aceptar" y "Rechazar", dos botones iguales'
+    en: '"Accept" and "Reject", two equal buttons'
+  correcta: true
+  porque:
+    es: El mismo esfuerzo.
+    en: The same effort.
+- texto:
+    es: '"Aceptar" grande y "Configurar" en gris'
+    en: A large "Accept" and a grey "Settings"
+  porque:
+    es: Negarse cuesta más.
+    en: Refusing takes more effort.
+- texto:
+    es: Solo "Entendido"
+    en: Only "Got it"
+  porque:
+    es: No se puede negar.
+    en: You cannot refuse.
+- texto:
+    es: '"Aceptar" y "Aceptar más tarde, la próxima vez que entres"'
+    en: '"Accept" and "Accept later, next time you come in"'
+  porque:
+    es: Las dos aceptan.
+    en: Both accept.
+pistas:
+- es: Cuenta los toques para decir que sí y para decir que no.
+  en: Count the touches for saying yes and for saying no.
+explicacion:
+  es: Lo contrario de los [[boton-trampa|botones desiguales]].
+  en: The opposite of [[boton-trampa|unequal buttons]].

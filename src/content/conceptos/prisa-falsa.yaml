@@ -1,0 +1,9 @@
+nombre: { es: "Prisa falsa", en: "False urgency" }
+tipo: definicion
+definicion:
+  es: "Una cuenta atrás o una escasez que no son verdad."
+  en: "A countdown or scarcity that is not true."
+relacionados: [decidir-rapido]
+errores:
+  - es: "Llamar engaño a cualquier \"Quedan 2\": si es verdad, informa."
+    en: "Calling any \"2 left\" a deceit: if it is true, it informs."

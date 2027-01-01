@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- palabras-tramposas
+enunciado:
+  es: '"Desmarca esta casilla si no deseas dejar de recibir ofertas." La casilla está marcada y Rosa no
+    quiere ofertas. ¿Qué tiene que hacer?'
+  en: '"Untick this box if you do not wish to stop receiving offers." The box is ticked and Rosa does
+    not want offers. What does she have to do?'
+opciones:
+- texto:
+    es: Marcarla dos veces
+    en: Tick it twice
+  porque:
+    es: Se quedaría como estaba, pero la frase sigue siendo una trampa.
+    en: It would stay as it was, but the sentence is still a trick.
+- texto:
+    es: Desmarcarla
+    en: Untick it
+  porque:
+    es: Entonces seguiría recibiendo.
+    en: Then she would go on receiving them.
+- texto:
+    es: Dejarla marcada
+    en: Leave it ticked
+  correcta: true
+  porque:
+    es: Marcada quiere decir "dejar de recibir".
+    en: Ticked means "stop receiving".
+- texto:
+    es: Da lo mismo
+    en: It makes no difference
+  porque:
+    es: Hace lo contrario en cada caso.
+    en: It does the opposite in each case.
+pistas:
+- es: '"No deseas dejar de recibir" es "quieres recibir".'
+  en: '"Do not wish to stop receiving" is "want to receive".'
+explicacion:
+  es: Si hace falta un papel para entenderlo, es una [[palabras-tramposas|trampa]].
+  en: If you need pencil and paper to understand it, it is a [[palabras-tramposas|trick]].

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- persuadir-o-enganar
+enunciado:
+  es: ¿Cuál de estas preguntas sirve para separar persuadir de engañar?
+  en: Which of these questions helps to separate persuading from deceiving?
+opciones:
+- texto:
+    es: ¿Lo hace también la competencia?
+    en: Do competitors do it too?
+  porque:
+    es: No lo hace honesto.
+    en: That does not make it honest.
+- texto:
+    es: ¿Puede decir que no igual de fácil?
+    en: Can they say no just as easily?
+  correcta: true
+  porque:
+    es: Es una de las tres.
+    en: It is one of the three.
+- texto:
+    es: ¿Les gusta el color a las personas de la prueba?
+    en: Do the people in the test like the colour?
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: ¿Cuánto dinero cuesta?
+    en: How much money does it cost?
+  porque:
+    es: Se puede engañar por un euro.
+    en: You can deceive over one euro.
+pistas:
+- es: Piensa en la salida.
+  en: Think of the way out.
+explicacion:
+  es: Saber, poder negarse y [[persuadir-o-enganar|parecerle bien]] después.
+  en: Knowing, being able to refuse and [[persuadir-o-enganar|being fine with it]] afterwards.

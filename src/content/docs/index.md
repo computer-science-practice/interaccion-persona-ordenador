@@ -47,7 +47,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 11. [Textos y formularios](temario/tema-11/) · [resumen](resumen/tema-11/) · [ejercicios](ejercicios/tema-11/) · [examen](ejercicios/tema-11/examen/)
 12. [Menús, navegación y búsqueda](temario/tema-12/) · [resumen](resumen/tema-12/) · [ejercicios](ejercicios/tema-12/) · [examen](ejercicios/tema-12/examen/)
 13. [Diseñar para móvil y para cualquier pantalla](temario/tema-13/) · [resumen](resumen/tema-13/) · [ejercicios](ejercicios/tema-13/) · [examen](ejercicios/tema-13/examen/)
-14. Diseño honesto: los patrones engañosos
+14. [Diseño honesto: los patrones engañosos](temario/tema-14/) · [resumen](resumen/tema-14/) · [ejercicios](ejercicios/tema-14/) · [examen](ejercicios/tema-14/examen/)
 
 ### Diseñar con las personas
 

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- disfraces
+- influencia-social
+enunciado:
+  es: Una web de hoteles enseña solo las opiniones de 5 estrellas y dice "Opiniones de nuestros clientes".
+    ¿Dónde está el engaño?
+  en: A hotel website shows only the 5-star reviews and says "Our customers' reviews". Where is the deceit?
+opciones:
+- texto:
+    es: 'En ninguna parte: son opiniones reales'
+    en: 'Nowhere: they are real reviews'
+  porque:
+    es: Pero escogidas sin decirlo.
+    en: But chosen without saying so.
+- texto:
+    es: En que la gente no debería opinar de los hoteles
+    en: In that people should not review hotels
+  porque:
+    es: Es útil que opine.
+    en: It is useful for them to do so.
+- texto:
+    es: En usar estrellas
+    en: In using stars
+  porque:
+    es: Son una forma normal.
+    en: They are a normal format.
+- texto:
+    es: Parecen todas, y son una parte elegida
+    en: They look like all of them, and are a chosen part
+  correcta: true
+  porque:
+    es: Cada una es verdad; el conjunto, no.
+    en: Each one is true; the whole is not.
+pistas:
+- es: ¿Qué creerá quien las lee?
+  en: What will the reader believe?
+explicacion:
+  es: 'Se puede engañar con verdades sueltas: también es un [[disfraces|disfraz]].'
+  en: 'You can deceive with isolated truths: that is a [[disfraces|disguise]] too.'

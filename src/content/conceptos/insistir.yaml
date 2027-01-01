@@ -1,0 +1,6 @@
+nombre: { es: "Insistir", en: "Nagging" }
+tipo: definicion
+definicion:
+  es: "Repetir la misma petición hasta que la persona acepta por cansancio."
+  en: "Repeating the same request until the person accepts out of tiredness."
+relacionados: [avisos-con-medida]

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- disfraces
+enunciado:
+  es: En una página hay tres botones "Descargar". Dos son anuncios. ¿Qué patrón es?
+  en: A page has three "Download" buttons. Two are adverts. Which pattern is it?
+opciones:
+- texto:
+    es: Un coste escondido
+    en: A hidden cost
+  porque:
+    es: No hay precio.
+    en: There is no price.
+- texto:
+    es: 'Un disfraz: el anuncio parece parte de la página'
+    en: 'A disguise: the advert looks like part of the page'
+  correcta: true
+  porque:
+    es: No se distingue.
+    en: It cannot be told apart.
+- texto:
+    es: Una salida difícil, porque hay que buscar el botón bueno
+    en: A hard exit, because you have to look for the right button
+  porque:
+    es: No se está saliendo de nada.
+    en: You are not leaving anything.
+- texto:
+    es: Prisa falsa
+    en: False urgency
+  porque:
+    es: No hay prisa.
+    en: There is no urgency.
+pistas:
+- es: ¿Qué parece y qué es?
+  en: What does it look like and what is it?
+explicacion:
+  es: Los [[disfraces|disfraces]] usan pistas de uso de mentira.
+  en: '[[disfraces|Disguises]] use false clues for use.'

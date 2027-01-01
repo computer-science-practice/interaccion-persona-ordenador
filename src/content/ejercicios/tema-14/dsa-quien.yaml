@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- normas-contra-el-engano
+enunciado:
+  es: El artículo 25 del Reglamento de Servicios Digitales prohíbe las interfaces que engañan o manipulan.
+    ¿A quién se dirige?
+  en: Article 25 of the Digital Services Act forbids interfaces that deceive or manipulate. Whom does
+    it address?
+opciones:
+- texto:
+    es: A las plataformas en línea
+    en: Online platforms
+  correcta: true
+  porque:
+    es: Redes, tiendas con muchos vendedores…
+    en: Networks, marketplaces…
+- texto:
+    es: A cualquier persona con una web
+    en: Anyone with a website
+  porque:
+    es: Las demás tienen otras normas.
+    en: The rest have other rules.
+- texto:
+    es: Solo a los ayuntamientos
+    en: Only town councils
+  porque:
+    es: No.
+    en: No.
+- texto:
+    es: A los fabricantes de móviles y de ordenadores
+    en: Phone and computer makers
+  porque:
+    es: No son plataformas en línea por hacer aparatos.
+    en: Making devices does not make them online platforms.
+pistas:
+- es: Piensa en sitios donde mucha gente publica o vende.
+  en: Think of sites where many people post or sell.
+explicacion:
+  es: 'Las demás webs también tienen límites: los de [[normas-contra-el-engano|consumo y datos]].'
+  en: 'Other websites have limits too: those on [[normas-contra-el-engano|consumers and data]].'

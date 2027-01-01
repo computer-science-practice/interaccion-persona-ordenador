@@ -1,0 +1,7 @@
+nombre: { es: "Casilla ya marcada", en: "Pre-ticked box" }
+tipo: definicion
+definicion:
+  es: "Un gasto o un permiso que viene aceptado si no se hace nada."
+  en: "A cost or a permission that comes accepted if nothing is done."
+alias: { es: ["preselección"], en: ["preselection"] }
+relacionados: [valor-por-defecto, normas-contra-el-engano]

@@ -1,0 +1,22 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- decir-que-no
+enunciado:
+  es: Te piden esconder el botón de baja. Ordena lo que conviene hacer.
+  en: You are asked to hide the cancel button. Put what you should do in order.
+pasos:
+- es: Preguntar qué se quiere conseguir
+  en: Ask what they want to achieve
+- es: Explicar qué puede perder la empresa
+  en: Explain what the company may lose
+- es: Proponer otra manera de conseguirlo
+  en: Suggest another way of achieving it
+- es: Dejar por escrito lo que se ha hablado
+  en: Put what was discussed in writing
+pistas:
+- es: Entender, explicar, proponer, escribir.
+  en: Understand, explain, suggest, write down.
+explicacion:
+  es: '[[decir-que-no|Decir que no]] con otra solución en la mano es más fácil de oír.'
+  en: '[[decir-que-no|Saying no]] with another solution in hand is easier to hear.'

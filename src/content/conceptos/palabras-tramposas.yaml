@@ -1,0 +1,6 @@
+nombre: { es: "Palabras que confunden", en: "Confusing words" }
+tipo: definicion
+definicion:
+  es: "Frases con dobles negaciones o botones ambiguos que hacen elegir lo contrario."
+  en: "Sentences with double negatives or ambiguous buttons that make people choose the opposite."
+relacionados: [lenguaje-claro, textos-de-la-interfaz]

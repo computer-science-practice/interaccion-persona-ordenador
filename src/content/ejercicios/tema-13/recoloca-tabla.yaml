@@ -14,8 +14,8 @@ opciones:
     es: Cabe y se lee.
     en: It fits and can be read.
 - texto:
-    es: Quitar cinco columnas sin decirlo
-    en: Removing five columns without saying so
+    es: Quitar cinco de las columnas sin decirlo en ningún sitio
+    en: Removing five of the columns without saying so anywhere
   porque:
     es: Faltan datos.
     en: Data is missing.

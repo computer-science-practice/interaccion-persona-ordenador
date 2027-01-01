@@ -47,7 +47,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 11. [Texts and forms](temario/tema-11/) · [summary](resumen/tema-11/) · [exercises](ejercicios/tema-11/) · [exam](ejercicios/tema-11/examen/)
 12. [Menus, navigation and search](temario/tema-12/) · [summary](resumen/tema-12/) · [exercises](ejercicios/tema-12/) · [exam](ejercicios/tema-12/examen/)
 13. [Designing for mobile and for any screen](temario/tema-13/) · [summary](resumen/tema-13/) · [exercises](ejercicios/tema-13/) · [exam](ejercicios/tema-13/examen/)
-14. Honest design: deceptive patterns
+14. [Honest design: deceptive patterns](temario/tema-14/) · [summary](resumen/tema-14/) · [exercises](ejercicios/tema-14/) · [exam](ejercicios/tema-14/examen/)
 
 ### Designing with people
 

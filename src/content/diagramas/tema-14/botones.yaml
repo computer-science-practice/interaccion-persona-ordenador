@@ -1,0 +1,30 @@
+tipo: pantallas
+pantallas:
+- rotulo: Engaña|Deceives
+  aparato: movil
+  nombre: Cookies|Cookies
+  fallos: true
+  partes:
+  - tipo: titulo
+    texto: Nos importa tu privacidad|We care about your privacy
+  - tipo: boton
+    texto: Aceptar todo|Accept all
+    ancho: 268.0
+  - tipo: texto
+    texto: Más información y otras opciones|More information and other options
+    color: '#9a9a9a'
+    tam: 11.0
+- rotulo: Es honesto|Is honest
+  aparato: movil
+  nombre: Cookies|Cookies
+  partes:
+  - tipo: titulo
+    texto: ¿Podemos medir tus visitas?|May we measure your visits?
+  - tipo: boton
+    texto: Sí, aceptar|Yes, accept
+    ancho: 268.0
+    estilo: secundario
+  - tipo: boton
+    texto: No, rechazar|No, reject
+    ancho: 268.0
+    estilo: secundario

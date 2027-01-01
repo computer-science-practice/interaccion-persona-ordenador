@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- normas-contra-el-engano
+enunciado:
+  es: ¿Verdadero o falso? En el RGPD, una casilla ya marcada vale como consentimiento para usar datos
+    personales.
+  en: True or false? Under the GDPR, a pre-ticked box is valid consent for using personal data.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Ha hecho algo la persona?
+  en: Has the person done anything?
+explicacion:
+  es: El consentimiento necesita una acción. Ni el silencio ni las casillas ya marcadas [[normas-contra-el-engano|valen]].
+  en: Consent needs an action. Neither silence nor pre-ticked boxes [[normas-contra-el-engano|are valid]].

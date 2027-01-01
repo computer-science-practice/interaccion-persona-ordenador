@@ -1,0 +1,26 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- coste-escondido
+enunciado:
+  es: Un vuelo anunciado a 39 € suma 4 € de gestión y 9 € por elegir el pago. ¿Cuánto por ciento ha subido
+    el precio? Escribe el número, redondeado a la unidad.
+  en: A flight advertised at €39 adds a €4 handling fee and €9 for the payment method. By what percentage
+    has the price gone up? Write the number, rounded to the nearest whole.
+respuestas:
+  es:
+  - '33'
+  - 33%
+  - 33 %
+  en:
+  - '33'
+  - 33%
+  - 33 %
+pistas:
+- es: Han sumado 13 a 39.
+  en: They added 13 to 39.
+explicacion:
+  es: '13 / 39 = 0,333: un 33% más. El [[coste-escondido|coste escondido]] se aprovecha de que ya has
+    dedicado un rato.'
+  en: '13 / 39 = 0.333: 33% more. A [[coste-escondido|hidden cost]] takes advantage of the time you have
+    already spent.'

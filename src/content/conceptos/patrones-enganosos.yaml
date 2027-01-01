@@ -1,0 +1,10 @@
+nombre: { es: "Patrón engañoso", en: "Deceptive pattern" }
+tipo: definicion
+definicion:
+  es: "Un diseño que lleva a hacer algo que no se quería, en beneficio de quien lo hizo."
+  en: "A design that leads people to do something they did not want, for the benefit of whoever made it."
+alias: { es: ["dark pattern", "patrón oscuro"], en: ["dark pattern"] }
+relacionados: [persuadir-o-enganar, sesgos-al-decidir]
+errores:
+  - es: "Llamar así a cualquier mal diseño: tiene que beneficiar a quien lo puso."
+    en: "Calling any bad design that: it has to benefit whoever put it there."

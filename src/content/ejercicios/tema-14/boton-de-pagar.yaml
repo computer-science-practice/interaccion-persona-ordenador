@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- normas-contra-el-engano
+enunciado:
+  es: ¿Qué botón cumple la regla de decir que se va a pagar?
+  en: Which button follows the rule of saying that you are going to pay?
+opciones:
+- texto:
+    es: '"¡Lo quiero!"'
+    en: '"I want it!"'
+  porque:
+    es: No dice que se paga.
+    en: It does not say you pay.
+- texto:
+    es: '"Pagar 31 €"'
+    en: '"Pay €31"'
+  correcta: true
+  porque:
+    es: Dice que se paga y cuánto.
+    en: It says you pay and how much.
+- texto:
+    es: '"Continuar"'
+    en: '"Continue"'
+  porque:
+    es: No se sabe que es el final.
+    en: You do not know it is the end.
+- texto:
+    es: '"Confirmar mis datos personales"'
+    en: '"Confirm my personal details"'
+  porque:
+    es: Esconde el pago.
+    en: It hides the payment.
+pistas:
+- es: Léelo solo, sin el resto de la pantalla.
+  en: Read it alone, without the rest of the screen.
+explicacion:
+  es: La ley española pide que el botón lo [[normas-contra-el-engano|diga sin dudas]].
+  en: Spanish law requires the button to [[normas-contra-el-engano|say so without doubt]].

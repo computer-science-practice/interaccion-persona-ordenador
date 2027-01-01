@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- decir-que-no
+- persuadir-o-enganar
+enunciado:
+  es: '"Toda la competencia esconde los gastos hasta el final. Si los enseñamos, pareceremos más caros."
+    ¿Qué propuesta contesta mejor al miedo?'
+  en: '"All our competitors hide fees until the end. If we show them, we will look more expensive." Which
+    proposal best answers the fear?'
+opciones:
+- texto:
+    es: Subir los precios
+    en: Raise prices
+  porque:
+    es: No contesta al miedo.
+    en: It does not answer the fear.
+- texto:
+    es: Esconderlos también, pero un poco menos que los demás
+    en: Hide them too, but a bit less than the rest
+  porque:
+    es: Sigue engañando.
+    en: It is still deceiving.
+- texto:
+    es: Enseñar el total y decir "sin sorpresas al final"
+    en: Show the total and say "no surprises at the end"
+  correcta: true
+  porque:
+    es: Convierte la honestidad en un motivo para elegirlos.
+    en: It turns honesty into a reason to choose them.
+- texto:
+    es: Denunciar a la competencia y no hacer nada más
+    en: Report the competitors and do nothing else
+  porque:
+    es: El problema sigue.
+    en: The problem remains.
+pistas:
+- es: ¿Cómo se convierte en ventaja?
+  en: How can it become an advantage?
+explicacion:
+  es: '[[decir-que-no|Decir que no]] con una idea mejor.'
+  en: '[[decir-que-no|Saying no]] with a better idea.'

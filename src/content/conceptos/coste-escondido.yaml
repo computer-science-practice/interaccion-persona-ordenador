@@ -1,0 +1,6 @@
+nombre: { es: "Coste escondido", en: "Hidden cost" }
+tipo: definicion
+definicion:
+  es: "Un precio que solo aparece al final, cuando ya se ha gastado tiempo."
+  en: "A price that only appears at the end, when time has already been spent."
+relacionados: [diseno-honesto]

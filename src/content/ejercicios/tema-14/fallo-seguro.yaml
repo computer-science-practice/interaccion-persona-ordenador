@@ -1,0 +1,69 @@
+tipo: encontrar-fallos
+dificultad: baja
+conceptos:
+- casilla-ya-marcada
+enunciado:
+  es: Señala el elemento que cobra algo que la persona no ha pedido.
+  en: Mark the element that charges for something the person did not ask for.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Tu billete|Your ticket
+  atras: true
+  fallos: true
+  partes:
+  - tipo: texto
+    id: via
+    texto: Ida, 14 de marzo, 24 €|Single, 14 March, €24
+  - tipo: casilla
+    id: seg
+    texto: Seguro de viaje, 7 €|Travel insurance, €7
+    marcada: true
+  - tipo: casilla
+    id: ven
+    texto: Asiento de ventanilla, gratis|Window seat, free
+  - tipo: texto
+    id: tot
+    texto: 'Total: 31 €|Total: €31'
+    negrita: true
+  - tipo: boton
+    id: pag
+    texto: Pagar 31 €|Pay €31
+    ancho: 268.0
+problemas:
+- id: marcada
+  texto:
+    es: Viene aceptado sin haberlo elegido
+    en: It comes accepted without being chosen
+- id: total
+  texto:
+    es: La suma no es correcta
+    en: The sum is not right
+elementos:
+- id: seg
+  problema: marcada
+  porque:
+    es: Quien no lo ve paga 7 € de más.
+    en: Whoever does not see it pays €7 extra.
+- id: via
+  porque:
+    es: Dice qué y cuánto.
+    en: It says what and how much.
+- id: ven
+  porque:
+    es: No cuesta nada y no está marcada.
+    en: It costs nothing and is not ticked.
+- id: tot
+  porque:
+    es: 24 + 7.
+    en: 24 + 7.
+- id: pag
+  porque:
+    es: Dice que se paga y cuánto.
+    en: It says you pay and how much.
+pistas:
+- es: ¿Qué casilla no has tocado tú?
+  en: Which box did you not touch?
+explicacion:
+  es: La ley da derecho a recuperar un pago añadido que venía [[casilla-ya-marcada|marcado]].
+  en: The law entitles people to get back an extra payment that came [[casilla-ya-marcada|ticked]].

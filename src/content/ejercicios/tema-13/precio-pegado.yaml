@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- donde-se-toca
+enunciado:
+  es: '"Comprar" y "Borrar" miden 24 × 24 y están pegados. Cumplen el mínimo de tamaño. ¿Qué conviene
+    hacer además?'
+  en: '"Buy" and "Delete" measure 24 × 24 and touch each other. They meet the minimum size. What else
+    should be done?'
+opciones:
+- texto:
+    es: Separarlos y hacerlos más grandes
+    en: Move them apart and make them larger
+  correcta: true
+  porque:
+    es: Un dedo tapa los dos.
+    en: A finger covers both.
+- texto:
+    es: Ponerlos del mismo color
+    en: Make them the same colour
+  porque:
+    es: Aún más fácil confundirlos.
+    en: Even easier to confuse.
+- texto:
+    es: Cambiarlos de orden cada cierto tiempo, para que se miren
+    en: Swap their order from time to time, so that people look
+  porque:
+    es: Rompe la costumbre.
+    en: It breaks habits.
+- texto:
+    es: 'Nada: si cumplen la norma, están bien'
+    en: 'Nothing: if they meet the standard, they are fine'
+  porque:
+    es: La norma es el mínimo.
+    en: The standard is the minimum.
+pistas:
+- es: ¿Qué pasa si el dedo cae en medio?
+  en: What happens if the finger lands in between?
+explicacion:
+  es: Tamaño y [[donde-se-toca|separación]] van juntos, sobre todo junto a algo que borra.
+  en: Size and [[donde-se-toca|separation]] go together, especially next to something that deletes.

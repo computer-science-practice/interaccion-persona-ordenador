@@ -1,0 +1,6 @@
+nombre: { es: "Salida difícil", en: "Hard exit" }
+tipo: definicion
+definicion:
+  es: "Darse de alta es fácil y darse de baja, no."
+  en: "Signing up is easy and cancelling is not."
+relacionados: [control-de-la-persona, normas-contra-el-engano]

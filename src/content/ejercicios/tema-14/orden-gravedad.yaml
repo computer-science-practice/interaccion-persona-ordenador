@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- normas-contra-el-engano
+- casilla-ya-marcada
+enunciado:
+  es: Una web tiene marcada la casilla "Cedo mis datos a otras empresas". Ordena lo que hay que hacer,
+    de lo más urgente a lo último.
+  en: A website has the box "I give my data to other companies" ticked. Put what has to be done in order,
+    from most urgent to last.
+pasos:
+- es: Quitar la marca de la casilla
+  en: Untick the box
+- es: Dejar de usar los datos conseguidos así
+  en: Stop using the data obtained that way
+- es: Volver a pedir permiso, con la casilla vacía
+  en: Ask for permission again, with the box empty
+- es: Revisar si hay más casillas iguales en la web
+  en: Check whether there are more such boxes on the website
+pistas:
+- es: Primero parar el daño, después arreglarlo.
+  en: First stop the harm, then fix it.
+explicacion:
+  es: Un permiso conseguido con una casilla ya marcada [[normas-contra-el-engano|no es un permiso]].
+  en: Permission obtained with a pre-ticked box [[normas-contra-el-engano|is not permission]].

@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- casilla-ya-marcada
+- salida-dificil
+- culpa-al-rechazar
+enunciado:
+  es: ¿Qué patrón es cada uno?
+  en: Which pattern is each one?
+grupos:
+- id: ca
+  nombre:
+    es: Casilla ya marcada
+    en: Pre-ticked box
+- id: sa
+  nombre:
+    es: Salida difícil
+    en: Hard exit
+- id: cu
+  nombre:
+    es: Culpa al rechazar
+    en: Guilt for refusing
+elementos:
+- texto:
+    es: La baja está dentro de Ajustes, Cuenta, Otros, Más, Legal
+    en: Cancelling is inside Settings, Account, Other, More, Legal
+  grupo: sa
+  porque:
+    es: Cinco niveles.
+    en: Five levels.
+- texto:
+    es: '"No, prefiero seguir siendo un ignorante"'
+    en: '"No, I''d rather stay ignorant"'
+  grupo: cu
+  porque:
+    es: Insulta a quien dice que no.
+    en: It insults those who say no.
+- texto:
+    es: Para la baja hay que mandar una carta certificada
+    en: To cancel you have to send a registered letter
+  grupo: sa
+  porque:
+    es: El alta fue con un clic.
+    en: Signing up took one click.
+- texto:
+    es: '"☑ Añadir bolsa de regalo, 2 €"'
+    en: '"☑ Add gift bag, €2"'
+  grupo: ca
+  porque:
+    es: Hay que quitarla.
+    en: You have to remove it.
+- texto:
+    es: '"No me importa mi familia", para rechazar un seguro'
+    en: '"I don''t care about my family", to refuse insurance'
+  grupo: cu
+  porque:
+    es: Avergüenza.
+    en: It shames.
+pistas:
+- es: ¿Viene aceptado, no deja salir o hace sentir mal?
+  en: Does it come accepted, not let you out or make you feel bad?
+explicacion:
+  es: Ponerles [[patrones-enganosos|nombre]] ayuda a verlos.
+  en: '[[patrones-enganosos|Naming]] them helps you see them.'

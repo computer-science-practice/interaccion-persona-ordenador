@@ -1,0 +1,6 @@
+nombre: { es: "Diseño honesto", en: "Honest design" }
+tipo: regla
+definicion:
+  es: "Precio entero, nada marcado, sí y no iguales, avisar antes de cobrar y baja como el alta."
+  en: "Whole price, nothing ticked, equal yes and no, a warning before charging and cancelling like signing up."
+relacionados: [persuadir-o-enganar]

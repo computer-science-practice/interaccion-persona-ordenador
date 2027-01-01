@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- normas-contra-el-engano
+enunciado:
+  es: 'Una tienda pequeña, que no es una plataforma, pone una cuenta atrás falsa. Alguien dice: "Como
+    el artículo 25 del Reglamento de Servicios Digitales es solo para plataformas, es legal". ¿Qué falla?'
+  en: 'A small shop, not a platform, shows a false countdown. Someone says: "As article 25 of the Digital
+    Services Act is only for platforms, it is legal". What is wrong?'
+opciones:
+- texto:
+    es: 'Nada: es legal, aunque esté feo'
+    en: 'Nothing: it is legal, if ugly'
+  porque:
+    es: Mentir sobre el plazo es una práctica engañosa.
+    en: Lying about the deadline is a misleading practice.
+- texto:
+    es: Que las cuentas atrás están prohibidas siempre, sean verdad o no
+    en: Countdowns are always forbidden, true or not
+  porque:
+    es: Una verdadera informa.
+    en: A true one informs.
+- texto:
+    es: 'Que hay otras normas: engañar al vender también está prohibido'
+    en: 'There are other rules: deceiving when selling is also forbidden'
+  correcta: true
+  porque:
+    es: Las de consumo se aplican a cualquier tienda.
+    en: Consumer rules apply to any shop.
+- texto:
+    es: Que el artículo 25 es para todo el mundo
+    en: Article 25 is for everyone
+  porque:
+    es: Es para plataformas en línea.
+    en: It is for online platforms.
+pistas:
+- es: Que una ley no se aplique no quiere decir que no haya ninguna.
+  en: One law not applying does not mean there is none.
+explicacion:
+  es: Cada [[normas-contra-el-engano|norma]] tiene su terreno, y juntas dejan poco hueco.
+  en: Each [[normas-contra-el-engano|rule]] has its field, and together they leave little gap.
