@@ -28,3 +28,4 @@ En los exámenes salen dos, al final, y tampoco cuentan.
 ## Diseñar la interfaz
 
 8. [Principios de un buen diseño](tema-8/) · [examen](tema-8/examen/)
+9. [Organizar la pantalla](tema-9/) · [examen](tema-9/examen/)

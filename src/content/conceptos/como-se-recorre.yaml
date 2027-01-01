@@ -1,0 +1,7 @@
+nombre: { es: "Cómo se recorre una página", en: "How a page is scanned" }
+tipo: definicion
+definicion:
+  es: "Buscando algo, no leyendo: en F si hay mucho texto sin ayudas; en Z si hay poco."
+  en: "Looking for something, not reading: in an F if there is a lot of unaided text; in a Z if there is little."
+alias: { es: ["patrón en F, patrón en Z"], en: ["F-pattern, Z-pattern"] }
+relacionados: [vision-central, jerarquia-visual]

@@ -1,0 +1,67 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- rejilla
+- jerarquia-visual
+- densidad
+enunciado:
+  es: 'Organiza la portada de un periódico local en una rejilla de 12 columnas para pantalla grande: una
+    noticia principal, tres secundarias, el tiempo, las farmacias de guardia y una esquela. Di cuántas
+    columnas ocupa cada cosa, en qué orden va y por qué.'
+  en: 'Arrange a local newspaper''s home page on a 12-column grid for a large screen: one main story,
+    three secondary ones, the weather, duty chemists and an obituary. Say how many columns each takes,
+    in what order and why.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 110
+  max: 210
+criterios:
+- es: Las columnas de cada fila suman 12
+  en: The columns in each row add up to 12
+- es: La noticia principal se distingue a la primera
+  en: The main story is clear at first glance
+- es: Lo útil de cada día se encuentra sin buscar
+  en: The everyday useful things are found without searching
+- es: La esquela se trata con respeto
+  en: The obituary is treated with respect
+- es: Dice qué pasa en una pantalla estrecha
+  en: Says what happens on a narrow screen
+ejemplo:
+  es: 'Primera fila: la noticia principal, 8 columnas, con foto y título grande; a su derecha, 4 columnas
+    con el tiempo arriba y las farmacias debajo, en letra normal pero con su título. Suman 12. Pongo ahí
+    el tiempo y las farmacias porque mucha gente entra solo a eso: no necesitan ser grandes, necesitan
+    estar siempre en el mismo sitio.
+
+    Segunda fila: las tres secundarias, 4 columnas cada una, con la misma foto y el mismo número de líneas,
+    para que se lean como una serie y ninguna parezca más que otra.
+
+    Tercera fila: la esquela, 6 columnas centradas, con 3 vacías a cada lado. El vacío la separa de las
+    noticias y de la publicidad, que no pondría cerca. No compite con nada, pero quien la busca la encuentra.
+
+    En un móvil todo pasa a una columna y el orden cambia un poco: principal, tiempo y farmacias en una
+    línea cada una, las tres secundarias y la esquela. Si dejara el orden de la pantalla grande, las farmacias
+    quedarían igual de arriba, pero con su recuadro entero empujarían las noticias fuera de la primera
+    pantalla.'
+  en: 'First row: the main story, 8 columns, with a photo and a large heading; to its right, 4 columns
+    with the weather at the top and the chemists below, in ordinary type but with their heading. They
+    add up to 12. I put the weather and the chemists there because many people come only for that: they
+    do not need to be big, they need to be always in the same place.
+
+    Second row: the three secondary stories, 4 columns each, with the same photo size and the same number
+    of lines, so that they read as a series and none looks more than another.
+
+    Third row: the obituary, 6 centred columns, with 3 empty on each side. The emptiness separates it
+    from the news and from advertising, which I would not put nearby. It competes with nothing, but those
+    looking for it find it.
+
+    On a phone everything becomes one column and the order changes a little: main story, weather and chemists
+    in one line each, the three secondary ones and the obituary. If I kept the large-screen layout, the
+    chemists would be just as high up, but with their whole box they would push the news off the first
+    screen.'
+pistas:
+- es: Comprueba que cada fila suma 12.
+  en: Check that each row adds up to 12.
+explicacion:
+  es: El ancho sigue la importancia, y la posición, la costumbre de quien entra a diario.
+  en: Width follows importance, and position follows the habit of daily visitors.

@@ -1,0 +1,6 @@
+nombre: { es: "Listas, tarjetas y tablas", en: "Lists, cards and tables" }
+tipo: definicion
+definicion:
+  es: "Lista para recorrer, tarjetas para reconocer y tabla para comparar."
+  en: "List for going through, cards for recognising and table for comparing."
+relacionados: [region-comun, alineacion]

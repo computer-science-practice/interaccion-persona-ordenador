@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- prueba-de-entornar
+enunciado:
+  es: Entornas los ojos ante una página de donaciones y lo único que distingues es un banner de una rifa.
+    ¿Qué has descubierto?
+  en: You squint at a donations page and the only thing you can make out is a raffle banner. What have
+    you found out?
+opciones:
+- texto:
+    es: Que lo que más destaca no es lo importante
+    en: What stands out most is not what matters
+  correcta: true
+  porque:
+    es: El botón de donar debería sobrevivir.
+    en: The donate button should survive.
+- texto:
+    es: Que la página tiene poca densidad
+    en: The page has low density
+  porque:
+    es: No dice cuánto hay.
+    en: It does not say how much there is.
+- texto:
+    es: Que el orden de lectura es correcto
+    en: The reading order is right
+  porque:
+    es: No lo comprueba.
+    en: It does not check that.
+- texto:
+    es: Que necesitas gafas
+    en: You need glasses
+  porque:
+    es: La prueba es ver borroso.
+    en: The point of the test is to see blurred.
+pistas:
+- es: ¿A qué viene la gente a esa página?
+  en: What do people come to that page for?
+explicacion:
+  es: La [[prueba-de-entornar|prueba de entornar]] enseña la jerarquía de verdad.
+  en: The [[prueba-de-entornar|squint test]] shows the real hierarchy.

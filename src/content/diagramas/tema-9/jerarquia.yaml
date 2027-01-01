@@ -1,0 +1,36 @@
+tipo: pantallas
+pantallas:
+- rotulo: Sin jerarquía|No hierarchy
+  aparato: movil
+  nombre: Inicio|Home
+  partes:
+  - tipo: texto
+    texto: Centro de salud de Valdeloma|Valdeloma health centre
+  - tipo: texto
+    texto: Próxima cita|Next appointment
+  - tipo: texto
+    texto: Martes 14, 9:30|Tuesday 14, 9:30
+  - tipo: texto
+    texto: Enfermería, sala 2|Nursing, room 2
+  - tipo: texto
+    texto: Cambiar o anular|Change or cancel
+  - tipo: texto
+    texto: 'Horario: de 8 a 20|Hours: 8 to 20'
+- rotulo: Con jerarquía|With hierarchy
+  aparato: movil
+  nombre: Inicio|Home
+  partes:
+  - tipo: texto
+    texto: Próxima cita|Next appointment
+    tam: 13.0
+  - tipo: titulo
+    texto: Martes 14, 9:30|Tuesday 14, 9:30
+  - tipo: texto
+    texto: Enfermería, sala 2|Nursing, room 2
+  - tipo: boton
+    texto: Cambiar o anular|Change or cancel
+    ancho: 268.0
+  - tipo: linea
+  - tipo: texto
+    texto: Abierto de 8 a 20|Open 8 to 20
+    tam: 12.0

@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- espacio-en-blanco
+enunciado:
+  es: '¿Verdadero o falso? El espacio en blanco es sitio perdido: conviene llenarlo con algo útil.'
+  en: 'True or false? White space is wasted space: it should be filled with something useful.'
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué pasa si quitas los huecos entre párrafos?
+  en: What happens if you remove the gaps between paragraphs?
+explicacion:
+  es: El [[espacio-en-blanco|espacio en blanco]] agrupa, separa y da importancia.
+  en: '[[espacio-en-blanco|White space]] groups, separates and gives importance.'

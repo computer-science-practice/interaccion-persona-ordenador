@@ -1,0 +1,6 @@
+nombre: { es: "Espacio en blanco", en: "White space" }
+tipo: definicion
+definicion:
+  es: "El que se deja vacío. Agrupa, separa y da importancia."
+  en: "The space left empty. It groups, separates and gives importance."
+relacionados: [proximidad]

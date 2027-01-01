@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- jerarquia-visual
+enunciado:
+  es: ¿Qué es la jerarquía visual?
+  en: What is visual hierarchy?
+opciones:
+- texto:
+    es: El orden en que se ven las cosas de una pantalla
+    en: The order in which things on a screen are seen
+  correcta: true
+  porque:
+    es: Según lo que destaca cada una.
+    en: According to how much each stands out.
+- texto:
+    es: La lista de jefes que tienen que aprobar el diseño
+    en: The list of bosses who have to approve the design
+  porque:
+    es: Habla de lo que se ve.
+    en: It is about what is seen.
+- texto:
+    es: Las carpetas donde se guardan las imágenes
+    en: The folders where pictures are stored
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: El orden en que se programan las partes de una pantalla
+    en: The order in which the parts of a screen are programmed
+  porque:
+    es: Eso no lo ve nadie.
+    en: Nobody sees that.
+pistas:
+- es: '"Visual": de los ojos.'
+  en: '"Visual": of the eyes.'
+explicacion:
+  es: Una buena [[jerarquia-visual|jerarquía]] sigue lo que importa a la persona.
+  en: A good [[jerarquia-visual|hierarchy]] follows what matters to the person.

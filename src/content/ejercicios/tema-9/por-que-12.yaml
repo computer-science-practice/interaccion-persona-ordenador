@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- rejilla
+enunciado:
+  es: ¿Por qué se usan tanto las rejillas de 12 columnas?
+  en: Why are 12-column grids so widely used?
+opciones:
+- texto:
+    es: Es obligatorio para que una web funcione
+    en: It is required for a website to work
+  porque:
+    es: Se pueden usar otras.
+    en: Others can be used.
+- texto:
+    es: Se reparten en 2, 3, 4 o 6 partes iguales
+    en: They split into 2, 3, 4 or 6 equal parts
+  correcta: true
+  porque:
+    es: 12 tiene muchos divisores.
+    en: 12 has many divisors.
+- texto:
+    es: Todas las pantallas miden 12 cm o más de ancho
+    en: All screens are 12 cm wide or more
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: En la memoria caben 12 columnas
+    en: Memory holds 12 columns
+  porque:
+    es: No hay que recordarlas.
+    en: They do not have to be remembered.
+pistas:
+- es: ¿Entre qué números se divide 12?
+  en: Which numbers does 12 divide by?
+explicacion:
+  es: Una [[rejilla|rejilla]] que se reparte bien da más opciones.
+  en: A [[rejilla|grid]] that splits well gives more options.

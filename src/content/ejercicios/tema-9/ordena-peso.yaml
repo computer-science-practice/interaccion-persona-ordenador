@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- recursos-de-jerarquia
+- jerarquia-visual
+enunciado:
+  es: Una pantalla negra sobre blanco tiene estos cuatro textos, uno debajo de otro y con el mismo hueco.
+    Ordénalos del que se ve antes al último.
+  en: A black-on-white screen has these four texts, one below another with the same gap. Put them in order,
+    from the first to be seen to the last.
+pasos:
+- es: 28 px, negrita, negro
+  en: 28 px, bold, black
+- es: 18 px, negrita, negro
+  en: 18 px, bold, black
+- es: 18 px, normal, negro
+  en: 18 px, regular, black
+- es: 12 px, normal, gris
+  en: 12 px, regular, grey
+pistas:
+- es: Cada uno pierde algo respecto al anterior.
+  en: Each loses something with respect to the previous one.
+explicacion:
+  es: 'Tamaño, grosor y contraste [[recursos-de-jerarquia|suman]]: cada paso baja uno.'
+  en: 'Size, thickness and contrast [[recursos-de-jerarquia|add up]]: each step lowers one.'

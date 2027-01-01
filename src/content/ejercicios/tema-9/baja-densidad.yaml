@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- densidad
+enunciado:
+  es: Un programa para controlar 60 trenes enseña 4 por pantalla, con letra enorme, "para que respire".
+    ¿Cuál es el problema?
+  en: A program for controlling 60 trains shows 4 per screen, in huge type, "to give it room to breathe".
+    What is the problem?
+opciones:
+- texto:
+    es: Hay que recordar lo de las otras 14 pantallas
+    en: They have to remember the other 14 screens
+  correcta: true
+  porque:
+    es: Quien vigila necesita verlos juntos.
+    en: Whoever is watching needs to see them together.
+- texto:
+    es: 'Ninguno: menos cosas es siempre más simple'
+    en: 'None: fewer things are always simpler'
+  porque:
+    es: Aquí da más trabajo.
+    en: Here it means more work.
+- texto:
+    es: La letra grande se lee peor que la pequeña
+    en: Large type is harder to read than small type
+  porque:
+    es: Se lee bien.
+    en: It reads well.
+- texto:
+    es: El espacio en blanco siempre sobra
+    en: White space is always unnecessary
+  porque:
+    es: No siempre.
+    en: Not always.
+pistas:
+- es: ¿Qué tarea hacen con los 60 trenes?
+  en: What do they do with the 60 trains?
+explicacion:
+  es: Para vigilar o comparar, una [[densidad|densidad]] alta y ordenada es mejor.
+  en: For watching or comparing, a high, orderly [[densidad|density]] is better.

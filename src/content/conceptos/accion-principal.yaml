@@ -1,0 +1,6 @@
+nombre: { es: "Acción principal", en: "Main action" }
+tipo: regla
+definicion:
+  es: "Lo que casi todo el mundo viene a hacer en una pantalla. Es una y se ve más que las demás."
+  en: "What almost everyone comes to a screen to do. There is one, and it is seen more than the rest."
+relacionados: [jerarquia-visual]

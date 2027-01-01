@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- prueba-de-entornar
+enunciado:
+  es: Se enseña una portada cinco segundos a 10 personas. 8 dicen "una tienda" y 1 sabe que se puede devolver
+    gratis, que es lo que el equipo quería comunicar. ¿Qué se concluye?
+  en: A home page is shown for five seconds to 10 people. 8 say "a shop" and 1 knows that returns are
+    free, which is what the team wanted to convey. What is the conclusion?
+opciones:
+- texto:
+    es: El mensaje funciona, porque alguien lo ha visto
+    en: The message works, because someone saw it
+  porque:
+    es: Uno de diez es muy poco.
+    en: One in ten is very few.
+- texto:
+    es: No se entiende nada y hay que empezar de cero
+    en: Nothing comes across and they must start again
+  porque:
+    es: Ocho saben qué es.
+    en: Eight know what it is.
+- texto:
+    es: 'Cinco segundos es poco: hay que dar cinco minutos'
+    en: 'Five seconds is too short: give them five minutes'
+  porque:
+    es: Entonces se mide otra cosa.
+    en: Then something else is measured.
+- texto:
+    es: Se entiende qué es, pero no el mensaje
+    en: What it is comes across, but not the message
+  correcta: true
+  porque:
+    es: 8 de 10 y 1 de 10.
+    en: 8 out of 10 and 1 out of 10.
+pistas:
+- es: Mira cada dato por separado.
+  en: Look at each figure separately.
+explicacion:
+  es: La [[prueba-de-entornar|prueba de cinco segundos]] mide lo que se capta a la primera.
+  en: The [[prueba-de-entornar|five-second test]] measures what is grasped first time.

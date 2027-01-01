@@ -1,0 +1,6 @@
+nombre: { es: "Pruebas de entornar y de cinco segundos", en: "Squint and five-second tests" }
+tipo: metodo
+definicion:
+  es: "Ver qué destaca con la vista borrosa, y qué se recuerda tras cinco segundos."
+  en: "Seeing what stands out with blurred eyes, and what is remembered after five seconds."
+relacionados: [jerarquia-visual]

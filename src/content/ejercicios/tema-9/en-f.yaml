@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- como-se-recorre
+enunciado:
+  es: ¿Cuándo se recorre una página en forma de F?
+  en: When is a page scanned in an F shape?
+opciones:
+- texto:
+    es: Cuando la página tiene muchas fotos grandes
+    en: When the page has many large photos
+  porque:
+    es: Se va de foto en foto.
+    en: The eye goes from photo to photo.
+- texto:
+    es: Siempre, en todas las páginas y en todos los idiomas
+    en: Always, on every page and in every language
+  porque:
+    es: Depende del contenido y del idioma.
+    en: It depends on the content and the language.
+- texto:
+    es: Cuando hay mucho texto sin títulos ni listas
+    en: When there is a lot of text with no headings or lists
+  correcta: true
+  porque:
+    es: Se acaba mirando solo el comienzo de las líneas.
+    en: People end up looking only at the start of the lines.
+- texto:
+    es: Cuando se lee palabra por palabra
+    en: When it is read word by word
+  porque:
+    es: Entonces no hay F.
+    en: Then there is no F.
+pistas:
+- es: ¿Qué se hace con un bloque de texto enorme?
+  en: What do you do with a huge block of text?
+explicacion:
+  es: La [[como-se-recorre|F]] avisa de que faltan ayudas.
+  en: The [[como-se-recorre|F]] warns that aids are missing.

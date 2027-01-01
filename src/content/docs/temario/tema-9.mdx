@@ -1,0 +1,175 @@
+---
+title: 'Tema 9. Organizar la pantalla'
+description: 'Cómo ordenar una pantalla para que se vea primero lo importante: jerarquía, espacio, alineación, rejilla y orden de lectura.'
+sidebar:
+  label: '9. Organizar la pantalla'
+  order: 9
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+La primera versión de la aplicación de citas tenía de todo en la portada: noticias, horarios, teléfonos, tres logotipos y, abajo del todo, "Mi próxima cita". Nada estaba mal escrito. Estaba mal ordenado. Ordenar una pantalla es decidir **qué se ve primero, qué va junto y qué puede esperar**.
+
+## Qué se ve primero
+
+<Explica concepto="jerarquia-visual">
+
+
+La **jerarquía visual** es el orden en que se ve lo que hay en una pantalla, según lo que destaca. Un buen orden es el de la **importancia para la persona**.
+
+<Diagrama nombre="tema-9/jerarquia" />
+
+Las dos dicen lo mismo. En la segunda se encuentra la cita de un vistazo.
+
+
+</Explica>
+
+<Explica concepto="recursos-de-jerarquia">
+
+
+Con qué se da más o menos peso a algo:
+
+- **Tamaño**: lo grande, antes.
+- **Grosor y contraste**: la negrita y lo oscuro pesan más.
+- **Color**: uno vivo entre neutros destaca.
+- **Espacio**: lo que está rodeado de vacío se ve más.
+- **Posición**: arriba y al principio de la línea se mira antes.
+
+Basta con **dos o tres niveles**: lo principal, lo secundario y el detalle. Si todo sube de nivel, no sube nada.
+
+
+</Explica>
+
+<Explica concepto="accion-principal">
+
+
+Cada pantalla tiene **una acción principal**: lo que casi todo el mundo viene a hacer. Se ve más que las demás y está donde acaba la lectura.
+
+Las otras se ven menos, pero se ven. Si hay dos acciones principales, quizá hagan falta dos pantallas.
+
+
+</Explica>
+
+<Explica concepto="como-se-recorre">
+
+
+Una página no se lee: se **recorre** buscando algo. Al registrar los movimientos de los ojos se ven dos recorridos habituales, en idiomas que van de izquierda a derecha:
+
+- En **F**, si hay mucho texto: unas líneas enteras arriba, luego otras más cortas y al final solo el comienzo de cada línea.
+- En **Z**, si hay poco: de lado a lado arriba, en diagonal, y de lado a lado abajo.
+
+La F no es una meta. Aparece cuando el texto **no ayuda**: sin títulos ni listas, la gente se pierde la mitad. Con títulos claros, salta de uno a otro.
+
+Las primeras palabras de cada línea son las que más se ven: ahí va lo que distingue.
+
+
+</Explica>
+
+## Qué va junto
+
+<Explica concepto="espacio-en-blanco">
+
+
+El **espacio en blanco** es el que se deja vacío, sea del color que sea. No es sitio perdido: **agrupa, separa y da importancia**.
+
+Regla práctica: el hueco **dentro** de un grupo, menor que el hueco **entre** grupos. Es la [[proximidad|proximidad]] puesta en números.
+
+Muchos equipos usan una escala corta de huecos, como 4, 8, 16, 24 y 32 px. Con pocos valores, la pantalla queda ordenada casi sola.
+
+
+</Explica>
+
+<Explica concepto="alineacion">
+
+
+**Alinear** es poner los bordes en la misma línea. El ojo la sigue y entiende "esto es una serie".
+
+- Un texto largo, **a la izquierda**: el ojo sabe dónde empieza cada línea.
+- Una columna de números para comparar, **a la derecha**: unidades con unidades.
+- Centrado, solo textos cortos, como un título.
+
+Cada línea de alineación de más se nota. Algo torcido 3 px parece un error; si tiene que ser distinto, que se note.
+
+
+</Explica>
+
+<Explica concepto="rejilla">
+
+
+Una **rejilla** es una división invisible del ancho en columnas iguales, separadas por huecos, con un margen a cada lado. Cada cosa ocupa varias columnas enteras.
+
+Para saber cuánto mide una columna:
+
+`columna = (ancho − 2 × margen − (n − 1) × hueco) / n`
+
+**Ejemplo.** En 1200 px, con 12 columnas, márgenes de 24 y huecos de 24: quedan 1200 − 48 − 264 = 888, y cada columna mide 74 px. Algo que ocupa 3 columnas mide 3 × 74 + 2 × 24 = 270.
+
+Se usan mucho las de 12 porque 12 se divide entre 2, 3, 4 y 6.
+
+
+</Explica>
+
+<Explica concepto="listas-tarjetas-tablas">
+
+
+Cómo enseñar muchas cosas parecidas:
+
+| Forma | Va bien para | Ejemplo |
+|---|---|---|
+| **Lista** | Recorrer deprisa y elegir una | Contactos |
+| **Tarjetas** | Cosas que se reconocen por una imagen o con datos variados | Casas en alquiler |
+| **Tabla** | **Comparar** varios datos de muchas cosas | Horarios de tren |
+
+Las tarjetas ocupan mucho y cuesta compararlas, porque el mismo dato cae en sitios distintos.
+
+
+</Explica>
+
+## Cuánto cabe
+
+<Explica concepto="densidad">
+
+
+La **densidad** es cuánta información hay en el mismo espacio. No hay una buena para todo: Nieves quiere ver 40 citas sin desplazarse; Amparo, la suya.
+
+Alta no quiere decir apretada. Una tabla densa se lee bien si está alineada y sus filas se distinguen.
+
+
+</Explica>
+
+<Explica concepto="primera-pantalla">
+
+
+La **primera pantalla** es lo que se ve sin desplazarse. La gente se desplaza sin problema **si ve motivos**. Ahí tiene que quedar claro **dónde se está, para qué sirve y qué se puede hacer**.
+
+No hace falta meterlo todo. Sí evitar el **falso final**: un hueco grande o una línea de lado a lado que hace creer que no hay más.
+
+
+</Explica>
+
+<Explica concepto="orden-de-lectura">
+
+
+El orden en la pantalla tiene que coincidir con el de la **tarea**: primero elegir, luego confirmar. Y también con el orden en que lo **lee un lector de pantalla**, que va por el código, no por el dibujo.
+
+Una prueba rápida: lee en voz alta todo, de arriba abajo. Si no se entiende oído, está mal ordenado.
+
+
+</Explica>
+
+<Explica concepto="prueba-de-entornar">
+
+
+Dos pruebas que no cuestan nada:
+
+- **Entornar los ojos** (o desenfocar la captura): lo que aún se distingue es lo que destaca. ¿Es lo importante?
+- **Cinco segundos**: enseña la pantalla, tápala y pregunta qué era y qué se podía hacer.
+
+
+</Explica>
+
+## Para practicar
+
+- Entorna los ojos ante tres pantallas. ¿Qué sobrevive en cada una?
+- Dibuja en un papel la rejilla de la portada de un periódico digital.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- primera-pantalla
+enunciado:
+  es: La primera pantalla de una web tiene una foto de un atardecer y "Hacemos realidad tus sueños". ¿Qué
+    pregunta queda sin contestar?
+  en: A website's first screen has a photo of a sunset and "We make your dreams come true". Which question
+    is left unanswered?
+opciones:
+- texto:
+    es: ¿Cuánto mide la pantalla?
+    en: How big is the screen?
+  porque:
+    es: No le importa a nadie.
+    en: Nobody cares.
+- texto:
+    es: ¿Quién hizo la foto?
+    en: Who took the photo?
+  porque:
+    es: No hace falta.
+    en: It is not needed.
+- texto:
+    es: ¿Para qué sirve esto?
+    en: What is this for?
+  correcta: true
+  porque:
+    es: Puede ser un banco, una funeraria o una agencia de viajes.
+    en: It could be a bank, a funeral home or a travel agency.
+- texto:
+    es: ¿Cuántas páginas tiene la web?
+    en: How many pages does the website have?
+  porque:
+    es: No ayuda a decidir.
+    en: It does not help to decide.
+pistas:
+- es: Imagina que has llegado sin querer.
+  en: Imagine you got there by accident.
+explicacion:
+  es: La [[primera-pantalla|primera pantalla]] dice dónde estás, para qué sirve y qué puedes hacer.
+  en: The [[primera-pantalla|first screen]] says where you are, what it is for and what you can do.

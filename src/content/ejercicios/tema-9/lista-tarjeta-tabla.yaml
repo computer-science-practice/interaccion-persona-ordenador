@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- listas-tarjetas-tablas
+enunciado:
+  es: ¿Qué forma conviene a cada caso?
+  en: Which form suits each case?
+grupos:
+- id: li
+  nombre:
+    es: Lista
+    en: List
+- id: ta
+  nombre:
+    es: Tarjetas
+    en: Cards
+- id: tb
+  nombre:
+    es: Tabla
+    en: Table
+elementos:
+- texto:
+    es: Elegir el idioma
+    en: Choosing the language
+  grupo: li
+  porque:
+    es: Un solo dato por cosa.
+    en: A single fact per thing.
+- texto:
+    es: Elegir una emisora de radio por su nombre
+    en: Choosing a radio station by name
+  grupo: li
+  porque:
+    es: Recorrer y elegir.
+    en: Go through and choose.
+- texto:
+    es: Ver qué días trabaja cada persona del equipo
+    en: Seeing which days each team member works
+  grupo: tb
+  porque:
+    es: Filas y columnas.
+    en: Rows and columns.
+- texto:
+    es: Elegir una receta por la foto
+    en: Choosing a recipe by its photo
+  grupo: ta
+  porque:
+    es: Se reconoce por la imagen.
+    en: It is recognised by the picture.
+- texto:
+    es: Comparar precio, autonomía y peso de nueve bicis
+    en: Comparing the price, range and weight of nine bikes
+  grupo: tb
+  porque:
+    es: Varios datos de muchas cosas.
+    en: Several facts about many things.
+pistas:
+- es: ¿Recorrer, reconocer o comparar?
+  en: Go through, recognise or compare?
+explicacion:
+  es: Cada [[listas-tarjetas-tablas|forma]] sirve para una manera de buscar.
+  en: Each [[listas-tarjetas-tablas|form]] suits one way of looking.

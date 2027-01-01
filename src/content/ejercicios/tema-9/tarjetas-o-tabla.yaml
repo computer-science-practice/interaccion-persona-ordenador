@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- listas-tarjetas-tablas
+enunciado:
+  es: Una web enseña 30 hoteles en tarjetas. La gente abre diez pestañas y apunta precios en un papel.
+    ¿Qué forma les falta?
+  en: A website shows 30 hotels in cards. People open ten tabs and write prices down on paper. Which form
+    is missing?
+opciones:
+- texto:
+    es: Una tabla para comparar los que hayan elegido
+    en: A table for comparing those they have picked
+  correcta: true
+  porque:
+    es: Están comparando a mano.
+    en: They are comparing by hand.
+- texto:
+    es: Una lista con solo los nombres
+    en: A list with only the names
+  porque:
+    es: Faltan los precios.
+    en: The prices are missing.
+- texto:
+    es: Un texto que describa los 30
+    en: A text describing all 30
+  porque:
+    es: Imposible de comparar.
+    en: Impossible to compare.
+- texto:
+    es: Tarjetas más grandes, con más fotos de cada hotel
+    en: Bigger cards, with more photos of each hotel
+  porque:
+    es: Cabrán menos y se comparará peor.
+    en: Fewer will fit and comparing will be harder.
+pistas:
+- es: ¿Para qué es el papel?
+  en: What is the paper for?
+explicacion:
+  es: Lo que la gente hace con un papel dice qué [[listas-tarjetas-tablas|forma]] falta.
+  en: What people do with paper says which [[listas-tarjetas-tablas|form]] is missing.

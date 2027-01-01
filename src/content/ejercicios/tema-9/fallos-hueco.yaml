@@ -1,0 +1,112 @@
+tipo: encontrar-fallos
+dificultad: media
+conceptos:
+- espacio-en-blanco
+- alineacion
+enunciado:
+  es: Cada dato va con su etiqueta a la izquierda. Señala los dos elementos mal colocados.
+  en: Each fact goes with its label on the left. Mark the two badly placed elements.
+pantalla:
+  tipo: pantalla
+  aparato: ordenador
+  nombre: Vuelo|Flight
+  fallos: true
+  partes:
+  - tipo: fila
+    partes:
+    - tipo: texto
+      id: a1
+      texto: Salida|Departure
+      ancho: 150.0
+      negrita: true
+    - tipo: texto
+      id: a2
+      texto: Madrid, 8:15
+      ancho: 300.0
+  - tipo: fila
+    partes:
+    - tipo: texto
+      id: b1
+      texto: Llegada|Arrival
+      ancho: 150.0
+      negrita: true
+    - tipo: texto
+      id: b2
+      texto: Roma, 10:45|Rome, 10:45
+      ancho: 300.0
+      alinea: derecha
+  - tipo: espacio
+  - tipo: espacio
+  - tipo: espacio
+  - tipo: fila
+    partes:
+    - tipo: texto
+      id: c1
+      texto: Asiento|Seat
+      ancho: 150.0
+      negrita: true
+    - tipo: texto
+      id: c2
+      texto: 14F
+      ancho: 300.0
+  - tipo: boton
+    id: ok
+    texto: Cambiar de asiento|Change seat
+    estilo: secundario
+  - tipo: texto
+    id: d1
+    texto: 'Equipaje: 10 kg|Luggage: 10 kg'
+problemas:
+- id: lejos
+  texto:
+    es: Está separado de su etiqueta
+    en: It is separated from its label
+- id: detras
+  texto:
+    es: Está tras el botón, lejos de los datos de su grupo
+    en: It is after the button, far from its group's facts
+- id: grande
+  texto:
+    es: Es demasiado grande
+    en: It is too big
+elementos:
+- id: b2
+  problema: lejos
+  porque:
+    es: Los otros datos empiezan junto a su etiqueta; este se ha ido al otro lado.
+    en: The other facts start next to their label; this one has gone to the other side.
+- id: d1
+  problema: detras
+  porque:
+    es: Es un dato del vuelo y ha quedado bajo el botón.
+    en: It is a fact about the flight and has ended up below the button.
+- id: a1
+  porque:
+    es: Etiqueta en su columna.
+    en: A label in its column.
+- id: a2
+  porque:
+    es: Junto a su etiqueta.
+    en: Next to its label.
+- id: b1
+  porque:
+    es: Etiqueta en su columna.
+    en: A label in its column.
+- id: c1
+  porque:
+    es: Etiqueta en su columna; el hueco abre otro grupo.
+    en: A label in its column; the gap opens another group.
+- id: c2
+  porque:
+    es: Junto a su etiqueta.
+    en: Next to its label.
+- id: ok
+  porque:
+    es: Debajo del asiento, que es lo que cambia.
+    en: Below the seat, which is what it changes.
+pistas:
+- es: Sigue la segunda columna de arriba abajo.
+  en: Follow the second column from top to bottom.
+explicacion:
+  es: '[[alineacion|Alinear]] y [[espacio-en-blanco|acercar]] dicen qué es de quién.'
+  en: '[[alineacion|Aligning]] and [[espacio-en-blanco|bringing closer]] say what belongs to what.'

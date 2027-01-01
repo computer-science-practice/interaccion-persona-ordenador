@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- orden-de-lectura
+- accion-principal
+enunciado:
+  es: Ordena de arriba abajo las partes de una pantalla para pedir una pizza.
+  en: Put the parts of a pizza-ordering screen in order, from top to bottom.
+pasos:
+- es: 'Título: "Tu pizza"'
+  en: 'Heading: "Your pizza"'
+- es: Elegir el tamaño
+  en: Choosing the size
+- es: Elegir los ingredientes
+  en: Choosing the toppings
+- es: El total, calculado con lo elegido
+  en: The total, worked out from the choices
+- es: Botón "Pedir"
+  en: '"Order" button'
+pistas:
+- es: El total depende de lo anterior y el botón cierra.
+  en: The total depends on the previous steps and the button closes.
+explicacion:
+  es: El [[orden-de-lectura|orden]] sigue la tarea, y la acción principal está donde acaba la lectura.
+  en: The [[orden-de-lectura|order]] follows the task, and the main action is where reading ends.

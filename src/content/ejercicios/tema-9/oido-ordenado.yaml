@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- orden-de-lectura
+enunciado:
+  es: 'Se lee una pantalla en voz alta, de arriba abajo: "Confirmar. Jueves. ¿Qué día quieres? Martes.
+    Miércoles". ¿Qué falla?'
+  en: 'A screen is read out loud, from top to bottom: "Confirm. Thursday. Which day do you want? Tuesday.
+    Wednesday". What is wrong?'
+opciones:
+- texto:
+    es: 'El orden: la pregunta y las opciones van antes de confirmar'
+    en: 'The order: the question and the options go before confirming'
+  correcta: true
+  porque:
+    es: Así es la tarea.
+    en: That is how the task goes.
+- texto:
+    es: 'La densidad: hay demasiado texto'
+    en: 'The density: there is too much text'
+  porque:
+    es: Es muy poco.
+    en: There is very little.
+- texto:
+    es: 'Las palabras: "Confirmar" debería decir "Aceptar"'
+    en: 'The words: "Confirm" should say "OK"'
+  porque:
+    es: La palabra se entiende.
+    en: The word is understood.
+- texto:
+    es: 'El número de opciones: hacen falta cinco días'
+    en: 'The number of options: five days are needed'
+  porque:
+    es: No se sabe.
+    en: That is not known.
+pistas:
+- es: ¿Qué harías tú primero?
+  en: What would you do first?
+explicacion:
+  es: El [[orden-de-lectura|orden de lectura]] tiene que ser el de la tarea, también para quien escucha.
+  en: The [[orden-de-lectura|reading order]] has to be that of the task, also for those who listen.

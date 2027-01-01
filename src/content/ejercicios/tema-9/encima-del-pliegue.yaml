@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- primera-pantalla
+- espacio-en-blanco
+enunciado:
+  es: La dirección pide que "todo esté en la primera pantalla, porque nadie se desplaza". ¿Qué dicen mejor
+    los hechos?
+  en: Management asks for "everything on the first screen, because nobody scrolls". What do the facts
+    say?
+opciones:
+- texto:
+    es: 'Da igual el orden: se lee toda la página'
+    en: 'Order does not matter: the whole page is read'
+  porque:
+    es: Se recorre, no se lee.
+    en: It is scanned, not read.
+- texto:
+    es: 'Es cierto: lo que no está arriba no lo ve nadie'
+    en: 'It is true: nobody sees what is not at the top'
+  porque:
+    es: Solo si hay un falso final.
+    en: Only if there is a false bottom.
+- texto:
+    es: La gente se desplaza siempre hasta el final
+    en: People always scroll to the end
+  porque:
+    es: Muchas se van antes.
+    en: Many leave before.
+- texto:
+    es: 'La gente se desplaza si ve motivos: hay que dar uno, no meterlo todo'
+    en: 'People scroll if they see a reason: give them one, do not cram it all in'
+  correcta: true
+  porque:
+    es: Todo apretado no se lee.
+    en: Crammed things are not read.
+pistas:
+- es: 'Ni nadie ni todo el mundo: ¿de qué depende?'
+  en: 'Neither nobody nor everybody: what does it depend on?'
+explicacion:
+  es: La [[primera-pantalla|primera pantalla]] tiene que dar ganas de seguir, no contenerlo todo.
+  en: The [[primera-pantalla|first screen]] has to make people want to go on, not contain everything.

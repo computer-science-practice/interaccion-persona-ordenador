@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- como-se-recorre
+enunciado:
+  es: En una página de ayuda de 900 palabras, la gente lee el principio y se va. ¿Qué cambio hace más?
+  en: On a 900-word help page, people read the beginning and leave. Which change does most?
+opciones:
+- texto:
+    es: Dibujar una F de color detrás del texto
+    en: Drawing a coloured F behind the text
+  porque:
+    es: La F no es una meta.
+    en: The F is not a goal.
+- texto:
+    es: Poner todo el texto en negrita para que se vea
+    en: Making all the text bold so that it is seen
+  porque:
+    es: Nada destaca.
+    en: Nothing stands out.
+- texto:
+    es: Justificar los márgenes a los dos lados
+    en: Justifying the text on both sides
+  porque:
+    es: Sigue siendo un bloque.
+    en: It is still a block.
+- texto:
+    es: Títulos que digan lo que contiene cada parte
+    en: Headings that say what each part contains
+  correcta: true
+  porque:
+    es: Dan dónde parar.
+    en: They give places to stop.
+pistas:
+- es: ¿Qué falta para saltar a lo que buscan?
+  en: What is missing for jumping to what they want?
+explicacion:
+  es: Con títulos, se [[como-se-recorre|salta]] de uno a otro en vez de abandonar.
+  en: With headings, people [[como-se-recorre|jump]] from one to another instead of giving up.

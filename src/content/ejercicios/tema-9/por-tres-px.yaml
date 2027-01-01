@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- alineacion
+- continuidad-y-cierre
+enunciado:
+  es: En una fila de cinco fotos, una está 3 px más abajo. Una persona pregunta si es a propósito. ¿Qué
+    regla sigue quien diseña bien?
+  en: In a row of five photos, one is 3 px lower. Someone asks whether it is on purpose. What rule does
+    a good designer follow?
+opciones:
+- texto:
+    es: O alineado del todo o claramente distinto
+    en: Either fully aligned or clearly different
+  correcta: true
+  porque:
+    es: Lo que casi está alineado parece un error.
+    en: What is almost aligned looks like a mistake.
+- texto:
+    es: Poner un marco a cada foto para que no se note
+    en: Put a frame on each photo so that it does not show
+  porque:
+    es: El marco lo hará más visible.
+    en: The frame will make it more visible.
+- texto:
+    es: Nunca usar más de cuatro fotos en fila
+    en: Never use more than four photos in a row
+  porque:
+    es: El número no importa.
+    en: The number does not matter.
+- texto:
+    es: Mover las otras cuatro 3 px al azar
+    en: Move the other four by 3 px at random
+  porque:
+    es: Empeora.
+    en: It gets worse.
+pistas:
+- es: ¿Qué duda crea un cambio pequeño?
+  en: What doubt does a small change create?
+explicacion:
+  es: 'La [[alineacion|alineación]] comunica: una diferencia tiene que significar algo.'
+  en: '[[alineacion|Alignment]] communicates: a difference has to mean something.'

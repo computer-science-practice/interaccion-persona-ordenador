@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- accion-principal
+enunciado:
+  es: Una pantalla tiene cinco botones azules grandes, todos iguales. ¿Qué falta?
+  en: A screen has five big blue buttons, all the same. What is missing?
+opciones:
+- texto:
+    es: Un sexto botón que explique los otros cinco
+    en: A sixth button explaining the other five
+  porque:
+    es: Añade más ruido.
+    en: It adds more noise.
+- texto:
+    es: Una rejilla de doce columnas
+    en: A twelve-column grid
+  porque:
+    es: Ordena, pero no dice qué importa.
+    en: It arranges, but does not say what matters.
+- texto:
+    es: Una acción principal
+    en: A main action
+  correcta: true
+  porque:
+    es: No se sabe cuál es la importante.
+    en: You cannot tell which is the important one.
+- texto:
+    es: Un tono de azul más oscuro
+    en: A darker shade of blue
+  porque:
+    es: Seguirían siendo iguales.
+    en: They would still be the same.
+pistas:
+- es: ¿A qué viene casi todo el mundo?
+  en: What does almost everyone come for?
+explicacion:
+  es: Una [[accion-principal|acción principal]] por pantalla; las demás, más discretas.
+  en: One [[accion-principal|main action]] per screen; the rest, more discreet.

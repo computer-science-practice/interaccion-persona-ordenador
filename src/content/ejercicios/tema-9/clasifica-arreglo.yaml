@@ -1,0 +1,69 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- espacio-en-blanco
+- alineacion
+- jerarquia-visual
+- orden-de-lectura
+enunciado:
+  es: ¿Qué arreglo pide cada queja?
+  en: Which fix does each complaint call for?
+grupos:
+- id: es
+  nombre:
+    es: Espacio
+    en: Space
+- id: al
+  nombre:
+    es: Alineación
+    en: Alignment
+- id: je
+  nombre:
+    es: Jerarquía
+    en: Hierarchy
+- id: or
+  nombre:
+    es: Orden
+    en: Order
+elementos:
+- texto:
+    es: '"Me pierdo al bajar por la columna de precios"'
+    en: '"I get lost going down the price column"'
+  grupo: al
+  porque:
+    es: Los números no caen en línea.
+    en: The numbers do not line up.
+- texto:
+    es: '"Me pide confirmar antes de haber elegido"'
+    en: '"It asks me to confirm before I have chosen"'
+  grupo: or
+  porque:
+    es: No sigue la tarea.
+    en: It does not follow the task.
+- texto:
+    es: '"Tardé en ver que el museo estaba cerrado"'
+    en: '"It took me a while to see that the museum was closed"'
+  grupo: je
+  porque:
+    es: Lo importante no destacaba.
+    en: What mattered did not stand out.
+- texto:
+    es: '"Lo primero que vi fue el logotipo, enorme"'
+    en: '"The first thing I saw was the huge logo"'
+  grupo: je
+  porque:
+    es: Destaca lo que no importa.
+    en: What does not matter stands out.
+- texto:
+    es: '"No sé si esta nota es del plato de arriba o del de abajo"'
+    en: '"I cannot tell if this note is for the dish above or below"'
+  grupo: es
+  porque:
+    es: Hay que acercarla al suyo.
+    en: It has to be moved closer to its own.
+pistas:
+- es: ¿De quién es, qué se ve, por dónde bajo o qué va antes?
+  en: Whose is it, what is seen, how do I go down or what comes first?
+explicacion:
+  es: Las quejas suelen nombrar el síntoma; el [[espacio-en-blanco|arreglo]] hay que deducirlo.
+  en: Complaints usually name the symptom; the [[espacio-en-blanco|fix]] has to be worked out.

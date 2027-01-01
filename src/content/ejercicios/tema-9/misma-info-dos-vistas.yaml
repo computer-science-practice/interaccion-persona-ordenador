@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- listas-tarjetas-tablas
+- principios-en-conflicto
+enunciado:
+  es: Una inmobiliaria ve que quien empieza a buscar mira fotos, y quien ya tiene cinco casas elegidas
+    compara metros, precio y planta. ¿Qué solución sirve a los dos?
+  en: An estate agent sees that people starting their search look at photos, and those with five houses
+    picked compare size, price and floor. Which solution works for both?
+opciones:
+- texto:
+    es: Tarjetas con todos los datos escritos debajo de la foto
+    en: Cards with all the data written below the photo
+  porque:
+    es: Siguen sin compararse bien.
+    en: They are still hard to compare.
+- texto:
+    es: Una tabla con una foto pequeña en cada fila para todo
+    en: A table with a small photo in each row for everything
+  porque:
+    es: Quien empieza no ve bien las casas.
+    en: Those starting cannot see the houses well.
+- texto:
+    es: 'Preguntar al entrar: "¿Eres nueva o experta?"'
+    en: 'Asking on entry: "Are you new or an expert?"'
+  porque:
+    es: La misma persona pasa de una cosa a otra.
+    en: The same person goes from one to the other.
+- texto:
+    es: Tarjetas al buscar y una tabla para las guardadas
+    en: Cards for searching and a table for saved ones
+  correcta: true
+  porque:
+    es: Cada forma en su momento.
+    en: Each form at its moment.
+pistas:
+- es: Es la misma persona en dos momentos.
+  en: It is the same person at two moments.
+explicacion:
+  es: La [[listas-tarjetas-tablas|forma]] depende de la tarea, no de la persona.
+  en: The [[listas-tarjetas-tablas|form]] depends on the task, not the person.

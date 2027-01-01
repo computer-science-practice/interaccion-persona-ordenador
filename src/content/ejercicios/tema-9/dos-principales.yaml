@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- accion-principal
+enunciado:
+  es: En la aplicación de un banco, las pruebas dicen que el 48% entra a ver el saldo y el 45%, a enviar
+    dinero. ¿Cómo se respeta la idea de una acción principal?
+  en: In a bank's app, tests say that 48% come to see their balance and 45% to send money. How can the
+    idea of one main action be respected?
+opciones:
+- texto:
+    es: Dos botones enormes, uno para cada cosa
+    en: Two huge buttons, one for each thing
+  porque:
+    es: Empatan, y el saldo pide un toque de más.
+    en: They tie, and the balance needs an extra touch.
+- texto:
+    es: El saldo se enseña sin pulsar nada y el botón es "Enviar"
+    en: The balance is shown without pressing anything and the button is "Send"
+  correcta: true
+  porque:
+    es: Ver no necesita un botón.
+    en: Seeing does not need a button.
+- texto:
+    es: Poner el saldo por ser el 48% y quitar el envío
+    en: Keeping the balance, at 48%, and removing sending
+  porque:
+    es: El 45% se queda sin lo suyo.
+    en: 45% lose what they came for.
+- texto:
+    es: Un solo botón, "Operaciones", que abre las dos
+    en: A single button, "Operations", opening both
+  porque:
+    es: Un paso más para el 93%.
+    en: One more step for 93%.
+pistas:
+- es: ¿Las dos cosas son acciones?
+  en: Are both things actions?
+explicacion:
+  es: Lo que solo se consulta se enseña; la [[accion-principal|acción principal]] es la que se hace.
+  en: What is only looked up is shown; the [[accion-principal|main action]] is what is done.

@@ -1,0 +1,60 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- accion-principal
+- primera-pantalla
+enunciado:
+  es: 'La directora de un centro cultural quiere en la primera pantalla: la programación, el vídeo de
+    bienvenida, los seis patrocinadores, la tienda y una encuesta. Escribe tu respuesta: qué propones,
+    con qué razones y cómo lo decidiríais con datos.'
+  en: 'The director of an arts centre wants on the first screen: the programme, the welcome video, the
+    six sponsors, the shop and a survey. Write your reply: what you suggest, with what reasons and how
+    you would decide with data.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 100
+  max: 190
+criterios:
+- es: Reconoce lo que necesita la directora
+  en: Recognises what the director needs
+- es: Propone una acción principal
+  en: Suggests one main action
+- es: Da un sitio a lo demás, no lo elimina sin más
+  en: Gives the rest a place, rather than just removing it
+- es: Propone una prueba o un dato
+  en: Suggests a test or a figure
+- es: El tono ayuda a llegar a un acuerdo
+  en: The tone helps reach an agreement
+ejemplo:
+  es: 'Entiendo que las cinco cosas importan al centro: los patrocinadores pagan parte de la temporada
+    y la tienda ayuda. Lo que me preocupa es que, si salen todas a la vez y del mismo tamaño, no se vea
+    ninguna.
+
+    Propongo que arriba mande la programación de esta semana, con fecha, hora y el botón "Comprar entrada",
+    porque sin público no hay lo demás. Justo debajo, asomando para que se vea que hay más, el vídeo,
+    parado, con una foto y su duración. La tienda iría en el menú y, sobre todo, tras comprar una entrada,
+    que es cuando la gente está dispuesta a añadir un catálogo. Los patrocinadores, en una franja propia
+    al final de todas las páginas: salen menos arriba, pero en más sitios. La encuesta, por correo el
+    día después de la función, a quien ha venido.
+
+    Para decidirlo sin discutir de gustos, enseñaría las dos versiones cinco segundos a diez personas
+    del vestíbulo y les preguntaría qué se puede hacer hoy aquí. Si con la tuya lo saben ocho, la dejamos.'
+  en: 'I understand that all five matter to the centre: sponsors pay for part of the season and the shop
+    helps. What worries me is that, if they all appear at once and the same size, none will be seen.
+
+    I suggest that this week''s programme leads, with date, time and the button "Buy a ticket", because
+    without an audience there is nothing else. Right below, peeking out to show there is more, the video,
+    stopped, with a photo and its length. The shop would go in the menu and, above all, after buying a
+    ticket, which is when people are willing to add a catalogue. The sponsors, in their own strip at the
+    end of every page: less prominent, but in more places. The survey, by email the day after the show,
+    to those who came.
+
+    To decide without arguing about taste, I would show both versions for five seconds to ten people in
+    the foyer and ask them what you can do here today. If eight of them know with yours, we keep it.'
+pistas:
+- es: ¿Cuándo le sirve cada cosa a quien visita?
+  en: When is each thing useful to the visitor?
+explicacion:
+  es: Cambia "todo arriba" por "cada cosa en su momento".
+  en: It replaces "everything at the top" with "each thing at its moment".

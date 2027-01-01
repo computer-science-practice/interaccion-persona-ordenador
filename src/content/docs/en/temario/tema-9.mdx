@@ -1,0 +1,175 @@
+---
+title: 'Topic 9. Organising the screen'
+description: 'How to arrange a screen so that what matters is seen first: hierarchy, space, alignment, grid and reading order.'
+sidebar:
+  label: '9. Organising the screen'
+  order: 9
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+The first version of the appointments app had everything on the home page: news, opening hours, phone numbers, three logos and, at the very bottom, "My next appointment". Nothing was badly written. It was badly arranged. Arranging a screen means deciding **what is seen first, what goes together and what can wait**.
+
+## What is seen first
+
+<Explica concepto="jerarquia-visual">
+
+
+**Visual hierarchy** is the order in which the things on a screen are seen, according to what stands out. A good order is that of **importance to the person**.
+
+<Diagrama nombre="tema-9/jerarquia" />
+
+Both say the same. In the second, the appointment is found at a glance.
+
+
+</Explica>
+
+<Explica concepto="recursos-de-jerarquia">
+
+
+What gives something more or less weight:
+
+- **Size**: big things first.
+- **Thickness and contrast**: bold and dark weigh more.
+- **Colour**: a bright one among neutrals stands out.
+- **Space**: what is surrounded by emptiness is seen more.
+- **Position**: the top and the start of the line are looked at first.
+
+**Two or three levels** are enough: the main thing, the secondary and the detail. If everything goes up a level, nothing does.
+
+
+</Explica>
+
+<Explica concepto="accion-principal">
+
+
+Each screen has **one main action**: what almost everyone comes to do. It is seen more than the others and sits where reading ends.
+
+The others are less visible, but visible. If there are two main actions, perhaps two screens are needed.
+
+
+</Explica>
+
+<Explica concepto="como-se-recorre">
+
+
+A page is not read: it is **scanned** in search of something. Recording eye movements shows two usual paths, in languages that go from left to right:
+
+- An **F**, if there is a lot of text: a few whole lines at the top, then shorter ones and finally only the start of each line.
+- A **Z**, if there is little: from side to side at the top, diagonally, and from side to side at the bottom.
+
+The F is not a goal. It appears when the text **does not help**: without headings or lists, people miss half of it. With clear headings, they jump from one to another.
+
+The first words of each line are seen most: that is where what sets it apart should go.
+
+
+</Explica>
+
+## What goes together
+
+<Explica concepto="espacio-en-blanco">
+
+
+**White space** is the space left empty, whatever its colour. It is not wasted: it **groups, separates and gives importance**.
+
+Rule of thumb: the gap **inside** a group should be smaller than the gap **between** groups. It is [[proximidad|proximity]] put into numbers.
+
+Many teams use a short scale of gaps, such as 4, 8, 16, 24 and 32 px. With few values, the screen almost arranges itself.
+
+
+</Explica>
+
+<Explica concepto="alineacion">
+
+
+**Aligning** means putting edges on the same line. The eye follows it and understands "this is a series".
+
+- Long text, **to the left**: the eye knows where each line starts.
+- A column of numbers to compare, **to the right**: units under units.
+- Centred, only short texts, such as a heading.
+
+Every extra line of alignment is noticed. Something 3 px off looks like a mistake; if it has to be different, make it obvious.
+
+
+</Explica>
+
+<Explica concepto="rejilla">
+
+
+A **grid** is an invisible division of the width into equal columns, separated by gaps, with a margin on each side. Each thing takes up several whole columns.
+
+To find out how wide a column is:
+
+`column = (width − 2 × margin − (n − 1) × gap) / n`
+
+**Example.** In 1200 px, with 12 columns, margins of 24 and gaps of 24: 1200 − 48 − 264 = 888 are left, and each column is 74 px wide. Something taking up 3 columns is 3 × 74 + 2 × 24 = 270 wide.
+
+Grids of 12 are widely used because 12 divides by 2, 3, 4 and 6.
+
+
+</Explica>
+
+<Explica concepto="listas-tarjetas-tablas">
+
+
+How to show many similar things:
+
+| Form | Good for | Example |
+|---|---|---|
+| **List** | Going through quickly and choosing one | Contacts |
+| **Cards** | Things recognised by a picture or with varied data | Houses to rent |
+| **Table** | **Comparing** several facts about many things | Train times |
+
+Cards take up a lot of room and are hard to compare, because the same fact falls in different places.
+
+
+</Explica>
+
+## How much fits
+
+<Explica concepto="densidad">
+
+
+**Density** is how much information there is in the same space. None is right for everything: Nieves wants to see 40 appointments without scrolling; Amparo, her own.
+
+High does not mean cramped. A dense table reads well if it is aligned and its rows can be told apart.
+
+
+</Explica>
+
+<Explica concepto="primera-pantalla">
+
+
+The **first screen** is what is seen without scrolling. People scroll happily **if they see a reason**. It must be clear there **where you are, what it is for and what you can do**.
+
+There is no need to put everything in it. But avoid the **false bottom**: a big gap or a line from side to side that makes people think there is nothing more.
+
+
+</Explica>
+
+<Explica concepto="orden-de-lectura">
+
+
+The order on the screen has to match that of the **task**: first choose, then confirm. And also the order in which a **screen reader reads it**, which follows the code, not the drawing.
+
+A quick test: read everything out loud, from top to bottom. If it makes no sense by ear, it is badly arranged.
+
+
+</Explica>
+
+<Explica concepto="prueba-de-entornar">
+
+
+Two tests that cost nothing:
+
+- **Squinting** (or blurring the screenshot): what you can still make out is what stands out. Is it what matters?
+- **Five seconds**: show the screen, cover it and ask what it was and what you could do.
+
+
+</Explica>
+
+## Practice
+
+- Squint at three screens. What survives in each?
+- Draw the grid of an online newspaper's home page on paper.

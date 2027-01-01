@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- densidad
+- alineacion
+enunciado:
+  es: Una tabla de 50 filas y 9 columnas cuesta leerla. El equipo propone partirla en 50 tarjetas. Quienes
+    la usan comparan filas todo el día. ¿Qué es mejor?
+  en: A table with 50 rows and 9 columns is hard to read. The team suggests splitting it into 50 cards.
+    Its users compare rows all day. What is better?
+opciones:
+- texto:
+    es: 'Seguir con la tabla: alinear, separar filas y quitar columnas que sobren'
+    en: 'Keeping the table: align, separate rows and remove unneeded columns'
+  correcta: true
+  porque:
+    es: Mejora la lectura sin perder la comparación.
+    en: It improves reading without losing comparison.
+- texto:
+    es: Las tarjetas, porque las tablas densas son siempre un error
+    en: The cards, because dense tables are always a mistake
+  porque:
+    es: No si se compara.
+    en: Not if you are comparing.
+- texto:
+    es: Reducir la letra a la mitad para que quepa en menos sitio
+    en: Halving the type size so that it fits in less space
+  porque:
+    es: Se leerá peor.
+    en: It will be harder to read.
+- texto:
+    es: Dejarla igual, porque ya están acostumbradas a ella
+    en: Leaving it, because they are already used to it
+  porque:
+    es: Les cuesta.
+    en: They find it hard.
+pistas:
+- es: ¿Qué hacen con las filas?
+  en: What do they do with the rows?
+explicacion:
+  es: Alta [[densidad|densidad]] no es lo mismo que desorden.
+  en: High [[densidad|density]] is not the same as disorder.

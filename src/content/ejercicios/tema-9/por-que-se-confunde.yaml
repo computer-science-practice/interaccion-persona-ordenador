@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- region-comun
+- espacio-en-blanco
+enunciado:
+  es: En un cartel de cine, cada película tiene título, hora y sala. El hueco entre la sala de una y el
+    título de la siguiente es igual que entre título y hora. Se decide dejar más hueco entre películas,
+    pero no cabe. ¿Qué otra solución agrupa sin gastar sitio?
+  en: On a cinema poster, each film has a title, time and screen. The gap between one film's screen and
+    the next title is the same as between title and time. The plan is to leave more space between films,
+    but there is no room. What other solution groups without using space?
+opciones:
+- texto:
+    es: Todos los textos en mayúsculas
+    en: All the texts in capitals
+  porque:
+    es: No agrupa.
+    en: That does not group.
+- texto:
+    es: Centrar los textos
+    en: Centring the texts
+  porque:
+    es: Se pierde la línea y no agrupa.
+    en: The line is lost and nothing is grouped.
+- texto:
+    es: Quitar las horas
+    en: Removing the times
+  porque:
+    es: Hacen falta.
+    en: They are needed.
+- texto:
+    es: Un fondo gris en una película sí y otra no
+    en: A grey background on every other film
+  correcta: true
+  porque:
+    es: Región común, sin más altura.
+    en: Common region, with no extra height.
+pistas:
+- es: ¿Qué principio gana a la proximidad?
+  en: Which principle beats proximity?
+explicacion:
+  es: Cuando no cabe [[espacio-en-blanco|espacio]], la [[region-comun|región común]] hace el mismo trabajo.
+  en: When there is no room for [[espacio-en-blanco|space]], [[region-comun|common region]] does the same
+    job.

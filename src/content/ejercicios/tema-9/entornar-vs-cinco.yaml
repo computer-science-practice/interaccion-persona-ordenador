@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- prueba-de-entornar
+enunciado:
+  es: ¿Qué prueba contesta cada pregunta?
+  en: Which test answers each question?
+grupos:
+- id: en
+  nombre:
+    es: Entornar los ojos
+    en: Squinting
+- id: ci
+  nombre:
+    es: Cinco segundos
+    en: Five seconds
+elementos:
+- texto:
+    es: ¿Recuerdan qué se podía hacer?
+    en: Do they remember what could be done?
+  grupo: ci
+  porque:
+    es: Se pregunta después.
+    en: You ask afterwards.
+- texto:
+    es: ¿Se entiende de qué va la página?
+    en: Do people understand what the page is about?
+  grupo: ci
+  porque:
+    es: Hay que leer algo y recordarlo.
+    en: They have to read something and remember it.
+- texto:
+    es: ¿Compiten dos botones entre sí?
+    en: Are two buttons competing?
+  grupo: en
+  porque:
+    es: Se ven dos manchas iguales.
+    en: You see two equal patches.
+- texto:
+    es: ¿Qué mancha llama más la atención?
+    en: Which patch draws the most attention?
+  grupo: en
+  porque:
+    es: Se ve aunque no se lea.
+    en: You see it even if you cannot read it.
+pistas:
+- es: ¿Hace falta otra persona?
+  en: Is another person needed?
+explicacion:
+  es: La primera enseña el [[prueba-de-entornar|peso]] de las cosas; la segunda, lo que se entiende.
+  en: The first shows the [[prueba-de-entornar|weight]] of things; the second, what is understood.

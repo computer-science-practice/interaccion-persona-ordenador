@@ -1,0 +1,77 @@
+tipo: encontrar-fallos
+dificultad: media
+conceptos:
+- accion-principal
+- recursos-de-jerarquia
+enunciado:
+  es: La gente entra aquí, sobre todo, a renovar sus libros. Señala los dos elementos con un fallo de
+    jerarquía.
+  en: People mainly come here to renew their books. Mark the two elements with a hierarchy fault.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Biblioteca|Library
+  fallos: true
+  partes:
+  - tipo: titulo
+    id: lema
+    texto: Leer es viajar|Reading is travelling
+    tam: 26.0
+  - tipo: texto
+    id: prest
+    texto: 3 libros, hasta el viernes|3 books, until Friday
+  - tipo: boton
+    id: renov
+    texto: Renovar|Renew
+    estilo: texto
+  - tipo: boton
+    id: hist
+    texto: Ver mi historial|See my history
+    estilo: secundario
+    ancho: 268.0
+  - tipo: texto
+    id: hora
+    texto: Abierto hasta las 20:00|Open until 20:00
+    tam: 12.0
+problemas:
+- id: flojo
+  texto:
+    es: Es lo principal y es de lo que menos se ve
+    en: It is the main thing and is among the least visible
+- id: fuerte
+  texto:
+    es: Es un adorno y es lo que más se ve
+    en: It is decoration and is the most visible
+- id: suelto
+  texto:
+    es: No se sabe de qué es
+    en: You cannot tell what it belongs to
+elementos:
+- id: lema
+  problema: fuerte
+  porque:
+    es: El lema, a 26 px, gana a todo lo demás.
+    en: The motto, at 26 px, beats everything else.
+- id: renov
+  problema: flojo
+  porque:
+    es: Es la acción principal y parece un texto.
+    en: It is the main action and looks like text.
+- id: prest
+  porque:
+    es: Dice lo que importa y se lee bien.
+    en: It says what matters and is easy to read.
+- id: hist
+  porque:
+    es: Es secundario y se ve como tal.
+    en: It is secondary and looks it.
+- id: hora
+  porque:
+    es: Es un detalle y es pequeño.
+    en: It is a detail and is small.
+pistas:
+- es: ¿Qué se ve primero y a qué se viene?
+  en: What is seen first and what do people come for?
+explicacion:
+  es: La [[accion-principal|acción principal]] tiene que ganar a los adornos.
+  en: The [[accion-principal|main action]] has to beat the decoration.

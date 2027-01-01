@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- como-se-recorre
+enunciado:
+  es: Un equipo lee que "la gente lee en F" y coloca los botones importantes formando una F en una pantalla
+    con muy poco texto. ¿Qué error comete?
+  en: A team reads that "people read in an F" and places the important buttons in an F shape on a screen
+    with very little text. What is its mistake?
+opciones:
+- texto:
+    es: Aplica un recorrido de páginas con mucho texto a una que no lo tiene
+    en: It applies a path seen on text-heavy pages to one that is not
+  correcta: true
+  porque:
+    es: Con poco, se parece más a una Z, y manda lo que destaca.
+    en: With little text it looks more like a Z, and what stands out rules.
+- texto:
+    es: La F solo la hacen las personas que no saben leer
+    en: Only people who cannot read scan in an F
+  porque:
+    es: La hace casi todo el mundo.
+    en: Almost everyone does.
+- texto:
+    es: 'Ninguno: la F vale para todas las pantallas'
+    en: 'None: the F applies to every screen'
+  porque:
+    es: Depende del contenido.
+    en: It depends on the content.
+- texto:
+    es: Debería haber puesto los botones en forma de E
+    en: It should have placed the buttons in an E shape
+  porque:
+    es: Ninguna letra es una receta.
+    en: No letter is a recipe.
+pistas:
+- es: ¿De dónde sale la F?
+  en: Where does the F come from?
+explicacion:
+  es: El [[como-se-recorre|recorrido]] es una consecuencia del diseño, no una plantilla.
+  en: The [[como-se-recorre|path]] is a consequence of the design, not a template.

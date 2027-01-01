@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- alineacion
+enunciado:
+  es: ¿Por qué cansa un párrafo de diez líneas centrado?
+  en: Why is a centred ten-line paragraph tiring?
+opciones:
+- texto:
+    es: Las letras centradas se ven más pequeñas
+    en: Centred letters look smaller
+  porque:
+    es: Miden lo mismo.
+    en: They are the same size.
+- texto:
+    es: Cada línea empieza en un sitio distinto
+    en: Each line starts in a different place
+  correcta: true
+  porque:
+    es: El ojo tiene que buscar el comienzo.
+    en: The eye has to look for the start.
+- texto:
+    es: El centro de la pantalla no se mira nunca
+    en: The centre of the screen is never looked at
+  porque:
+    es: Sí se mira.
+    en: It is.
+- texto:
+    es: Ocupa más líneas que alineado a la izquierda
+    en: It takes up more lines than aligned to the left
+  porque:
+    es: Ocupa las mismas.
+    en: It takes up the same.
+pistas:
+- es: ¿Dónde salta el ojo al acabar una línea?
+  en: Where does the eye jump at the end of a line?
+explicacion:
+  es: Un texto largo va a la [[alineacion|izquierda]].
+  en: Long text goes to the [[alineacion|left]].

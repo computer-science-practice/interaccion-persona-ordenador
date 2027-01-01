@@ -1,0 +1,9 @@
+nombre: { es: "Primera pantalla", en: "First screen" }
+tipo: definicion
+definicion:
+  es: "Lo que se ve sin desplazarse. Tiene que decir dónde se está, para qué sirve y qué se puede hacer."
+  en: "What is seen without scrolling. It must say where you are, what it is for and what you can do."
+relacionados: [continuidad-y-cierre]
+errores:
+  - es: "El falso final: un hueco que hace creer que no hay más."
+    en: "The false bottom: a gap that makes people think there is nothing more."

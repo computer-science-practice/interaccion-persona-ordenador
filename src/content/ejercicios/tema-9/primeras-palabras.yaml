@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- como-se-recorre
+enunciado:
+  es: ¿Qué lista de enlaces se recorre mejor?
+  en: Which list of links is easier to scan?
+opciones:
+- texto:
+    es: '"Información sobre cómo pagar", "Información sobre cómo recurrir", "Información sobre cómo consultar"'
+    en: '"Information on how to pay", "Information on how to appeal", "Information on how to check"'
+  porque:
+    es: Todas empiezan igual.
+    en: They all start the same.
+- texto:
+    es: '"Pagar una multa", "Recurrir una multa", "Consultar una multa"'
+    en: '"Pay a fine", "Appeal a fine", "Check a fine"'
+  correcta: true
+  porque:
+    es: La primera palabra distingue.
+    en: The first word tells them apart.
+- texto:
+    es: '"Multas (1)", "Multas (2)", "Multas (3)"'
+    en: '"Fines (1)", "Fines (2)", "Fines (3)"'
+  porque:
+    es: Nada las distingue.
+    en: Nothing tells them apart.
+- texto:
+    es: '"Haga clic aquí", "Haga clic también aquí", "O aquí"'
+    en: '"Click here", "Click here too", "Or here"'
+  porque:
+    es: No dicen nada.
+    en: They say nothing.
+pistas:
+- es: Lee solo la primera palabra de cada enlace.
+  en: Read only the first word of each link.
+explicacion:
+  es: Al [[como-se-recorre|recorrer]], se ve sobre todo el comienzo de la línea.
+  en: When [[como-se-recorre|scanning]], what is mostly seen is the start of the line.

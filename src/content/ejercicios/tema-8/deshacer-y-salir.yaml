@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- control-de-la-persona
+- flexibilidad
+enunciado:
+  es: Una aplicación para editar fotos aplica un filtro y no deja volver a la foto original. ¿Qué añadirías
+    primero?
+  en: A photo editing app applies a filter and does not let you go back to the original photo. What would
+    you add first?
+opciones:
+- texto:
+    es: Un atajo para aplicar el filtro más deprisa
+    en: A shortcut to apply the filter faster
+  porque:
+    es: Se estropea antes.
+    en: It is spoilt sooner.
+- texto:
+    es: Veinte filtros más, para que sea más difícil equivocarse
+    en: Twenty more filters, so that it is harder to go wrong
+  porque:
+    es: Hay más ocasiones de equivocarse.
+    en: There are more chances to go wrong.
+- texto:
+    es: Volver al original en cualquier momento
+    en: Going back to the original at any time
+  correcta: true
+  porque:
+    es: Sin vuelta atrás nadie se atreve a probar.
+    en: With no way back, nobody dares to try.
+- texto:
+    es: Un aviso en rojo que diga "piénselo bien"
+    en: A red notice saying "think twice"
+  porque:
+    es: Pide cuidado y no arregla nada.
+    en: It asks for care and fixes nothing.
+pistas:
+- es: ¿Por qué da miedo probar?
+  en: Why is trying scary?
+explicacion:
+  es: Con [[control-de-la-persona|vuelta atrás]], se explora sin miedo.
+  en: With a [[control-de-la-persona|way back]], people explore without fear.

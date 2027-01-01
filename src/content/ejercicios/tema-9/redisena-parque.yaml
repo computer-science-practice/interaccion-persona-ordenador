@@ -1,0 +1,67 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- jerarquia-visual
+- accion-principal
+- espacio-en-blanco
+enunciado:
+  es: Reorganiza con palabras esta pantalla para alguien que quiere saber si puede ir hoy al parque. Di
+    qué sube, qué baja y qué quitas.
+  en: Reorganise this screen in words for someone who wants to know whether they can go to the park today.
+    Say what goes up, what goes down and what you remove.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 60
+  max: 130
+criterios:
+- es: Lo primero es si hoy está abierto
+  en: The first thing is whether it is open today
+- es: El aviso va junto al horario
+  en: The notice goes next to the opening hours
+- es: Hay una sola acción principal
+  en: There is a single main action
+- es: Da razones de jerarquía o de espacio
+  en: Gives reasons of hierarchy or space
+ejemplo:
+  es: 'Arriba, grande: "Abierto hoy hasta las 18:00". Es la respuesta a la pregunta con la que se entra.
+    Justo debajo, con poco hueco, "El lago está cerrado", porque matiza lo anterior y alguien puede venir
+    solo por el lago. Después, un solo botón principal: "Ver el plano". La historia la bajaría al final,
+    con un título normal, separada por un hueco grande para que se vea que es otra cosa. El libro lo dejaría
+    como enlace dentro de la historia: quien lee hasta ahí es quien puede quererlo. Así, entornando los
+    ojos, se ve el horario y el plano, que es lo que hace falta en la puerta.'
+  en: 'At the top, large: "Open today until 18:00". It answers the question people come with. Right below,
+    with a small gap, "The lake is closed", because it qualifies the previous line and some may come just
+    for the lake. Then a single main button: "See the map". I would move the history to the end, with
+    an ordinary heading, separated by a big gap to show that it is something else. I would leave the book
+    as a link within the history: whoever reads that far is who may want it. That way, squinting, you
+    see the opening hours and the map, which is what you need at the gate.'
+pistas:
+- es: ¿Qué pregunta trae quien entra?
+  en: What question does the visitor bring?
+explicacion:
+  es: Ordena por la pregunta de la persona, no por la historia del parque.
+  en: It orders by the person's question, not by the park's history.
+figura:
+  diagrama:
+    tipo: pantalla
+    aparato: movil
+    nombre: Parque|Park
+    partes:
+    - tipo: titulo
+      texto: Historia del parque|History of the park
+      tam: 20.0
+    - tipo: texto
+      texto: Inaugurado en 1921|Opened in 1921
+    - tipo: boton
+      texto: Comprar libro|Buy the book
+      ancho: 268.0
+    - tipo: boton
+      texto: Plano|Map
+      ancho: 268.0
+    - tipo: texto
+      texto: 'Hoy: abierto de 9 a 18|Today: open 9 to 18'
+      tam: 11.0
+    - tipo: texto
+      texto: 'Aviso: lago cerrado|Notice: lake closed'
+      tam: 11.0

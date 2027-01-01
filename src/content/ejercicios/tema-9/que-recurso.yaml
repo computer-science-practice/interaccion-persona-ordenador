@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- recursos-de-jerarquia
+enunciado:
+  es: ¿Qué recurso se ha usado para destacar cada cosa?
+  en: Which means was used to make each thing stand out?
+grupos:
+- id: ta
+  nombre:
+    es: Tamaño
+    en: Size
+- id: co
+  nombre:
+    es: Color
+    en: Colour
+- id: es
+  nombre:
+    es: Espacio
+    en: Space
+- id: po
+  nombre:
+    es: Posición
+    en: Position
+elementos:
+- texto:
+    es: La pregunta está sola en medio de una página vacía
+    en: The question is alone in the middle of an empty page
+  grupo: es
+  porque:
+    es: La rodea el vacío.
+    en: Emptiness surrounds it.
+- texto:
+    es: El precio mide el triple que el resto
+    en: The price is three times the size of the rest
+  grupo: ta
+  porque:
+    es: Es más grande.
+    en: It is bigger.
+- texto:
+    es: El único botón verde en una página gris
+    en: The only green button on a grey page
+  grupo: co
+  porque:
+    es: No se repite.
+    en: It is not repeated.
+- texto:
+    es: El aviso va en la primera línea, antes del título
+    en: The notice is on the first line, before the heading
+  grupo: po
+  porque:
+    es: Se mira antes.
+    en: It is looked at first.
+pistas:
+- es: ¿Qué tiene que los demás no?
+  en: What does it have that the others do not?
+explicacion:
+  es: Con uno o dos [[recursos-de-jerarquia|recursos]] a la vez basta.
+  en: One or two [[recursos-de-jerarquia|means]] at once are enough.

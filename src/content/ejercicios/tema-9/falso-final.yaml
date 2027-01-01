@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- primera-pantalla
+enunciado:
+  es: Una web deja un hueco enorme tras la primera pantalla y nadie baja. ¿Cómo se llama?
+  en: A website leaves a huge gap after the first screen and nobody scrolls down. What is this called?
+opciones:
+- texto:
+    es: Densidad alta
+    en: High density
+  porque:
+    es: Hay poca cosa, no mucha.
+    en: There is little, not a lot.
+- texto:
+    es: Patrón en Z
+    en: Z-pattern
+  porque:
+    es: Habla del recorrido de los ojos.
+    en: That is about the path of the eyes.
+- texto:
+    es: Ceguera al cambio
+    en: Change blindness
+  porque:
+    es: Nada ha cambiado.
+    en: Nothing has changed.
+- texto:
+    es: Falso final
+    en: False bottom
+  correcta: true
+  porque:
+    es: Parece que no hay más.
+    en: It looks as if there is nothing more.
+pistas:
+- es: ¿Qué cree quien ve el hueco?
+  en: What does someone seeing the gap believe?
+explicacion:
+  es: Basta con que [[primera-pantalla|asome]] lo siguiente.
+  en: It is enough for the next thing to [[primera-pantalla|peek out]].

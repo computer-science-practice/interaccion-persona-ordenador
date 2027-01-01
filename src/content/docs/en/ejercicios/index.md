@@ -28,3 +28,4 @@ Exams include two of them, at the end, and they do not count either.
 ## Designing the interface
 
 8. [Principles of good design](tema-8/) · [exam](tema-8/examen/)
+9. [Organising the screen](tema-9/) · [exam](tema-9/examen/)

@@ -1,0 +1,6 @@
+nombre: { es: "Orden de lectura", en: "Reading order" }
+tipo: regla
+definicion:
+  es: "El de la pantalla coincide con el de la tarea y con el que sigue un lector de pantalla."
+  en: "The order on the screen matches that of the task and the one a screen reader follows."
+relacionados: [accesibilidad]

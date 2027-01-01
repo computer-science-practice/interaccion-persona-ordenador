@@ -1,0 +1,6 @@
+nombre: { es: "Jerarquía visual", en: "Visual hierarchy" }
+tipo: definicion
+definicion:
+  es: "El orden en que se ve lo que hay en una pantalla, según lo que destaca."
+  en: "The order in which the things on a screen are seen, according to what stands out."
+relacionados: [recursos-de-jerarquia, saltar-a-la-vista]

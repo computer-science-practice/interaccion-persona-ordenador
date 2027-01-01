@@ -1,0 +1,41 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- listas-tarjetas-tablas
+enunciado:
+  es: Una web ayuda a encontrar a alguien que cuide a una persona mayor. Cada cuidadora tiene foto, experiencia,
+    horario, precio y zona. Elige lista, tarjetas o tabla y justifícalo.
+  en: A website helps people find a carer for an older person. Each carer has a photo, experience, hours,
+    price and area. Choose a list, cards or a table and justify it.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 50
+  max: 120
+criterios:
+- es: Elige una forma (o dos momentos)
+  en: Chooses a form (or two moments)
+- es: La razón sale de cómo se busca
+  en: The reason comes from how people search
+- es: Dice qué pierde con su elección
+  en: Says what the choice loses
+- es: Dice cómo lo compensa
+  en: Says how to make up for it
+ejemplo:
+  es: 'Usaría tarjetas, porque se busca a una persona y la cara y dos frases sobre ella pesan más que
+    un número. En cada tarjeta, los mismos cuatro datos en el mismo orden y el mismo sitio. Lo que pierdo
+    es comparar: con diez tarjetas, el precio de una queda lejos del de otra. Lo compensaría con un filtro
+    previo por zona y horario, que son condiciones y no gustos, y con un botón "Guardar". Las guardadas
+    se verían juntas, en columnas, con los datos en línea. Así la foto ayuda a elegir y la tabla, a decidir.'
+  en: 'I would use cards, because people are looking for a person, and a face and two sentences about
+    them weigh more than a number. On each card, the same four facts in the same order and place. What
+    I lose is comparing: with ten cards, one price is far from another. I would make up for it with a
+    prior filter by area and hours, which are conditions and not tastes, and with a "Save" button. The
+    saved ones would be seen together, in columns, with the facts lined up. That way the photo helps you
+    choose and the table helps you decide.'
+pistas:
+- es: ¿Se compara un número o se confía en una persona?
+  en: Are you comparing a number or trusting a person?
+explicacion:
+  es: Reconoce el punto débil de su propia elección y lo cubre.
+  en: It recognises the weak point of its own choice and covers it.

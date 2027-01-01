@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- orden-de-lectura
+enunciado:
+  es: En la pantalla, el precio está a la izquierda y el botón "Comprar" a la derecha. Iria oye primero
+    "Comprar" y después el precio. ¿Por qué?
+  en: On the screen, the price is on the left and the "Buy" button on the right. Iria hears "Buy" first
+    and then the price. Why?
+opciones:
+- texto:
+    es: El lector empieza por la derecha de cada línea
+    en: The reader starts from the right of each line
+  porque:
+    es: No mira el dibujo.
+    en: It does not look at the drawing.
+- texto:
+    es: El lector de pantalla lee siempre primero los botones
+    en: A screen reader always reads buttons first
+  porque:
+    es: Va en orden.
+    en: It goes in order.
+- texto:
+    es: El precio está escrito con una letra más pequeña
+    en: The price is in smaller type
+  porque:
+    es: El tamaño no le importa.
+    en: Size does not matter to it.
+- texto:
+    es: En el código, el botón está antes; el dibujo lo ha movido
+    en: In the code, the button comes first; the drawing moved it
+  correcta: true
+  porque:
+    es: El lector sigue el código.
+    en: The reader follows the code.
+pistas:
+- es: '¿Qué ve un lector de pantalla: el dibujo o el código?'
+  en: 'What does a screen reader see: the drawing or the code?'
+explicacion:
+  es: El [[orden-de-lectura|orden]] hay que cuidarlo en los dos sitios.
+  en: '[[orden-de-lectura|Order]] has to be looked after in both places.'

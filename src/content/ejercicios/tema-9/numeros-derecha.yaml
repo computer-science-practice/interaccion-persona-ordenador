@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- alineacion
+enunciado:
+  es: En una columna hay 7 €, 1250 € y 84 €. ¿Cómo se comparan mejor?
+  en: A column has €7, €1250 and €84. How are they best compared?
+opciones:
+- texto:
+    es: Da igual, si la letra es grande
+    en: It does not matter, if the type is large
+  porque:
+    es: El tamaño no los alinea.
+    en: Size does not align them.
+- texto:
+    es: Alineados a la izquierda
+    en: Aligned to the left
+  porque:
+    es: El 7 queda encima del 1 de 1250.
+    en: The 7 sits above the 1 in 1250.
+- texto:
+    es: Alineados a la derecha
+    en: Aligned to the right
+  correcta: true
+  porque:
+    es: Las unidades caen debajo de las unidades.
+    en: Units fall under units.
+- texto:
+    es: Centrados
+    en: Centred
+  porque:
+    es: Cada número empieza y acaba en un sitio.
+    en: Each number starts and ends somewhere different.
+pistas:
+- es: Como cuando se suma en un papel.
+  en: As when adding up on paper.
+explicacion:
+  es: Los números que se comparan, a la [[alineacion|derecha]].
+  en: Numbers to be compared go to the [[alineacion|right]].

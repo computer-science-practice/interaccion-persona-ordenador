@@ -24,7 +24,7 @@ Versión condensada de cada tema, pensada para repasar.
 ## Diseñar la interfaz
 
 8. [Principios de un buen diseño](tema-8/)
-9. Organizar la pantalla
+9. [Organizar la pantalla](tema-9/)
 10. Color, letra e iconos
 11. Textos y formularios
 12. Menús, navegación y búsqueda

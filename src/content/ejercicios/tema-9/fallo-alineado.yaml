@@ -1,0 +1,86 @@
+tipo: encontrar-fallos
+dificultad: baja
+conceptos:
+- alineacion
+enunciado:
+  es: En esta lista de gastos hay que comparar los importes. Señala el elemento con un fallo.
+  en: The amounts in this list of expenses have to be compared. Mark the element with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: ordenador
+  nombre: Gastos|Expenses
+  fallos: true
+  partes:
+  - tipo: fila
+    partes:
+    - tipo: texto
+      id: luz
+      texto: Luz|Electricity
+      ancho: 250.0
+    - tipo: texto
+      id: luz2
+      texto: 84 €
+      ancho: 230.0
+      alinea: derecha
+  - tipo: fila
+    partes:
+    - tipo: texto
+      id: alq
+      texto: Alquiler|Rent
+      ancho: 250.0
+    - tipo: texto
+      id: alq2
+      texto: 1250 €
+      ancho: 230.0
+  - tipo: fila
+    partes:
+    - tipo: texto
+      id: pan
+      texto: Pan|Bread
+      ancho: 250.0
+    - tipo: texto
+      id: pan2
+      texto: 7 €
+      ancho: 230.0
+      alinea: derecha
+problemas:
+- id: linea
+  texto:
+    es: No sigue la línea de los demás de su clase
+    en: It does not follow the line of others of its kind
+- id: grande
+  texto:
+    es: Es más grande que los demás de su clase
+    en: It is bigger than others of its kind
+elementos:
+- id: alq2
+  problema: linea
+  porque:
+    es: Los otros importes están a la derecha.
+    en: The other amounts are on the right.
+- id: luz
+  porque:
+    es: Los conceptos, a la izquierda.
+    en: Items on the left.
+- id: luz2
+  porque:
+    es: A la derecha, como tiene que ser.
+    en: On the right, as it should be.
+- id: alq
+  porque:
+    es: En la misma línea que los otros conceptos.
+    en: On the same line as the other items.
+- id: pan
+  porque:
+    es: En la misma línea que los otros conceptos.
+    en: On the same line as the other items.
+- id: pan2
+  porque:
+    es: A la derecha.
+    en: On the right.
+pistas:
+- es: Sigue con el dedo el borde de los importes.
+  en: Follow the edge of the amounts with your finger.
+explicacion:
+  es: Con la columna [[alineacion|alineada a la derecha]], 1250 se ve mayor sin leerlo.
+  en: With the column [[alineacion|aligned to the right]], 1250 looks bigger without reading it.

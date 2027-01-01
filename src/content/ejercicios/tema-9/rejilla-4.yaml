@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- rejilla
+enunciado:
+  es: Una pantalla mide 1000 px de ancho. La rejilla tiene 4 columnas, márgenes de 20 px y huecos de 20
+    px. ¿Cuántos píxeles mide cada columna? Escribe solo el número.
+  en: A screen is 1000 px wide. The grid has 4 columns, 20 px margins and 20 px gaps. How many pixels
+    wide is each column? Write only the number.
+respuestas:
+  es:
+  - '225'
+  - 225 px
+  en:
+  - '225'
+  - 225 px
+pistas:
+- es: Hay 2 márgenes y 3 huecos.
+  en: There are 2 margins and 3 gaps.
+explicacion:
+  es: (1000 − 40 − 60) / 4 = 225, con la fórmula de la [[rejilla|rejilla]].
+  en: (1000 − 40 − 60) / 4 = 225, with the [[rejilla|grid]] formula.

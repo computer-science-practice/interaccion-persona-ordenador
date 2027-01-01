@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- rejilla
+enunciado:
+  es: Una web de 1240 px usa 12 columnas, márgenes de 32 px y huecos de 24 px. Una tarjeta ocupa 4 columnas.
+    ¿Cuántos píxeles mide? Escribe solo el número.
+  en: A 1240 px website uses 12 columns, 32 px margins and 24 px gaps. A card takes up 4 columns. How
+    many pixels wide is it? Write only the number.
+respuestas:
+  es:
+  - '376'
+  - 376 px
+  en:
+  - '376'
+  - 376 px
+pistas:
+- es: Una columna mide 76. Dentro de la tarjeta quedan 3 huecos.
+  en: A column is 76. There are 3 gaps inside the card.
+explicacion:
+  es: (1240 − 64 − 264) / 12 = 76, y 4 × 76 + 3 × 24 = 376. En una [[rejilla|rejilla]], lo que ocupa varias
+    columnas se queda también los huecos de en medio.
+  en: (1240 − 64 − 264) / 12 = 76, and 4 × 76 + 3 × 24 = 376. In a [[rejilla|grid]], what takes up several
+    columns also keeps the gaps in between.

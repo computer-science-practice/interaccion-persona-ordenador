@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- rejilla
+enunciado:
+  es: Se quieren poner 5 tarjetas iguales por fila en una rejilla de 12 columnas. ¿Qué pasa?
+  en: Someone wants 5 equal cards per row on a 12-column grid. What happens?
+opciones:
+- texto:
+    es: Cada una ocupa 3 columnas
+    en: Each takes 3 columns
+  porque:
+    es: Harían falta 15.
+    en: That would need 15.
+- texto:
+    es: Se reducen los márgenes a cero y caben
+    en: Reducing the margins to zero makes them fit
+  porque:
+    es: Los márgenes no cambian el reparto.
+    en: Margins do not change the division.
+- texto:
+    es: 'No se puede con columnas enteras: 12 no se divide entre 5'
+    en: 'It cannot be done with whole columns: 12 does not divide by 5'
+  correcta: true
+  porque:
+    es: Habría que poner 4 o 6, o cambiar la rejilla.
+    en: Use 4 or 6, or change the grid.
+- texto:
+    es: Cada una ocupa 2 columnas y quedan 2 vacías, que es lo correcto
+    en: Each takes 2 columns and 2 are left empty, which is right
+  porque:
+    es: Queda un hueco a un lado sin motivo.
+    en: That leaves a pointless gap on one side.
+pistas:
+- es: 12 entre 5.
+  en: 12 divided by 5.
+explicacion:
+  es: 'La [[rejilla|rejilla]] ayuda a decidir: si algo no cabe, quizá el número no era bueno.'
+  en: 'The [[rejilla|grid]] helps you decide: if something does not fit, perhaps the number was not right.'

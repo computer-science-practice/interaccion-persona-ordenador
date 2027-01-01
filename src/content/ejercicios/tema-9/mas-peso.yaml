@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- recursos-de-jerarquia
+enunciado:
+  es: ¿Cada cambio da más peso a un texto o menos?
+  en: Does each change give a text more weight or less?
+grupos:
+- id: ma
+  nombre:
+    es: Más peso
+    en: More weight
+- id: me
+  nombre:
+    es: Menos peso
+    en: Less weight
+elementos:
+- texto:
+    es: Bajarlo de 18 a 12 px
+    en: Taking it from 18 to 12 px
+  grupo: me
+  porque:
+    es: Más pequeño.
+    en: Smaller.
+- texto:
+    es: Ponerlo en gris claro
+    en: Making it light grey
+  grupo: me
+  porque:
+    es: Menos contraste.
+    en: Less contrast.
+- texto:
+    es: Dejarlo solo, con mucho hueco alrededor
+    en: Leaving it alone, with plenty of space around
+  grupo: ma
+  porque:
+    es: El vacío lo destaca.
+    en: Emptiness makes it stand out.
+- texto:
+    es: Ponerlo en negrita
+    en: Making it bold
+  grupo: ma
+  porque:
+    es: Pesa más.
+    en: It weighs more.
+- texto:
+    es: Subirlo al principio de la pantalla
+    en: Moving it to the top of the screen
+  grupo: ma
+  porque:
+    es: Ahí se mira antes.
+    en: That is looked at first.
+pistas:
+- es: Tamaño, grosor, color, espacio y posición.
+  en: Size, thickness, colour, space and position.
+explicacion:
+  es: Son los [[recursos-de-jerarquia|recursos]] para ordenar lo que se ve.
+  en: They are the [[recursos-de-jerarquia|means]] of ordering what is seen.

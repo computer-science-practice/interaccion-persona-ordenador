@@ -1,0 +1,6 @@
+nombre: { es: "Alineación", en: "Alignment" }
+tipo: regla
+definicion:
+  es: "Poner los bordes en la misma línea para que se vea una serie. Textos a la izquierda y números para comparar a la derecha."
+  en: "Putting edges on the same line so that a series is seen. Text to the left, and numbers to compare to the right."
+relacionados: [continuidad-y-cierre, rejilla]

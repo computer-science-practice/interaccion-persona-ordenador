@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- densidad
+enunciado:
+  es: Nieves quiere ver 40 citas a la vez y Amparo solo la suya. ¿Cómo se llama la cantidad de información
+    que hay en un mismo espacio?
+  en: Nieves wants to see 40 appointments at once and Amparo only her own. What is the amount of information
+    in a given space called?
+respuestas:
+  es:
+  - densidad
+  - la densidad
+  en:
+  - density
+  - the density
+pistas:
+- es: La misma palabra dice cuánta gente vive en cada kilómetro cuadrado.
+  en: The same word says how many people live in each square kilometre.
+explicacion:
+  es: La [[densidad|densidad]] buena depende de quién y para qué.
+  en: The right [[densidad|density]] depends on who and what for.

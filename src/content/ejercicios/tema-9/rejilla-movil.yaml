@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- rejilla
+enunciado:
+  es: En un móvil de 360 px se ponen dos tarjetas por fila, con márgenes de 16 px y un hueco de 8 px.
+    ¿Cuántos píxeles mide cada tarjeta? Escribe solo el número.
+  en: On a 360 px phone there are two cards per row, with 16 px margins and an 8 px gap. How many pixels
+    wide is each card? Write only the number.
+respuestas:
+  es:
+  - '160'
+  - 160 px
+  en:
+  - '160'
+  - 160 px
+pistas:
+- es: Quita primero los márgenes y el hueco.
+  en: First take away the margins and the gap.
+explicacion:
+  es: (360 − 32 − 8) / 2 = 160. Así se reparte una [[rejilla|rejilla]] de dos.
+  en: (360 − 32 − 8) / 2 = 160. That is how a [[rejilla|grid]] of two is shared out.

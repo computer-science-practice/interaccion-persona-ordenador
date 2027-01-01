@@ -1,0 +1,92 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- densidad
+- alineacion
+- jerarquia-visual
+enunciado:
+  es: Nieves vigila las llegadas con esta pantalla. Hoy hay 40 citas. Señala los dos elementos con un
+    fallo.
+  en: Nieves watches arrivals with this screen. There are 40 appointments today. Mark the two elements
+    with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: ordenador
+  nombre: Hoy|Today
+  fallos: true
+  partes:
+  - tipo: imagen
+    id: foto
+    texto: Foto del centro|Photo of the centre
+    alto: 120.0
+  - tipo: fila
+    alinea: extremos
+    partes:
+    - tipo: texto
+      id: cuenta
+      texto: 'En sala: 6|Waiting: 6'
+      negrita: true
+    - tipo: desplegable
+      id: filtro
+      etiqueta: Ver|Show
+      valor: Todas|All
+      ancho: 130.0
+  - tipo: tabla
+    id: tab
+    cabeceras:
+    - Hora|Time
+    - Nombre|Name
+    - Estado|Status
+    filas:
+    - - '9:00'
+      - Amparo R.
+      - En sala|Waiting
+    - - '9:10'
+      - Hugo S.
+      - Falta|Missing
+  - tipo: texto
+    id: aviso
+    texto: Retraso de 25 min en la sala 2|25 min delay in room 2
+    tam: 11.0
+problemas:
+- id: ocupa
+  texto:
+    es: Quita sitio a lo que hay que vigilar
+    en: It takes space from what has to be watched
+- id: escondido
+  texto:
+    es: Es importante y casi no se ve
+    en: It is important and hardly visible
+- id: torcido
+  texto:
+    es: No sigue la línea de los demás
+    en: It does not follow the others' line
+elementos:
+- id: foto
+  problema: ocupa
+  porque:
+    es: Con 40 citas, solo se ven dos filas.
+    en: With 40 appointments, only two rows are visible.
+- id: aviso
+  problema: escondido
+  porque:
+    es: Un retraso cambia todo lo que dice a los pacientes, y va a 11 px al final.
+    en: A delay changes everything she tells patients, and it is at 11 px at the end.
+- id: cuenta
+  porque:
+    es: El resumen que necesita, en negrita.
+    en: The summary she needs, in bold.
+- id: filtro
+  porque:
+    es: Ayuda a ver solo una parte.
+    en: It helps see only a part.
+- id: tab
+  porque:
+    es: Una tabla es la forma buena para comparar.
+    en: A table is the right form for comparing.
+pistas:
+- es: ¿Qué mira Nieves cada minuto?
+  en: What does Nieves look at every minute?
+explicacion:
+  es: En una pantalla de trabajo, la [[densidad|densidad]] sirve a la tarea y los adornos estorban.
+  en: On a working screen, [[densidad|density]] serves the task and decoration gets in the way.

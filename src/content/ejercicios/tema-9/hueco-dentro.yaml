@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- espacio-en-blanco
+enunciado:
+  es: En un formulario con tres grupos de campos, ¿qué huecos conviene dejar?
+  en: In a form with three groups of fields, which gaps are best?
+opciones:
+- texto:
+    es: 16 px en todas partes, para que quede regular
+    en: 16 px everywhere, to keep it even
+  porque:
+    es: No se ven los grupos.
+    en: The groups cannot be seen.
+- texto:
+    es: 8 px dentro de cada grupo y 32 entre grupos
+    en: 8 px inside each group and 32 between groups
+  correcta: true
+  porque:
+    es: Los grupos se ven solos.
+    en: The groups show by themselves.
+- texto:
+    es: 32 px dentro de cada grupo y 8 entre grupos
+    en: 32 px inside each group and 8 between groups
+  porque:
+    es: 'Al revés: une lo que va separado.'
+    en: 'The wrong way round: it joins what is separate.'
+- texto:
+    es: 0 px en todas partes, para que quepa más
+    en: 0 px everywhere, to fit more in
+  porque:
+    es: Todo pegado.
+    en: Everything stuck together.
+pistas:
+- es: ¿Qué tiene que estar más cerca?
+  en: What has to be closer?
+explicacion:
+  es: 'Menos hueco dentro que fuera: así agrupa el [[espacio-en-blanco|espacio en blanco]].'
+  en: 'Less gap inside than outside: that is how [[espacio-en-blanco|white space]] groups.'

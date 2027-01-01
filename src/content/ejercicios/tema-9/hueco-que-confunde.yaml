@@ -1,0 +1,59 @@
+tipo: test
+dificultad: media
+conceptos:
+- espacio-en-blanco
+enunciado:
+  es: En esta pantalla, ¿a qué parece que pertenece "Solo laborables"?
+  en: On this screen, what does "Weekdays only" seem to belong to?
+figura:
+  diagrama:
+    tipo: pantalla
+    aparato: movil
+    nombre: Autobuses|Buses
+    partes:
+    - tipo: titulo
+      texto: Línea 3|Line 3
+      tam: 16.0
+    - tipo: texto
+      texto: Cada 10 minutos|Every 10 minutes
+    - tipo: espacio
+    - tipo: espacio
+    - tipo: texto
+      texto: Solo laborables|Weekdays only
+    - tipo: titulo
+      texto: Línea 8|Line 8
+      tam: 16.0
+    - tipo: texto
+      texto: Cada 25 minutos|Every 25 minutes
+opciones:
+- texto:
+    es: 'A ninguna: parece un anuncio'
+    en: 'To neither: it looks like an advert'
+  porque:
+    es: Parece un texto normal.
+    en: It looks like ordinary text.
+- texto:
+    es: A la línea 8, porque está pegado a su título
+    en: To line 8, because it is right next to its heading
+  correcta: true
+  porque:
+    es: El hueco lo separa de la 3.
+    en: The gap separates it from line 3.
+- texto:
+    es: A las dos, porque está entre ellas
+    en: To both, because it is between them
+  porque:
+    es: Está mucho más cerca de una.
+    en: It is much closer to one.
+- texto:
+    es: A la línea 3, porque va después de su texto
+    en: To line 3, because it comes after its text
+  porque:
+    es: Hay un hueco grande en medio.
+    en: There is a big gap between them.
+pistas:
+- es: Mide los huecos con la vista.
+  en: Measure the gaps by eye.
+explicacion:
+  es: 'Si es de la línea 3, el [[espacio-en-blanco|espacio]] miente: hay que acercarlo.'
+  en: 'If it belongs to line 3, the [[espacio-en-blanco|space]] lies: it has to be moved closer.'

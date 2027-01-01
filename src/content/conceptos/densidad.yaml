@@ -1,0 +1,6 @@
+nombre: { es: "Densidad", en: "Density" }
+tipo: definicion
+definicion:
+  es: "Cuánta información hay en el mismo espacio. Depende de quién la usa y para qué."
+  en: "How much information there is in the same space. It depends on who uses it and what for."
+relacionados: [espacio-en-blanco, principios-en-conflicto]

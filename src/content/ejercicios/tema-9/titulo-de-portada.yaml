@@ -1,0 +1,38 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- primera-pantalla
+enunciado:
+  es: 'Escribe lo que diría la primera pantalla de la web de una ferretería de barrio: un título, una
+    frase y un botón.'
+  en: 'Write what the first screen of a local hardware shop''s website would say: a heading, a sentence
+    and a button.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 12
+  max: 45
+criterios:
+- es: Dice qué es
+  en: Says what it is
+- es: Dice para qué sirve o qué ofrece
+  en: Says what it is for or what it offers
+- es: El botón es una acción concreta
+  en: The button is a specific action
+ejemplo:
+  es: 'Ferretería Olmo, en Valdeloma
+
+    Tornillos sueltos, copias de llaves en cinco minutos y alguien que te explica cómo arreglarlo.
+
+    [Ver horario y cómo llegar]'
+  en: 'Olmo Hardware, in Valdeloma
+
+    Loose screws, keys copied in five minutes and someone who explains how to fix it.
+
+    [See opening hours and how to get here]'
+pistas:
+- es: ¿Para qué entraría alguien?
+  en: Why would someone visit it?
+explicacion:
+  es: En dos líneas se sabe dónde se está y qué se puede hacer.
+  en: In two lines you know where you are and what you can do.

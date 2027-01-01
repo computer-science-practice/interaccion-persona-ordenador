@@ -1,0 +1,33 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- prueba-de-entornar
+- jerarquia-visual
+enunciado:
+  es: Entorna los ojos ante una pantalla cualquiera. Di qué se sigue distinguiendo y si es lo importante.
+  en: Squint at any screen. Say what you can still make out and whether it is what matters.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 60
+criterios:
+- es: Dice qué pantalla es
+  en: Says which screen it is
+- es: Dice qué destaca
+  en: Says what stands out
+- es: Juzga si es lo importante para quien la usa
+  en: Judges whether it matters to the user
+ejemplo:
+  es: 'En la web del cine se distinguen el cartel de una película y un botón rojo, "Hazte socio". Los
+    horarios, que es a lo que entro, son una mancha gris. Cambiaría los papeles: horarios arriba y socio
+    abajo.'
+  en: 'On the cinema''s website I can make out a film poster and a red button, "Become a member". The
+    times, which are what I come for, are a grey patch. I would swap them: times at the top and membership
+    at the bottom.'
+pistas:
+- es: 'No leas: mira manchas.'
+  en: 'Do not read: look at patches.'
+explicacion:
+  es: Compara la mancha más fuerte con el motivo de la visita.
+  en: It compares the strongest patch with the reason for the visit.

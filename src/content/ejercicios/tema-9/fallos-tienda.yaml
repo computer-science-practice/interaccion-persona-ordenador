@@ -1,0 +1,95 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- jerarquia-visual
+- accion-principal
+- primera-pantalla
+enunciado:
+  es: Página de unas botas. Casi todo el mundo viene a comprarlas. Señala los tres elementos con un fallo.
+  en: A page for some boots. Almost everyone comes to buy them. Mark the three elements with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Botas Serra|Serra boots
+  atras: true
+  fallos: true
+  partes:
+  - tipo: imagen
+    id: foto
+    texto: Foto de las botas|Photo of the boots
+    alto: 90.0
+  - tipo: texto
+    id: precio
+    texto: 89 €
+    tam: 11.0
+    color: '#767676'
+  - tipo: titulo
+    id: news
+    texto: Suscríbete y gana premios|Subscribe and win prizes
+    tam: 24.0
+  - tipo: desplegable
+    id: talla
+    etiqueta: Talla|Size
+    valor: '39'
+  - tipo: boton
+    id: uno
+    texto: Comprar|Buy
+    ancho: 268.0
+  - tipo: boton
+    id: dos
+    texto: Financiar|Pay in parts
+    ancho: 268.0
+  - tipo: texto
+    id: env
+    texto: Llega el jueves|Arrives on Thursday
+problemas:
+- id: flojo
+  texto:
+    es: Hace falta para decidir y casi no se ve
+    en: It is needed to decide and is hardly visible
+- id: sobra
+  texto:
+    es: No tiene que ver con la tarea y es lo que más destaca
+    en: It is unrelated to the task and stands out the most
+- id: empata
+  texto:
+    es: Compite de igual a igual con la acción principal
+    en: It competes on equal terms with the main action
+elementos:
+- id: precio
+  problema: flojo
+  porque:
+    es: '11 px y gris: el dato más buscado.'
+    en: '11 px and grey: the most wanted fact.'
+- id: news
+  problema: sobra
+  porque:
+    es: 24 px para algo que nadie venía a hacer.
+    en: 24 px for something nobody came to do.
+- id: dos
+  problema: empata
+  porque:
+    es: Tiene que verse, pero como secundario.
+    en: It has to be visible, but as secondary.
+- id: foto
+  porque:
+    es: Sirve para reconocer las botas.
+    en: It helps recognise the boots.
+- id: talla
+  porque:
+    es: Hace falta antes de comprar y está antes.
+    en: It is needed before buying and comes before.
+- id: uno
+  porque:
+    es: Es la acción principal y se ve.
+    en: It is the main action and is visible.
+- id: env
+  porque:
+    es: Un detalle útil, con su peso.
+    en: A useful detail, with the right weight.
+pistas:
+- es: Uno se ve poco, otro demasiado y otro igual que el principal.
+  en: One is seen too little, another too much and another as much as the main one.
+explicacion:
+  es: 'Tres fallos de la misma [[jerarquia-visual|jerarquía]]: por defecto, por exceso y por empate.'
+  en: 'Three faults in the same [[jerarquia-visual|hierarchy]]: too little, too much and a tie.'

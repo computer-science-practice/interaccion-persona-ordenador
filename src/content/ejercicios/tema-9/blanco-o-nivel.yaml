@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- espacio-en-blanco
+- recursos-de-jerarquia
+enunciado:
+  es: Hay que destacar una frase en una página muy limpia, sin subir el tamaño ni usar color. ¿Qué queda?
+  en: A sentence has to stand out on a very clean page, without raising its size or using colour. What
+    is left?
+opciones:
+- texto:
+    es: 'Nada: sin tamaño ni color no se puede'
+    en: 'Nothing: without size or colour it cannot be done'
+  porque:
+    es: Quedan espacio, grosor y posición.
+    en: Space, thickness and position remain.
+- texto:
+    es: Alinearla 3 px más a la derecha que las demás
+    en: Aligning it 3 px further right than the rest
+  porque:
+    es: Parece un error.
+    en: It looks like a mistake.
+- texto:
+    es: Repetirla tres veces en la página
+    en: Repeating it three times on the page
+  porque:
+    es: Ensucia.
+    en: It clutters.
+- texto:
+    es: Dejar más vacío a su alrededor
+    en: Leaving more emptiness around it
+  correcta: true
+  porque:
+    es: El espacio también da peso.
+    en: Space also gives weight.
+pistas:
+- es: Repasa los cinco recursos.
+  en: Go over the five means.
+explicacion:
+  es: El [[espacio-en-blanco|espacio en blanco]] destaca sin hacer ruido.
+  en: '[[espacio-en-blanco|White space]] makes things stand out without noise.'

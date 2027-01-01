@@ -1,0 +1,9 @@
+nombre: { es: "Recursos de la jerarquía", en: "Means of hierarchy" }
+tipo: definicion
+definicion:
+  es: "Tamaño, grosor y contraste, color, espacio y posición: dan más o menos peso a algo."
+  en: "Size, thickness and contrast, colour, space and position: they give something more or less weight."
+relacionados: [jerarquia-visual]
+errores:
+  - es: "Subir de nivel todo: entonces no sube nada."
+    en: "Raising everything a level: then nothing is raised."

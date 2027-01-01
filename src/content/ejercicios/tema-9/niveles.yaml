@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- recursos-de-jerarquia
+enunciado:
+  es: En una página hay 9 tamaños de letra, 5 colores y 4 grosores. ¿Qué es lo primero que harías?
+  en: A page has 9 type sizes, 5 colours and 4 thicknesses. What would you do first?
+opciones:
+- texto:
+    es: Quedarme con dos o tres niveles y asignar cada texto a uno
+    en: Keeping two or three levels and giving each text one
+  correcta: true
+  porque:
+    es: Así se distingue qué importa.
+    en: That way you can tell what matters.
+- texto:
+    es: Añadir un color más para lo importante
+    en: Adding one more colour for what matters
+  porque:
+    es: Ya hay cinco.
+    en: There are already five.
+- texto:
+    es: Poner todo del mismo tamaño y grosor
+    en: Making everything the same size and thickness
+  porque:
+    es: Entonces no hay jerarquía.
+    en: Then there is no hierarchy.
+- texto:
+    es: Ordenar los nueve tamaños de mayor a menor
+    en: Ordering the nine sizes from largest to smallest
+  porque:
+    es: Nueve niveles no se distinguen.
+    en: Nine levels cannot be told apart.
+pistas:
+- es: ¿Cuántos niveles distingue un ojo de un vistazo?
+  en: How many levels can an eye tell at a glance?
+explicacion:
+  es: Con pocos [[recursos-de-jerarquia|niveles]], cada uno significa algo.
+  en: With few [[recursos-de-jerarquia|levels]], each means something.

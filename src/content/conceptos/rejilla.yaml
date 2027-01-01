@@ -1,0 +1,9 @@
+nombre: { es: "Rejilla", en: "Grid" }
+tipo: definicion
+definicion:
+  es: "División invisible del ancho en columnas iguales, con huecos entre ellas y un margen a cada lado."
+  en: "An invisible division of the width into equal columns, with gaps between them and a margin on each side."
+ejemplo:
+  es: "`(1200 − 48 − 264) / 12 = 74` px por columna."
+  en: "`(1200 − 48 − 264) / 12 = 74` px per column."
+relacionados: [alineacion]
