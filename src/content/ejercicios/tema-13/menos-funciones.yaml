@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contexto-movil
+enunciado:
+  es: ¿Verdadero o falso? En la versión para móvil conviene quitar las funciones menos usadas, porque
+    en el móvil solo se hacen cosas rápidas.
+  en: True or false? In the phone version it is best to remove the least used functions, because only
+    quick things are done on a phone.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Hay quien solo tiene móvil.
+  en: Some people only have a phone.
+explicacion:
+  es: Se [[contexto-movil|recolocan]] o se esconden un poco, pero siguen estando.
+  en: They are [[contexto-movil|rearranged]] or tucked away a little, but they are still there.

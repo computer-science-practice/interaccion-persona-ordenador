@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- maneras-de-recolocar
+enunciado:
+  es: Una tabla con 7 columnas no cabe en el móvil. ¿Qué es lo mejor si se consulta fila por fila?
+  en: A table with 7 columns does not fit on a phone. What is best if it is read row by row?
+opciones:
+- texto:
+    es: Una tarjeta por fila, con cada dato y su nombre
+    en: A card per row, with each piece of data and its name
+  correcta: true
+  porque:
+    es: Cabe y se lee.
+    en: It fits and can be read.
+- texto:
+    es: Quitar cinco columnas sin decirlo
+    en: Removing five columns without saying so
+  porque:
+    es: Faltan datos.
+    en: Data is missing.
+- texto:
+    es: Letra de 6 píxeles
+    en: Type at 6 pixels
+  porque:
+    es: No se lee.
+    en: It cannot be read.
+- texto:
+    es: '"Abre esta página en un ordenador"'
+    en: '"Open this page on a computer"'
+  porque:
+    es: Hay quien no tiene.
+    en: Some people do not have one.
+pistas:
+- es: ¿Qué forma tiene una fila cuando la pones de pie?
+  en: What shape is a row when you stand it up?
+explicacion:
+  es: Es una de las [[maneras-de-recolocar|maneras de recolocar]].
+  en: It is one of the [[maneras-de-recolocar|ways of rearranging]].

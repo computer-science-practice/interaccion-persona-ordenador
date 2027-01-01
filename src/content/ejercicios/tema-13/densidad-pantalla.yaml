@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- pixel-de-css
+enunciado:
+  es: Un móvil tiene una pantalla de 1440 puntos de ancho y otro, de 1080. Los dos miden 360 píxeles de
+    CSS. ¿Qué ve quien los compara?
+  en: One phone has a screen 1440 dots wide and another 1080. Both measure 360 CSS pixels. What does someone
+    comparing them see?
+opciones:
+- texto:
+    es: En el segundo hace falta otro diseño
+    en: The second needs a different design
+  porque:
+    es: El ancho es el mismo.
+    en: The width is the same.
+- texto:
+    es: En el primero caben más cosas
+    en: More things fit on the first
+  porque:
+    es: Miden lo mismo en píxeles de CSS.
+    en: They measure the same in CSS pixels.
+- texto:
+    es: En el primero todo sale más pequeño
+    en: Everything is smaller on the first
+  porque:
+    es: Cada píxel de CSS ocupa más puntos.
+    en: Each CSS pixel takes up more dots.
+- texto:
+    es: El mismo diseño, más nítido en el primero
+    en: The same design, sharper on the first
+  correcta: true
+  porque:
+    es: 4 puntos por píxel frente a 3.
+    en: 4 dots per pixel against 3.
+pistas:
+- es: Divide los puntos entre 360.
+  en: Divide the dots by 360.
+explicacion:
+  es: Los puntos dan nitidez; el [[pixel-de-css|píxel de CSS]] da el sitio.
+  en: Dots give sharpness; the [[pixel-de-css|CSS pixel]] gives room.

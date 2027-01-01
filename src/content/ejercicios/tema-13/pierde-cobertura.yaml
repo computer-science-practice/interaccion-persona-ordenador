@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- interrupciones-y-conexion
+enunciado:
+  es: Alguien escribe un mensaje largo en el metro y se va la cobertura al enviarlo. ¿Qué debería pasar?
+  en: Someone writes a long message on the underground and the coverage goes as they send it. What should
+    happen?
+opciones:
+- texto:
+    es: Dice "Enviado", para no preocupar
+    en: It says "Sent", so as not to worry them
+  porque:
+    es: Es mentira.
+    en: It is a lie.
+- texto:
+    es: No dice nada
+    en: It says nothing
+  porque:
+    es: No sabrá si ha llegado.
+    en: They will not know if it arrived.
+- texto:
+    es: Se borra y pide que se escriba otra vez
+    en: It is deleted and asks for it to be written again
+  porque:
+    es: Castiga a la persona.
+    en: It punishes the person.
+- texto:
+    es: Se guarda, lo dice y se envía al volver la cobertura
+    en: It is saved, it says so and it is sent when coverage returns
+  correcta: true
+  porque:
+    es: Nada se pierde.
+    en: Nothing is lost.
+pistas:
+- es: ¿De quién es la culpa de que no haya cobertura?
+  en: Whose fault is it that there is no coverage?
+explicacion:
+  es: Guardar, decirlo y [[interrupciones-y-conexion|reintentar]].
+  en: Save, say so and [[interrupciones-y-conexion|retry]].

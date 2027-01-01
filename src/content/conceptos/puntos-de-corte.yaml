@@ -1,0 +1,6 @@
+nombre: { es: "Punto de corte", en: "Breakpoint" }
+tipo: definicion
+definicion:
+  es: "El ancho en el que cambia la colocación. Se pone donde lo pide el contenido."
+  en: "The width at which the arrangement changes. It goes where the content calls for it."
+relacionados: [diseno-adaptable]

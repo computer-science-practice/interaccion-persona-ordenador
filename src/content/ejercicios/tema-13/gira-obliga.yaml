@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- letra-grande-y-giro
+enunciado:
+  es: Una aplicación de banco solo funciona con el móvil vertical. ¿A quién deja fuera?
+  en: A banking app only works with the phone upright. Whom does it leave out?
+opciones:
+- texto:
+    es: A quien lleva el móvil fijo y tumbado en su silla
+    en: Someone whose phone is fixed sideways to their chair
+  correcta: true
+  porque:
+    es: No puede girarlo.
+    en: They cannot turn it.
+- texto:
+    es: A quien tiene letra pequeña
+    en: Someone with small type
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: A nadie, porque girar el móvil no cuesta nada
+    en: Nobody, because turning a phone costs nothing
+  porque:
+    es: A algunas personas, sí.
+    en: For some people it does.
+- texto:
+    es: A quien tiene un móvil nuevo
+    en: Someone with a new phone
+  porque:
+    es: Puede ponerlo vertical.
+    en: They can hold it upright.
+pistas:
+- es: ¿Quién no puede girar el aparato?
+  en: Who cannot turn the device?
+explicacion:
+  es: No se obliga a una [[letra-grande-y-giro|postura]] si no es imprescindible.
+  en: No [[letra-grande-y-giro|position]] is forced unless it is essential.

@@ -1,0 +1,6 @@
+nombre: { es: "Interrupciones y mala conexión", en: "Interruptions and poor connection" }
+tipo: regla
+definicion:
+  es: "Guardar solo, enseñar lo importante sin conexión y volver a intentar lo que no se envió."
+  en: "Save by itself, show what matters offline and retry what was not sent."
+relacionados: [lapsus, retroalimentacion]

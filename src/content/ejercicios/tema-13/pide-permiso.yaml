@@ -1,0 +1,31 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- permisos-a-tiempo
+- textos-de-la-interfaz
+enunciado:
+  es: Escribe el texto con el que una aplicación de autobuses pide saber dónde estás. Di cuándo sale.
+  en: Write the text with which a bus app asks for your location. Say when it appears.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 15
+  max: 50
+criterios:
+- es: Dice para qué
+  en: Says what for
+- es: Sale en un momento con sentido
+  en: Appears at a sensible moment
+- es: Hay otra opción si se dice que no
+  en: There is another option if the answer is no
+ejemplo:
+  es: 'Sale al tocar "Paradas cerca": "Para enseñarte las paradas cercanas, necesitamos saber dónde estás.
+    Solo lo miraremos ahora". Botones: "Permitir" y "Escribir una calle".'
+  en: 'It appears on touching "Stops nearby": "To show you nearby stops, we need to know where you are.
+    We will only look now". Buttons: "Allow" and "Type a street".'
+pistas:
+- es: ¿Qué le interesa a quien espera el autobús?
+  en: What matters to someone waiting for a bus?
+explicacion:
+  es: El motivo beneficia a la persona, y el "no" tiene salida.
+  en: The reason benefits the person, and "no" has a way out.

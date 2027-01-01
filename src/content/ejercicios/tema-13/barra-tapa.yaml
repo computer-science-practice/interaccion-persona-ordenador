@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- zona-del-pulgar
+- letra-grande-y-giro
+enunciado:
+  es: Una web fija arriba un menú de 80 y abajo un botón de 72. En un móvil girado quedan 360 de alto.
+    ¿Qué parte de la pantalla queda para leer?
+  en: A website fixes an 80 menu at the top and a 72 button at the bottom. On a phone turned sideways
+    there are 360 of height. What part of the screen is left for reading?
+opciones:
+- texto:
+    es: 'Casi toda: 352'
+    en: 'Almost all: 352'
+  porque:
+    es: Solo se han quitado 8.
+    en: That takes away only 8.
+- texto:
+    es: 'Exactamente la mitad: 180'
+    en: 'Exactly half: 180'
+  porque:
+    es: Haz la resta.
+    en: Do the subtraction.
+- texto:
+    es: 'Algo más de la mitad: 208'
+    en: 'A bit more than half: 208'
+  correcta: true
+  porque:
+    es: 360 − 80 − 72.
+    en: 360 − 80 − 72.
+- texto:
+    es: Nada
+    en: Nothing
+  porque:
+    es: Queda un trozo.
+    en: A piece is left.
+pistas:
+- es: Resta las dos barras.
+  en: Subtract both bars.
+explicacion:
+  es: Lo fijo se paga en cada pantalla. Al [[letra-grande-y-giro|girar o ampliar]], mejor que las barras
+    se muevan con la página.
+  en: What is fixed has a cost on every screen. On [[letra-grande-y-giro|turning or enlarging]], it is
+    better if the bars move with the page.

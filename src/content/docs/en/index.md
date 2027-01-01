@@ -46,7 +46,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 10. [Colour, type and icons](temario/tema-10/) · [summary](resumen/tema-10/) · [exercises](ejercicios/tema-10/) · [exam](ejercicios/tema-10/examen/)
 11. [Texts and forms](temario/tema-11/) · [summary](resumen/tema-11/) · [exercises](ejercicios/tema-11/) · [exam](ejercicios/tema-11/examen/)
 12. [Menus, navigation and search](temario/tema-12/) · [summary](resumen/tema-12/) · [exercises](ejercicios/tema-12/) · [exam](ejercicios/tema-12/examen/)
-13. Designing for mobile and for any screen
+13. [Designing for mobile and for any screen](temario/tema-13/) · [summary](resumen/tema-13/) · [exercises](ejercicios/tema-13/) · [exam](ejercicios/tema-13/examen/)
 14. Honest design: deceptive patterns
 
 ### Designing with people

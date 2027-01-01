@@ -1,0 +1,31 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- zona-del-pulgar
+- donde-se-toca
+enunciado:
+  es: Di qué botón de una aplicación que uses te cuesta alcanzar con una mano y dónde lo pondrías.
+  en: Say which button in an app you use is hard to reach with one hand and where you would put it.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 15
+  max: 50
+criterios:
+- es: Dice qué botón es
+  en: Says which button it is
+- es: Explica por qué cuesta
+  en: Explains why it is hard
+- es: Propone otro sitio
+  en: Suggests another place
+ejemplo:
+  es: En mi aplicación de notas, "Nueva nota" está arriba a la derecha y tengo que cambiar la mano de
+    sitio. Lo pondría abajo, a todo lo ancho, porque es lo que más hago.
+  en: In my notes app, "New note" is at the top right and I have to shift my hand. I would put it at the
+    bottom, full width, because it is what I do most.
+pistas:
+- es: Prueba con una mano.
+  en: Try with one hand.
+explicacion:
+  es: Une el sitio con la frecuencia.
+  en: It links the place to how often it is used.

@@ -1,0 +1,7 @@
+nombre: { es: "Primero el móvil", en: "Mobile first" }
+tipo: metodo
+definicion:
+  es: "Empezar el diseño por la pantalla más pequeña, que obliga a elegir lo importante."
+  en: "Starting the design with the smallest screen, which forces you to choose what matters."
+alias: { es: ["mobile first"], en: ["mobile-first design"] }
+relacionados: [simplicidad, primera-pantalla]

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- zona-del-pulgar
+enunciado:
+  es: Con una mano, ¿a qué parte de la pantalla llega mejor el pulgar?
+  en: With one hand, which part of the screen does the thumb reach best?
+opciones:
+- texto:
+    es: Solo al borde de arriba
+    en: Only the top edge
+  porque:
+    es: Hay que mover la mano.
+    en: The hand has to move.
+- texto:
+    es: A todas por igual
+    en: All equally
+  porque:
+    es: Depende de la distancia.
+    en: It depends on the distance.
+- texto:
+    es: Abajo y al centro
+    en: Bottom and middle
+  correcta: true
+  porque:
+    es: Es la zona del pulgar.
+    en: It is the thumb zone.
+- texto:
+    es: A las esquinas de arriba
+    en: The top corners
+  porque:
+    es: Son las más difíciles.
+    en: They are the hardest.
+pistas:
+- es: Coge el móvil con una mano y mueve solo el pulgar.
+  en: Hold your phone with one hand and move only your thumb.
+explicacion:
+  es: 'Ahí va la acción principal: la [[zona-del-pulgar|zona del pulgar]].'
+  en: 'The main action goes there: the [[zona-del-pulgar|thumb zone]].'

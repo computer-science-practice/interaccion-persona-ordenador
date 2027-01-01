@@ -1,0 +1,81 @@
+tipo: encontrar-fallos
+dificultad: media
+conceptos:
+- donde-se-toca
+- zona-del-pulgar
+- gestos
+enunciado:
+  es: Una lista de tareas para usar con una mano. La acción de cada día es "Añadir". Señala los dos elementos
+    con un fallo.
+  en: A to-do list for use with one hand. The everyday action is "Add". Mark the two elements with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Tareas|Tasks
+  medidas: true
+  fallos: true
+  partes:
+  - tipo: boton
+    id: mas
+    texto: Añadir|Add
+    alto: 20.0
+    ancho: 60.0
+    tam: 12.0
+  - tipo: casilla
+    id: t1
+    texto: Comprar pan|Buy bread
+  - tipo: casilla
+    id: t2
+    texto: Llamar a Luis|Ring Luis
+  - tipo: texto
+    id: des
+    texto: Desliza una tarea para borrarla|Swipe a task to delete it
+  - tipo: espacio
+  - tipo: boton
+    id: ayu
+    texto: Ayuda|Help
+    alto: 48.0
+    ancho: 268.0
+    estilo: secundario
+problemas:
+- id: lejos
+  texto:
+    es: Es pequeño y está lejos del pulgar
+    en: It is small and far from the thumb
+- id: gesto
+  texto:
+    es: Solo se puede hacer con un gesto
+    en: It can only be done with a gesture
+- id: sobra
+  texto:
+    es: No sirve para nada
+    en: It is of no use
+elementos:
+- id: mas
+  problema: lejos
+  porque:
+    es: Lo de cada día, abajo y grande; "Ayuda" ocupa su sitio.
+    en: The everyday action, at the bottom and large; "Help" is in its place.
+- id: des
+  problema: gesto
+  porque:
+    es: Lo explica, pero falta un botón para quien no puede deslizar.
+    en: It explains it, but a button is missing for those who cannot swipe.
+- id: t1
+  porque:
+    es: Se puede tocar toda la línea.
+    en: The whole line can be touched.
+- id: t2
+  porque:
+    es: También.
+    en: So can this one.
+- id: ayu
+  porque:
+    es: Es grande, aunque no debería tener el mejor sitio.
+    en: It is large, although it should not have the best place.
+pistas:
+- es: ¿Qué se hace cada día? ¿Y qué hace quien no puede deslizar?
+  en: What is done every day? And what does someone who cannot swipe do?
+explicacion:
+  es: El mejor sitio es para lo más usado, y cada [[gestos|gesto]] lleva su botón.
+  en: The best place is for what is used most, and each [[gestos|gesture]] has its button.

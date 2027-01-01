@@ -1,0 +1,183 @@
+---
+title: 'Tema 13. Diseñar para móvil y para cualquier pantalla'
+description: 'Una mano, sol en la pantalla y mala cobertura: qué cambia en el móvil y cómo hacer un diseño que se recoloca solo en cualquier tamaño.'
+sidebar:
+  label: '13. Diseñar para móvil y para cualquier pantalla'
+  order: 13
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Rubén lleva a Leo en un brazo, está en la calle, le da el sol y la cobertura va y viene. Con la otra mano quiere cambiar la cita. Un móvil no es un ordenador pequeño: es un ordenador **en otra situación**.
+
+## La mano y la calle
+
+<Explica concepto="contexto-movil">
+
+
+Qué cambia en el móvil:
+
+- **Una mano**, a menudo, y un dedo que tapa lo que toca.
+- **Interrupciones**: una llamada, el autobús que llega. Hay que poder seguir donde se dejó.
+- **Luz** de la calle, ruido, frío, prisa.
+- **Poca pantalla**: cabe una cosa a la vez.
+- **Cosas que el ordenador no tiene a mano**: cámara, ubicación, huella.
+
+No quiere decir que en el móvil se hagan solo cosas rápidas. Hay quien **solo** tiene móvil y lo hace todo ahí. Por eso la versión de móvil no puede tener menos funciones.
+
+
+</Explica>
+
+<Explica concepto="zona-del-pulgar">
+
+
+Con una mano, el pulgar llega bien **abajo y al centro**, y mal a las esquinas de arriba. Es la **zona del pulgar**.
+
+- La acción principal y el menú, **abajo**.
+- Lo peligroso o lo raro, lejos del pulgar.
+- Ojo: hay quien usa la izquierda. Un botón a todo lo ancho sirve a las dos manos.
+
+
+</Explica>
+
+<Explica concepto="donde-se-toca">
+
+
+Un dedo no es un puntero: tapa unos 10 mm. Lo que se toca tiene que ser **grande** y estar **separado**.
+
+| Medida | De dónde sale |
+|---|---|
+| 24 × 24 | El mínimo de las normas de accesibilidad (WCAG 2.2, nivel AA), con excepciones, como tener espacio alrededor |
+| 44 × 44 | El nivel más exigente de las mismas normas (AAA) |
+
+Están en píxeles de CSS, que se explican más abajo. Lo que se toca puede ser **mayor que lo que se ve**: un icono de 24 dentro de un botón de 48.
+
+
+</Explica>
+
+<Explica concepto="gestos">
+
+
+Un **gesto** es tocar de otra manera: deslizar, pellizcar, mantener pulsado. Son rápidos, pero **no se ven**: nada en la pantalla dice que existen.
+
+La regla: todo lo que se hace con un gesto se puede hacer también **con un botón a la vista**. El gesto es un atajo. Además, hay quien no puede hacerlo: las normas de accesibilidad piden una alternativa a los gestos complicados y a arrastrar.
+
+
+</Explica>
+
+<Explica concepto="interrupciones-y-conexion">
+
+
+Lo que falla en la calle no es culpa de la persona:
+
+- **Se guarda solo** lo que va escribiendo.
+- **Sin conexión** se puede ver lo importante: la cita de hoy, el billete, la entrada.
+- Si algo no se pudo enviar, **se dice y se vuelve a intentar**.
+- Pesa poco: no todo el mundo tiene muchos datos.
+
+
+</Explica>
+
+<Explica concepto="permisos-a-tiempo">
+
+
+La ubicación, la cámara o los avisos piden **permiso**. Se pide **cuando hace falta y diciendo para qué**, no al abrir por primera vez. "Para leer el código de tu tarjeta, necesitamos la cámara", justo al tocar "Leer el código".
+
+Si la respuesta es no, se ofrece otro camino: escribir el número.
+
+
+</Explica>
+
+<Explica concepto="avisos-con-medida">
+
+
+Un **aviso** interrumpe a alguien que está a otra cosa. Solo se justifica si es **para esa persona**, **importa ahora** y se puede **hacer algo**. "Tu cita es en una hora", sí. "¡Te echamos de menos!", no. Cuando molestan, la gente los quita todos, también los buenos.
+
+
+</Explica>
+
+## Cualquier pantalla
+
+<Explica concepto="pixel-de-css">
+
+
+Una pantalla de móvil puede tener 1170 puntos de ancho y enseñar lo mismo que una de 390. Por eso se diseña en **píxeles de CSS**, una medida que tiene en cuenta lo juntos que están los puntos. Aquí, cada uno ocupa 3 puntos de ancho.
+
+Un móvil mide entre 360 y 430 de ancho; un portátil, entre 1280 y 1536, más o menos.
+
+
+</Explica>
+
+<Explica concepto="diseno-adaptable">
+
+
+Un **diseño adaptable** es uno solo que **se recoloca** según el ancho disponible. El contenido es el mismo.
+
+<Diagrama nombre="tema-13/adaptable" />
+
+Es mejor que hacer una web para móvil aparte: hay una sola que mantener y los enlaces sirven en todas partes.
+
+
+</Explica>
+
+<Explica concepto="puntos-de-corte">
+
+
+Un **punto de corte** es el ancho en el que cambia la colocación: por ejemplo, de una columna a dos a partir de 600.
+
+Se pone **donde el contenido lo pide** —cuando una línea se hace demasiado larga o una tarjeta demasiado estrecha—, no en la medida de un aparato de moda. Los aparatos cambian cada año.
+
+
+</Explica>
+
+<Explica concepto="maneras-de-recolocar">
+
+
+| En ancho | En estrecho |
+|---|---|
+| Columnas, una al lado de otra | Una debajo de otra, **en orden de importancia** |
+| Menú abierto al lado | Barra abajo o menú escondido |
+| Lista y detalle a la vez | Primero la lista; al tocar, el detalle |
+| Tabla con muchas columnas | Una tarjeta por fila |
+
+Lo que no vale es **encogerlo todo** ni **quitar** funciones.
+
+
+</Explica>
+
+<Explica concepto="primero-el-movil">
+
+
+**Primero el móvil** es empezar el diseño por la pantalla más pequeña. Obliga a decidir qué importa, porque solo cabe una cosa. Luego, al ensanchar, se añade sitio. Al revés se acaba metiendo con calzador.
+
+No sirve igual para todo: si el trabajo se hace en un ordenador ocho horas al día, como el de Nieves, se empieza por ahí.
+
+
+</Explica>
+
+<Explica concepto="letra-grande-y-giro">
+
+
+El diseño también aguanta lo que decide la persona:
+
+- **Letra más grande**: al ampliar, el texto baja de línea, no se corta ni obliga a moverse de lado. Las normas piden que se pueda leer en un ancho de **320** sin desplazarse en dos direcciones.
+- **Girar** el aparato: no se obliga a una postura, salvo que sea imprescindible. Hay quien lo lleva fijo en una silla de ruedas.
+
+Ampliar al 400% una ventana de 1280 deja justo 320.
+
+
+</Explica>
+
+<Explica concepto="web-o-aplicacion">
+
+
+¿Web o aplicación? La **web** se abre con un enlace, sin instalar nada: va bien para lo que se usa de vez en cuando. La **aplicación** compensa si se usa a menudo, sin conexión o con partes del aparato. Amparo, con dos citas al año, no debería tener que instalar nada.
+
+
+</Explica>
+
+## Para practicar
+
+- Usa tu aplicación favorita solo con la mano contraria durante cinco minutos. ¿A qué no llegas?
+- Abre una web en el ordenador y estrecha la ventana poco a poco. ¿Dónde se rompe?

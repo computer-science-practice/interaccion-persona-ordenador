@@ -1,0 +1,7 @@
+nombre: { es: "Tamaño de lo que se toca", en: "Touch target size" }
+tipo: regla
+definicion:
+  es: "Como mínimo 24 × 24 píxeles de CSS, mejor 44 × 44, y separado de lo demás."
+  en: "At least 24 × 24 CSS pixels, 44 × 44 better, and separated from everything else."
+alias: { es: ["tamaño de toque"], en: ["tap target"] }
+relacionados: [ley-de-fitts, pixel-de-css]

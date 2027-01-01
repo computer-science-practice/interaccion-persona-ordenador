@@ -1,0 +1,7 @@
+nombre: { es: "Diseño adaptable", en: "Responsive design" }
+tipo: definicion
+definicion:
+  es: "Un solo diseño que se recoloca según el ancho, con el mismo contenido."
+  en: "A single design that rearranges itself to suit the width, with the same content."
+alias: { es: ["diseño responsive"], en: ["responsive web design"] }
+relacionados: [puntos-de-corte, maneras-de-recolocar, rejilla]

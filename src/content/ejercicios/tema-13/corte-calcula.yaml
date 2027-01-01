@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- puntos-de-corte
+- maneras-de-recolocar
+enunciado:
+  es: En una ventana de 600 caben dos tarjetas con 16 de margen a los lados y 16 entre ellas. ¿Cuánto
+    mide cada una? Escribe solo el número.
+  en: In a 600 window two cards fit with a 16 margin on each side and 16 between them. How wide is each?
+    Write only the number.
+respuestas:
+  es:
+  - '276'
+  - 276 px
+  en:
+  - '276'
+  - 276 px
+pistas:
+- es: A 600 quítale tres veces 16 y reparte.
+  en: Take 16 away from 600 three times and share out.
+explicacion:
+  es: (600 − 48) / 2 = 276. Si el texto de la tarjeta se lee bien ahí, 600 es un buen [[puntos-de-corte|punto
+    de corte]].
+  en: (600 − 48) / 2 = 276. If the card's text reads well at that width, 600 is a good [[puntos-de-corte|breakpoint]].

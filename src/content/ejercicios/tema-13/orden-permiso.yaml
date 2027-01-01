@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- permisos-a-tiempo
+- retroalimentacion
+enunciado:
+  es: Ordena cómo debería ir el permiso de la cámara para enviar la foto de un documento.
+  en: Put how camera permission should work for sending a photo of a document in order.
+pasos:
+- es: La persona toca "Hacer una foto"
+  en: The person touches "Take a photo"
+- es: La aplicación dice para qué quiere la cámara
+  en: The app says what it wants the camera for
+- es: El sistema pide permiso
+  en: The system asks for permission
+- es: Se abre la cámara
+  en: The camera opens
+- es: Se enseña la foto para aprobarla o repetirla
+  en: The photo is shown to be approved or taken again
+pistas:
+- es: El motivo va antes que la pregunta.
+  en: The reason comes before the question.
+explicacion:
+  es: Primero la acción de la persona, luego [[permisos-a-tiempo|el motivo y la pregunta]].
+  en: First the person's action, then [[permisos-a-tiempo|the reason and the question]].

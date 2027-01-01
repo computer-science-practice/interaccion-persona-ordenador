@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- puntos-de-corte
+- maneras-de-recolocar
+enunciado:
+  es: Un equipo tiene dos puntos de corte, "móvil" y "ordenador". En una ventana de 700 sale el diseño
+    de móvil, con líneas de 110 letras. ¿Qué es lo mejor?
+  en: A team has two breakpoints, "phone" and "computer". In a 700 window the phone design appears, with
+    lines of 110 characters. What is best?
+opciones:
+- texto:
+    es: Poner otro corte donde la línea se pasa de larga
+    en: Add another breakpoint where the line gets too long
+  correcta: true
+  porque:
+    es: Lo pide el texto.
+    en: The text calls for it.
+- texto:
+    es: Pedir la lista de tabletas y hacer un diseño para cada una
+    en: Get the list of tablets and make a design for each
+  porque:
+    es: La lista no se acaba nunca.
+    en: The list never ends.
+- texto:
+    es: 'Dejarlo: casi nadie usa una ventana de 700'
+    en: 'Leave it: hardly anyone uses a 700 window'
+  porque:
+    es: Tabletas, ventanas a medias, letra ampliada…
+    en: Tablets, half windows, enlarged type…
+- texto:
+    es: Enseñar el diseño de ordenador desde 320
+    en: Show the computer design from 320 on
+  porque:
+    es: En el móvil no cabe.
+    en: It does not fit on a phone.
+pistas:
+- es: ¿Qué se ha estropeado al llegar a 700?
+  en: What went wrong on reaching 700?
+explicacion:
+  es: El [[puntos-de-corte|corte]] sale de mirar el contenido, no el catálogo.
+  en: The [[puntos-de-corte|breakpoint]] comes from looking at the content, not the catalogue.

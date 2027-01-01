@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- maneras-de-recolocar
+- jerarquia-visual
+enunciado:
+  es: En ancho, una noticia tiene a la izquierda los anuncios, en el centro el texto y a la derecha enlaces
+    a otras noticias. ¿En qué orden se apilan en el móvil?
+  en: When wide, a news page has adverts on the left, the text in the centre and links to other news on
+    the right. In what order should they be stacked on a phone?
+opciones:
+- texto:
+    es: Los tres, uno al lado de otro, pero mucho más estrechos
+    en: All three side by side, but much narrower
+  porque:
+    es: No se leería nada.
+    en: Nothing could be read.
+- texto:
+    es: Anuncios, texto, otras noticias
+    en: Adverts, text, other news
+  porque:
+    es: De izquierda a derecha no es por importancia.
+    en: Left to right is not by importance.
+- texto:
+    es: Otras noticias, anuncios, texto
+    en: Other news, adverts, text
+  porque:
+    es: Lo que se ha venido a leer, al final.
+    en: What people came to read, last.
+- texto:
+    es: Texto, otras noticias, anuncios
+    en: Text, other news, adverts
+  correcta: true
+  porque:
+    es: Por importancia.
+    en: By importance.
+pistas:
+- es: ¿A qué ha venido la persona?
+  en: What did the person come for?
+explicacion:
+  es: Se apila [[maneras-de-recolocar|por importancia]], no de izquierda a derecha.
+  en: Stack [[maneras-de-recolocar|by importance]], not from left to right.

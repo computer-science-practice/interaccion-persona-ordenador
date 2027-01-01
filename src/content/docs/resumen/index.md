@@ -28,7 +28,7 @@ Versión condensada de cada tema, pensada para repasar.
 10. [Color, letra e iconos](tema-10/)
 11. [Textos y formularios](tema-11/)
 12. [Menús, navegación y búsqueda](tema-12/)
-13. Diseñar para móvil y para cualquier pantalla
+13. [Diseñar para móvil y para cualquier pantalla](tema-13/)
 14. Diseño honesto: los patrones engañosos
 
 ## Diseñar con las personas

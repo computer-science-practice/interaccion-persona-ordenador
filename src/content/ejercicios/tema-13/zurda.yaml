@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- zona-del-pulgar
+enunciado:
+  es: Un botón redondo de "Añadir" está abajo a la derecha. ¿Quién llega peor?
+  en: A round "Add" button is at the bottom right. Who finds it harder to reach?
+opciones:
+- texto:
+    es: Quien usa dos manos
+    en: Someone using both hands
+  porque:
+    es: Llega con cualquiera.
+    en: Either hand reaches it.
+- texto:
+    es: Quien lo sujeta con la derecha
+    en: Someone holding it in their right hand
+  porque:
+    es: Lo tiene al lado.
+    en: It is right there.
+- texto:
+    es: Quien sujeta el móvil con la izquierda
+    en: Someone holding the phone in their left hand
+  correcta: true
+  porque:
+    es: Tiene que cruzar toda la pantalla.
+    en: They have to cross the whole screen.
+- texto:
+    es: 'Nadie: abajo se llega siempre'
+    en: 'Nobody: the bottom is always within reach'
+  porque:
+    es: Abajo sí, pero la esquina contraria cuesta.
+    en: The bottom is, but the opposite corner is hard.
+pistas:
+- es: Sujeta el móvil con la otra mano.
+  en: Hold the phone in your other hand.
+explicacion:
+  es: Un botón a todo lo ancho llega a [[zona-del-pulgar|las dos manos]].
+  en: A full-width button reaches [[zona-del-pulgar|both hands]].

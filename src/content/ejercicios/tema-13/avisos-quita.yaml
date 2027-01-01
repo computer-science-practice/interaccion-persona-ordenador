@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- avisos-con-medida
+enunciado:
+  es: Una aplicación de paquetería envía cada día ofertas y, de vez en cuando, "Tu paquete llega hoy".
+    Mucha gente ha quitado los avisos y ya no se entera de la entrega. ¿Qué cambio es mejor?
+  en: A parcel app sends offers every day and, now and then, "Your parcel arrives today". Many people
+    have turned notifications off and no longer hear about deliveries. Which change is best?
+opciones:
+- texto:
+    es: Enviar las ofertas de noche
+    en: Sending the offers at night
+  porque:
+    es: Peor.
+    en: Worse.
+- texto:
+    es: Mandar los avisos también por correo, con las ofertas
+    en: Sending the notifications by email too, with the offers
+  porque:
+    es: El doble de ruido.
+    en: Twice the noise.
+- texto:
+    es: No dejar que se quiten
+    en: Not letting people turn them off
+  porque:
+    es: Le quita el control a la persona.
+    en: It takes control away from people.
+- texto:
+    es: Avisar solo de las entregas
+    en: Notifying only about deliveries
+  correcta: true
+  porque:
+    es: Recupera la confianza.
+    en: It regains trust.
+pistas:
+- es: ¿Qué aviso echaría de menos la gente?
+  en: Which notification would people miss?
+explicacion:
+  es: Los [[avisos-con-medida|avisos]] malos se llevan por delante a los buenos.
+  en: Bad [[avisos-con-medida|notifications]] take the good ones down with them.

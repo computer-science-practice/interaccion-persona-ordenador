@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- gestos
+enunciado:
+  es: En una lista de correos, para borrar uno solo se puede deslizar a la izquierda. ¿Qué falta?
+  en: In a list of emails, the only way to delete one is to swipe left. What is missing?
+opciones:
+- texto:
+    es: 'Nada: todo el mundo lo sabe'
+    en: 'Nothing: everybody knows it'
+  porque:
+    es: No todo el mundo.
+    en: Not everybody.
+- texto:
+    es: Otro gesto, hacia la derecha, que también borre
+    en: Another gesture, to the right, that also deletes
+  porque:
+    es: Tampoco se vería.
+    en: It could not be seen either.
+- texto:
+    es: Un botón a la vista que haga lo mismo
+    en: A button in view that does the same
+  correcta: true
+  porque:
+    es: El gesto no se ve.
+    en: The gesture cannot be seen.
+- texto:
+    es: Un sonido al deslizar
+    en: A sound when swiping
+  porque:
+    es: Llega después de encontrarlo.
+    en: It comes after finding it.
+pistas:
+- es: ¿Cómo se entera quien no lo conoce?
+  en: How does someone who does not know it find out?
+explicacion:
+  es: Un [[gestos|gesto]] es un atajo, nunca el único camino.
+  en: A [[gestos|gesture]] is a shortcut, never the only way.

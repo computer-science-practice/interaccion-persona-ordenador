@@ -1,0 +1,97 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- donde-se-toca
+- zona-del-pulgar
+enunciado:
+  es: Según la norma AA, lo que se toca mide 24 × 24 o más. Señala los dos elementos que no llegan.
+  en: According to the AA standard, what is touched measures 24 × 24 or more. Mark the two elements that
+    fall short.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Reproductor|Player
+  atras: true
+  medidas: true
+  fallos: true
+  partes:
+  - tipo: imagen
+    texto: Portada del disco|Album cover
+    alto: 80.0
+  - tipo: boton
+    id: rep
+    texto: Reproducir|Play
+    alto: 56.0
+    ancho: 268.0
+  - tipo: fila
+    partes:
+    - tipo: boton
+      id: ant
+      texto: Anterior|Previous
+      alto: 26.0
+      ancho: 84.0
+      estilo: secundario
+      tam: 12.0
+    - tipo: boton
+      id: sig
+      texto: Siguiente|Next
+      alto: 26.0
+      ancho: 84.0
+      estilo: secundario
+      tam: 12.0
+  - tipo: fila
+    partes:
+    - tipo: boton
+      id: let
+      texto: Letra|Lyrics
+      alto: 22.0
+      ancho: 84.0
+      estilo: texto
+      tam: 12.0
+    - tipo: boton
+      id: com
+      texto: Compartir|Share
+      alto: 20.0
+      ancho: 90.0
+      estilo: texto
+      tam: 12.0
+problemas:
+- id: tamano24
+  texto:
+    es: No llega a 24 píxeles
+    en: It is under 24 pixels
+- id: lejos
+  texto:
+    es: Está lejos del pulgar
+    en: It is far from the thumb
+elementos:
+- id: let
+  problema: tamano24
+  porque:
+    es: 22 de alto, aunque tenga 84 de ancho.
+    en: 22 high, although it is 84 wide.
+- id: com
+  problema: tamano24
+  porque:
+    es: 20 de alto.
+    en: 20 high.
+- id: rep
+  porque:
+    es: 56 de alto.
+    en: 56 high.
+- id: ant
+  porque:
+    es: '26: cumple el mínimo, por poco.'
+    en: '26: it just meets the minimum.'
+- id: sig
+  porque:
+    es: También cumple.
+    en: It meets it too.
+pistas:
+- es: Tienen que cumplir los dos lados.
+  en: Both sides have to comply.
+explicacion:
+  es: '26 cumple el mínimo y sigue siendo incómodo: cumplir la [[donde-se-toca|norma]] no es lo mismo
+    que estar bien.'
+  en: '26 meets the minimum and is still awkward: meeting the [[donde-se-toca|standard]] is not the same
+    as being good.'

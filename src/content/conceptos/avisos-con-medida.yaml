@@ -1,0 +1,7 @@
+nombre: { es: "Avisos con medida", en: "Measured notifications" }
+tipo: regla
+definicion:
+  es: "Solo si son para esa persona, importan ahora y se puede hacer algo."
+  en: "Only if they are for that person, matter now and something can be done."
+alias: { es: ["notificaciones"], en: ["push notifications"] }
+relacionados: [atencion-selectiva, cambio-de-tarea]

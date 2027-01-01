@@ -1,0 +1,6 @@
+nombre: { es: "Letra grande y giro", en: "Large type and turning" }
+tipo: regla
+definicion:
+  es: "El texto se puede ampliar y leer en un ancho de 320 sin moverse en dos direcciones, y no se obliga a una postura."
+  en: "Text can be enlarged and read at a width of 320 without scrolling in two directions, and no position is forced."
+relacionados: [medidas-del-texto, accesibilidad]

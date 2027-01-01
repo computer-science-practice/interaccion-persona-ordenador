@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- donde-se-toca
+enunciado:
+  es: ¿Cuál es el lado mínimo, en píxeles de CSS, que piden las normas de accesibilidad en su nivel AA
+    para lo que se toca? Escribe solo el número.
+  en: What is the minimum side, in CSS pixels, that accessibility standards require at level AA for what
+    is touched? Write only the number.
+respuestas:
+  es:
+  - '24'
+  - 24 px
+  - 24 x 24
+  en:
+  - '24'
+  - 24 px
+  - 24 x 24
+pistas:
+- es: El más exigente es 44.
+  en: The strictest is 44.
+explicacion:
+  es: '[[donde-se-toca|24 × 24]] como mínimo; mejor, 44 × 44.'
+  en: '[[donde-se-toca|24 × 24]] at least; better, 44 × 44.'

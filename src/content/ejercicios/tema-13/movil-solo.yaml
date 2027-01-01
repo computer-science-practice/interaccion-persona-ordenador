@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contexto-movil
+- maneras-de-recolocar
+enunciado:
+  es: 'Los datos dicen que el formulario de becas se abre un 70% desde el móvil, pero se termina un 70%
+    desde el ordenador. El equipo concluye: "La gente prefiere el ordenador". ¿Qué otra explicación hay
+    que descartar antes?'
+  en: 'The data says that 70% of openings of the grant form are on phones, but 70% of completions are
+    on computers. The team concludes: "People prefer the computer". Which other explanation must be ruled
+    out first?'
+opciones:
+- texto:
+    es: Que haya más ordenadores que móviles
+    en: That there are more computers than phones
+  porque:
+    es: Lo abren más desde el móvil.
+    en: They open it more on phones.
+- texto:
+    es: Que en el móvil se abra por error casi siempre
+    en: That it is almost always opened by mistake on phones
+  porque:
+    es: Poco creíble en un 70%.
+    en: Hard to believe for 70%.
+- texto:
+    es: Que los ordenadores sean más rápidos
+    en: That computers are faster
+  porque:
+    es: No explica tanta diferencia.
+    en: That does not explain such a gap.
+- texto:
+    es: Que en el móvil no se pueda terminar bien
+    en: That it cannot be finished properly on a phone
+  correcta: true
+  porque:
+    es: Quien puede se cambia; quien solo tiene móvil se queda sin beca.
+    en: Those who can, switch; those with only a phone get no grant.
+pistas:
+- es: ¿Prefieren o no les queda otra?
+  en: Do they prefer it or have no choice?
+explicacion:
+  es: Un dato dice qué pasa, no por qué. Antes de quitar funciones, [[contexto-movil|míralo en un móvil]].
+  en: Data says what happens, not why. Before removing functions, [[contexto-movil|look at it on a phone]].

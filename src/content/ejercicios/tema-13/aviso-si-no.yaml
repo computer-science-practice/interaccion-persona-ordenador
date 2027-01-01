@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- avisos-con-medida
+enunciado:
+  es: ¿Cuáles de estos avisos merecen interrumpir?
+  en: Which of these notifications deserve to interrupt?
+grupos:
+- id: si
+  nombre:
+    es: Merece avisar
+    en: Worth it
+- id: 'no'
+  nombre:
+    es: No merece
+    en: Not worth it
+elementos:
+- texto:
+    es: '"¡Hace días que no entras!"'
+    en: '"You haven''t been here for days!"'
+  grupo: 'no'
+  porque:
+    es: Le sirve a la empresa.
+    en: It is for the company's benefit.
+- texto:
+    es: '"Hemos cambiado el color del menú"'
+    en: '"We have changed the menu''s colour"'
+  grupo: 'no'
+  porque:
+    es: No hay nada que hacer.
+    en: There is nothing to do.
+- texto:
+    es: '"A mucha gente le gusta esta foto"'
+    en: '"Many people like this photo"'
+  grupo: 'no'
+  porque:
+    es: Ni urge ni es para ti.
+    en: Neither urgent nor for you.
+- texto:
+    es: '"Alguien ha entrado en tu cuenta desde otro país"'
+    en: '"Someone signed in to your account from another country"'
+  grupo: si
+  porque:
+    es: Importa y hay que actuar.
+    en: It matters and action is needed.
+- texto:
+    es: '"Tu tren sale del andén 4 en 10 minutos"'
+    en: '"Your train leaves from platform 4 in 10 minutes"'
+  grupo: si
+  porque:
+    es: Ahora y se puede hacer algo.
+    en: Now, and something can be done.
+pistas:
+- es: ¿Es para mí, es ahora y puedo hacer algo?
+  en: Is it for me, is it now and can I do something?
+explicacion:
+  es: Tres condiciones para [[avisos-con-medida|interrumpir]].
+  en: Three conditions for [[avisos-con-medida|interrupting]].

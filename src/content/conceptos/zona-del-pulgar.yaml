@@ -1,0 +1,6 @@
+nombre: { es: "Zona del pulgar", en: "Thumb zone" }
+tipo: definicion
+definicion:
+  es: "La parte de la pantalla a la que llega el pulgar con una mano: abajo y al centro."
+  en: "The part of the screen the thumb reaches with one hand: bottom and middle."
+relacionados: [consecuencias-de-fitts, donde-se-toca]

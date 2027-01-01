@@ -1,0 +1,6 @@
+nombre: { es: "Permisos a tiempo", en: "Timely permissions" }
+tipo: regla
+definicion:
+  es: "Se piden cuando hacen falta y diciendo para qué; si la respuesta es no, hay otro camino."
+  en: "Asked for when needed and saying what for; if the answer is no, there is another way."
+relacionados: [control-de-la-persona]

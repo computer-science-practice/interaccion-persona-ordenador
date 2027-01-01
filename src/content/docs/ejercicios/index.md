@@ -32,3 +32,4 @@ En los exámenes salen dos, al final, y tampoco cuentan.
 10. [Color, letra e iconos](tema-10/) · [examen](tema-10/examen/)
 11. [Textos y formularios](tema-11/) · [examen](tema-11/examen/)
 12. [Menús, navegación y búsqueda](tema-12/) · [examen](tema-12/examen/)
+13. [Diseñar para móvil y para cualquier pantalla](tema-13/) · [examen](tema-13/examen/)

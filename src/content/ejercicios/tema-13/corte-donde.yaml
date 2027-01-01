@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- puntos-de-corte
+enunciado:
+  es: ¿Dónde se pone un punto de corte?
+  en: Where does a breakpoint go?
+opciones:
+- texto:
+    es: Siempre en 500
+    en: Always at 500
+  porque:
+    es: No hay un número fijo.
+    en: There is no fixed number.
+- texto:
+    es: En el ancho en el que el contenido deja de verse bien
+    en: At the width where the content stops looking right
+  correcta: true
+  porque:
+    es: Lo pide el contenido.
+    en: The content calls for it.
+- texto:
+    es: En la medida exacta del móvil más vendido
+    en: At the exact size of the best-selling phone
+  porque:
+    es: Cambia cada año.
+    en: It changes every year.
+- texto:
+    es: Cada 10 píxeles
+    en: Every 10 pixels
+  porque:
+    es: Serían cientos.
+    en: There would be hundreds.
+pistas:
+- es: Estrecha la ventana y mira cuándo se estropea.
+  en: Narrow the window and see when it goes wrong.
+explicacion:
+  es: '[[puntos-de-corte|El contenido manda]], no el aparato.'
+  en: '[[puntos-de-corte|The content decides]], not the device.'

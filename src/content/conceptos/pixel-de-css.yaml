@@ -1,0 +1,6 @@
+nombre: { es: "Píxel de CSS", en: "CSS pixel" }
+tipo: definicion
+definicion:
+  es: "La medida con la que se diseña. En una pantalla con los puntos muy juntos, un píxel de CSS ocupa varios."
+  en: "The measure used in design. On a screen with dots very close together, one CSS pixel takes up several."
+relacionados: [donde-se-toca, diseno-adaptable]

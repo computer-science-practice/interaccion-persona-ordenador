@@ -1,0 +1,183 @@
+---
+title: 'Topic 13. Designing for mobile and for any screen'
+description: 'One hand, sun on the screen and poor coverage: what changes on a phone and how to make a design that rearranges itself at any size.'
+sidebar:
+  label: '13. Designing for mobile and for any screen'
+  order: 13
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Rubén is carrying Leo on one arm, he is in the street, the sun is in his eyes and the coverage comes and goes. With his other hand he wants to change the appointment. A phone is not a small computer: it is a computer **in another situation**.
+
+## The hand and the street
+
+<Explica concepto="contexto-movil">
+
+
+What changes on a phone:
+
+- **One hand**, often, and a finger that covers what it touches.
+- **Interruptions**: a call, the bus arriving. People must be able to carry on where they left off.
+- **Light** in the street, noise, cold, hurry.
+- **Little screen**: one thing fits at a time.
+- **Things a computer does not have to hand**: camera, location, fingerprint.
+
+It does not mean that only quick things are done on a phone. Some people **only** have a phone and do everything there. That is why the phone version cannot have fewer functions.
+
+
+</Explica>
+
+<Explica concepto="zona-del-pulgar">
+
+
+With one hand, the thumb easily reaches the **bottom and the middle**, and hardly the top corners. This is the **thumb zone**.
+
+- The main action and the menu, **at the bottom**.
+- What is dangerous or rare, away from the thumb.
+- Careful: some people use their left hand. A full-width button suits both hands.
+
+
+</Explica>
+
+<Explica concepto="donde-se-toca">
+
+
+A finger is not a pointer: it covers about 10 mm. What is touched has to be **large** and **separated**.
+
+| Size | Where it comes from |
+|---|---|
+| 24 × 24 | The minimum in the accessibility standards (WCAG 2.2, level AA), with exceptions, such as having space around it |
+| 44 × 44 | The strictest level of the same standards (AAA) |
+
+They are in CSS pixels, explained below. What is touched can be **larger than what is seen**: a 24 icon inside a 48 button.
+
+
+</Explica>
+
+<Explica concepto="gestos">
+
+
+A **gesture** is another way of touching: swiping, pinching, holding down. They are fast, but **cannot be seen**: nothing on the screen says they exist.
+
+The rule: everything done with a gesture can also be done **with a button in view**. The gesture is a shortcut. Besides, some people cannot do it: accessibility standards require an alternative to complicated gestures and to dragging.
+
+
+</Explica>
+
+<Explica concepto="interrupciones-y-conexion">
+
+
+What fails in the street is not the person's fault:
+
+- What they type **is saved by itself**.
+- **Without a connection**, what matters can be seen: today's appointment, the train ticket, the entry ticket.
+- If something could not be sent, **they are told and it is tried again**.
+- It is light: not everyone has plenty of data.
+
+
+</Explica>
+
+<Explica concepto="permisos-a-tiempo">
+
+
+Location, camera or notifications ask for **permission**. It is asked for **when needed and saying what for**, not on first opening. "To read the code on your card, we need the camera", right when "Read the code" is touched.
+
+If the answer is no, another way is offered: typing the number.
+
+
+</Explica>
+
+<Explica concepto="avisos-con-medida">
+
+
+A **notification** interrupts someone who is doing something else. It is only justified if it is **for that person**, **matters now** and they can **do something**. "Your appointment is in an hour", yes. "We miss you!", no. When they are a nuisance, people turn them all off, including the good ones.
+
+
+</Explica>
+
+## Any screen
+
+<Explica concepto="pixel-de-css">
+
+
+A phone screen may be 1170 dots wide and show the same as one of 390. That is why design is done in **CSS pixels**, a measure that takes into account how close together the dots are. Here, each one is 3 dots wide.
+
+A phone is between 360 and 430 wide; a laptop, roughly between 1280 and 1536.
+
+
+</Explica>
+
+<Explica concepto="diseno-adaptable">
+
+
+A **responsive design** is a single one that **rearranges itself** to suit the width available. The content is the same.
+
+<Diagrama nombre="tema-13/adaptable" />
+
+It is better than making a separate mobile website: there is only one to maintain and links work everywhere.
+
+
+</Explica>
+
+<Explica concepto="puntos-de-corte">
+
+
+A **breakpoint** is the width at which the arrangement changes: for example, from one column to two from 600 on.
+
+It goes **where the content calls for it** —when a line gets too long or a card too narrow—, not at the size of a fashionable device. Devices change every year.
+
+
+</Explica>
+
+<Explica concepto="maneras-de-recolocar">
+
+
+| Wide | Narrow |
+|---|---|
+| Columns side by side | One below another, **in order of importance** |
+| Menu open at the side | Bar at the bottom or hidden menu |
+| List and detail at once | First the list; on touching, the detail |
+| Table with many columns | One card per row |
+
+What will not do is **shrinking everything** or **removing** functions.
+
+
+</Explica>
+
+<Explica concepto="primero-el-movil">
+
+
+**Mobile first** is starting the design with the smallest screen. It forces a decision about what matters, because only one thing fits. Then, as it widens, there is more room. The other way round, things end up being squeezed in.
+
+It does not suit everything equally: if the work is done on a computer eight hours a day, like Nieves's, that is where to start.
+
+
+</Explica>
+
+<Explica concepto="letra-grande-y-giro">
+
+
+The design also copes with what the person decides:
+
+- **Larger type**: on enlarging, the text wraps; it is not cut off and nobody has to move sideways. The standards require that it can be read at a width of **320** without scrolling in two directions.
+- **Turning** the device: no position is forced, unless it is essential. Some people have it fixed to a wheelchair.
+
+Enlarging a 1280 window to 400% leaves exactly 320.
+
+
+</Explica>
+
+<Explica concepto="web-o-aplicacion">
+
+
+Website or app? A **website** opens from a link, with nothing to install: it suits what is used from time to time. An **app** is worth it if it is used often, without a connection or with parts of the device. Amparo, with two appointments a year, should not have to install anything.
+
+
+</Explica>
+
+## Practice
+
+- Use your favourite app with only your other hand for five minutes. What can you not reach?
+- Open a website on a computer and narrow the window little by little. Where does it break?

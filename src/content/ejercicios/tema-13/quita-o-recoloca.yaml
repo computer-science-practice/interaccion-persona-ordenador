@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- maneras-de-recolocar
+- primero-el-movil
+enunciado:
+  es: Una hoja de gastos tiene 9 columnas. En el móvil, la gente solo mira fecha, concepto e importe,
+    pero una vez al mes necesita el resto. ¿Qué diseño es mejor?
+  en: An expenses sheet has 9 columns. On a phone, people only look at date, item and amount, but once
+    a month they need the rest. Which design is best?
+opciones:
+- texto:
+    es: Los nueve siempre, moviéndose de lado, para que no falte nada nunca
+    en: All nine always, moving sideways, so that nothing is ever missing
+  porque:
+    es: Molesta cada día por algo mensual.
+    en: A daily nuisance for something monthly.
+- texto:
+    es: Solo los tres
+    en: Only the three
+  porque:
+    es: Una vez al mes haría falta un ordenador.
+    en: Once a month a computer would be needed.
+- texto:
+    es: Tres datos por fila, y al tocarla, los nueve
+    en: Three items per row, and on touching it, all nine
+  correcta: true
+  porque:
+    es: Lo de cada día a la vista y nada se pierde.
+    en: The everyday in view and nothing lost.
+- texto:
+    es: Nueve tarjetas por cada gasto
+    en: Nine cards for each expense
+  porque:
+    es: Una lista interminable.
+    en: An endless list.
+pistas:
+- es: Mostrar poco a poco.
+  en: Show things little by little.
+explicacion:
+  es: '[[maneras-de-recolocar|Recolocar]] y [[mostrar-poco-a-poco|mostrar poco a poco]] van juntos.'
+  en: '[[maneras-de-recolocar|Rearranging]] and [[mostrar-poco-a-poco|showing things gradually]] go together.'

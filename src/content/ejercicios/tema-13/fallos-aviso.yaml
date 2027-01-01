@@ -1,0 +1,84 @@
+tipo: encontrar-fallos
+dificultad: media
+conceptos:
+- permisos-a-tiempo
+- textos-de-la-interfaz
+enunciado:
+  es: Es la primera vez que se abre una aplicación de recetas. Señala los dos elementos con un fallo.
+  en: This is the first time a recipe app is opened. Mark the two elements with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Recetas|Recipes
+  fallos: true
+  partes:
+  - tipo: titulo
+    id: tit
+    texto: ¿Qué cocinamos?|What shall we cook?
+  - tipo: campo
+    id: bus
+    etiqueta: Buscar una receta|Search for a recipe
+    icono: lupa
+  - tipo: dialogo
+    partes:
+    - tipo: texto
+      id: per
+      texto: Esta aplicación quiere saber dónde estás|This app wants to know where you are
+    - tipo: fila
+      partes:
+      - tipo: boton
+        id: 'no'
+        texto: Más tarde|Later
+        estilo: secundario
+      - tipo: boton
+        id: si
+        texto: Permitir|Allow
+  - tipo: enlace
+    id: mod
+    texto: 'Solo funciona en vertical: gira el móvil|Works upright only: turn your phone'
+problemas:
+- id: motivo
+  texto:
+    es: Pide permiso sin decir para qué
+    en: It asks for permission without saying what for
+- id: postura
+  texto:
+    es: Obliga a una postura sin necesidad
+    en: It forces a position unnecessarily
+- id: nombre
+  texto:
+    es: El texto no dice lo que hace
+    en: The text does not say what it does
+elementos:
+- id: per
+  problema: motivo
+  porque:
+    es: ¿Para qué necesita una receta saber dónde estás?
+    en: Why does a recipe need to know where you are?
+- id: mod
+  problema: postura
+  porque:
+    es: En la cocina, el móvil suele estar tumbado.
+    en: In the kitchen, the phone is often on its side.
+- id: tit
+  porque:
+    es: Invita a empezar.
+    en: It invites you to start.
+- id: bus
+  porque:
+    es: La tarea principal, a la vista.
+    en: The main task, in view.
+- id: 'no'
+  porque:
+    es: Deja decir que no ahora.
+    en: It lets you say no for now.
+- id: si
+  porque:
+    es: Es la respuesta a la pregunta.
+    en: It answers the question.
+pistas:
+- es: Uno pide y el otro obliga.
+  en: One asks and the other forces.
+explicacion:
+  es: Un [[permisos-a-tiempo|permiso]] sin motivo se niega, y hace bien quien lo niega.
+  en: A [[permisos-a-tiempo|permission]] with no reason is refused, and rightly so.

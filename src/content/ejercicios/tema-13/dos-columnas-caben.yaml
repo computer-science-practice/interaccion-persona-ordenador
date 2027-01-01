@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- maneras-de-recolocar
+- pixel-de-css
+enunciado:
+  es: Unas tarjetas necesitan 160 de ancho como mínimo. Se quieren dos columnas, con 16 de margen a cada
+    lado y 16 entre ellas. ¿Desde qué ancho de pantalla caben? Escribe solo el número.
+  en: Some cards need to be at least 160 wide. Two columns are wanted, with a 16 margin on each side and
+    16 between them. From what screen width do they fit? Write only the number.
+respuestas:
+  es:
+  - '368'
+  - 368 px
+  en:
+  - '368'
+  - 368 px
+pistas:
+- es: 16 + 160 + 16 + 160 + 16.
+  en: 16 + 160 + 16 + 160 + 16.
+explicacion:
+  es: '368: en un móvil de 360 irían en una columna y en uno de 390, en dos. Ese es su [[puntos-de-corte|punto
+    de corte]].'
+  en: '368: on a 360 phone they would be in one column and on a 390 one, in two. That is their [[puntos-de-corte|breakpoint]].'

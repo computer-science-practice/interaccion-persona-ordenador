@@ -1,0 +1,63 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- contexto-movil
+- interrupciones-y-conexion
+enunciado:
+  es: ¿Con qué situación tiene que ver cada decisión?
+  en: Which situation does each decision address?
+grupos:
+- id: ma
+  nombre:
+    es: Una mano
+    en: One hand
+- id: lu
+  nombre:
+    es: La luz de la calle
+    en: Light in the street
+- id: in
+  nombre:
+    es: Las interrupciones
+    en: Interruptions
+elementos:
+- texto:
+    es: Dictar en lugar de escribir
+    en: Dictating instead of typing
+  grupo: ma
+  porque:
+    es: Escribir con un pulgar es lento.
+    en: Typing with one thumb is slow.
+- texto:
+    es: Pasos cortos, y cada uno se guarda
+    en: Short steps, each of them saved
+  grupo: in
+  porque:
+    es: Se puede parar en cualquiera.
+    en: You can stop at any of them.
+- texto:
+    es: Al volver, el formulario sigue por donde iba
+    en: On returning, the form is where it was
+  grupo: in
+  porque:
+    es: Se cortó por una llamada.
+    en: It was cut short by a call.
+- texto:
+    es: Botón principal abajo y a todo lo ancho
+    en: Main button at the bottom, full width
+  grupo: ma
+  porque:
+    es: Lo alcanza cualquier pulgar.
+    en: Any thumb reaches it.
+- texto:
+    es: Mucho contraste entre el texto y el fondo
+    en: Strong contrast between text and background
+  grupo: lu
+  porque:
+    es: Con sol, el poco contraste no se ve.
+    en: In sunlight, low contrast cannot be seen.
+pistas:
+- es: Imagina a alguien en la parada del autobús.
+  en: Imagine someone at the bus stop.
+explicacion:
+  es: El [[contexto-movil|contexto]] decide el diseño.
+  en: The [[contexto-movil|context]] decides the design.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- primero-el-movil
+enunciado:
+  es: Un programa para el mostrador de un taller se usa ocho horas al día en un ordenador, y una vez a
+    la semana en el móvil. ¿Por dónde se empieza a diseñar?
+  en: A program for a garage's front desk is used eight hours a day on a computer, and once a week on
+    a phone. Where should the design start?
+opciones:
+- texto:
+    es: Por el móvil, siempre, que es la norma
+    en: With the phone, always, because that is the rule
+  porque:
+    es: Es una recomendación, no una ley.
+    en: It is advice, not a law.
+- texto:
+    es: Por los dos a la vez, con dos equipos
+    en: With both at once, with two teams
+  porque:
+    es: Serían dos productos.
+    en: They would be two products.
+- texto:
+    es: Por el móvil, y que en el ordenador se vea igual de estrecho
+    en: With the phone, looking just as narrow on the computer
+  porque:
+    es: Desperdicia la pantalla.
+    en: It wastes the screen.
+- texto:
+    es: Por el ordenador, sin olvidar el móvil
+    en: With the computer, without forgetting the phone
+  correcta: true
+  porque:
+    es: Es donde está el trabajo.
+    en: That is where the work is.
+pistas:
+- es: ¿Dónde se pasan las horas?
+  en: Where are the hours spent?
+explicacion:
+  es: '"[[primero-el-movil|Primero el móvil]]" es una buena costumbre, no una obligación.'
+  en: '"[[primero-el-movil|Mobile first]]" is a good habit, not an obligation.'

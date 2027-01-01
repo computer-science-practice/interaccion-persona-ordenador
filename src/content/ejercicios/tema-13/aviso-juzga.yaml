@@ -1,0 +1,66 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- avisos-con-medida
+enunciado:
+  es: ¿Qué le falla a cada aviso, si le falla algo?
+  en: What is wrong with each notification, if anything?
+grupos:
+- id: pe
+  nombre:
+    es: No es para esa persona
+    en: Not for that person
+- id: mo
+  nombre:
+    es: No es el momento
+    en: Not the right moment
+- id: na
+  nombre:
+    es: No se puede hacer nada
+    en: Nothing can be done
+- id: ok
+  nombre:
+    es: Está bien
+    en: It is fine
+elementos:
+- texto:
+    es: '"Hemos tenido un pequeño error y ya está resuelto"'
+    en: '"We had a small error and it is now fixed"'
+  grupo: na
+  porque:
+    es: Interrumpe para nada.
+    en: It interrupts for nothing.
+- texto:
+    es: '"Hoy hace 20 años que abrimos"'
+    en: '"We opened 20 years ago today"'
+  grupo: na
+  porque:
+    es: Bonito, pero no hace falta.
+    en: Nice, but unnecessary.
+- texto:
+    es: '"Renueva el abono joven", a alguien de 60 años'
+    en: '"Renew your youth pass", to someone aged 60'
+  grupo: pe
+  porque:
+    es: No le toca.
+    en: It does not concern them.
+- texto:
+    es: '"Has dejado el horno encendido. ¿Lo apago?"'
+    en: '"You left the oven on. Shall I turn it off?"'
+  grupo: ok
+  porque:
+    es: Para ti, ahora y con salida.
+    en: For you, now and with a way to act.
+- texto:
+    es: '"Mañana a las 9 sale tu vuelo", a las 3 de la madrugada'
+    en: '"Your flight leaves tomorrow at 9", at 3 in the morning'
+  grupo: mo
+  porque:
+    es: Ocho de la tarde habría servido.
+    en: Eight in the evening would have done.
+pistas:
+- es: Repasa las tres condiciones.
+  en: Go through the three conditions.
+explicacion:
+  es: Para ti, ahora y [[avisos-con-medida|con algo que hacer]].
+  en: For you, now and [[avisos-con-medida|with something to do]].

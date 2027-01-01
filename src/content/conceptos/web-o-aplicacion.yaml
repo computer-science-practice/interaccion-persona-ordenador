@@ -1,0 +1,6 @@
+nombre: { es: "Web o aplicación", en: "Website or app" }
+tipo: definicion
+definicion:
+  es: "La web se abre sin instalar: para lo ocasional. La aplicación, para lo frecuente, sin conexión o con partes del aparato."
+  en: "A website opens with nothing to install: for the occasional. An app, for the frequent, offline or with parts of the device."
+relacionados: [contexto-movil, la-web]

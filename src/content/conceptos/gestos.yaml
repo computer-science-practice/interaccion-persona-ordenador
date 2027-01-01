@@ -1,0 +1,6 @@
+nombre: { es: "Gestos", en: "Gestures" }
+tipo: definicion
+definicion:
+  es: "Deslizar, pellizcar o mantener pulsado. No se ven: tienen que ser atajos de algo que también se hace con un botón."
+  en: "Swiping, pinching or holding. They cannot be seen: they must be shortcuts for something also done with a button."
+relacionados: [significantes, interfaz-tactil]

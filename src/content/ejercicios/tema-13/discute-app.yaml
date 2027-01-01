@@ -1,0 +1,66 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- web-o-aplicacion
+- diseno-adaptable
+- contexto-movil
+enunciado:
+  es: Una empresa de autobuses quiere quitar la web y dejar solo la aplicación, "porque el 80% de los
+    billetes ya se venden ahí". Escribe un informe corto para la dirección con tu recomendación.
+  en: A bus company wants to remove the website and keep only the app, "because 80% of tickets are already
+    sold there". Write a short report for management with your recommendation.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 110
+  max: 210
+criterios:
+- es: Interpreta bien el 80%
+  en: Interprets the 80% correctly
+- es: Dice a quién deja fuera
+  en: Says who is left out
+- es: Reconoce lo bueno de la aplicación
+  en: Acknowledges what is good about the app
+- es: Da una recomendación clara
+  en: Gives a clear recommendation
+- es: Propone cómo comprobarlo o cuánto cuesta
+  en: Suggests how to check it or what it costs
+ejemplo:
+  es: 'Recomendación: mantener la web, más sencilla, y seguir mejorando la aplicación.
+
+    El 80% dice cuántos billetes se venden en la aplicación, no cuántas personas la usan. Quien viaja
+    a diario compra muchos; quien viaja una vez compra uno. Puede que ese 20% de billetes sea la mitad
+    de la gente. Hay que mirarlo antes de decidir.
+
+    Quién se quedaría fuera: turistas que pasan un día, personas mayores que compran desde el ordenador
+    de casa, quien tiene el móvil lleno o antiguo, y quien compra para otra persona. Para un viaje al
+    año nadie instala nada: llamarán por teléfono, y una llamada cuesta más que una visita a la web.
+
+    Lo que la aplicación hace mejor es cierto: el billete se ve sin cobertura, avisa de los retrasos y
+    guarda la tarjeta. Tiene sentido ofrecerla al terminar la compra, no antes.
+
+    Propongo una web adaptable con tres cosas: horarios, comprar y mi billete. Durante un mes contamos
+    personas, no billetes, en las dos. Si la web queda por debajo del 5% de las personas, lo volvemos
+    a hablar, y aun así haría falta otra vía para quien no tiene móvil.'
+  en: 'Recommendation: keep the website, simpler, and go on improving the app.
+
+    The 80% tells us how many tickets are sold in the app, not how many people use it. Daily travellers
+    buy many; someone who travels once buys one. That 20% of tickets may be half of the people. We need
+    to look at it before deciding.
+
+    Who would be left out: tourists spending a day, older people who buy from their home computer, those
+    with a full or old phone, and those buying for someone else. Nobody installs anything for one trip
+    a year: they will ring, and a call costs more than a website visit.
+
+    What the app does better is true: the ticket can be seen without coverage, it warns of delays and
+    it stores the card. It makes sense to offer it after the purchase, not before.
+
+    I propose a responsive website with three things: timetables, buying and my ticket. For a month we
+    count people, not tickets, in both. If the website falls below 5% of people, we talk again, and even
+    then another way would be needed for those without a phone.'
+pistas:
+- es: '¿Qué se está contando: billetes o personas?'
+  en: 'What is being counted: tickets or people?'
+explicacion:
+  es: Descubre que el dato no dice lo que parece y propone contarlo bien.
+  en: It discovers that the data does not say what it seems to and suggests counting it properly.

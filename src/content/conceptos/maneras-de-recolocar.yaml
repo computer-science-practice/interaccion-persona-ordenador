@@ -1,0 +1,6 @@
+nombre: { es: "Maneras de recolocar", en: "Ways of rearranging" }
+tipo: metodo
+definicion:
+  es: "Apilar columnas, pasar el menú abajo, separar lista y detalle, y hacer tarjetas con las filas de una tabla."
+  en: "Stacking columns, moving the menu down, separating list and detail, and turning table rows into cards."
+relacionados: [listas-tarjetas-tablas, jerarquia-visual]

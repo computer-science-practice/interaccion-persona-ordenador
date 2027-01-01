@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- letra-grande-y-giro
+enunciado:
+  es: Alguien amplía al 200% en un portátil con una ventana de 1280. ¿Qué tiene que pasar en un buen diseño?
+  en: Someone enlarges to 200% on a laptop with a 1280 window. What must happen in a good design?
+opciones:
+- texto:
+    es: Sale un aviso de que no se puede
+    en: A notice says it is not possible
+  porque:
+    es: Sí se puede.
+    en: It is possible.
+- texto:
+    es: Se corta por la derecha y hay que moverse de lado
+    en: It is cut off on the right and you have to move sideways
+  porque:
+    es: Leer así es agotador.
+    en: Reading like that is exhausting.
+- texto:
+    es: Se recoloca como en una ventana de 640
+    en: It rearranges as in a 640 window
+  correcta: true
+  porque:
+    es: La mitad de ancho útil.
+    en: Half the usable width.
+- texto:
+    es: La letra se queda igual, para que no se rompa nada
+    en: The type stays the same, so that nothing breaks
+  porque:
+    es: Era lo que se pedía ampliar.
+    en: That was what had to be enlarged.
+pistas:
+- es: Con letra el doble de grande, cabe la mitad.
+  en: With type twice as large, half fits.
+explicacion:
+  es: Un [[diseno-adaptable|diseño adaptable]] sirve también para quien [[letra-grande-y-giro|amplía la
+    letra]].
+  en: A [[diseno-adaptable|responsive design]] also works for those who [[letra-grande-y-giro|enlarge
+    the type]].

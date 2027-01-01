@@ -1,0 +1,22 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- primero-el-movil
+enunciado:
+  es: Ordena el trabajo cuando se diseña "primero el móvil".
+  en: Put the work in order when designing "mobile first".
+pasos:
+- es: Se elige qué es lo más importante
+  en: You choose what matters most
+- es: Se dibuja en una pantalla estrecha
+  en: You draw it on a narrow screen
+- es: Se ensancha hasta que queda mal
+  en: You widen it until it looks wrong
+- es: Ahí se pone un punto de corte y se recoloca
+  en: You put a breakpoint there and rearrange
+pistas:
+- es: De estrecho a ancho.
+  en: From narrow to wide.
+explicacion:
+  es: '[[primero-el-movil|Primero el móvil]]: añadir sitio es más fácil que quitarlo.'
+  en: '[[primero-el-movil|Mobile first]]: adding room is easier than removing it.'

@@ -1,0 +1,58 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- diseno-adaptable
+- maneras-de-recolocar
+- primero-el-movil
+enunciado:
+  es: 'La web de un cine, en ancho, tiene: menú con seis opciones, un cartel enorme, una tabla con películas
+    por filas y horas por columnas, y el mapa del cine. Di cómo quedaría en un móvil, de arriba abajo,
+    y por qué.'
+  en: 'A cinema''s website, when wide, has: a menu with six options, a huge poster, a table with films
+    in rows and times in columns, and a map of the cinema. Say how it would look on a phone, from top
+    to bottom, and why.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 150
+criterios:
+- es: Ordena por importancia
+  en: Orders by importance
+- es: Resuelve la tabla
+  en: Deals with the table
+- es: Resuelve el menú
+  en: Deals with the menu
+- es: No quita ninguna función
+  en: Removes no function
+ejemplo:
+  es: 'Arriba, el nombre del cine y los días como pestañas: "Hoy", "Mañana", "Otro". Casi todo el mundo
+    viene a ver qué ponen hoy.
+
+    Debajo, la tabla convertida en tarjetas: una por película, con el cartel pequeño, el título, la duración
+    y las horas como botones grandes. Cada hora lleva directamente a comprar. Así la fila se lee de pie
+    y no hay que moverse de lado.
+
+    Después de la lista, el cartel enorme ya no hace falta como tal: su película sería la primera tarjeta.
+    El mapa pasa a un enlace, "Cómo llegar", que abre los mapas del móvil.
+
+    El menú se queda en una barra abajo con "Cartelera", "Mis entradas" y "Menú"; las otras cuatro opciones
+    van dentro de "Menú". No se pierde nada: solo cambia lo que se ve primero.'
+  en: 'At the top, the cinema''s name and the days as tabs: "Today", "Tomorrow", "Other". Almost everyone
+    comes to see what is on today.
+
+    Below, the table turned into cards: one per film, with a small poster, the title, the length and the
+    times as large buttons. Each time leads straight to buying. The row is read upright, with no moving
+    sideways.
+
+    After the list, the huge poster is no longer needed as such: its film would be the first card. The
+    map becomes a link, "How to get here", which opens the phone''s maps.
+
+    The menu becomes a bar at the bottom with "What''s on", "My tickets" and "Menu"; the other four options
+    go inside "Menu". Nothing is lost: only what is seen first changes.'
+pistas:
+- es: ¿A qué viene quien abre la web de un cine en el móvil?
+  en: What does someone opening a cinema's website on a phone come for?
+explicacion:
+  es: Cada pieza tiene su sitio nuevo y un motivo para estar ahí.
+  en: Each part has its new place and a reason to be there.

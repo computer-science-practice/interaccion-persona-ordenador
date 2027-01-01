@@ -1,0 +1,71 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- gestos
+- letra-grande-y-giro
+- interrupciones-y-conexion
+- permisos-a-tiempo
+enunciado:
+  es: ¿Qué regla se incumple en cada caso?
+  en: Which rule is broken in each case?
+grupos:
+- id: ge
+  nombre:
+    es: Gestos
+    en: Gestures
+- id: le
+  nombre:
+    es: Letra grande y giro
+    en: Large type and turning
+- id: co
+  nombre:
+    es: Mala conexión
+    en: Poor connection
+- id: pe
+  nombre:
+    es: Permisos
+    en: Permissions
+elementos:
+- texto:
+    es: Al ampliar, el botón "Pagar" queda fuera de la pantalla
+    en: On enlarging, the "Pay" button is off the screen
+  grupo: le
+  porque:
+    es: Tenía que bajar, no salirse.
+    en: It should wrap, not fall off.
+- texto:
+    es: Para ampliar el plano hay que pellizcar con dos dedos, y no hay botones de más y menos
+    en: To zoom the map you have to pinch with two fingers, and there are no plus and minus buttons
+  grupo: ge
+  porque:
+    es: Con una mano ocupada no se puede.
+    en: Impossible with one hand busy.
+- texto:
+    es: Una linterna pide la lista de contactos
+    en: A torch app asks for the contact list
+  grupo: pe
+  porque:
+    es: No hay un para qué.
+    en: There is no reason for it.
+- texto:
+    es: Se cierra la aplicación al entrar una llamada y el formulario se vacía
+    en: The app closes when a call comes in and the form is emptied
+  grupo: co
+  porque:
+    es: No guardó lo escrito.
+    en: It did not save what was typed.
+- texto:
+    es: La entrada del concierto solo se abre con cobertura, y en la puerta no hay
+    en: The concert ticket only opens with coverage, and there is none at the door
+  grupo: co
+  porque:
+    es: Lo importante tiene que verse sin conexión.
+    en: What matters must be visible offline.
+pistas:
+- es: '¿Qué le faltó a cada uno: un botón, sitio, memoria o un motivo?'
+  en: 'What did each lack: a button, room, memory or a reason?'
+explicacion:
+  es: 'Todas salen de lo mismo: probar solo en la mesa, con [[interrupciones-y-conexion|buena conexión]]
+    y dos manos.'
+  en: 'They all come from the same thing: testing only at a desk, with a [[interrupciones-y-conexion|good
+    connection]] and two hands.'

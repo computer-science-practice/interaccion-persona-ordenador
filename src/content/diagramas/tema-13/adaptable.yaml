@@ -1,0 +1,48 @@
+tipo: pantallas
+pantallas:
+- rotulo: Ancho|Wide
+  aparato: ordenador
+  nombre: Talleres|Workshops
+  partes:
+  - tipo: fila
+    partes:
+    - tipo: tarjeta
+      partes:
+      - tipo: titulo
+        texto: Cerámica|Pottery
+        tam: 15.0
+      - tipo: texto
+        texto: Lunes, 18 h|Monday, 6 pm
+      - tipo: boton
+        texto: Apuntarme|Join
+    - tipo: tarjeta
+      partes:
+      - tipo: titulo
+        texto: Huerto|Gardening
+        tam: 15.0
+      - tipo: texto
+        texto: Martes, 10 h|Tuesday, 10 am
+      - tipo: boton
+        texto: Apuntarme|Join
+- rotulo: Estrecho|Narrow
+  aparato: movil
+  nombre: Talleres|Workshops
+  partes:
+  - tipo: tarjeta
+    partes:
+    - tipo: titulo
+      texto: Cerámica|Pottery
+      tam: 15.0
+    - tipo: texto
+      texto: Lunes, 18 h|Monday, 6 pm
+    - tipo: boton
+      texto: Apuntarme|Join
+  - tipo: tarjeta
+    partes:
+    - tipo: titulo
+      texto: Huerto|Gardening
+      tam: 15.0
+    - tipo: texto
+      texto: Martes, 10 h|Tuesday, 10 am
+    - tipo: boton
+      texto: Apuntarme|Join

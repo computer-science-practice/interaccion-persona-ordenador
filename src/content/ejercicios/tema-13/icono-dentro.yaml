@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- donde-se-toca
+enunciado:
+  es: Un icono de 20 píxeles queda bien de tamaño, pero es pequeño para tocarlo. ¿Qué se hace?
+  en: A 20-pixel icon looks the right size, but is too small to touch. What should be done?
+opciones:
+- texto:
+    es: Poner otros iconos pegados para que se vea más
+    en: Put other icons right next to it so that it is more visible
+  porque:
+    es: Se tocaría el que no es.
+    en: The wrong one would be touched.
+- texto:
+    es: 'Dejarlo: quien quiera acertará'
+    en: 'Leave it: anyone who wants to will manage'
+  porque:
+    es: No todo el mundo puede.
+    en: Not everyone can.
+- texto:
+    es: Dejarlo igual y ampliar la zona que responde
+    en: Leave it as it is and enlarge the area that responds
+  correcta: true
+  porque:
+    es: Se ve de 20 y se toca de 48.
+    en: It looks 20 and is touched as 48.
+- texto:
+    es: Ampliar el icono hasta 48
+    en: Enlarge the icon to 48
+  porque:
+    es: Serviría, pero no hace falta.
+    en: It would work, but is not necessary.
+pistas:
+- es: Lo que se ve y lo que se toca no tienen que medir lo mismo.
+  en: What is seen and what is touched need not be the same size.
+explicacion:
+  es: La [[donde-se-toca|zona que se toca]] puede ser mayor que el dibujo.
+  en: The [[donde-se-toca|touch area]] can be larger than the drawing.

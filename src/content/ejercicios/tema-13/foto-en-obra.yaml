@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contexto-movil
+- donde-se-toca
+enunciado:
+  es: Una aplicación para anotar medidas se usa en obras, con guantes y al sol. ¿Qué cambio ayuda más
+    que los otros?
+  en: An app for noting measurements is used on building sites, with gloves and in the sun. Which change
+    helps more than the others?
+opciones:
+- texto:
+    es: Un modo oscuro con letra gris, que cansa menos la vista
+    en: A dark mode with grey type, which is easier on the eyes
+  porque:
+    es: Al sol no se vería.
+    en: It could not be seen in the sun.
+- texto:
+    es: Más opciones en cada pantalla
+    en: More options on each screen
+  porque:
+    es: Serían más pequeñas.
+    en: They would be smaller.
+- texto:
+    es: Botones muy grandes y mucho contraste
+    en: Very large buttons and strong contrast
+  correcta: true
+  porque:
+    es: Guantes y sol, los dos problemas.
+    en: Gloves and sun, both problems.
+- texto:
+    es: Deslizar para todo
+    en: Swiping for everything
+  porque:
+    es: Con guantes falla mucho.
+    en: It often fails with gloves.
+pistas:
+- es: ¿Qué tapa el guante y qué borra el sol?
+  en: What does the glove cover and what does the sun wash out?
+explicacion:
+  es: Diseñar es mirar [[contexto-movil|dónde se usa]].
+  en: Designing is looking at [[contexto-movil|where it is used]].

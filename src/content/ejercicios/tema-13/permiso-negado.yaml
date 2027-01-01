@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- permisos-a-tiempo
+enunciado:
+  es: Alguien niega el permiso de la cámara en una aplicación que lee códigos de productos. ¿Qué hace
+    un buen diseño?
+  en: Someone refuses camera permission in an app that reads product codes. What does a good design do?
+opciones:
+- texto:
+    es: Deja escribir el número del código
+    en: It lets them type the code's number
+  correcta: true
+  porque:
+    es: Hay otro camino.
+    en: There is another way.
+- texto:
+    es: Cierra la aplicación
+    en: It closes the app
+  porque:
+    es: Castiga por decir que no.
+    en: It punishes them for saying no.
+- texto:
+    es: Usa la cámara de todos modos
+    en: It uses the camera anyway
+  porque:
+    es: No puede ni debe.
+    en: It cannot and must not.
+- texto:
+    es: Lo vuelve a pedir en cada pantalla hasta que diga que sí
+    en: It asks again on each screen until they say yes
+  porque:
+    es: Eso es presionar.
+    en: That is pressuring.
+pistas:
+- es: Un "no" es una respuesta.
+  en: '"No" is an answer.'
+explicacion:
+  es: Quien dice que no [[permisos-a-tiempo|sigue pudiendo]] hacer su tarea.
+  en: Those who say no [[permisos-a-tiempo|can still]] do their task.

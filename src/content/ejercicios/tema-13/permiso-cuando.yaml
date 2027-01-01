@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- permisos-a-tiempo
+enunciado:
+  es: Una aplicación de senderismo necesita la ubicación para marcar tu ruta. ¿Cuándo la pide?
+  en: A hiking app needs your location to record your route. When should it ask?
+opciones:
+- texto:
+    es: Al tocar "Empezar ruta", diciendo para qué
+    en: On touching "Start route", saying what for
+  correcta: true
+  porque:
+    es: Se entiende el motivo.
+    en: The reason is clear.
+- texto:
+    es: Cada cinco minutos
+    en: Every five minutes
+  porque:
+    es: Cansa.
+    en: It is tiring.
+- texto:
+    es: Nada más abrirla por primera vez
+    en: As soon as it is opened for the first time
+  porque:
+    es: Aún no se sabe para qué.
+    en: You do not yet know what for.
+- texto:
+    es: 'Nunca: que la use sin decirlo'
+    en: 'Never: it should use it without saying so'
+  porque:
+    es: Hay que pedir permiso.
+    en: Permission must be asked.
+pistas:
+- es: ¿Cuándo entenderías el motivo sin que te lo explicaran mucho?
+  en: When would you understand the reason without much explanation?
+explicacion:
+  es: Los [[permisos-a-tiempo|permisos]], en su momento y con su motivo.
+  en: '[[permisos-a-tiempo|Permissions]], at the right moment and with a reason.'

@@ -1,0 +1,76 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- gestos
+- donde-se-toca
+- pedir-lo-justo
+enunciado:
+  es: Aplicación para avisar de una farola rota desde la calle. Señala los tres elementos con un fallo.
+  en: An app for reporting a broken street lamp from the street. Mark the three elements with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Avisar|Report
+  atras: true
+  medidas: true
+  fallos: true
+  partes:
+  - tipo: imagen
+    id: map
+    texto: Mapa. Amplía con dos dedos|Map. Zoom with two fingers
+    alto: 110.0
+  - tipo: campo
+    id: dni
+    etiqueta: DNI y dirección|ID and address
+  - tipo: boton
+    id: fot
+    texto: Hacer una foto|Take a photo
+    alto: 48.0
+    ancho: 268.0
+    estilo: secundario
+    icono: camara
+  - tipo: boton
+    id: env
+    texto: Enviar aviso|Send report
+    alto: 20.0
+    ancho: 90.0
+    tam: 11.0
+problemas:
+- id: gesto
+  texto:
+    es: Solo se puede hacer con un gesto
+    en: It can only be done with a gesture
+- id: dato
+  texto:
+    es: Pide un dato que no hace falta
+    en: It asks for data that is not needed
+- id: tamano24
+  texto:
+    es: No llega a 24 píxeles
+    en: It is under 24 pixels
+elementos:
+- id: map
+  problema: gesto
+  porque:
+    es: Faltan los botones de ampliar y reducir.
+    en: Zoom in and out buttons are missing.
+- id: dni
+  problema: dato
+  porque:
+    es: Para arreglar una farola basta saber dónde está.
+    en: To fix a lamp, knowing where it is is enough.
+- id: env
+  problema: tamano24
+  porque:
+    es: Es la acción principal y la más pequeña.
+    en: It is the main action and the smallest.
+- id: fot
+  porque:
+    es: Grande, con icono y texto.
+    en: Large, with icon and text.
+pistas:
+- es: Piensa en alguien con guantes y un paraguas.
+  en: Think of someone with gloves and an umbrella.
+explicacion:
+  es: Tres fallos que solo se notan [[contexto-movil|en la calle]].
+  en: Three faults you only notice [[contexto-movil|in the street]].

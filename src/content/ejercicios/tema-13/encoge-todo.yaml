@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- diseno-adaptable
+- pixel-de-css
+enunciado:
+  es: '"Nuestra web ya funciona en el móvil: se ve entera y se puede ampliar." La diseñaron para 1280
+    y en el móvil, de 360, la letra de 16 se ve como de…'
+  en: '"Our website already works on phones: you can see all of it and zoom in." It was designed for 1280
+    and on a 360 phone, its 16 type looks like…'
+opciones:
+- texto:
+    es: '16: la letra no cambia'
+    en: '16: the type does not change'
+  porque:
+    es: Se ha encogido con todo lo demás.
+    en: It has shrunk with everything else.
+- texto:
+    es: '4,5: hay que ampliar y moverse de lado para leer'
+    en: '4.5: you have to zoom and move sideways to read'
+  correcta: true
+  porque:
+    es: 16 × 360 / 1280.
+    en: 16 × 360 / 1280.
+- texto:
+    es: '8: la mitad'
+    en: '8: half'
+  porque:
+    es: 360 es menos de un tercio de 1280.
+    en: 360 is less than a third of 1280.
+- texto:
+    es: '12: algo más pequeña, pero se lee bien'
+    en: '12: a bit smaller, but easy to read'
+  porque:
+    es: Haz la proporción.
+    en: Work out the proportion.
+pistas:
+- es: 360 es poco más de la cuarta parte de 1280.
+  en: 360 is a little over a quarter of 1280.
+explicacion:
+  es: Encoger no es [[diseno-adaptable|adaptar]].
+  en: Shrinking is not [[diseno-adaptable|responding]].

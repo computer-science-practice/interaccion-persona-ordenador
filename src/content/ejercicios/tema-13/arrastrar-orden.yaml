@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- gestos
+enunciado:
+  es: Para ordenar sus canciones hay que arrastrarlas con el dedo. ¿Qué añadido cumple con las normas
+    y no estorba a quien ya arrastra?
+  en: To sort their songs people have to drag them with a finger. Which addition meets the standards and
+    does not get in the way of those who already drag?
+opciones:
+- texto:
+    es: Un vídeo que enseñe a arrastrar
+    en: A video teaching how to drag
+  porque:
+    es: Quien no puede seguirá sin poder.
+    en: Those who cannot still cannot.
+- texto:
+    es: Arrastrar más despacio, con las canciones más separadas
+    en: Dragging more slowly, with the songs further apart
+  porque:
+    es: Sigue siendo arrastrar.
+    en: It is still dragging.
+- texto:
+    es: Quitar la función
+    en: Removing the function
+  porque:
+    es: Castiga a todo el mundo.
+    en: It punishes everyone.
+- texto:
+    es: Un menú en cada una con "Subir" y "Bajar"
+    en: A menu on each with "Move up" and "Move down"
+  correcta: true
+  porque:
+    es: Lo mismo, con toques.
+    en: The same, with touches.
+pistas:
+- es: Hace falta otra manera que no sea arrastrar.
+  en: Another way that is not dragging is needed.
+explicacion:
+  es: 'A cada [[gestos|gesto]], su botón: las normas lo piden también para arrastrar.'
+  en: 'For each [[gestos|gesture]], a button: the standards require it for dragging too.'

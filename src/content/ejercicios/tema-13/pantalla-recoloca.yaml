@@ -1,0 +1,56 @@
+tipo: test
+dificultad: media
+conceptos:
+- diseno-adaptable
+- maneras-de-recolocar
+enunciado:
+  es: En ancho, una ficha tiene a la izquierda la foto y a la derecha el nombre, el precio y "Comprar".
+    En el móvil sale así. ¿Qué se ha hecho mal?
+  en: When wide, a product page has the photo on the left and the name, price and "Buy" on the right.
+    On a phone it looks like this. What was done wrong?
+figura:
+  diagrama:
+    tipo: pantalla
+    aparato: movil
+    nombre: Lámpara|Lamp
+    atras: true
+    partes:
+    - tipo: imagen
+      texto: Foto de la lámpara|Photo of the lamp
+      alto: 120.0
+    - tipo: titulo
+      texto: Lámpara de mesa|Table lamp
+    - tipo: texto
+      texto: Compra esta lámpara en la web de ordenador.|Buy this lamp on the computer website.
+opciones:
+- texto:
+    es: Se han quitado el precio y el botón
+    en: The price and the button were removed
+  correcta: true
+  porque:
+    es: Hay que poder comprar igual.
+    en: It must be just as possible to buy.
+- texto:
+    es: El nombre está debajo de la foto
+    en: The name is below the photo
+  porque:
+    es: Se entiende bien.
+    en: It is easy to understand.
+- texto:
+    es: Solo hay una columna
+    en: There is only one column
+  porque:
+    es: En el móvil es lo normal.
+    en: That is normal on a phone.
+- texto:
+    es: La foto va encima en lugar de a la izquierda
+    en: The photo is above instead of on the left
+  porque:
+    es: Apilar es lo correcto.
+    en: Stacking is right.
+pistas:
+- es: ¿Qué se puede hacer en el ordenador que aquí no?
+  en: What can be done on a computer but not here?
+explicacion:
+  es: Recolocar no es [[maneras-de-recolocar|quitar]].
+  en: Rearranging is not [[maneras-de-recolocar|removing]].

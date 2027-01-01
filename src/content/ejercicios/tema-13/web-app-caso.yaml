@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- web-o-aplicacion
+enunciado:
+  es: ¿Qué conviene en cada caso?
+  en: What suits each case?
+grupos:
+- id: we
+  nombre:
+    es: Una web
+    en: A website
+- id: ap
+  nombre:
+    es: Una aplicación
+    en: An app
+elementos:
+- texto:
+    es: Pagar una multa
+    en: Paying a fine
+  grupo: we
+  porque:
+    es: Ojalá solo una vez.
+    en: Just once, hopefully.
+- texto:
+    es: Mapas para el monte, sin cobertura
+    en: Maps for the mountains, without coverage
+  grupo: ap
+  porque:
+    es: Sin conexión.
+    en: Offline.
+- texto:
+    es: Mirar el horario de una farmacia
+    en: Checking a chemist's opening hours
+  grupo: we
+  porque:
+    es: Un momento.
+    en: Just a moment.
+- texto:
+    es: Contar los kilómetros que se corren cada día
+    en: Tracking the kilometres run each day
+  grupo: ap
+  porque:
+    es: A diario y con la ubicación.
+    en: Daily and with location.
+- texto:
+    es: Pedir mesa en un restaurante una vez
+    en: Booking a table at a restaurant once
+  grupo: we
+  porque:
+    es: Nadie instala algo para una vez.
+    en: Nobody installs something for one use.
+pistas:
+- es: ¿Cuántas veces se va a usar?
+  en: How many times will it be used?
+explicacion:
+  es: Instalar tiene que [[web-o-aplicacion|compensar]].
+  en: Installing has to be [[web-o-aplicacion|worth it]].

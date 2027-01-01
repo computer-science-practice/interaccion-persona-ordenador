@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- pixel-de-css
+enunciado:
+  es: Una pantalla tiene 1080 puntos de ancho y cada píxel de CSS ocupa 3. ¿Cuántos píxeles de CSS mide
+    de ancho?
+  en: A screen is 1080 dots wide and each CSS pixel takes up 3. How many CSS pixels wide is it?
+respuestas:
+  es:
+  - '360'
+  - 360 px
+  en:
+  - '360'
+  - 360 px
+pistas:
+- es: Divide.
+  en: Divide.
+explicacion:
+  es: '1080 / 3 = 360: con ese ancho se [[pixel-de-css|diseña]].'
+  en: '1080 / 3 = 360: that is the width you [[pixel-de-css|design]] for.'

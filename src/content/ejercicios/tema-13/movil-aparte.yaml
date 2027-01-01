@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- diseno-adaptable
+enunciado:
+  es: Un periódico tiene una web para ordenador y otra, "m.", para móvil. Alguien comparte un enlace de
+    la del móvil y quien lo abre en el ordenador ve letra enorme en una columna. ¿Qué lo evita?
+  en: A newspaper has one website for computers and another, "m.", for phones. Someone shares a link to
+    the mobile one and whoever opens it on a computer sees huge type in one column. What prevents this?
+opciones:
+- texto:
+    es: Una sola web adaptable, con un enlace para todo
+    en: A single responsive site, with one link for everything
+  correcta: true
+  porque:
+    es: Se recoloca donde se abra.
+    en: It rearranges wherever it is opened.
+- texto:
+    es: Un aviso que pida abrirlo en el móvil
+    en: A notice asking people to open it on a phone
+  porque:
+    es: Traslada el problema a la persona.
+    en: It passes the problem on to the person.
+- texto:
+    es: Una tercera web para tabletas
+    en: A third website for tablets
+  porque:
+    es: Más enlaces distintos.
+    en: More different links.
+- texto:
+    es: Prohibir compartir enlaces
+    en: Forbidding link sharing
+  porque:
+    es: Compartir es bueno.
+    en: Sharing is good.
+pistas:
+- es: ¿Cuántas direcciones tiene la misma noticia?
+  en: How many addresses does the same story have?
+explicacion:
+  es: 'Una noticia, una dirección: el [[diseno-adaptable|diseño adaptable]].'
+  en: 'One story, one address: [[diseno-adaptable|responsive design]].'

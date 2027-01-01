@@ -1,0 +1,49 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- avisos-con-medida
+- control-de-la-persona
+enunciado:
+  es: Decide qué avisos manda la aplicación del centro de salud a Amparo, cuándo y con qué texto. Di también
+    uno que no mandarías.
+  en: Decide which notifications the health centre's app sends Amparo, when and with what text. Say also
+    one you would not send.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 60
+  max: 130
+criterios:
+- es: Propone pocos avisos
+  en: Suggests few notifications
+- es: Cada uno tiene momento y texto
+  en: Each has a moment and a text
+- es: Se puede hacer algo con ellos
+  en: Something can be done with them
+- es: Descarta uno con motivo
+  en: Rules one out with a reason
+ejemplo:
+  es: 'Dos avisos por cita. El día antes, a las 11: "Mañana, martes, a las 10:20, cita con la enfermera
+    en Valdeloma. ¿Vas a ir?", con "Sí" y "Cambiar". Así, si no puede, otra persona aprovecha el hueco.
+    Y dos horas antes, sin pregunta: "Hoy a las 10:20, consulta 3, planta baja".
+
+    Uno más, solo si pasa: "La cita de mañana se retrasa media hora".
+
+    No mandaría "¡Descarga la nueva versión!" ni consejos de salud cada semana. No son para ella ni para
+    ahora, y si se cansa y los quita todos, dejará de recibir el que sí importa. En los ajustes podría
+    cambiar los avisos por una llamada.'
+  en: 'Two notifications per appointment. The day before, at 11: "Tomorrow, Tuesday, at 10:20, appointment
+    with the nurse in Valdeloma. Are you coming?", with "Yes" and "Change". If she cannot, someone else
+    can use the slot. And two hours before, with no question: "Today at 10:20, room 3, ground floor".
+
+    One more, only if it happens: "Tomorrow''s appointment is delayed by half an hour".
+
+    I would not send "Download the new version!" or weekly health tips. They are neither for her nor for
+    now, and if she gets tired and turns them all off, she will stop getting the one that matters. In
+    the settings she could swap notifications for a phone call.'
+pistas:
+- es: Para ella, ahora y con algo que hacer.
+  en: For her, now and with something to do.
+explicacion:
+  es: Son pocos y cada uno gana su sitio.
+  en: There are few and each earns its place.

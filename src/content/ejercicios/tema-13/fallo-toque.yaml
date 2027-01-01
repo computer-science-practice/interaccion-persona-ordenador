@@ -1,0 +1,66 @@
+tipo: encontrar-fallos
+dificultad: baja
+conceptos:
+- donde-se-toca
+enunciado:
+  es: Señala el elemento que es demasiado pequeño para tocarlo.
+  en: Mark the element that is too small to touch.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Entradas|Tickets
+  atras: true
+  medidas: true
+  fallos: true
+  partes:
+  - tipo: titulo
+    texto: Concierto|Concert
+  - tipo: texto
+    texto: Sábado, 20 h|Saturday, 8 pm
+  - tipo: boton
+    id: ver
+    texto: Ver entrada|See ticket
+    alto: 48.0
+    ancho: 268.0
+  - tipo: boton
+    id: dev
+    texto: Devolver|Return
+    alto: 18.0
+    ancho: 80.0
+    estilo: secundario
+    tam: 11.0
+  - tipo: boton
+    id: com
+    texto: Compartir|Share
+    alto: 48.0
+    ancho: 268.0
+    estilo: secundario
+problemas:
+- id: tamano24
+  texto:
+    es: No llega a 24 píxeles
+    en: It is under 24 pixels
+- id: texto
+  texto:
+    es: El texto no dice lo que hace
+    en: The text does not say what it does
+elementos:
+- id: dev
+  problema: tamano24
+  porque:
+    es: Mide 18 de alto.
+    en: It is 18 high.
+- id: ver
+  porque:
+    es: 48 de alto.
+    en: 48 high.
+- id: com
+  porque:
+    es: 48 de alto.
+    en: 48 high.
+pistas:
+- es: Mira el lado más corto.
+  en: Look at the shorter side.
+explicacion:
+  es: 'Cuenta el lado más corto: 18 es menos que [[donde-se-toca|24]].'
+  en: 'The shorter side is what counts: 18 is less than [[donde-se-toca|24]].'

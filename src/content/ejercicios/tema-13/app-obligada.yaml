@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- web-o-aplicacion
+- contexto-movil
+enunciado:
+  es: Un ayuntamiento quiere que la cita para el censo —una vez cada diez años— se pida solo con su aplicación.
+    ¿Qué objeción pesa más?
+  en: A council wants the census appointment —once every ten years— to be booked only through its app.
+    Which objection weighs most?
+opciones:
+- texto:
+    es: El icono ocupará sitio en la pantalla
+    en: The icon will take up space on the screen
+  porque:
+    es: Es lo de menos.
+    en: That is the least of it.
+- texto:
+    es: Una web siempre es mejor que una aplicación, para cualquier cosa
+    en: A website is always better than an app, for anything
+  porque:
+    es: Depende del uso.
+    en: It depends on the use.
+- texto:
+    es: Las aplicaciones son feas
+    en: Apps are ugly
+  porque:
+    es: No es una razón.
+    en: That is not a reason.
+- texto:
+    es: Deja fuera a quien no puede o no quiere instalar nada
+    en: It leaves out those who cannot or do not want to install anything
+  correcta: true
+  porque:
+    es: Por una sola vez, y es un trámite obligatorio.
+    en: For one single use, and it is compulsory.
+pistas:
+- es: Una vez cada diez años.
+  en: Once every ten years.
+explicacion:
+  es: Para lo ocasional, [[web-o-aplicacion|web]]; y para lo obligatorio, también otra vía que no sea
+    digital.
+  en: For the occasional, a [[web-o-aplicacion|website]]; and for the compulsory, a non-digital way too.

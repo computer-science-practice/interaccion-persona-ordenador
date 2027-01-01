@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- maneras-de-recolocar
+enunciado:
+  es: En el ordenador se ve la lista de mensajes a la izquierda y el elegido a la derecha. ¿Cómo se recoloca
+    en el móvil?
+  en: On a computer you see the list of messages on the left and the chosen one on the right. How is it
+    rearranged on a phone?
+opciones:
+- texto:
+    es: Solo la lista, sin poder abrir ninguno
+    en: Only the list, without being able to open any
+  porque:
+    es: Quita la función.
+    en: It removes the function.
+- texto:
+    es: Primero la lista; al tocar uno, el mensaje, con "atrás"
+    en: First the list; on touching one, the message, with "back"
+  correcta: true
+  porque:
+    es: Una cosa cada vez.
+    en: One thing at a time.
+- texto:
+    es: Todos los mensajes abiertos, uno debajo de otro
+    en: All the messages open, one below another
+  porque:
+    es: No se encuentra nada.
+    en: Nothing can be found.
+- texto:
+    es: Las dos partes, cada una a media pantalla
+    en: Both parts, each half the screen
+  porque:
+    es: Dos columnas de 180 no se leen.
+    en: Two 180 columns cannot be read.
+pistas:
+- es: Cabe una cosa a la vez.
+  en: One thing fits at a time.
+explicacion:
+  es: Lista y detalle [[maneras-de-recolocar|se separan en dos pantallas]].
+  en: List and detail [[maneras-de-recolocar|are split into two screens]].

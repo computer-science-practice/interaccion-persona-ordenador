@@ -1,0 +1,9 @@
+nombre: { es: "Contexto móvil", en: "Mobile context" }
+tipo: definicion
+definicion:
+  es: "La situación en la que se usa un móvil: una mano, interrupciones, luz, prisa y poca pantalla."
+  en: "The situation in which a phone is used: one hand, interruptions, light, hurry and little screen."
+relacionados: [contexto-de-uso, zona-del-pulgar]
+errores:
+  - es: "Quitar funciones en el móvil: hay quien no tiene otra cosa."
+    en: "Removing functions on phones: some people have nothing else."

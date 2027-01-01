@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diseno-adaptable
+enunciado:
+  es: ¿Qué es un diseño adaptable?
+  en: What is a responsive design?
+opciones:
+- texto:
+    es: Uno solo, que se recoloca según el ancho
+    en: A single one, which rearranges itself to suit the width
+  correcta: true
+  porque:
+    es: El contenido es el mismo.
+    en: The content is the same.
+- texto:
+    es: Uno que se encoge entero hasta que cabe
+    en: One that shrinks as a whole until it fits
+  porque:
+    es: La letra no se leería.
+    en: The type could not be read.
+- texto:
+    es: 'Dos webs: una para móvil y otra para ordenador'
+    en: 'Two websites: one for phones and one for computers'
+  porque:
+    es: Son dos diseños.
+    en: Those are two designs.
+- texto:
+    es: Uno que cambia de colores según la hora
+    en: One that changes colours with the time of day
+  porque:
+    es: Eso es otra cosa.
+    en: That is something else.
+pistas:
+- es: Un solo contenido, varias colocaciones.
+  en: One content, several arrangements.
+explicacion:
+  es: '[[diseno-adaptable|Adaptable]]: se recoloca, no se encoge ni se recorta.'
+  en: '[[diseno-adaptable|Responsive]]: it rearranges, it neither shrinks nor is cut down.'

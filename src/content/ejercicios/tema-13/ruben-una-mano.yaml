@@ -1,0 +1,66 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- contexto-movil
+- zona-del-pulgar
+- interrupciones-y-conexion
+- gestos
+enunciado:
+  es: Rubén, con Leo en brazos y en la calle, tiene que cambiar la cita de las 9:30. Describe las pantallas,
+    una por una, pensando en la mano, la luz y la cobertura.
+  en: Rubén, holding Leo and in the street, has to change the 9:30 appointment. Describe the screens,
+    one by one, thinking of the hand, the light and the coverage.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 110
+  max: 220
+criterios:
+- es: Pocas pantallas y pocos toques
+  en: Few screens and few touches
+- es: Todo se alcanza con un pulgar
+  en: Everything is within a thumb's reach
+- es: Dice qué pasa si se corta la conexión
+  en: Says what happens if the connection is lost
+- es: No depende de ningún gesto
+  en: It depends on no gesture
+- es: Protege la cita antigua hasta tener la nueva
+  en: Protects the old appointment until the new one is fixed
+ejemplo:
+  es: 'Pantalla 1. Al abrir, lo primero es su próxima cita, en letra grande y negra sobre blanco, que
+    es lo que se ve al sol: "Leo. Hoy, 9:30". Abajo, donde llega el pulgar, un botón a todo lo ancho,
+    "Cambiar la cita", y encima otro menos marcado, "Anularla". Nada en las esquinas de arriba.
+
+    Pantalla 2. "¿Cuándo os viene bien?". Tres huecos propuestos, cada uno un botón de 56 de alto: "Hoy,
+    12:10", "Hoy, 17:40" y "Mañana, 9:30". Debajo, "Ver más días". No hay calendario que arrastrar ni
+    nada que deslizar.
+
+    Pantalla 3. "Cambiada: hoy, 12:10". Y "Deshacer" durante un rato, por si Leo ha tocado la pantalla.
+
+    La cita antigua no se suelta hasta que la nueva está confirmada. Si se corta la cobertura entre la
+    2 y la 3, pone: "Sin conexión. Tu cita sigue siendo a las 9:30. Lo intentamos en cuanto vuelva". Lo
+    que no puede pasar es que se quede sin las dos o que crea que está cambiada cuando no lo está.
+
+    Si entra una llamada, al volver sigue en la misma pantalla. En total, dos toques, y ninguna letra
+    que escribir.'
+  en: 'Screen 1. On opening, the first thing is his next appointment, in large black type on white, which
+    is what can be seen in the sun: "Leo. Today, 9:30". At the bottom, where the thumb reaches, a full-width
+    button, "Change the appointment", and above it a less prominent one, "Cancel it". Nothing in the top
+    corners.
+
+    Screen 2. "When suits you?". Three suggested slots, each a button 56 high: "Today, 12:10", "Today,
+    17:40" and "Tomorrow, 9:30". Below, "See more days". There is no calendar to drag or anything to swipe.
+
+    Screen 3. "Changed: today, 12:10". And "Undo" for a while, in case Leo touched the screen.
+
+    The old appointment is not released until the new one is confirmed. If coverage is lost between 2
+    and 3, it says: "No connection. Your appointment is still at 9:30. We will try as soon as it is back".
+    What cannot happen is that he is left with neither or that he thinks it has changed when it has not.
+
+    If a call comes in, on returning he is on the same screen. In all, two touches, and nothing to type.'
+pistas:
+- es: ¿Qué es lo peor que podría pasar si se corta la conexión?
+  en: What is the worst that could happen if the connection drops?
+explicacion:
+  es: Lo que la distingue es la regla de no soltar una cita sin tener la otra.
+  en: What sets it apart is the rule of not letting go of one appointment without having the other.
