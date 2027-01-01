@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- significantes
+- dos-golfos
+enunciado:
+  es: Un equipo discute cómo enseñar que una foto se puede ampliar con dos toques. ¿Qué propuesta cruza
+    el golfo de ejecución para quien entra por primera vez y con prisa?
+  en: A team is discussing how to show that a photo can be enlarged with a double tap. Which proposal
+    crosses the gulf of execution for someone coming for the first time and in a hurry?
+opciones:
+- texto:
+    es: Un botón con un "+" encima de la foto
+    en: A button with a "+" on top of the photo
+  correcta: true
+  porque:
+    es: La acción está a la vista y es una convención.
+    en: The action is in view and is a convention.
+- texto:
+    es: Una página de ayuda con todos los gestos
+    en: A help page with all the gestures
+  porque:
+    es: Hay que saber que existe.
+    en: You have to know it exists.
+- texto:
+    es: Un recorrido de cinco pantallas al instalar
+    en: A five-screen tour on installing
+  porque:
+    es: Se salta o se olvida.
+    en: It is skipped or forgotten.
+- texto:
+    es: Un mensaje de "Foto ampliada" después de ampliarla
+    en: A "Photo enlarged" message after enlarging it
+  porque:
+    es: Ese es el otro golfo.
+    en: That is the other gulf.
+pistas:
+- es: ¿Cuál se descubre mirando la foto?
+  en: Which one is discovered by looking at the photo?
+explicacion:
+  es: 'El gesto puede quedarse para quien lo conozca: el [[significantes|significante]] es para el resto.'
+  en: 'The gesture can stay for those who know it: the [[significantes|signifier]] is for everyone else.'

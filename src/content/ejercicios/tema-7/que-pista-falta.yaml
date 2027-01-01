@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- convenciones
+- metaforas
+- correspondencia
+enunciado:
+  es: ¿En qué se apoya cada diseño para que se entienda?
+  en: What does each design rely on to be understood?
+grupos:
+- id: co
+  nombre:
+    es: Convención
+    en: Convention
+- id: me
+  nombre:
+    es: Metáfora
+    en: Metaphor
+- id: na
+  nombre:
+    es: Correspondencia natural
+    en: Natural mapping
+elementos:
+- texto:
+    es: Un mezclador de sonido dibujado como una mesa con palancas
+    en: A sound mixer drawn as a desk with sliders
+  grupo: me
+  porque:
+    es: Imita un aparato conocido.
+    en: It imitates a known device.
+- texto:
+    es: El botón de arriba sube la persiana y el de abajo la baja
+    en: The top button raises the blind and the bottom one lowers it
+  grupo: na
+  porque:
+    es: Sitio y dirección casan.
+    en: Place and direction match.
+- texto:
+    es: Tres rayas abren un menú
+    en: Three lines open a menu
+  grupo: co
+  porque:
+    es: 'Nada lo explica: se ha aprendido.'
+    en: 'Nothing explains it: it was learnt.'
+- texto:
+    es: Un corazón guarda algo en favoritos
+    en: A heart saves something as a favourite
+  grupo: co
+  porque:
+    es: Se ha aprendido en otras aplicaciones.
+    en: It was learnt in other apps.
+- texto:
+    es: El asiento del coche se mueve con un mando que tiene forma de asiento
+    en: The car seat is moved by a control shaped like a seat
+  grupo: na
+  porque:
+    es: Cada parte del mando mueve su parte.
+    en: Each part of the control moves its own part.
+pistas:
+- es: ¿Casa por el sitio, imita un objeto o es una costumbre?
+  en: Does it match by place, imitate an object or follow a custom?
+explicacion:
+  es: 'Tres apoyos distintos: [[correspondencia|sitio]], [[metaforas|objeto conocido]] y [[convenciones|costumbre]].'
+  en: 'Three different supports: [[correspondencia|place]], [[metaforas|known object]] and [[convenciones|custom]].'

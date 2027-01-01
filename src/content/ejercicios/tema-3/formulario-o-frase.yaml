@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- rellenar-formularios
+- lenguaje-natural
+enunciado:
+  es: Para reservar un coche hacen falta siete datos. ¿Por qué un formulario suele ir mejor que pedirlo
+    con una frase?
+  en: Booking a car needs seven pieces of data. Why does a form usually work better than asking for it
+    in a sentence?
+opciones:
+- texto:
+    es: Enseña qué datos faltan
+    en: It shows which data is missing
+  correcta: true
+  porque:
+    es: En una frase es fácil olvidar alguno.
+    en: In a sentence it is easy to forget one.
+- texto:
+    es: Porque las frases solo se pueden decir en voz alta
+    en: Because sentences can only be spoken
+  porque:
+    es: También se escriben.
+    en: They can be typed too.
+- texto:
+    es: Porque un formulario no admite errores
+    en: Because a form allows no mistakes
+  porque:
+    es: En cada hueco se puede fallar.
+    en: You can go wrong in each gap.
+- texto:
+    es: Porque nadie sabe escribir una frase tan larga
+    en: Because nobody can write such a long sentence
+  porque:
+    es: Se puede, pero es fácil dejarse algo.
+    en: They can, but it is easy to leave something out.
+pistas:
+- es: ¿Cómo sabrías que te falta el séptimo?
+  en: How would you know the seventh is missing?
+explicacion:
+  es: El [[rellenar-formularios|formulario]] hace visible lo que se pide.
+  en: The [[rellenar-formularios|form]] makes visible what is being asked for.

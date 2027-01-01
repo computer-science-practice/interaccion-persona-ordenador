@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- region-comun
+- semejanza
+enunciado:
+  es: En un horario, las clases de Lengua y Música son del mismo verde, pero cada día está en su recuadro.
+    ¿Qué agrupa cada cosa?
+  en: In a timetable, Language and Music classes are the same green, but each day is in its own box. What
+    does each thing group?
+opciones:
+- texto:
+    es: 'Solo agrupa el recuadro: el color no sirve para eso'
+    en: 'Only the box groups: colour is no use for that'
+  porque:
+    es: El color también agrupa.
+    en: Colour groups too.
+- texto:
+    es: El verde, por días; el recuadro, las dos asignaturas
+    en: The green, by day; the box, the two subjects
+  porque:
+    es: Está al revés.
+    en: It is the other way round.
+- texto:
+    es: El recuadro, por días; el verde, las dos asignaturas
+    en: The box, by day; the green, the two subjects
+  correcta: true
+  porque:
+    es: Región común y semejanza.
+    en: Common region and similarity.
+- texto:
+    es: 'Nada: dos señales a la vez se anulan'
+    en: 'Nothing: two signals at once cancel out'
+  porque:
+    es: Cada una dice una cosa.
+    en: Each says one thing.
+pistas:
+- es: ¿Qué tienen en común las cosas de un recuadro? ¿Y las verdes?
+  en: What do things in a box have in common? And green ones?
+explicacion:
+  es: Dos principios pueden decir dos cosas a la vez, y aquí el verde hace creer que Lengua y Música [[semejanza|tienen
+    algo en común]].
+  en: Two principles can say two things at once, and here the green suggests that Language and Music [[semejanza|have
+    something in common]].

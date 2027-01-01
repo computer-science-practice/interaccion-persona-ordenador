@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- deslices
+- equivocaciones
+- costumbre-y-parecido
+enunciado:
+  es: Un programa cambia el orden de dos botones. La primera semana, quienes más se equivocan son quienes
+    llevan diez años usándolo. ¿Por qué?
+  en: A program swaps the order of two buttons. In the first week, those who go wrong most are those who
+    have used it for ten years. Why?
+opciones:
+- texto:
+    es: Creen que los botones hacen otra cosa
+    en: They believe the buttons do something else
+  porque:
+    es: Su idea es correcta.
+    en: Their idea is correct.
+- texto:
+    es: Su mano va sola al sitio de siempre
+    en: Their hand goes by itself to the usual place
+  correcta: true
+  porque:
+    es: Son deslices por costumbre.
+    en: They are slips caused by habit.
+- texto:
+    es: Han olvidado para qué sirve cada botón
+    en: They have forgotten what each button does
+  porque:
+    es: Lo saben de sobra.
+    en: They know perfectly well.
+- texto:
+    es: Se saltan la norma nueva a propósito
+    en: They break the new rule on purpose
+  porque:
+    es: Les sale sin querer.
+    en: It happens unintentionally.
+pistas:
+- es: ¿Quién pulsa sin mirar?
+  en: Who presses without looking?
+explicacion:
+  es: 'La experiencia quita [[equivocaciones|equivocaciones]] y trae [[deslices|deslices]]: por eso mover
+    lo muy usado sale caro.'
+  en: 'Experience removes [[equivocaciones|mistakes]] and brings [[deslices|slips]]: that is why moving
+    much-used things is costly.'
