@@ -1,0 +1,237 @@
+---
+title: 'Topic 25. Measuring and comparing'
+description: 'Putting numbers on ease of use: how many people manage it, how long they take, how often they slip up and what they say; and comparing two designs without fooling yourself.'
+sidebar:
+  label: '25. Measuring and comparing'
+  order: 25
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+The team changed the booking screen and everyone said it was better. "How much better?", asked the centre's director. Nobody could answer: nobody had written down how it was before.
+
+## What is measured
+
+<Explica concepto="medir-o-encontrar">
+
+
+There are two different questions, and they call for different tests:
+
+| | Finding problems | Measuring |
+|---|---|---|
+| Question | What fails and why? | How much? Is it better than before? |
+| People | [[cinco-personas\|About five]] per group | Twenty or more |
+| When | While designing | At the start and at the end, to compare |
+| During the test | [[pensar-en-voz-alta\|Thinking aloud]] | In silence, with a clock |
+
+A number says that something is wrong. **It does not say why**: for that you have to watch.
+
+
+</Explica>
+
+<Explica concepto="que-medida">
+
+
+They come from the three parts of [[eficacia-eficiencia-satisfaccion|usability]]:
+
+- **Effectiveness**: how many people manage it and how many errors they make.
+- **Efficiency**: how long they take and how many steps.
+- **Satisfaction**: what score they give it.
+
+It is best to look at **all three**: a screen can be well liked and not work, or be very fast and leave half the people out.
+
+
+</Explica>
+
+<Explica concepto="antes-de-medir">
+
+
+Before starting you write down **how it is now** and **where you want to get to**: "Today 12 out of 20 manage it without help; we want 18 out of 20". If the goal is set after seeing the result, it is always met.
+
+
+</Explica>
+
+## Effectiveness
+
+<Explica concepto="tasa-de-exito">
+
+
+The **success rate** is the share of people who achieve the task **without help**:
+
+> success rate = those who achieve it ÷ those who try × 100
+
+If 18 out of 24 book the appointment on their own, 18 ÷ 24 × 100 = 75%. It is the simplest measure and the first to look at. What counts as achieved is decided beforehand, and is the same for everyone.
+
+
+</Explica>
+
+<Explica concepto="contar-errores">
+
+
+**Errors** are counted too: touching the wrong place, mistyping, going back. What helps is separating them by **where** they happen: if 9 out of 11 errors are on the same screen, you already know where to start. An error the person **fixes alone** is not worth the same as one [[que-apuntar|they never notice]].
+
+
+</Explica>
+
+## Time
+
+<Explica concepto="tiempo-y-mediana">
+
+
+Five people book an appointment and take 30, 20, 190, 35 and 25 seconds.
+
+- **Mean**: add them up and divide by five. 300 ÷ 5 = **60 s**.
+- **Median**: put them in order and take **the middle one**. 20, 25, **30**, 35, 190.
+
+Nobody took 60 seconds: one person who got stuck has doubled the mean. With times there is almost always someone like that, so the **median** is given. With an even number of people, it is the mean of the two in the middle.
+
+The person who took 190 is not deleted: you look at what happened to them.
+
+
+</Explica>
+
+<Explica concepto="tiempo-de-quien">
+
+
+Always say **whose** time it is. The usual thing is to give the time of those who **achieved it**, next to the success rate. Otherwise, giving up after 10 seconds would look like being very fast.
+
+And faster is not always better: when reading a consent form or in a game, taking little time is not the goal.
+
+
+</Explica>
+
+## What they say
+
+<Explica concepto="pregunta-tras-tarea">
+
+
+Right **after each task** you ask a single question: "Overall, how difficult or easy was it?", from 1 (very difficult) to 7 (very easy). It is answered while still fresh and is not tiring. If one task scores much lower than the rest, there is something to look at there.
+
+
+</Explica>
+
+<Explica concepto="cuestionario-sus">
+
+
+At the end of the test you can use the **SUS** (*System Usability Scale*), a questionnaire of ten statements created by John Brooke in 1986. Each statement is answered from 1 (strongly disagree) to 5 (strongly agree). The **odd ones speak well** of the system (that you would use it often, that it is easy) and the **even ones speak badly** (that it is complicated, that you would need help).
+
+The sum:
+
+1. For the **odd** ones, answer − 1.
+2. For the **even** ones, 5 − answer.
+3. Add everything up and multiply by **2.5**.
+
+| Statement | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Answer | 4 | 2 | 5 | 1 | 4 | 2 | 5 | 2 | 4 | 1 |
+| Points | 3 | 3 | 4 | 4 | 3 | 3 | 4 | 3 | 3 | 4 |
+
+They add up to 34, and 34 × 2.5 = **85**. You do the sum for each person and then the mean of them all. There is a calculator on the tools page.
+
+
+</Explica>
+
+<Explica concepto="leer-el-sus">
+
+
+It goes from 0 to 100, but it **is not a percentage**. The mean of hundreds of studies is **68**: a 68 is "like most", not a high pass. Above 80 you are among the best.
+
+The SUS says **how easy it seems**, not what has to be fixed. It is useful for comparing with the previous version or with another product.
+
+
+</Explica>
+
+## How far to trust it
+
+<Explica concepto="margen">
+
+
+If 4 out of 5 people manage it, will 80% of the city manage it? We do not know. With few people the **margin** is huge:
+
+| They manage it | Share | In the city, it is most likely between |
+|---|---|---|
+| 4 of 5 | 80% | 38% and 96% |
+| 16 of 20 | 80% | 58% and 92% |
+| 80 of 100 | 80% | 71% and 87% |
+| 320 of 400 | 80% | 76% and 84% |
+
+To halve the margin you need **about four times as many** people. And all this only holds if they are like those who will use it. Where these numbers come from is explained in [Statistics](https://computer-science-practice.github.io/estadistica/en/).
+
+
+</Explica>
+
+## Comparing two designs
+
+<Explica concepto="comparar-con-justicia">
+
+
+To compare two designs, **everything else has to be the same**: the same tasks, the same kind of people, the same device. There are two ways:
+
+| | Each person tries one | Each person tries both |
+|---|---|---|
+| For | They learn nothing from the other | Fewer people are needed |
+| Against | More people are needed | By the second they **have practised** |
+| Careful | Share them out **at random** | **Change the order**: half start with A and the other half with B |
+
+
+</Explica>
+
+<Explica concepto="diferencia-o-azar">
+
+
+If 7 out of 10 manage A and 8 out of 10 manage B, the difference is **one person**. With another twenty it could come out the other way round. Before saying "B is better" you ask: could it be **chance**? The smaller the difference, the more people are needed to see it.
+
+And even if it is not chance, you have to see whether it **matters**: saving half a second on something done once a year changes nothing; for [[calcular-un-flujo|Nieves]], with 200 appointments a day, it does.
+
+
+</Explica>
+
+<Explica concepto="prueba-a-b">
+
+
+In an **A/B test**, a product already in use shows one version to some people and another to the rest, **at random**, and you count what happens. Out of every 1000 people, 100 book on the website with A, and 130 with B.
+
+- **Only one thing** is changed; otherwise you do not know what caused it.
+- You decide beforehand **how many people** and **what is counted**, and do not stop on the day your favourite is winning.
+- It needs **many people**: with 10 and 13 out of 100, the same difference could be chance.
+- It says **which one**, not why.
+
+
+</Explica>
+
+<Explica concepto="experimentos-honestos">
+
+
+People who enter an A/B test **do not know it**. That is why some things are not tested: a version you believe does harm, [[patrones-enganosos|deceiving]] to see how much it sells, or leaving half the people without a service. A question that helps: would I mind if they found out tomorrow?
+
+
+</Explica>
+
+## Once it is in use
+
+<Explica concepto="seguir-midiendo">
+
+
+A running product is still watched with a few **indicators**: how many appointments started **are finished**, how many calls reach the desk, what people search for and do not find. **The minimum data** is collected, without names, and people are told.
+
+Each indicator should have **another one watching it**. If you only look at "fewer calls", hiding the phone number would be enough. With "fewer calls **and** more appointments booked", it would not.
+
+
+</Explica>
+
+<Explica concepto="numeros-sin-trampa">
+
+
+- **How many people** are behind each number, always.
+- "Twice as many errors" may mean **going from 1 to 2**.
+- The axis of a bar chart **starts at zero**.
+- What went wrong is reported too.
+- Next to each number, **an example**: "12 out of 20 manage it; Amparo stopped here".
+
+
+</Explica>
+
+## Practice
+
+- Time five people doing the same thing on their phones, such as setting an alarm. Work out the mean and the median and see which is more like what happened.
+- Find a news item that says "twice" or "50% more" and find out from how much to how much.

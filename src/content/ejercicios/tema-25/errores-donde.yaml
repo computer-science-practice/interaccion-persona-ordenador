@@ -1,0 +1,55 @@
+tipo: test
+dificultad: media
+conceptos:
+- contar-errores
+enunciado:
+  es: ¿Qué se hace primero con estos datos de 20 personas?
+  en: What do you do first with this data from 20 people?
+figura:
+  codigo:
+    es: 'Pantalla        Errores  Se dan cuenta
+
+      1. Motivo          2        2
+
+      2. Día y hora     14       13
+
+      3. Confirmar       6        0'
+    en: 'Screen          Errors   They notice
+
+      1. Reason          2        2
+
+      2. Day and time   14       13
+
+      3. Confirm         6        0'
+opciones:
+- texto:
+    es: Mirar la 1, por ser la primera
+    en: Look at 1, because it is first
+  porque:
+    es: Casi no falla.
+    en: It hardly fails.
+- texto:
+    es: Sumar los errores de las tres pantallas y dar solo el total
+    en: Add the errors of the three screens and give only the total
+  porque:
+    es: Se pierde dónde.
+    en: You lose where.
+- texto:
+    es: Mirar la 2 y ya está
+    en: Look at 2 and that's all
+  porque:
+    es: Molesta, pero lo arreglan solas.
+    en: Annoying, but they fix it alone.
+- texto:
+    es: 'Mirar la 3: nadie se entera de su error'
+    en: 'Look at 3: nobody notices their error'
+  correcta: true
+  porque:
+    es: Seis personas se van con algo mal.
+    en: Six people leave with something wrong.
+pistas:
+- es: Mira la última columna.
+  en: Look at the last column.
+explicacion:
+  es: La 2 va después. El [[contar-errores|error que no se ve]] es el más caro.
+  en: Screen 2 comes next. The [[contar-errores|unseen error]] is the costliest.

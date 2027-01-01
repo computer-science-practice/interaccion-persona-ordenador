@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- medir-o-encontrar
+enunciado:
+  es: ¿Qué no te dice la tasa de éxito?
+  en: What does the success rate not tell you?
+opciones:
+- texto:
+    es: Si se llega a la meta que se había puesto el equipo
+    en: Whether the goal the team had set is met
+  porque:
+    es: También lo dice.
+    en: It tells you that too.
+- texto:
+    es: Cuántas personas lo consiguen
+    en: How many people manage it
+  porque:
+    es: Es justo eso.
+    en: That is exactly it.
+- texto:
+    es: Si va mejor que el mes pasado
+    en: Whether it is better than last month
+  porque:
+    es: Se comparan las dos.
+    en: You compare the two.
+- texto:
+    es: Por qué fallan
+    en: Why they fail
+  correcta: true
+  porque:
+    es: Para eso hay que mirar.
+    en: For that you have to watch.
+pistas:
+- es: Piensa en un 60% a secas.
+  en: Think of a bare 60%.
+explicacion:
+  es: Primero el número y luego [[medir-o-encontrar|la prueba que explica]].
+  en: First the number and then [[medir-o-encontrar|the test that explains]].

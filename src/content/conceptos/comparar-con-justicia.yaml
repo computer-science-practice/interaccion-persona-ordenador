@@ -1,0 +1,6 @@
+nombre: { es: "Comparar con justicia", en: "Comparing fairly" }
+tipo: metodo
+definicion:
+  es: "Todo igual menos el diseño: al azar si cada persona prueba uno; cambiando el orden si prueba los dos."
+  en: "Everything the same except the design: at random if each person tries one; changing the order if they try both."
+relacionados: [prueba-a-b]

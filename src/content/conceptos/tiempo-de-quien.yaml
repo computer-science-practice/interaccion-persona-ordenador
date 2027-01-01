@@ -1,0 +1,6 @@
+nombre: { es: "De quién es el tiempo", en: "Whose time it is" }
+tipo: regla
+definicion:
+  es: "Se da el de quienes lo consiguieron, junto a la tasa de éxito."
+  en: "You give the time of those who achieved it, next to the success rate."
+relacionados: [tasa-de-exito]

@@ -1,0 +1,72 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- medir-o-encontrar
+- evaluacion-heuristica
+- prueba-con-usuarios
+enunciado:
+  es: Con tres semanas y poco dinero tienes que decir si la web del polideportivo ha mejorado tras el
+    rediseño, y qué falta. Combina expertos, usuarios y medidas, y explica el orden.
+  en: With three weeks and little money you have to say whether the sports centre's website has improved
+    after the redesign, and what is missing. Combine experts, users and measurements, and explain the
+    order.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 260
+criterios:
+- es: Usa cada método para lo que sirve
+  en: Uses each method for what it is good for
+- es: El orden tiene motivos
+  en: The order has reasons
+- es: Compara de verdad con la versión antigua
+  en: Really compares with the old version
+- es: Reconoce lo que no se sabrá
+  en: Acknowledges what will not be known
+ejemplo:
+  es: 'Semana 1, lo barato. Tres personas que sepan del tema repasan la web nueva por separado, media
+    jornada cada una, y juntamos las listas. Quitamos lo que no necesita a nadie para verse: textos que
+    no se leen, botones sin nombre, mensajes que no explican. No tiene sentido gastar vecinos en encontrar
+    eso.
+
+    Semana 2, entender. Cinco vecinos, uno de ellos con lector, intentan reservar una pista y apuntar
+    a un niño a natación. Miro, callo y apunto dónde se paran. Arreglamos lo grave el jueves y el viernes.
+
+    Semana 3, medir. La versión antigua sigue en un ordenador de la oficina, así que puedo comparar: 24
+    personas, doce con cada una, repartidas al azar, con las mismas dos tareas, en silencio y con reloj.
+    Cuento cuántas acaban solas, la mediana del tiempo y el SUS. La meta se firma el primer día: al menos
+    10 de 12 con la nueva.
+
+    Mido al final porque medir antes de arreglar me daría un número viejo; y miro a cinco antes que a
+    veinticuatro porque primero necesito saber por qué.
+
+    Lo que no sabré: con doce y doce, una diferencia de una o dos personas puede ser casualidad, y lo
+    diré así. Tampoco sabré si la gente vuelve: para eso dejo dos números puestos, reservas acabadas y
+    llamadas al mostrador, y los miro en tres meses.'
+  en: 'Week 1, the cheap part. Three people who know the subject go over the new website separately, half
+    a day each, and we join the lists. We remove what needs nobody to be seen: text that cannot be read,
+    buttons without a name, messages that do not explain. It makes no sense to spend residents on finding
+    that.
+
+    Week 2, understanding. Five residents, one of them with a reader, try to book a court and sign a child
+    up for swimming. I watch, keep quiet and note where they stop. We fix the serious things on Thursday
+    and Friday.
+
+    Week 3, measuring. The old version is still on a computer in the office, so I can compare: 24 people,
+    twelve with each, shared out at random, with the same two tasks, in silence and with a clock. I count
+    how many finish on their own, the median time and the SUS. The goal is signed on the first day: at
+    least 10 out of 12 with the new one.
+
+    I measure at the end because measuring before fixing would give me an old number; and I watch five
+    before twenty-four because first I need to know why.
+
+    What I will not know: with twelve and twelve, a difference of one or two people may be chance, and
+    I will say so. Nor will I know whether people come back: for that I leave two numbers in place, finished
+    bookings and calls to the desk, and look at them in three months.'
+pistas:
+- es: ¿Qué encuentra cada uno que los otros no ven?
+  en: What does each one find that the others miss?
+explicacion:
+  es: Expertos para limpiar, usuarios para entender, números para decidir.
+  en: Experts to clean up, users to understand, numbers to decide.

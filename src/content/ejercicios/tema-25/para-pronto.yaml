@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- prueba-a-b
+enunciado:
+  es: La prueba A/B iba a durar dos semanas. El martes va ganando B, que es la que le gusta al jefe, y
+    quiere pararla ya. ¿Qué le dices?
+  en: The A/B test was going to last two weeks. On Tuesday B, the boss's favourite, is winning, and they
+    want to stop now. What do you say?
+opciones:
+- texto:
+    es: 'Que tiene razón: ya ha ganado'
+    en: 'That they are right: it has won'
+  porque:
+    es: Aún no se sabe.
+    en: We do not know yet.
+- texto:
+    es: 'Que se espera lo acordado: los primeros días pueden ser casualidad'
+    en: 'We wait as agreed: the first days may be chance'
+  correcta: true
+  porque:
+    es: Si se para al ir ganando, siempre gana la favorita.
+    en: Stopping while ahead makes the favourite always win.
+- texto:
+    es: Que se alargue hasta que gane A, que es la que te gusta a ti
+    en: That it goes on until A, your favourite, wins
+  porque:
+    es: La misma trampa.
+    en: The same cheat.
+- texto:
+    es: Que se quite A y se siga solo con B
+    en: That A is removed and only B continues
+  porque:
+    es: No habría con qué comparar.
+    en: There would be nothing to compare with.
+pistas:
+- es: ¿Y si el miércoles va ganando A?
+  en: What if A is winning on Wednesday?
+explicacion:
+  es: Cuánto dura se decide [[prueba-a-b|antes]].
+  en: How long it lasts is decided [[prueba-a-b|beforehand]].

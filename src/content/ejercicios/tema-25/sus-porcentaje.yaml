@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- leer-el-sus
+enunciado:
+  es: ¿Verdadero o falso? Un SUS de 80 quiere decir que el 80% de las personas acabó la tarea.
+  en: True or false? A SUS of 80 means that 80% of the people finished the task.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué se pregunta en el SUS?
+  en: What does the SUS ask?
+explicacion:
+  es: Es una nota de lo fácil que [[leer-el-sus|parece]], de 0 a 100.
+  en: It is a score of how easy it [[leer-el-sus|seems]], from 0 to 100.

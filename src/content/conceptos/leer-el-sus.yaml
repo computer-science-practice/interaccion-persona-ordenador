@@ -1,0 +1,9 @@
+nombre: { es: "Leer el SUS", en: "Reading the SUS" }
+tipo: regla
+definicion:
+  es: "De 0 a 100, pero no es un porcentaje: la media está en 68."
+  en: "From 0 to 100, but not a percentage: the mean is 68."
+relacionados: [cuestionario-sus]
+errores:
+  - es: "Creer que un 60 es un aprobado."
+    en: "Believing that 60 is a pass."

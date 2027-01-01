@@ -1,0 +1,6 @@
+nombre: { es: "Qué medir", en: "What to measure" }
+tipo: ley
+definicion:
+  es: "Eficacia (lo consiguen), eficiencia (cuánto tardan) y satisfacción (qué nota le ponen)."
+  en: "Effectiveness (they achieve it), efficiency (how long they take) and satisfaction (what score they give)."
+relacionados: [eficacia-eficiencia-satisfaccion]

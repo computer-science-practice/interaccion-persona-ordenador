@@ -1,0 +1,27 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- comparar-con-justicia
+- antes-de-medir
+enunciado:
+  es: Ordena una comparación entre dos diseños con 40 personas que solo prueban uno.
+  en: Put a comparison between two designs in order, with 40 people who each try only one.
+pasos:
+- es: Decidir qué se mide y qué diferencia importaría
+  en: Decide what is measured and what difference would matter
+- es: Buscar 40 personas parecidas a las que lo usarán
+  en: Find 40 people like those who will use it
+- es: 'Repartirlas al azar: 20 a cada diseño'
+  en: 'Share them out at random: 20 to each design'
+- es: Dar a todas la misma tarea, en silencio y con reloj
+  en: Give them all the same task, in silence and with a clock
+- es: Mirar si la diferencia podría ser casualidad
+  en: See whether the difference could be chance
+- es: Decidir
+  en: Decide
+pistas:
+- es: El azar va antes de la tarea; la casualidad, después.
+  en: Randomness comes before the task; chance, afterwards.
+explicacion:
+  es: Lo que importa se fija [[antes-de-medir|antes de ver nada]].
+  en: What matters is set [[antes-de-medir|before seeing anything]].

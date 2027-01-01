@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- comparar-con-justicia
+enunciado:
+  es: ¿Qué comparación es justa?
+  en: Which comparison is fair?
+grupos:
+- id: ju
+  nombre:
+    es: Justa
+    en: Fair
+- id: 'no'
+  nombre:
+    es: No es justa
+    en: Not fair
+elementos:
+- texto:
+    es: Todo el mundo prueba A y después B
+    en: Everyone tries A and then B
+  grupo: 'no'
+  porque:
+    es: En B ya han practicado.
+    en: By B they have practised.
+- texto:
+    es: A lo prueban estudiantes, y B, jubilados
+    en: A is tried by students, and B by pensioners
+  grupo: 'no'
+  porque:
+    es: Cambian las personas.
+    en: The people change.
+- texto:
+    es: A, en móvil; B, en ordenador
+    en: A on a phone; B on a computer
+  grupo: 'no'
+  porque:
+    es: Cambia el aparato.
+    en: The device changes.
+- texto:
+    es: A y B, repartidos al azar entre 60 pacientes
+    en: A and B, shared at random among 60 patients
+  grupo: ju
+  porque:
+    es: Solo cambia el diseño.
+    en: Only the design changes.
+- texto:
+    es: Todos prueban los dos, y la mitad empieza por B
+    en: Everyone tries both, and half start with B
+  grupo: ju
+  porque:
+    es: El orden se compensa.
+    en: The order evens out.
+pistas:
+- es: ¿Hay algo más que cambie, aparte del diseño?
+  en: Does anything else change, apart from the design?
+explicacion:
+  es: '[[comparar-con-justicia|Todo igual]] menos lo que se compara.'
+  en: '[[comparar-con-justicia|Everything the same]] except what is being compared.'

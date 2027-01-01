@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- seguir-midiendo
+enunciado:
+  es: Un buscador de trabajo mide "tiempo en la aplicación" y celebra que ha subido de 5 a 12 minutos.
+    ¿Qué puede estar pasando?
+  en: A job search app measures "time in the app" and celebrates that it has gone from 5 to 12 minutes.
+    What may be happening?
+opciones:
+- texto:
+    es: Que gusta más, seguro
+    en: That people surely like it more
+  porque:
+    es: Puede ser, pero el número no lo dice.
+    en: Maybe, but the number does not say so.
+- texto:
+    es: Que los minutos están mal contados
+    en: That the minutes are miscounted
+  porque:
+    es: No hay motivo para creerlo.
+    en: No reason to believe so.
+- texto:
+    es: 'Nada: entre 5 y 12 minutos la diferencia es demasiado pequeña'
+    en: 'Nothing: between 5 and 12 minutes the difference is too small'
+  porque:
+    es: Es más del doble.
+    en: It is more than double.
+- texto:
+    es: Que ahora cuesta más encontrar lo que se busca
+    en: That it is now harder to find what you are looking for
+  correcta: true
+  porque:
+    es: Más tiempo puede ser más trabajo.
+    en: More time may mean more effort.
+pistas:
+- es: ¿Para qué entra alguien ahí?
+  en: Why does someone go there?
+explicacion:
+  es: 'Hace falta [[seguir-midiendo|otro número]]: cuántas personas envían una solicitud.'
+  en: 'You need [[seguir-midiendo|another number]]: how many people send an application.'

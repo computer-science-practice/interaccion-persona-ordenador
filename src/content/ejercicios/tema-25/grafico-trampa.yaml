@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- numeros-sin-trampa
+enunciado:
+  es: Un gráfico de barras tiene el eje entre 70 y 76. ¿Qué pasa?
+  en: A bar chart has its axis between 70 and 76. What happens?
+opciones:
+- texto:
+    es: Los números están mal
+    en: The numbers are wrong
+  porque:
+    es: Están bien, pero engañan.
+    en: They are right, but misleading.
+- texto:
+    es: Una diferencia pequeña parece enorme
+    en: A small difference looks huge
+  correcta: true
+  porque:
+    es: 72 y 75 parecen muy distintos.
+    en: 72 and 75 look very different.
+- texto:
+    es: Que las barras no se pueden usar para comparar porcentajes
+    en: That bars cannot be used to compare percentages
+  porque:
+    es: Sí se pueden.
+    en: They can.
+- texto:
+    es: Nada, así se ve mejor
+    en: Nothing, it is easier to see
+  porque:
+    es: Se ve lo que no es.
+    en: You see what is not there.
+pistas:
+- es: Compara la altura con el número.
+  en: Compare the height with the number.
+explicacion:
+  es: Las barras [[numeros-sin-trampa|empiezan en cero]].
+  en: Bars [[numeros-sin-trampa|start at zero]].

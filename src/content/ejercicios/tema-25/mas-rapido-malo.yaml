@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tiempo-de-quien
+- que-medida
+enunciado:
+  es: Una web de préstamos celebra que aceptar las condiciones ha pasado de 90 a 7 segundos. ¿Es una mejora?
+  en: A loans website celebrates that accepting the terms has gone from 90 to 7 seconds. Is it an improvement?
+opciones:
+- texto:
+    es: No se puede saber sin conocer la mediana de las dos versiones
+    en: It cannot be known without the median of both versions
+  porque:
+    es: El problema no es la cuenta.
+    en: The sum is not the problem.
+- texto:
+    es: Sí, si además la pantalla es más bonita
+    en: Yes, if the screen is nicer too
+  porque:
+    es: No cambia nada.
+    en: It changes nothing.
+- texto:
+    es: 'Seguramente no: en 7 segundos nadie ha leído lo que firma'
+    en: 'Probably not: in 7 seconds nobody has read what they are signing'
+  correcta: true
+  porque:
+    es: Aquí la meta es entender.
+    en: Here the goal is to understand.
+- texto:
+    es: 'Sí: menos tiempo es siempre mejor'
+    en: 'Yes: less time is always better'
+  porque:
+    es: Depende de la tarea.
+    en: It depends on the task.
+pistas:
+- es: ¿Qué tendría que pasar en esa pantalla?
+  en: What should happen on that screen?
+explicacion:
+  es: 'Se mediría [[tiempo-de-quien|otra cosa]]: cuántas saben decir cuánto van a pagar.'
+  en: 'You would measure [[tiempo-de-quien|something else]]: how many can say how much they will pay.'

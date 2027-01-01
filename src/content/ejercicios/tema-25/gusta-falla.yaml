@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- que-medida
+- leer-el-sus
+enunciado:
+  es: Una aplicación saca un SUS de 84, pero 9 de 20 personas no acaban la tarea y se van sin saberlo.
+    ¿Cómo se explica?
+  en: An app scores 84 on the SUS, but 9 of 20 people do not finish the task and leave without knowing.
+    How is that explained?
+opciones:
+- texto:
+    es: Las nueve personas contestaron al azar para acabar antes
+    en: The nine people answered at random to finish sooner
+  porque:
+    es: No hay motivo para pensarlo.
+    en: There is no reason to think so.
+- texto:
+    es: 84 es una nota baja
+    en: 84 is a low score
+  porque:
+    es: Es de las altas.
+    en: It is among the high ones.
+- texto:
+    es: El SUS está mal calculado
+    en: The SUS was worked out wrongly
+  porque:
+    es: No tiene por qué.
+    en: Not necessarily.
+- texto:
+    es: Creen que lo han hecho bien, y por eso les parece fácil
+    en: They think they did it right, so it seems easy to them
+  correcta: true
+  porque:
+    es: El SUS pregunta qué les parece.
+    en: The SUS asks how it seems to them.
+pistas:
+- es: ¿Qué saben ellas cuando contestan?
+  en: What do they know when they answer?
+explicacion:
+  es: Por eso se mira [[que-medida|más de una cosa]].
+  en: That is why you look at [[que-medida|more than one thing]].

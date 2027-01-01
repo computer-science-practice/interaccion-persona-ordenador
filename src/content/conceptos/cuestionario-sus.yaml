@@ -1,0 +1,7 @@
+nombre: { es: "Cuestionario SUS", en: "SUS questionnaire" }
+tipo: metodo
+definicion:
+  es: "Diez frases de 1 a 5. Impares: respuesta − 1. Pares: 5 − respuesta. Suma × 2,5."
+  en: "Ten statements from 1 to 5. Odd: answer − 1. Even: 5 − answer. Sum × 2.5."
+alias: { es: ["SUS", "System Usability Scale"], en: ["SUS", "System Usability Scale"] }
+relacionados: [encuesta]

@@ -1,0 +1,18 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- cuestionario-sus
+enunciado:
+  es: Cuatro personas dan al SUS 80, 65, 95 y 60. ¿Cuál es el SUS del producto? Escribe solo el número.
+  en: Four people give the SUS 80, 65, 95 and 60. What is the product's SUS? Write only the number.
+respuestas:
+  es:
+  - '75'
+  en:
+  - '75'
+pistas:
+- es: Aquí se hace la media.
+  en: Here you take the mean.
+explicacion:
+  es: 300 ÷ 4 = 75, [[leer-el-sus|por encima de la media]] de 68.
+  en: 300 ÷ 4 = 75, [[leer-el-sus|above the mean]] of 68.

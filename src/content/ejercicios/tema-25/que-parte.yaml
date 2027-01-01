@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- que-medida
+enunciado:
+  es: ¿Qué parte de la usabilidad mide cada cosa?
+  en: Which part of usability does each thing measure?
+grupos:
+- id: ef
+  nombre:
+    es: Eficacia
+    en: Effectiveness
+- id: ei
+  nombre:
+    es: Eficiencia
+    en: Efficiency
+- id: sa
+  nombre:
+    es: Satisfacción
+    en: Satisfaction
+elementos:
+- texto:
+    es: Cuántos segundos tardan
+    en: How many seconds they take
+  grupo: ei
+  porque:
+    es: Cuesta poco o mucho.
+    en: It costs little or much.
+- texto:
+    es: Cuántos errores cometen
+    en: How many errors they make
+  grupo: ef
+  porque:
+    es: Si sale bien.
+    en: Whether it comes out right.
+- texto:
+    es: La nota de un cuestionario
+    en: The score of a questionnaire
+  grupo: sa
+  porque:
+    es: Qué opinan.
+    en: What they think.
+- texto:
+    es: Cuántas personas acaban la tarea
+    en: How many people finish the task
+  grupo: ef
+  porque:
+    es: Lo consiguen o no.
+    en: They achieve it or not.
+- texto:
+    es: Cuántos pasos dan
+    en: How many steps they take
+  grupo: ei
+  porque:
+    es: Esfuerzo.
+    en: Effort.
+pistas:
+- es: ¿Lo logran, les cuesta o les gusta?
+  en: Do they manage, is it an effort, or do they like it?
+explicacion:
+  es: Se miran [[que-medida|las tres]].
+  en: '[[que-medida|All three]] are looked at.'

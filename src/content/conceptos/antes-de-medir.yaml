@@ -1,0 +1,6 @@
+nombre: { es: "La meta, antes", en: "The goal beforehand" }
+tipo: regla
+definicion:
+  es: "Se escribe cómo va ahora y a qué se quiere llegar antes de ver el resultado."
+  en: "You write how it is now and where you want to get to before seeing the result."
+relacionados: [plan-de-prueba]

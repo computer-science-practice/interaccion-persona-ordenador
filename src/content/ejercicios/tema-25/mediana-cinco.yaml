@@ -1,0 +1,19 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- tiempo-y-mediana
+enunciado:
+  es: 'Tiempos de cinco personas, en segundos: 12, 48, 15, 95, 18. ¿Cuál es la mediana? Escribe solo el
+    número.'
+  en: 'Times for five people, in seconds: 12, 48, 15, 95, 18. What is the median? Write only the number.'
+respuestas:
+  es:
+  - '18'
+  en:
+  - '18'
+pistas:
+- es: Ordénalos primero.
+  en: Sort them first.
+explicacion:
+  es: 12, 15, **18**, 48, 95. La media daría 37,6, y [[tiempo-y-mediana|nadie tardó eso]].
+  en: 12, 15, **18**, 48, 95. The mean would be 37.6, and [[tiempo-y-mediana|nobody took that]].

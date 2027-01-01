@@ -1,0 +1,81 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- numeros-sin-trampa
+- tiempo-y-mediana
+- leer-el-sus
+enunciado:
+  es: Resumen de una prueba con 5 personas. Señala las tres frases que engañan.
+  en: Summary of a test with 5 people. Mark the three sentences that mislead.
+pantalla:
+  tipo: pantalla
+  aparato: ordenador
+  nombre: Resultados de la prueba|Test results
+  fallos: true
+  partes:
+  - tipo: texto
+    id: exi
+    texto: 4 de 5 consiguen pedir la cita sin ayuda|4 of 5 manage to book without help
+  - tipo: texto
+    id: ciu
+    texto: El 80% de la ciudad sabrá pedir cita|80% of the city will know how to book
+  - tipo: texto
+    id: tie
+    texto: 'Tiempos de quienes acaban: 20, 24, 30 y 210 s|Times of those who finish: 20, 24, 30 and 210
+      s'
+  - tipo: texto
+    id: med
+    texto: Lo normal es tardar 71 s, la media|The usual time is 71 s, the mean
+  - tipo: texto
+    id: sus
+    texto: 'SUS de 72: un 72% está satisfecho|SUS of 72: 72% are satisfied'
+  - tipo: texto
+    id: par
+    texto: Las dos que dudan se paran en Gestionar|The two who hesitate stop at Manage
+problemas:
+- id: muchas
+  texto:
+    es: Habla de toda la gente con muy pocas personas
+    en: It speaks for everyone with very few people
+- id: media
+  texto:
+    es: La media no representa a nadie
+    en: The mean represents nobody
+- id: porcentaje
+  texto:
+    es: Trata una nota como un porcentaje
+    en: It treats a score as a percentage
+elementos:
+- id: ciu
+  problema: muchas
+  porque:
+    es: Con 4 de 5, entre 38% y 96%.
+    en: With 4 of 5, between 38% and 96%.
+- id: med
+  problema: media
+  porque:
+    es: La mediana es 27 s.
+    en: The median is 27 s.
+- id: sus
+  problema: porcentaje
+  porque:
+    es: Es una nota de 0 a 100, con la media en 68.
+    en: It is a score from 0 to 100, with the mean at 68.
+- id: exi
+  porque:
+    es: Dice lo que pasó.
+    en: It says what happened.
+- id: tie
+  porque:
+    es: Los cuatro datos, sin esconder el de 210.
+    en: All four values, without hiding the 210.
+- id: par
+  porque:
+    es: Un hecho y un lugar.
+    en: A fact and a place.
+pistas:
+- es: Busca lo que se ha deducido de más.
+  en: Look for what has been over-inferred.
+explicacion:
+  es: (24 + 30) ÷ 2 = 27. Los hechos están bien; fallan [[numeros-sin-trampa|las conclusiones]].
+  en: (24 + 30) ÷ 2 = 27. The facts are fine; [[numeros-sin-trampa|the conclusions]] are not.

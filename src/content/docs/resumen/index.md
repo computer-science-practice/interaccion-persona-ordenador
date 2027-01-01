@@ -49,4 +49,4 @@ Versión condensada de cada tema, pensada para repasar.
 
 23. [Evaluar con expertos](tema-23/)
 24. [Pruebas con usuarios](tema-24/)
-25. Medir y comparar
+25. [Medir y comparar](tema-25/)

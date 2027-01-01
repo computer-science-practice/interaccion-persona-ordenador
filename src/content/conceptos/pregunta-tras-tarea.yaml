@@ -1,0 +1,7 @@
+nombre: { es: "La pregunta tras cada tarea", en: "The question after each task" }
+tipo: metodo
+definicion:
+  es: "Una sola, de muy difícil a muy fácil, de 1 a 7, nada más acabar."
+  en: "Just one, from very difficult to very easy, from 1 to 7, as soon as they finish."
+alias: { es: ["SEQ"], en: ["SEQ"] }
+relacionados: [escalas]

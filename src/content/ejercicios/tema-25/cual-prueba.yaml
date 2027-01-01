@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- medir-o-encontrar
+enunciado:
+  es: ¿Hay que encontrar problemas o medir?
+  en: Is it about finding problems or measuring?
+grupos:
+- id: en
+  nombre:
+    es: Encontrar problemas
+    en: Finding problems
+- id: me
+  nombre:
+    es: Medir
+    en: Measuring
+elementos:
+- texto:
+    es: Decidir entre dos menús ya acabados
+    en: Deciding between two finished menus
+  grupo: me
+  porque:
+    es: Cuál va mejor.
+    en: Which does better.
+- texto:
+    es: Probar un boceto de papel
+    en: Testing a paper sketch
+  grupo: en
+  porque:
+    es: Aún va a cambiar mucho.
+    en: It will still change a lot.
+- texto:
+    es: Saber si la versión nueva cumple "18 de 20 sin ayuda"
+    en: Finding out whether the new version meets "18 of 20 without help"
+  grupo: me
+  porque:
+    es: Un número frente a otro.
+    en: One number against another.
+- texto:
+    es: Contarle a la directora cuánto se ha mejorado
+    en: Telling the director how much it has improved
+  grupo: me
+  porque:
+    es: Cuánto.
+    en: How much.
+- texto:
+    es: Entender por qué se abandona en la segunda pantalla
+    en: Understanding why people give up on the second screen
+  grupo: en
+  porque:
+    es: Por qué.
+    en: Why.
+pistas:
+- es: ¿La pregunta es "por qué" o "cuánto"?
+  en: Is the question "why" or "how much"?
+explicacion:
+  es: Piden [[medir-o-encontrar|personas y maneras distintas]].
+  en: They call for [[medir-o-encontrar|different people and ways]].

@@ -1,0 +1,56 @@
+tipo: test
+dificultad: alta
+conceptos:
+- que-medida
+- tiempo-de-quien
+enunciado:
+  es: ¿Qué diseño es mejor para pedir una cita médica?
+  en: Which design is better for booking a medical appointment?
+figura:
+  codigo:
+    es: '                            A       B
+
+      Lo consiguen sin ayuda    12/20   19/20
+
+      Mediana de quien acaba     28 s    41 s
+
+      Nota media (de 1 a 7)      6,1     5,6'
+    en: '                            A       B
+
+      Manage without help       12/20   19/20
+
+      Median of those finishing  28 s    41 s
+
+      Mean score (1 to 7)        6.1     5.6'
+opciones:
+- texto:
+    es: Ninguno, porque las tres medidas no dicen lo mismo
+    en: Neither, because the three measures do not agree
+  porque:
+    es: Se puede decidir según para qué es.
+    en: You can decide depending on what it is for.
+- texto:
+    es: 'A: gusta más, y eso es lo que cuenta'
+    en: 'A: it is better liked, and that is what counts'
+  porque:
+    es: Gusta a quienes pudieron.
+    en: Those who managed liked it.
+- texto:
+    es: 'B: con A, ocho de veinte se quedan sin cita'
+    en: 'B: with A, eight out of twenty get no appointment'
+  correcta: true
+  porque:
+    es: Trece segundos no compensan eso.
+    en: Thirteen seconds do not make up for that.
+- texto:
+    es: 'A: gana en dos de las tres medidas'
+    en: 'A: it wins on two of the three measures'
+  porque:
+    es: No todas pesan lo mismo.
+    en: They do not all weigh the same.
+pistas:
+- es: ¿Qué pasa si no se consigue?
+  en: What happens if they do not manage it?
+explicacion:
+  es: 'Las [[que-medida|tres medidas]] no se suman: se pesan.'
+  en: 'The [[que-medida|three measures]] are not added up: they are weighed.'

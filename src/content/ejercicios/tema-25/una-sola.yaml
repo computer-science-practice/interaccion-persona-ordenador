@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- prueba-a-b
+enunciado:
+  es: En una prueba A/B, ¿cuántas cosas cambian entre las dos versiones?
+  en: In an A/B test, how many things change between the two versions?
+opciones:
+- texto:
+    es: Todas las que se pueda
+    en: As many as possible
+  porque:
+    es: No se sabría cuál ha influido.
+    en: You would not know which one mattered.
+- texto:
+    es: Una
+    en: One
+  correcta: true
+  porque:
+    es: Así se sabe a qué se debe.
+    en: That way you know what caused it.
+- texto:
+    es: Ninguna
+    en: None
+  porque:
+    es: No habría nada que comparar.
+    en: There would be nothing to compare.
+- texto:
+    es: Cinco, una por cada persona que hará la prueba
+    en: Five, one for each person taking the test
+  porque:
+    es: No tiene que ver.
+    en: Unrelated.
+pistas:
+- es: Si cambias el color y el texto, ¿cuál ha sido?
+  en: If you change the colour and the text, which one was it?
+explicacion:
+  es: Y la gente se reparte [[prueba-a-b|al azar]].
+  en: And people are shared out [[prueba-a-b|at random]].

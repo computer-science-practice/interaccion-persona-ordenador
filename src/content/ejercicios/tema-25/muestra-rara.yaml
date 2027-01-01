@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- margen
+- a-quien-llamar
+enunciado:
+  es: 'La web pregunta "¿Le ha resultado fácil?" y contestan 3000 personas: el 94% dice que sí. La pregunta
+    sale solo al acabar la compra. ¿Por qué no vale para saber si la web es fácil?'
+  en: 'The website asks "Was it easy?" and 3000 people answer: 94% say yes. The question appears only
+    after finishing the purchase. Why does it not tell you whether the website is easy?'
+opciones:
+- texto:
+    es: Porque quien se rindió no llegó a la pregunta
+    en: Because those who gave up never reached the question
+  correcta: true
+  porque:
+    es: Faltan justo los que fallaron.
+    en: The very ones who failed are missing.
+- texto:
+    es: Porque 3000 son pocas
+    en: Because 3000 is too few
+  porque:
+    es: Son muchísimas.
+    en: It is a great many.
+- texto:
+    es: Porque un 94% no es posible
+    en: Because 94% is impossible
+  porque:
+    es: Sí lo es.
+    en: It is possible.
+- texto:
+    es: Porque las preguntas de sí o no están prohibidas en una encuesta
+    en: Because yes-or-no questions are forbidden in a survey
+  porque:
+    es: No lo están.
+    en: They are not.
+pistas:
+- es: ¿Quién no ha podido contestar?
+  en: Who could not answer?
+explicacion:
+  es: Más gente no arregla una [[margen|muestra que no se parece]].
+  en: More people do not fix a [[margen|sample that is not alike]].

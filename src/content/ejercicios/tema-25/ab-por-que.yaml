@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- prueba-a-b
+- medir-o-encontrar
+enunciado:
+  es: En una prueba A/B con 40.000 personas, la ficha con foto vende menos que la ficha sin foto. Nadie
+    lo entiende. ¿Qué se hace?
+  en: In an A/B test with 40,000 people, the page with a photo sells less than the one without. Nobody
+    understands it. What do you do?
+opciones:
+- texto:
+    es: Repetir la misma prueba con 80.000
+    en: Repeat the same test with 80,000
+  porque:
+    es: Diría lo mismo, sin el porqué.
+    en: It would say the same, without the why.
+- texto:
+    es: Mirar a cinco personas usando la versión con foto
+    en: Watch five people using the version with a photo
+  correcta: true
+  porque:
+    es: Puede que la foto empuje el botón fuera de la pantalla.
+    en: Perhaps the photo pushes the button off the screen.
+- texto:
+    es: 'Poner la foto igualmente: tiene que ser mejor'
+    en: 'Put the photo anyway: it must be better'
+  porque:
+    es: Los datos dicen otra cosa.
+    en: The data says otherwise.
+- texto:
+    es: Concluir que a la gente no le gustan las fotos en ninguna tienda
+    en: Conclude that people do not like photos in any shop
+  porque:
+    es: Es ir demasiado lejos.
+    en: That goes too far.
+pistas:
+- es: La A/B dice cuál. ¿Quién dice por qué?
+  en: A/B says which. Who says why?
+explicacion:
+  es: Los números y [[medir-o-encontrar|la mirada]] se completan.
+  en: Numbers and [[medir-o-encontrar|watching]] complete each other.

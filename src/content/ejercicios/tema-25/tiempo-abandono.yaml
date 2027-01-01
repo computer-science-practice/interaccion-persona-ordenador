@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- tiempo-de-quien
+enunciado:
+  es: 'Con el diseño A lo consiguen 5 de 20, y quien abandona lo hace a los 8 segundos. El informe dice:
+    "En A se tarda poquísimo". ¿Qué falla?'
+  en: 'With design A, 5 of 20 manage it, and those who give up do so after 8 seconds. The report says:
+    "A takes very little time". What is wrong?'
+opciones:
+- texto:
+    es: Que el tiempo se tiene que dar siempre en minutos
+    en: That time must always be given in minutes
+  porque:
+    es: La unidad no importa.
+    en: The unit does not matter.
+- texto:
+    es: Que 20 personas son demasiadas
+    en: That 20 people are too many
+  porque:
+    es: Están bien.
+    en: They are fine.
+- texto:
+    es: Cuenta como rápido a quien se rindió
+    en: It counts those who gave up as fast
+  correcta: true
+  porque:
+    es: Hay que dar el tiempo de quienes acabaron y la tasa de éxito.
+    en: You must give the time of those who finished and the success rate.
+- texto:
+    es: 'Nada: menos tiempo es mejor'
+    en: 'Nothing: less time is better'
+  porque:
+    es: No si no lo consiguen.
+    en: Not if they do not manage it.
+pistas:
+- es: ¿Quiénes son los de los 8 segundos?
+  en: Who are the 8-second ones?
+explicacion:
+  es: El tiempo va siempre [[tiempo-de-quien|con la tasa de éxito]].
+  en: Time always goes [[tiempo-de-quien|with the success rate]].

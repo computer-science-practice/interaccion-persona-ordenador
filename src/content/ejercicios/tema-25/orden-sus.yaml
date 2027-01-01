@@ -1,0 +1,22 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- cuestionario-sus
+enunciado:
+  es: Ordena la cuenta del SUS de una persona.
+  en: Put the SUS sum for one person in order.
+pasos:
+- es: Mirar si cada frase es impar o par
+  en: See whether each statement is odd or even
+- es: 'Impares: respuesta − 1; pares: 5 − respuesta'
+  en: 'Odd: answer − 1; even: 5 − answer'
+- es: Sumar los diez puntos
+  en: Add up the ten points
+- es: Multiplicar por 2,5
+  en: Multiply by 2.5
+pistas:
+- es: El 2,5 va al final.
+  en: The 2.5 goes last.
+explicacion:
+  es: Y luego, [[cuestionario-sus|la media]] de todas las personas.
+  en: And then, [[cuestionario-sus|the mean]] of everyone.

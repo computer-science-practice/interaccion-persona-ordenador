@@ -1,0 +1,26 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- tasa-de-exito
+enunciado:
+  es: De 24 personas, 14 lo consiguen solas, 4 con una pista y 6 no lo consiguen. Otro equipo apunta "18
+    de 24". ¿Cuál es la tasa de éxito sin ayuda, en tanto por ciento y redondeada a entero? Escribe solo
+    el número.
+  en: Out of 24 people, 14 manage on their own, 4 with a hint and 6 do not. Another team writes "18 of
+    24". What is the success rate without help, as a percentage rounded to a whole number? Write only
+    the number.
+respuestas:
+  es:
+  - '58'
+  - 58%
+  - 58 %
+  en:
+  - '58'
+  - 58%
+  - 58 %
+pistas:
+- es: 14 ÷ 24.
+  en: 14 ÷ 24.
+explicacion:
+  es: 58,3, y no 75. En casa no habrá [[tasa-de-exito|nadie que dé la pista]].
+  en: 58.3, not 75. At home there will be [[tasa-de-exito|nobody to give the hint]].

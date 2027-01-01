@@ -49,4 +49,4 @@ A condensed version of each topic, for revision.
 
 23. [Evaluating with experts](tema-23/)
 24. [User testing](tema-24/)
-25. Measuring and comparing
+25. [Measuring and comparing](tema-25/)

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- seguir-midiendo
+enunciado:
+  es: ¿Para qué se pone un indicador que vigile a otro?
+  en: Why do you set one indicator to watch another?
+opciones:
+- texto:
+    es: Para saber qué persona del equipo ha tenido la culpa
+    en: To know which person on the team was to blame
+  porque:
+    es: No se trata de eso.
+    en: That is not the point.
+- texto:
+    es: Para tener más gráficos
+    en: To have more charts
+  porque:
+    es: No hace falta.
+    en: No need.
+- texto:
+    es: Por si el primero se pierde
+    en: In case the first one gets lost
+  porque:
+    es: No es una copia.
+    en: It is not a copy.
+- texto:
+    es: Para que no se mejore uno estropeando lo demás
+    en: So that one is not improved by spoiling the rest
+  correcta: true
+  porque:
+    es: Menos llamadas… escondiendo el teléfono.
+    en: Fewer calls… by hiding the phone number.
+pistas:
+- es: ¿Cómo bajarías las llamadas haciendo trampas?
+  en: How would you cut calls by cheating?
+explicacion:
+  es: '[[seguir-midiendo|Dos números]] son más difíciles de engañar que uno.'
+  en: '[[seguir-midiendo|Two numbers]] are harder to fool than one.'

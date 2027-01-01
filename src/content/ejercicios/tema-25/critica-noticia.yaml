@@ -1,0 +1,57 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- numeros-sin-trampa
+- margen
+enunciado:
+  es: 'Una empresa anuncia: "El 90% de los usuarios prefiere nuestra nueva aplicación, que es un 50% más
+    rápida". Al final pone: "encuesta a 10 empleados". Explica qué falla y qué pedirías.'
+  en: 'A company announces: "90% of users prefer our new app, which is 50% faster". At the bottom it says:
+    "survey of 10 employees". Explain what is wrong and what you would ask for.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 170
+criterios:
+- es: Ve que son pocas personas y de la casa
+  en: Sees that they are few and insiders
+- es: Ve que "más rápida" no dice en qué
+  en: Sees that "faster" does not say at what
+- es: Distingue preferir de conseguir
+  en: Distinguishes preferring from achieving
+- es: Pide datos concretos
+  en: Asks for specific data
+ejemplo:
+  es: '"El 90% de los usuarios" son nueve personas que trabajan en la empresa. Son pocas, no se parecen
+    a los clientes y cuesta decir a tu jefa que lo suyo no te gusta. Lo honrado habría sido "9 de 10 empleados".
+
+    "Un 50% más rápida", ¿en qué? Puede ser que la primera pantalla se abra en 1 segundo en vez de en
+    2, y que comprar cueste lo mismo que antes.
+
+    Además, preferir no es conseguir. A mucha gente le gusta algo nuevo y bonito y luego no encuentra
+    el botón.
+
+    Pediría: cuántas personas de fuera lo han probado y cómo se eligieron; qué tarea hicieron; cuántas
+    la acabaron con la antigua y cuántas con la nueva; la mediana del tiempo en las dos; y qué orden siguieron.
+    Con 20 clientes y esos datos me fiaría bastante más que con este anuncio.'
+  en: '"90% of users" are nine people who work at the company. They are few, they are not like the customers,
+    and it is hard to tell your boss you do not like her product. The honest thing would have been "9
+    out of 10 employees".
+
+    "50% faster" at what? It may be that the first screen opens in 1 second instead of 2, and that buying
+    takes as long as before.
+
+    Besides, preferring is not achieving. Many people like something new and pretty and then cannot find
+    the button.
+
+    I would ask: how many people from outside have tried it and how they were chosen; what task they did;
+    how many finished it with the old one and how many with the new one; the median time for both; and
+    in what order they used them. With 20 customers and those things I would trust it far more than this
+    advert.'
+pistas:
+- es: ¿Quién contesta, a qué y cuántos son?
+  en: Who answers, what, and how many are they?
+explicacion:
+  es: Traduce cada porcentaje a personas.
+  en: It turns each percentage into people.

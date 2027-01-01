@@ -1,0 +1,6 @@
+nombre: { es: "Números sin trampa", en: "Honest numbers" }
+tipo: regla
+definicion:
+  es: "Di cuántas personas hay detrás, de cuánto a cuánto y qué salió mal."
+  en: "Say how many people are behind them, from how much to how much and what went wrong."
+relacionados: [informe-de-expertos]

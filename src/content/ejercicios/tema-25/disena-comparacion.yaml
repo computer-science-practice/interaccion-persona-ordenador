@@ -1,0 +1,61 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- comparar-con-justicia
+- medir-o-encontrar
+enunciado:
+  es: 'Hay dos maneras de elegir la hora: una lista y un calendario. Diseña una comparación con 24 personas.'
+  en: 'There are two ways of choosing the time: a list and a calendar. Design a comparison with 24 people.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 80
+  max: 180
+criterios:
+- es: Decide si prueban una o las dos, y por qué
+  en: Decides whether they try one or both, and why
+- es: Resuelve el orden o el reparto
+  en: Solves the order or the allocation
+- es: Dice qué mide y qué diferencia importaría
+  en: Says what it measures and what difference would matter
+- es: Cuida que lo demás sea igual
+  en: Keeps everything else the same
+ejemplo:
+  es: 'Cada persona prueba las dos, porque con 24 no me llega para hacer dos grupos grandes. Doce empiezan
+    por la lista y doce por el calendario, y quién empieza por cuál se decide al azar, con papelitos.
+
+    Para que no repitan la misma cita de memoria, hay dos tareas parecidas: "el jueves, después de las
+    cinco" y "el lunes, antes de ir a trabajar". También se cruzan con el diseño, para que ninguna vaya
+    siempre con el mismo.
+
+    El mismo móvil, la misma sala y los mismos huecos libres. En silencio, con reloj y sin pensar en voz
+    alta. Al menos ocho tienen más de 65 años.
+
+    Mido si eligen la hora pedida, la mediana del tiempo y, al acabar cada una, lo fácil que les ha parecido
+    de 1 a 7.
+
+    Lo escribo antes: lo que más pesa es acertar la hora. Si una tiene tres o más aciertos de ventaja,
+    esa. Si no, no diré que una es mejor: nos quedamos con la que mejor va con lector de pantalla.'
+  en: 'Each person tries both, because with 24 I do not have enough for two large groups. Twelve start
+    with the list and twelve with the calendar, and who starts with which is decided at random, with slips
+    of paper.
+
+    So that they do not repeat the same appointment from memory, there are two similar tasks: "Thursday,
+    after five" and "Monday, before going to work". They are also crossed with the design, so that neither
+    always goes with the same one.
+
+    The same phone, the same room and the same free slots. In silence, with a clock and without thinking
+    aloud. At least eight are over 65.
+
+    I measure whether they choose the time asked for, the median of the time and, after each one, how
+    easy it seemed from 1 to 7.
+
+    I write it beforehand: what weighs most is getting the time right. If one is three or more correct
+    ahead, that one. If not, I will not say one is better: we keep the one that works best with a screen
+    reader.'
+pistas:
+- es: ¿Qué aprende alguien al hacerlo la primera vez?
+  en: What does someone learn by doing it the first time?
+explicacion:
+  es: La regla para decidir está escrita antes, también para el empate.
+  en: The rule for deciding is written beforehand, for a tie too.

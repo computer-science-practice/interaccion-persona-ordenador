@@ -1,0 +1,6 @@
+nombre: { es: "Experimentos honestos", en: "Honest experiments" }
+tipo: regla
+definicion:
+  es: "No se prueba una versión que se cree que hace daño ni un engaño."
+  en: "You do not test a version you believe does harm, or a deception."
+relacionados: [diseno-honesto, permiso-y-cuidado]

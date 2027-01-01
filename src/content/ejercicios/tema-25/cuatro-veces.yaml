@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- margen
+enunciado:
+  es: Con 100 personas, el margen va de 71% a 87%. Quieres que sea más o menos la mitad de ancho. ¿Cuántas
+    personas hacen falta, más o menos? Escribe solo el número.
+  en: With 100 people, the margin goes from 71% to 87%. You want it about half as wide. About how many
+    people do you need? Write only the number.
+respuestas:
+  es:
+  - '400'
+  en:
+  - '400'
+pistas:
+- es: No basta con el doble.
+  en: Twice as many is not enough.
+explicacion:
+  es: 'Cuatro veces más: con 400, de 76% a 84%. [[margen|Afinar cuesta caro]].'
+  en: 'Four times as many: with 400, from 76% to 84%. [[margen|Precision is costly]].'

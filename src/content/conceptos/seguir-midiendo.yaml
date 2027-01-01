@@ -1,0 +1,9 @@
+nombre: { es: "Indicadores", en: "Indicators" }
+tipo: metodo
+definicion:
+  es: "Unos pocos números del uso diario, sin nombres, cada uno con otro que lo vigile."
+  en: "A few numbers from daily use, without names, each with another one watching it."
+ejemplo:
+  es: "Menos llamadas y más citas pedidas."
+  en: "Fewer calls and more appointments booked."
+relacionados: [pedir-lo-justo]

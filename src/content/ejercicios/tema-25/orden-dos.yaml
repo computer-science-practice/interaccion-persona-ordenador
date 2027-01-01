@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- comparar-con-justicia
+enunciado:
+  es: Las mismas personas van a probar los diseños A y B. ¿En qué orden?
+  en: The same people are going to try designs A and B. In which order?
+opciones:
+- texto:
+    es: La mitad A y luego B, y la otra mitad al revés
+    en: Half A then B, and the other half the other way round
+  correcta: true
+  porque:
+    es: La práctica se reparte.
+    en: The practice is shared out.
+- texto:
+    es: Todas B y luego A
+    en: All B then A
+  porque:
+    es: Lo mismo, con A.
+    en: The same, with A.
+- texto:
+    es: Todas A y luego B
+    en: All A then B
+  porque:
+    es: B saldría ganando por la práctica.
+    en: B would win thanks to practice.
+- texto:
+    es: Las más rápidas primero A y las más lentas primero B
+    en: The fastest ones A first and the slowest ones B first
+  porque:
+    es: Serían grupos distintos.
+    en: They would be different groups.
+pistas:
+- es: ¿Qué saben ya en el segundo?
+  en: What do they already know by the second one?
+explicacion:
+  es: Así la ventaja es [[comparar-con-justicia|igual para los dos]].
+  en: That way the advantage is [[comparar-con-justicia|the same for both]].

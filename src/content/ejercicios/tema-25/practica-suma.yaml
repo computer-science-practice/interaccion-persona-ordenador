@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- comparar-con-justicia
+enunciado:
+  es: Veinte personas prueban A y, a continuación, B. En B tardan un 30% menos. ¿Qué se puede decir?
+  en: Twenty people try A and, straight after, B. With B they take 30% less time. What can be said?
+opciones:
+- texto:
+    es: Que hacen falta doscientas personas más en el mismo orden
+    en: That two hundred more people are needed in the same order
+  porque:
+    es: Tendrían la misma ventaja.
+    en: They would have the same advantage.
+- texto:
+    es: 'Nada seguro: no se sabe cuánto es de B y cuánto de haber practicado'
+    en: 'Nothing certain: we cannot tell how much is B and how much is practice'
+  correcta: true
+  porque:
+    es: Falta la otra mitad, empezando por B.
+    en: The other half, starting with B, is missing.
+- texto:
+    es: Que B es un 30% más rápido
+    en: That B is 30% faster
+  porque:
+    es: Puede que no.
+    en: Maybe not.
+- texto:
+    es: Que A es más rápido
+    en: That A is faster
+  porque:
+    es: No hay nada que lo diga.
+    en: Nothing says so.
+pistas:
+- es: Con más gente en el mismo orden, ¿cambia algo?
+  en: With more people in the same order, does anything change?
+explicacion:
+  es: El fallo es [[comparar-con-justicia|el orden]], no la cantidad.
+  en: The fault is [[comparar-con-justicia|the order]], not the number.

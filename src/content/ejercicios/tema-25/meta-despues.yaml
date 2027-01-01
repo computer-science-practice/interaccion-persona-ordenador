@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- antes-de-medir
+enunciado:
+  es: ¿Cuándo se decide qué resultado será "bueno"?
+  en: When do you decide which result will be "good"?
+opciones:
+- texto:
+    es: Cuando pregunte la directora
+    en: When the director asks
+  porque:
+    es: Tarde.
+    en: Too late.
+- texto:
+    es: Al ver los números
+    en: On seeing the numbers
+  porque:
+    es: Siempre parecerían buenos.
+    en: They would always look good.
+- texto:
+    es: Antes de hacer la prueba
+    en: Before running the test
+  correcta: true
+  porque:
+    es: Así no se ajusta al resultado.
+    en: That way it is not fitted to the result.
+- texto:
+    es: Al final, entre todo el equipo y con los números delante
+    en: At the end, with the whole team and the numbers in front of them
+  porque:
+    es: Es lo mismo que al verlos.
+    en: The same as on seeing them.
+pistas:
+- es: ¿Cuándo no puedes hacerte trampas?
+  en: When can you not cheat yourself?
+explicacion:
+  es: Y se apunta [[antes-de-medir|cómo va hoy]].
+  en: And you write down [[antes-de-medir|how it is today]].

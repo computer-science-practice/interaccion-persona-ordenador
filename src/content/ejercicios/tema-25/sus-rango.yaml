@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- leer-el-sus
+enunciado:
+  es: Una aplicación saca un 68 en el SUS. ¿Cómo está?
+  en: An app scores 68 on the SUS. How is it doing?
+opciones:
+- texto:
+    es: Mal, de las peores
+    en: Badly, among the worst
+  porque:
+    es: No llega a tanto.
+    en: Not that bad.
+- texto:
+    es: Muy bien, de las mejores
+    en: Very well, among the best
+  porque:
+    es: Eso es por encima de 80.
+    en: That is above 80.
+- texto:
+    es: El 68% de las personas consiguió acabar la tarea
+    en: 68% of the people managed to finish the task
+  porque:
+    es: No es un porcentaje.
+    en: It is not a percentage.
+- texto:
+    es: 'Como la mayoría: en la media'
+    en: 'Like most: at the mean'
+  correcta: true
+  porque:
+    es: La media de cientos de estudios.
+    en: The mean of hundreds of studies.
+pistas:
+- es: ¿Dónde está el centro?
+  en: Where is the centre?
+explicacion:
+  es: Solo dice algo [[leer-el-sus|al comparar]].
+  en: It only says something [[leer-el-sus|when comparing]].

@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- diferencia-o-azar
+enunciado:
+  es: Un diseño ahorra 6 segundos por cita. Nieves da 200 al día. ¿Cuántos minutos se ahorra al día? Escribe
+    solo el número.
+  en: A design saves 6 seconds per appointment. Nieves handles 200 a day. How many minutes a day does
+    she save? Write only the number.
+respuestas:
+  es:
+  - '20'
+  en:
+  - '20'
+pistas:
+- es: 200 × 6 ÷ 60.
+  en: 200 × 6 ÷ 60.
+explicacion:
+  es: '1200 segundos son 20 minutos: aquí [[diferencia-o-azar|importa]]. Para quien pide una cita al año,
+    no.'
+  en: '1200 seconds is 20 minutes: here it [[diferencia-o-azar|matters]]. For someone booking once a year,
+    it does not.'

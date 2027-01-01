@@ -1,0 +1,9 @@
+nombre: { es: "Tasa de éxito", en: "Success rate" }
+tipo: definicion
+definicion:
+  es: "Personas que consiguen la tarea sin ayuda ÷ personas que lo intentan × 100."
+  en: "People who achieve the task without help ÷ people who try × 100."
+ejemplo:
+  es: "18 de 24 → 75%."
+  en: "18 of 24 → 75%."
+relacionados: [que-apuntar]

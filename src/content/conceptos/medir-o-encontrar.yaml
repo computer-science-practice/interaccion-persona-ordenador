@@ -1,0 +1,6 @@
+nombre: { es: "Medir o encontrar problemas", en: "Measuring or finding problems" }
+tipo: definicion
+definicion:
+  es: "Encontrar dice qué falla y por qué, con pocas personas; medir dice cuánto, con más."
+  en: "Finding says what fails and why, with few people; measuring says how much, with more."
+relacionados: [cinco-personas, metodo-para-cada-duda]

@@ -1,0 +1,6 @@
+nombre: { es: "¿Diferencia o casualidad?", en: "Difference or chance?" }
+tipo: regla
+definicion:
+  es: "Una diferencia pequeña con pocas personas puede ser casualidad; y si no lo es, falta ver si importa."
+  en: "A small difference with few people may be chance; and if it is not, you still have to see whether it matters."
+relacionados: [margen]

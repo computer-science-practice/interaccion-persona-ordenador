@@ -1,0 +1,58 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- que-medida
+- numeros-sin-trampa
+enunciado:
+  es: 'Con 20 personas: antes lo conseguían 11; ahora, 17. La mediana ha pasado de 70 a 52 segundos. El
+    SUS, de 58 a 71. Dos personas siguen creyendo que tienen cita y no la tienen. Escribe el resumen para
+    la directora.'
+  en: 'With 20 people: before, 11 managed it; now, 17. The median has gone from 70 to 52 seconds. The
+    SUS, from 58 to 71. Two people still believe they have an appointment and do not. Write the summary
+    for the director.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 170
+criterios:
+- es: Empieza por lo importante
+  en: Starts with what matters
+- es: Explica los números en palabras normales
+  en: Explains the numbers in plain words
+- es: No esconde lo de las dos personas
+  en: Does not hide the two people
+- es: Dice con cuántas personas se ha medido
+  en: Says how many people were measured
+ejemplo:
+  es: 'La pantalla nueva funciona mejor, pero aún no está lista.
+
+    De cada 20 personas, antes pedían la cita solas 11; ahora, 17. Tardan algo menos: la persona de en
+    medio ha pasado de 70 a 52 segundos. Y les parece más fácil: en un cuestionario que va de 0 a 100,
+    donde lo normal es 68, hemos subido de 58 a 71.
+
+    Lo que me preocupa: dos personas se fueron convencidas de tener una cita que no existe. Habrían venido
+    un martes a las nueve para nada. Las dos cerraron la aplicación en la pantalla de confirmar, antes
+    de tocar el último botón.
+
+    Propongo cambiar esa pantalla esta semana y probar otra vez con diez personas antes de publicarla.
+    Son veinte personas, así que los números son orientativos; lo de las citas perdidas, no: lo hemos
+    visto.'
+  en: 'The new screen works better, but it is not ready yet.
+
+    Out of every 20 people, 11 used to book on their own; now, 17. They take a bit less time: the person
+    in the middle has gone from 70 to 52 seconds. And it seems easier to them: on a questionnaire from
+    0 to 100, where 68 is usual, we have gone up from 58 to 71.
+
+    What worries me: two people left convinced they had an appointment that does not exist. They would
+    have come one Tuesday at nine for nothing. Both closed the app on the confirmation screen, before
+    touching the last button.
+
+    I suggest changing that screen this week and testing again with ten people before releasing it. It
+    is twenty people, so the numbers are a guide; the lost appointments are not: we saw them.'
+pistas:
+- es: ¿Qué tiene que decidir ella?
+  en: What does she have to decide?
+explicacion:
+  es: La buena noticia no tapa la mala.
+  en: The good news does not cover up the bad.

@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- cuestionario-sus
+enunciado:
+  es: 'Respuestas de una persona al SUS: 2, 4, 3, 3, 2, 4, 3, 4, 2, 5. ¿Qué nota sale? Escribe solo el
+    número.'
+  en: 'One person''s answers to the SUS: 2, 4, 3, 3, 2, 4, 3, 4, 2, 5. What score do they give? Write
+    only the number.'
+respuestas:
+  es:
+  - '30'
+  en:
+  - '30'
+pistas:
+- es: 'Impares: 1, 2, 1, 2, 1. Pares: 1, 2, 1, 1, 0.'
+  en: 'Odd: 1, 2, 1, 2, 1. Even: 1, 2, 1, 1, 0.'
+explicacion:
+  es: '7 + 5 = 12, y 12 × 2,5 = 30: [[leer-el-sus|muy baja]].'
+  en: '7 + 5 = 12, and 12 × 2.5 = 30: [[leer-el-sus|very low]].'

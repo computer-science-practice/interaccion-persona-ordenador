@@ -1,0 +1,35 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- tiempo-y-mediana
+enunciado:
+  es: Explica a la directora del centro, sin palabras técnicas, por qué le das la mediana y no la media
+    de los tiempos.
+  en: Explain to the centre's director, without technical words, why you are giving the median and not
+    the mean of the times.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 30
+  max: 90
+criterios:
+- es: Usa un ejemplo con números
+  en: Uses an example with numbers
+- es: Se entiende sin saber matemáticas
+  en: Understandable without knowing maths
+- es: No esconde a quien tardó mucho
+  en: Does not hide the person who took long
+ejemplo:
+  es: 'Cuatro personas tardaron medio minuto y una, cinco minutos. Si hago la media, sale casi minuto
+    y medio, y nadie tardó eso. Por eso le digo el tiempo de la persona que queda en medio: medio minuto.
+    Y aparte le cuento lo de los cinco minutos, porque esa persona se perdió y hay que saber dónde.'
+  en: 'Four people took half a minute and one took five minutes. If I take the mean, it comes to almost
+    a minute and a half, and nobody took that. So I give you the time of the person in the middle: half
+    a minute. And separately I tell you about the five minutes, because that person got lost and we need
+    to know where.'
+pistas:
+- es: Cinco personas, una atascada.
+  en: Five people, one stuck.
+explicacion:
+  es: '(4 × 30 + 300) ÷ 5 = 84 segundos: "casi minuto y medio".'
+  en: '(4 × 30 + 300) ÷ 5 = 84 seconds: "almost a minute and a half".'

@@ -1,0 +1,63 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- prueba-a-b
+- experimentos-honestos
+enunciado:
+  es: ¿Se puede hacer una prueba A/B?
+  en: Can an A/B test be run?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: po
+  nombre:
+    es: 'No: hay poca gente'
+    en: 'No: too few people'
+- id: et
+  nombre:
+    es: 'No: no es honrado'
+    en: 'No: it is not honest'
+elementos:
+- texto:
+    es: Esconder a la mitad cómo darse de baja, para ver cuántos se quedan
+    en: Hiding from half of them how to unsubscribe, to see how many stay
+  grupo: et
+  porque:
+    es: Es un engaño.
+    en: It is a deception.
+- texto:
+    es: Dos pantallas para las 6 administrativas del centro
+    en: Two screens for the centre's 6 administrators
+  grupo: po
+  porque:
+    es: 'Seis no bastan: se habla con ellas.'
+    en: 'Six are not enough: you talk to them.'
+- texto:
+    es: Dos textos para un botón, en una web con 50.000 visitas al día
+    en: Two wordings for a button, on a website with 50,000 visits a day
+  grupo: si
+  porque:
+    es: Mucha gente, una sola cosa.
+    en: Many people, a single thing.
+- texto:
+    es: Dos órdenes de la misma lista, en una tienda con miles de clientes
+    en: Two orders for the same list, in a shop with thousands of customers
+  grupo: si
+  porque:
+    es: Nadie sale perjudicado.
+    en: Nobody is harmed.
+- texto:
+    es: No avisar a la mitad de que su medicina puede dar alergia
+    en: Not warning half of them that their medicine may cause allergies
+  grupo: et
+  porque:
+    es: Puede hacer daño.
+    en: It may cause harm.
+pistas:
+- es: ¿Hay bastante gente?, ¿y si se enteran?
+  en: Are there enough people? What if they find out?
+explicacion:
+  es: '[[experimentos-honestos|Se puede]] no es lo mismo que se debe.'
+  en: '[[experimentos-honestos|Can]] is not the same as should.'

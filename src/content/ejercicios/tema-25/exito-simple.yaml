@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- tasa-de-exito
+enunciado:
+  es: De 20 personas, 15 consiguen la tarea sin ayuda. ¿Cuál es la tasa de éxito, en tanto por ciento?
+    Escribe solo el número.
+  en: Out of 20 people, 15 achieve the task without help. What is the success rate, as a percentage? Write
+    only the number.
+respuestas:
+  es:
+  - '75'
+  - 75%
+  - 75 %
+  en:
+  - '75'
+  - 75%
+  - 75 %
+pistas:
+- es: 15 ÷ 20 × 100.
+  en: 15 ÷ 20 × 100.
+explicacion:
+  es: 0,75 × 100 = 75. La [[tasa-de-exito|tasa de éxito]] es lo primero que se mira.
+  en: 0.75 × 100 = 75. The [[tasa-de-exito|success rate]] is the first thing to look at.

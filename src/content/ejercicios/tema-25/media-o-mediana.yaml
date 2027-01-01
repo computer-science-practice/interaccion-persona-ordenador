@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- tiempo-y-mediana
+enunciado:
+  es: 'Ocho personas tardan unos 20 segundos y una, 300. El informe dice "media: 51 segundos". ¿Qué se
+    cambia?'
+  en: 'Eight people take about 20 seconds and one takes 300. The report says "mean: 51 seconds". What
+    do you change?'
+opciones:
+- texto:
+    es: Borrar a la persona de 300
+    en: Delete the person who took 300
+  porque:
+    es: Es la que más enseña.
+    en: The one who shows most.
+- texto:
+    es: 'Nada: la media está bien calculada'
+    en: 'Nothing: the mean is worked out correctly'
+  porque:
+    es: Sí, pero nadie tardó eso.
+    en: Yes, but nobody took that.
+- texto:
+    es: Decir que todo el mundo tarda 300 segundos, para ir sobre seguro
+    en: Say everyone takes 300 seconds, to be on the safe side
+  porque:
+    es: Solo fue una.
+    en: It was only one.
+- texto:
+    es: Dar la mediana y contar aparte lo de los 300
+    en: Give the median and report the 300 separately
+  correcta: true
+  porque:
+    es: Unos 20 s, y un caso que hay que mirar.
+    en: About 20 s, and one case to look into.
+pistas:
+- es: ¿A quién se parecen los 51 segundos?
+  en: Who do the 51 seconds resemble?
+explicacion:
+  es: (8 × 20 + 300) ÷ 9 ≈ 51. La [[tiempo-y-mediana|mediana]] es 20.
+  en: (8 × 20 + 300) ÷ 9 ≈ 51. The [[tiempo-y-mediana|median]] is 20.

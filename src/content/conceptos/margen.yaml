@@ -1,0 +1,9 @@
+nombre: { es: "Margen", en: "Margin" }
+tipo: definicion
+definicion:
+  es: "Entre qué dos valores está probablemente el resultado de toda la gente."
+  en: "The two values between which everyone's result probably lies."
+ejemplo:
+  es: "4 de 5: entre 38% y 96%."
+  en: "4 of 5: between 38% and 96%."
+relacionados: [cuantas-personas]

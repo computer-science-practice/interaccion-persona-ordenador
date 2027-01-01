@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- antes-de-medir
+- numeros-sin-trampa
+enunciado:
+  es: 'La meta era 18 de 20. Salen 15, y alguien propone escribir: "Tres de cada cuatro lo consiguen,
+    un éxito". ¿Qué falla?'
+  en: 'The goal was 18 of 20. The result is 15, and someone suggests writing: "Three out of four manage
+    it, a success". What is wrong?'
+opciones:
+- texto:
+    es: Que 15 de 20 no son tres de cada cuatro
+    en: That 15 of 20 is not three out of four
+  porque:
+    es: Sí lo son.
+    en: It is.
+- texto:
+    es: Que tendría que decir 75,0%
+    en: That it should say 75.0%
+  porque:
+    es: Con veinte personas, los decimales sobran.
+    en: With twenty people, decimals are out of place.
+- texto:
+    es: Oculta que no se ha llegado a la meta
+    en: It hides that the goal was not met
+  correcta: true
+  porque:
+    es: 15 de 20 es verdad; "un éxito", no.
+    en: 15 of 20 is true; "a success" is not.
+- texto:
+    es: 'Nada: la meta se puede cambiar cuando se tienen los datos'
+    en: 'Nothing: the goal can be changed once you have the data'
+  porque:
+    es: Entonces siempre se cumple.
+    en: Then it is always met.
+pistas:
+- es: ¿Qué se dijo antes de empezar?
+  en: What was said before starting?
+explicacion:
+  es: '"15 de 20; la meta era 18. Se paran [[antes-de-medir|aquí]]".'
+  en: '"15 of 20; the goal was 18. They stop [[antes-de-medir|here]]".'

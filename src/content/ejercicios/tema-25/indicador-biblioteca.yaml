@@ -1,0 +1,31 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- seguir-midiendo
+enunciado:
+  es: Propón un indicador para la web de una biblioteca y otro que lo vigile.
+  en: Suggest an indicator for a library's website and another to watch it.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 70
+criterios:
+- es: El indicador dice algo útil
+  en: The indicator says something useful
+- es: El segundo evita que se haga trampa con el primero
+  en: The second prevents cheating on the first
+- es: No hacen falta nombres
+  en: No names are needed
+ejemplo:
+  es: 'Indicador: cuántas reservas empezadas se acaban. Lo vigila: cuántas se anulan en la primera hora.
+    Si alguien pone el botón de reservar donde se toca sin querer, subirían las dos.'
+  en: 'Indicator: how many reservations started are finished. Watched by: how many are cancelled within
+    the first hour. If someone puts the reserve button where it gets touched by mistake, both would go
+    up.'
+pistas:
+- es: ¿Cómo lo subirías sin mejorar nada?
+  en: How would you raise it without improving anything?
+explicacion:
+  es: Piensa la trampa y pone el número que la descubre.
+  en: It thinks of the cheat and sets the number that reveals it.

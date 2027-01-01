@@ -1,0 +1,32 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- antes-de-medir
+enunciado:
+  es: 'Escribe la meta para mejorar la pantalla de anular una cita: cómo va ahora (inventado) y a qué
+    quieres llegar.'
+  en: 'Write the goal for improving the cancel appointment screen: how it is now (made up) and where you
+    want to get to.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 70
+criterios:
+- es: Da un número de ahora y otro de meta
+  en: Gives a current number and a goal number
+- es: Dice con cuántas personas
+  en: Says with how many people
+- es: Dice qué cuenta como conseguido
+  en: Says what counts as achieved
+ejemplo:
+  es: Hoy anulan la cita sin ayuda 11 de 20 personas. En junio queremos 18 de 20. Cuenta como conseguido
+    que la cita desaparezca de la lista y que la persona diga que está anulada.
+  en: Today 11 out of 20 people cancel the appointment without help. In June we want 18 out of 20. It
+    counts as achieved when the appointment disappears from the list and the person says it is cancelled.
+pistas:
+- es: De cuánto a cuánto.
+  en: From how much to how much.
+explicacion:
+  es: Exige también que la persona lo sepa, no solo que pase.
+  en: It also requires the person to know it, not just for it to happen.

@@ -1,0 +1,7 @@
+nombre: { es: "Prueba A/B", en: "A/B test" }
+tipo: metodo
+definicion:
+  es: "Dos versiones repartidas al azar entre quienes ya usan el producto, que cambian en una sola cosa."
+  en: "Two versions shared out at random among those already using the product, differing in only one thing."
+alias: { es: ["test A/B"], en: ["A/B testing"] }
+relacionados: [comparar-con-justicia]

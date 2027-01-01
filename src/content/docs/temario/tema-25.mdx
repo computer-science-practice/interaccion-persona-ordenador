@@ -1,0 +1,237 @@
+---
+title: 'Tema 25. Medir y comparar'
+description: 'Poner números a la facilidad: cuántas personas lo consiguen, cuánto tardan, cuánto se equivocan y qué dicen; y comparar dos diseños sin engañarse.'
+sidebar:
+  label: '25. Medir y comparar'
+  order: 25
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+El equipo cambió la pantalla de pedir cita y todo el mundo decía que iba mejor. "¿Cuánto mejor?", preguntó la directora del centro. Nadie supo contestar: nadie había apuntado cómo iba antes.
+
+## Qué se mide
+
+<Explica concepto="medir-o-encontrar">
+
+
+Hay dos preguntas distintas, y piden pruebas distintas:
+
+| | Encontrar problemas | Medir |
+|---|---|---|
+| Pregunta | ¿Qué falla y por qué? | ¿Cuánto? ¿Es mejor que antes? |
+| Personas | [[cinco-personas\|Unas cinco]] por grupo | Veinte o más |
+| Cuándo | Mientras se diseña | Al principio y al final, para comparar |
+| Durante la prueba | [[pensar-en-voz-alta\|Pensar en voz alta]] | En silencio, con reloj |
+
+Un número dice que algo va mal. **No dice por qué**: para eso hay que mirar.
+
+
+</Explica>
+
+<Explica concepto="que-medida">
+
+
+Salen de las tres partes de la [[eficacia-eficiencia-satisfaccion|usabilidad]]:
+
+- **Eficacia**: cuántas personas lo consiguen y cuántos errores cometen.
+- **Eficiencia**: cuánto tardan y cuántos pasos dan.
+- **Satisfacción**: qué nota le ponen.
+
+Conviene mirar **las tres**: una pantalla puede gustar mucho y no funcionar, o ir muy deprisa y dejar fuera a la mitad.
+
+
+</Explica>
+
+<Explica concepto="antes-de-medir">
+
+
+Antes de empezar se escribe **cómo va ahora** y **a qué se quiere llegar**: "Hoy lo consiguen 12 de 20 sin ayuda; queremos 18 de 20". Si la meta se pone después de ver el resultado, siempre se cumple.
+
+
+</Explica>
+
+## Eficacia
+
+<Explica concepto="tasa-de-exito">
+
+
+La **tasa de éxito** es la parte de personas que consigue la tarea **sin ayuda**:
+
+> tasa de éxito = la consiguen ÷ lo intentan × 100
+
+Si 18 de 24 piden la cita solas, 18 ÷ 24 × 100 = 75%. Es la medida más sencilla y la primera que se mira. Qué cuenta como conseguido se decide antes, y es igual para todas.
+
+
+</Explica>
+
+<Explica concepto="contar-errores">
+
+
+También se cuentan los **errores**: tocar donde no es, escribir mal, volver atrás. Lo útil es separarlos por **dónde** ocurren: si 9 de 11 errores están en la misma pantalla, ya se sabe por dónde empezar. Un error que la persona **arregla sola** no vale lo mismo que uno [[que-apuntar|del que no se entera]].
+
+
+</Explica>
+
+## Tiempo
+
+<Explica concepto="tiempo-y-mediana">
+
+
+Cinco personas piden cita y tardan 30, 20, 190, 35 y 25 segundos.
+
+- **Media**: se suman y se divide entre cinco. 300 ÷ 5 = **60 s**.
+- **Mediana**: se ordenan y se coge **la del medio**. 20, 25, **30**, 35, 190.
+
+Nadie tardó 60 segundos: una sola persona atascada ha doblado la media. Con tiempos casi siempre hay alguien así, y por eso se da la **mediana**. Con un número par de personas, es la media de las dos del medio.
+
+A la persona de 190 no se la borra: se mira qué le pasó.
+
+
+</Explica>
+
+<Explica concepto="tiempo-de-quien">
+
+
+Se dice siempre **de quién** es el tiempo. Lo normal es dar el de quienes **lo consiguieron**, junto a la tasa de éxito. Si no, abandonar a los 10 segundos parecería ir muy rápido.
+
+Y más rápido no siempre es mejor: en leer un consentimiento o en un juego, tardar poco no es la meta.
+
+
+</Explica>
+
+## Lo que dicen
+
+<Explica concepto="pregunta-tras-tarea">
+
+
+Justo **después de cada tarea** se hace una sola pregunta: "En conjunto, ¿cómo de difícil o de fácil le ha resultado?", de 1 (muy difícil) a 7 (muy fácil). Se contesta en caliente y no cansa. Si una tarea saca mucho menos que las demás, ahí hay algo que mirar.
+
+
+</Explica>
+
+<Explica concepto="cuestionario-sus">
+
+
+Al final de la prueba se puede pasar el **SUS** (en inglés, *System Usability Scale*), un cuestionario de diez frases creado por John Brooke en 1986. Cada frase se contesta de 1 (nada de acuerdo) a 5 (muy de acuerdo). Las **impares hablan bien** del sistema (que se usaría a menudo, que es fácil) y las **pares hablan mal** (que es complicado, que haría falta ayuda).
+
+La cuenta:
+
+1. En las **impares**, respuesta − 1.
+2. En las **pares**, 5 − respuesta.
+3. Se suma todo y se multiplica por **2,5**.
+
+| Frase | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Respuesta | 4 | 2 | 5 | 1 | 4 | 2 | 5 | 2 | 4 | 1 |
+| Puntos | 3 | 3 | 4 | 4 | 3 | 3 | 4 | 3 | 3 | 4 |
+
+Suman 34, y 34 × 2,5 = **85**. Se hace la cuenta de cada persona y después la media de todas. En la página de herramientas hay una calculadora.
+
+
+</Explica>
+
+<Explica concepto="leer-el-sus">
+
+
+Va de 0 a 100, pero **no es un porcentaje**. La media de cientos de estudios está en **68**: un 68 es "como la mayoría", no un aprobado alto. Por encima de 80 se está entre los mejores.
+
+El SUS dice **cómo de fácil parece**, no qué hay que arreglar. Sirve para comparar con la versión anterior o con otro producto.
+
+
+</Explica>
+
+## Cuánto fiarse
+
+<Explica concepto="margen">
+
+
+Si 4 de 5 personas lo consiguen, ¿lo conseguirá el 80% de la ciudad? No se sabe. Con pocas personas el **margen** es enorme:
+
+| Lo consiguen | Parte | En la ciudad, lo más probable es que esté entre |
+|---|---|---|
+| 4 de 5 | 80% | 38% y 96% |
+| 16 de 20 | 80% | 58% y 92% |
+| 80 de 100 | 80% | 71% y 87% |
+| 320 de 400 | 80% | 76% y 84% |
+
+Para reducir el margen a la mitad hacen falta **unas cuatro veces más** personas. Y todo esto vale solo si se parecen a quienes lo usarán. De dónde salen estos números se explica en [Estadística](https://computer-science-practice.github.io/estadistica/).
+
+
+</Explica>
+
+## Comparar dos diseños
+
+<Explica concepto="comparar-con-justicia">
+
+
+Para comparar dos diseños, **todo lo demás tiene que ser igual**: las mismas tareas, el mismo tipo de personas, el mismo aparato. Hay dos maneras:
+
+| | Cada persona prueba uno | Cada persona prueba los dos |
+|---|---|---|
+| A favor | No aprende nada del otro | Hacen falta menos personas |
+| En contra | Hacen falta más personas | En el segundo ya **ha practicado** |
+| Cuidado | Repartirlas **al azar** | **Cambiar el orden**: la mitad empieza por A y la otra mitad por B |
+
+
+</Explica>
+
+<Explica concepto="diferencia-o-azar">
+
+
+Si A lo consiguen 7 de 10 y B 8 de 10, la diferencia es **una persona**. Con otras veinte podría salir al revés. Antes de decir "B es mejor" se pregunta: ¿podría ser **casualidad**? Cuanto más pequeña es la diferencia, más personas hacen falta para verla.
+
+Y aunque no sea casualidad, hay que ver si **importa**: ganar medio segundo en algo que se hace una vez al año no cambia nada; a [[calcular-un-flujo|Nieves]], con 200 citas al día, sí.
+
+
+</Explica>
+
+<Explica concepto="prueba-a-b">
+
+
+En una **prueba A/B**, un producto que ya se usa enseña una versión a una parte de la gente y otra al resto, **al azar**, y se cuenta qué pasa. De cada 1000 personas, con A piden cita por la web 100 y con B, 130.
+
+- Se cambia **una sola cosa**; si no, no se sabe a qué se debe.
+- Se decide antes **cuántas personas** y **qué se cuenta**, y no se para el día que gana la que gusta.
+- Hace falta **mucha gente**: con 10 y 13 de cada 100, la misma diferencia podría ser casualidad.
+- Dice **cuál**, no por qué.
+
+
+</Explica>
+
+<Explica concepto="experimentos-honestos">
+
+
+La gente que entra en una prueba A/B **no lo sabe**. Por eso hay cosas que no se prueban: una versión que se cree que hace daño, [[patrones-enganosos|engañar]] para ver cuánto se vende o dejar sin servicio a la mitad. Pregunta que ayuda: ¿me importaría que se enteraran mañana?
+
+
+</Explica>
+
+## Cuando ya se usa
+
+<Explica concepto="seguir-midiendo">
+
+
+Un producto en marcha se sigue mirando con unos pocos **indicadores**: cuántas citas empezadas **se acaban**, cuántas llamadas llegan al mostrador, qué se busca y no se encuentra. Se recogen **los mínimos datos**, sin nombres, y se dice.
+
+A cada indicador conviene ponerle **otro que lo vigile**. Si solo se mira "menos llamadas", bastaría con esconder el teléfono. Con "menos llamadas **y** más citas pedidas", no.
+
+
+</Explica>
+
+<Explica concepto="numeros-sin-trampa">
+
+
+- **Cuántas personas** hay detrás de cada número, siempre.
+- "El doble de errores" puede ser **pasar de 1 a 2**.
+- El eje de un gráfico de barras **empieza en cero**.
+- Lo que ha salido mal también se cuenta.
+- Junto a cada número, **un ejemplo**: "12 de 20 lo consiguen; Amparo se paró aquí".
+
+
+</Explica>
+
+## Para practicar
+
+- Cronometra a cinco personas haciendo lo mismo en su móvil, como poner una alarma. Calcula la media y la mediana y mira cuál se parece más a lo que pasó.
+- Busca una noticia que diga "el doble" o "un 50% más" y averigua de cuánto a cuánto.

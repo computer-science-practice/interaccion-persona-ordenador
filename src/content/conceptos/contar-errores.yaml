@@ -1,0 +1,6 @@
+nombre: { es: "Contar errores", en: "Counting errors" }
+tipo: metodo
+definicion:
+  es: "Cuántos, dónde ocurren y si la persona los arregla sola."
+  en: "How many, where they happen and whether the person fixes them alone."
+relacionados: [mensajes-de-error]

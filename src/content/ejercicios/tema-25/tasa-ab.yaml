@@ -1,0 +1,25 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- prueba-a-b
+- tasa-de-exito
+enunciado:
+  es: 1200 personas ven la versión A y 90 acaban la compra. ¿Qué tanto por ciento es? Escribe el número
+    con una cifra decimal.
+  en: 1200 people see version A and 90 finish the purchase. What percentage is that? Write the number
+    with one decimal.
+respuestas:
+  es:
+  - 7,5
+  - '7.5'
+  - 7,5%
+  en:
+  - '7.5'
+  - 7,5
+  - 7.5%
+pistas:
+- es: 90 ÷ 1200 × 100.
+  en: 90 ÷ 1200 × 100.
+explicacion:
+  es: 0,075 × 100 = 7,5. Con la [[prueba-a-b|B]] se hace la misma cuenta.
+  en: 0.075 × 100 = 7.5. You do the same sum for [[prueba-a-b|B]].

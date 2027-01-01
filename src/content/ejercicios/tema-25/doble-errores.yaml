@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- numeros-sin-trampa
+enunciado:
+  es: '"La versión nueva tiene el doble de errores graves." ¿Qué preguntas?'
+  en: '"The new version has twice as many serious errors." What do you ask?'
+opciones:
+- texto:
+    es: Quién cometió los errores
+    en: Who made the errors
+  porque:
+    es: No se señala a nadie.
+    en: Nobody is singled out.
+- texto:
+    es: Si se puede escribir "un 100% más", que impresiona
+    en: Whether "100% more" can be written, as it is more striking
+  porque:
+    es: Es lo mismo, y engaña igual.
+    en: It is the same, and just as misleading.
+- texto:
+    es: De cuántos a cuántos, y entre cuántas personas
+    en: From how many to how many, and among how many people
+  correcta: true
+  porque:
+    es: Puede ser de 1 a 2.
+    en: It may be from 1 to 2.
+- texto:
+    es: 'Nada: el doble es mucho'
+    en: 'Nothing: twice is a lot'
+  porque:
+    es: Depende de cuánto había.
+    en: It depends on how many there were.
+pistas:
+- es: El doble, ¿de qué?
+  en: Twice what?
+explicacion:
+  es: Siempre [[numeros-sin-trampa|de cuánto a cuánto]].
+  en: Always [[numeros-sin-trampa|from how much to how much]].

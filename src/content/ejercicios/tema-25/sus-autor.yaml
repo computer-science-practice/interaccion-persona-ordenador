@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- cuestionario-sus
+enunciado:
+  es: ¿Cuántas frases tiene el SUS? Escribe solo el número.
+  en: How many statements does the SUS have? Write only the number.
+respuestas:
+  es:
+  - '10'
+  - diez
+  en:
+  - '10'
+  - ten
+pistas:
+- es: Cinco hablan bien y cinco, mal.
+  en: Five speak well and five badly.
+explicacion:
+  es: Diez, creadas por John Brooke en [[cuestionario-sus|1986]].
+  en: Ten, created by John Brooke in [[cuestionario-sus|1986]].

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- diferencia-o-azar
+- margen
+enunciado:
+  es: Lo consiguen 7 de 10 con A y 8 de 10 con B. ¿Qué se escribe en el informe?
+  en: 7 of 10 manage it with A and 8 of 10 with B. What do you write in the report?
+opciones:
+- texto:
+    es: '"Son iguales"'
+    en: '"They are the same"'
+  porque:
+    es: Tampoco se sabe.
+    en: We do not know that either.
+- texto:
+    es: '"B gana, aunque por poco, así que se publica B para toda la ciudad"'
+    en: '"B wins, if narrowly, so B is released to the whole city"'
+  porque:
+    es: No ha ganado nada.
+    en: It has won nothing.
+- texto:
+    es: '"B es un 10% mejor"'
+    en: '"B is 10% better"'
+  porque:
+    es: Podría ser casualidad.
+    en: It could be chance.
+- texto:
+    es: '"Con estos datos no se ve cuál es mejor"'
+    en: '"With this data we cannot see which is better"'
+  correcta: true
+  porque:
+    es: La diferencia es una persona.
+    en: The difference is one person.
+pistas:
+- es: No saber cuál es mejor no es lo mismo que saber que son iguales.
+  en: Not knowing which is better is not the same as knowing they are equal.
+explicacion:
+  es: Se elige [[diferencia-o-azar|por otra razón]], o se prueba con más gente.
+  en: You choose [[diferencia-o-azar|for another reason]], or test with more people.

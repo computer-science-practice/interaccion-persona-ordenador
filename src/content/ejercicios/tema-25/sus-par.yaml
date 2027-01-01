@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- cuestionario-sus
+enunciado:
+  es: Alguien marca un 5 en las diez frases del SUS porque "le ha encantado". ¿Qué nota sale? Escribe
+    solo el número.
+  en: Someone marks 5 on all ten SUS statements because they "loved it". What score do they give? Write
+    only the number.
+respuestas:
+  es:
+  - '50'
+  en:
+  - '50'
+pistas:
+- es: Un 5 en una frase par es una queja.
+  en: A 5 on an even statement is a complaint.
+explicacion:
+  es: 'Impares: 5 × 4 = 20. Pares: 5 × 0 = 0. 20 × 2,5 = 50. No leyó [[cuestionario-sus|las pares]].'
+  en: 'Odd: 5 × 4 = 20. Even: 5 × 0 = 0. 20 × 2.5 = 50. They did not read [[cuestionario-sus|the even
+    ones]].'

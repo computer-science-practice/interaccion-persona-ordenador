@@ -1,0 +1,78 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- que-medida
+- antes-de-medir
+- seguir-midiendo
+enunciado:
+  es: La aplicación de citas lleva un mes en marcha. Escribe qué medirás los próximos seis meses, cómo,
+    con qué datos y cómo evitarás engañarte.
+  en: The appointments app has been running for a month. Write what you will measure over the next six
+    months, how, with what data and how you will avoid fooling yourself.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 260
+criterios:
+- es: Elige pocas medidas, y dice por qué
+  en: Chooses few measures, and says why
+- es: Pone una que vigile a otra
+  en: Sets one to watch another
+- es: Recoge los datos justos
+  en: Collects only the data needed
+- es: Combina números con pruebas
+  en: Combines numbers with tests
+- es: Mira a quienes no usan la aplicación
+  en: Looks at those who do not use the app
+ejemplo:
+  es: 'Cuatro números al mes, y ni uno más, porque veinte no los mira nadie:
+
+    1. Citas empezadas que se acaban. Hoy, 64 de cada 100. Meta para junio: 80.
+
+    2. Citas anuladas en la primera hora. Vigila al primero: si sube, estamos haciendo que se pida sin
+    querer.
+
+    3. Minutos de espera al teléfono. Hoy, 9. Si la aplicación va bien, tendrían que bajar.
+
+    4. Citas a las que no va nadie, pedidas por la aplicación y por teléfono.
+
+    No hacen falta nombres ni motivos de consulta: solo contar pantallas y horas. Se dice en la página
+    de privacidad en dos frases, y los datos se borran a los seis meses; se guardan los totales.
+
+    Cada dos meses, cinco personas delante de la pantalla, porque los números me dirán dónde se van y
+    no por qué. En enero, mayores de 70. En marzo, personas con lector. En mayo, administrativas.
+
+    Para no engañarme: las metas quedan escritas hoy, y se publican también los meses malos. Y miro lo
+    que los números de la aplicación no pueden ver: Nieves apunta una semana de cada mes cuántas personas
+    llaman porque "lo de internet no les va". Esas no salen en ninguna pantalla.
+
+    Si en junio las citas acabadas suben, pero también sube esa lista, no lo llamaré una mejora.'
+  en: 'Four numbers a month, and not one more, because nobody looks at twenty:
+
+    1. Appointments started that are finished. Today, 64 out of every 100. Goal for June: 80.
+
+    2. Appointments cancelled within the first hour. It watches the first: if it goes up, we are making
+    people book by mistake.
+
+    3. Minutes waiting on the phone. Today, 9. If the app works well, they should go down.
+
+    4. Missed appointments, booked through the app and by phone.
+
+    No names or reasons for the visit are needed: just counting screens and times. The privacy page says
+    so in two sentences, and the data is deleted after six months; the totals are kept.
+
+    Every two months, five people in front of the screen, because the numbers will tell me where they
+    leave and not why. In January, people over 70. In March, people with a reader. In May, administrators.
+
+    To avoid fooling myself: the goals are written down today, and the bad months are published too. And
+    I look at what the app''s numbers cannot see: one week each month Nieves notes how many people ring
+    because "the internet thing doesn''t work for them". They do not appear on any screen.
+
+    If in June finished appointments go up, but so does that list, I will not call it an improvement.'
+pistas:
+- es: ¿A quién no ve ningún contador?
+  en: Who does no counter see?
+explicacion:
+  es: El quinto dato, el de Nieves, es el que faltaría en casi cualquier panel.
+  en: The fifth figure, Nieves's, is the one that would be missing from almost any dashboard.

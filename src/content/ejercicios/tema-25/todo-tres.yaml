@@ -1,0 +1,18 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- cuestionario-sus
+enunciado:
+  es: Alguien marca un 3 en las diez frases del SUS. ¿Qué nota sale? Escribe solo el número.
+  en: Someone marks 3 on all ten SUS statements. What score do they give? Write only the number.
+respuestas:
+  es:
+  - '50'
+  en:
+  - '50'
+pistas:
+- es: Cada frase vale 2 puntos.
+  en: Each statement is worth 2 points.
+explicacion:
+  es: '10 × 2 = 20, y 20 × 2,5 = 50: [[leer-el-sus|por debajo de la media]].'
+  en: '10 × 2 = 20, and 20 × 2.5 = 50: [[leer-el-sus|below the mean]].'

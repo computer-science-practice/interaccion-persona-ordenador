@@ -1,0 +1,18 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- tiempo-y-mediana
+enunciado:
+  es: 'Seis tiempos, en segundos: 40, 22, 31, 150, 28, 35. ¿Cuál es la mediana? Escribe solo el número.'
+  en: 'Six times, in seconds: 40, 22, 31, 150, 28, 35. What is the median? Write only the number.'
+respuestas:
+  es:
+  - '33'
+  en:
+  - '33'
+pistas:
+- es: 'Son pares: la media de las dos del medio.'
+  en: 'There is an even number: the mean of the two in the middle.'
+explicacion:
+  es: '22, 28, **31, 35**, 40, 150: (31 + 35) ÷ 2 = 33. [[tiempo-y-mediana|Mediana]].'
+  en: '22, 28, **31, 35**, 40, 150: (31 + 35) ÷ 2 = 33. [[tiempo-y-mediana|Median]].'

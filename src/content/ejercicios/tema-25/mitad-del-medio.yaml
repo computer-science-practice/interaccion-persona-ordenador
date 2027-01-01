@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- tiempo-y-mediana
+enunciado:
+  es: ¿Cómo se llama el valor que queda en el centro cuando se ordenan los tiempos de menor a mayor?
+  en: What do you call the value left in the centre when times are sorted from lowest to highest?
+respuestas:
+  es:
+  - mediana
+  - la mediana
+  en:
+  - median
+  - the median
+pistas:
+- es: No es la media.
+  en: It is not the mean.
+explicacion:
+  es: La [[tiempo-y-mediana|mediana]] no cambia porque una persona se atasque.
+  en: The [[tiempo-y-mediana|median]] does not change because one person got stuck.

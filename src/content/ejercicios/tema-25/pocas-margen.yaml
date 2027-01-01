@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- margen
+enunciado:
+  es: Con pocas personas, ¿cómo es el margen de una tasa de éxito?
+  en: With few people, what is the margin of a success rate like?
+opciones:
+- texto:
+    es: Muy pequeño
+    en: Very small
+  porque:
+    es: Al revés.
+    en: The other way round.
+- texto:
+    es: Muy grande
+    en: Very large
+  correcta: true
+  porque:
+    es: Con 4 de 5, entre 38% y 96%.
+    en: With 4 of 5, between 38% and 96%.
+- texto:
+    es: El mismo que con muchas, porque solo importa el tanto por ciento
+    en: The same as with many, because only the percentage matters
+  porque:
+    es: Importa cuántas son.
+    en: How many there are matters.
+- texto:
+    es: No hay margen
+    en: There is no margin
+  porque:
+    es: Siempre lo hay si no están todas.
+    en: There always is unless you have everyone.
+pistas:
+- es: Cinco personas no son la ciudad.
+  en: Five people are not the city.
+explicacion:
+  es: Por eso se dice [[margen|"4 de 5"]].
+  en: That is why you say [[margen|"4 out of 5"]].

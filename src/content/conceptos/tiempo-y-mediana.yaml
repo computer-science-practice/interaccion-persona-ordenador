@@ -1,0 +1,11 @@
+nombre: { es: "Media y mediana", en: "Mean and median" }
+tipo: definicion
+definicion:
+  es: "Media: suma entre cuántos son. Mediana: la del medio al ordenarlos; una persona atascada no la cambia."
+  en: "Mean: the sum divided by how many there are. Median: the middle one when sorted; one person who got stuck does not change it."
+ejemplo:
+  es: "20, 25, 30, 35, 190: media 60, mediana 30."
+  en: "20, 25, 30, 35, 190: mean 60, median 30."
+errores:
+  - es: "Dar la media de los tiempos."
+    en: "Giving the mean of the times."

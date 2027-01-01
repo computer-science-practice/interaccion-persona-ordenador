@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- pregunta-tras-tarea
+enunciado:
+  es: ¿Cuándo se pregunta "¿cómo de fácil ha sido?" sobre una tarea?
+  en: When do you ask "how easy was it?" about a task?
+opciones:
+- texto:
+    es: Nada más acabarla
+    en: As soon as it is finished
+  correcta: true
+  porque:
+    es: Se acuerda bien.
+    en: They remember it well.
+- texto:
+    es: Antes de empezarla
+    en: Before starting it
+  porque:
+    es: Aún no lo sabe.
+    en: They do not know yet.
+- texto:
+    es: A la semana
+    en: A week later
+  porque:
+    es: Ya lo habrá olvidado.
+    en: They will have forgotten.
+- texto:
+    es: Mientras la hace, cada vez que toca algo en la pantalla
+    en: While they do it, each time they touch something
+  porque:
+    es: La distrae.
+    en: It distracts them.
+pistas:
+- es: En caliente.
+  en: While it is fresh.
+explicacion:
+  es: Una sola [[pregunta-tras-tarea|pregunta]], de 1 a 7.
+  en: A single [[pregunta-tras-tarea|question]], from 1 to 7.

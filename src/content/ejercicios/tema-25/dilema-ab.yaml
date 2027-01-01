@@ -1,0 +1,62 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- experimentos-honestos
+- prueba-a-b
+- persuadir-o-enganar
+enunciado:
+  es: En una aplicación de compras, la versión B, con "¡Solo quedan 2!", vende un 12% más. El aviso sale
+    siempre, aunque haya 500. Tu jefa quiere dejar B. Escribe qué le contestas.
+  en: In a shopping app, version B, with "Only 2 left!", sells 12% more. The notice always appears, even
+    when there are 500. Your boss wants to keep B. Write your answer to her.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 110
+  max: 240
+criterios:
+- es: Reconoce lo que dice el dato
+  en: Acknowledges what the data says
+- es: Explica que es un engaño y qué riesgo tiene
+  en: Explains that it is a deception and its risk
+- es: Propone otra prueba honrada
+  en: Suggests another honest test
+- es: Habla a quien decide, sin sermón
+  en: Speaks to the decision maker, without preaching
+ejemplo:
+  es: 'El dato es bueno: B vende un 12% más, y la prueba está bien hecha, con gente de sobra. Lo que mide,
+    sin embargo, es cuánto se vende mintiendo.
+
+    El aviso dice que quedan dos cuando quedan quinientas. Eso es publicidad engañosa: nos pueden multar,
+    y basta una captura de alguien que mire el mismo producto dos días seguidos para que salga en todas
+    partes. Además, la prueba solo ha contado ventas de dos semanas. No ha contado las devoluciones, ni
+    quién no vuelve. Antes de decidir yo miraría al menos esos dos números.
+
+    Te propongo otra cosa. Creo que lo que funciona de B es que ayuda a decidirse. Eso se puede hacer
+    diciendo la verdad: "Quedan 2" cuando quedan 2, y en los demás "Si lo pides hoy, te llega el jueves",
+    que también anima y es cierto. Lo tengo para el lunes y lo probamos contra A, con las mismas personas
+    y las mismas dos semanas, contando también devoluciones.
+
+    Si sale un 7% en vez de un 12%, ese 7% no nos lo quita nadie. Y quito el aviso falso hoy, no cuando
+    acabe la prueba: ahora mismo lo está viendo la mitad de la gente.'
+  en: 'The data is good: B sells 12% more, and the test was done properly, with plenty of people. What
+    it measures, though, is how much you sell by lying.
+
+    The notice says two are left when there are five hundred. That is misleading advertising: we can be
+    fined, and a single screenshot from someone looking at the same product two days running is enough
+    for it to be everywhere. Besides, the test only counted two weeks of sales. It did not count returns,
+    or who does not come back. Before deciding I would look at those two numbers at least.
+
+    Let me suggest something else. I think what works in B is that it helps people decide. That can be
+    done by telling the truth: "2 left" when there are 2 left, and for the rest "Order today and it arrives
+    on Thursday", which also encourages and is true. I can have it by Monday and we test it against A,
+    with the same number of people and the same two weeks, counting returns too.
+
+    If it comes out at 7% instead of 12%, nobody can take that 7% from us. And I am removing the false
+    notice today, not when the test ends: right now half the people are seeing it.'
+pistas:
+- es: ¿Qué mide de verdad ese 12%?
+  en: What does that 12% really measure?
+explicacion:
+  es: Salva la idea útil y quita la mentira.
+  en: It rescues the useful idea and removes the lie.
