@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tiempos-de-respuesta
+- espera-percibida
+enunciado:
+  es: 'Una acción de tres pasos tarda 0,6 s, 0,9 s y 0,7 s, uno detrás de otro y sin enseñar nada hasta
+    el final. Alguien dice: "Cada paso baja de 1 segundo, así que no hace falta avisar". ¿Qué falla?'
+  en: 'A three-step action takes 0.6 s, 0.9 s and 0.7 s, one after another, showing nothing until the
+    end. Someone says: "Each step is under 1 second, so there is no need to show anything". What is wrong?'
+opciones:
+- texto:
+    es: 'Nada: por debajo de 10 s no se avisa nunca'
+    en: 'Nothing: below 10 s you never show anything'
+  porque:
+    es: Desde 1 s ya conviene.
+    en: From 1 s on it is advisable.
+- texto:
+    es: Cada paso debería tardar menos de 0,1 s
+    en: Each step should take under 0.1 s
+  porque:
+    es: No hace falta que sea instantáneo.
+    en: It need not be instant.
+- texto:
+    es: La persona espera 2,2 s seguidos
+    en: The person waits 2.2 s in a row
+  correcta: true
+  porque:
+    es: Cuenta lo que se siente, no cada paso.
+    en: What counts is what is felt, not each step.
+- texto:
+    es: Los tiempos no se pueden sumar
+    en: The times cannot be added
+  porque:
+    es: 'Van uno detrás de otro: se suman.'
+    en: 'They follow one another: they add up.'
+pistas:
+- es: ¿Cuánto pasa entre pulsar y ver algo?
+  en: How long is it between pressing and seeing something?
+explicacion:
+  es: Los [[tiempos-de-respuesta|límites]] se miden desde que se pulsa hasta que se ve algo.
+  en: The [[tiempos-de-respuesta|limits]] are measured from pressing to seeing something.

@@ -1,0 +1,6 @@
+nombre: { es: "Tiempos de respuesta", en: "Response times" }
+tipo: definicion
+definicion:
+  es: "Hasta 0,1 s parece inmediato; hasta 1 s no se pierde el hilo; unos 10 s es el límite de la atención."
+  en: "Up to 0.1 s seems immediate; up to 1 s the thread is not lost; about 10 s is the limit of attention."
+relacionados: [retroalimentacion, espera-percibida]

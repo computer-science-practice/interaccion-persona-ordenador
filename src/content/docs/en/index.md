@@ -41,7 +41,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 ### Designing the interface
 
-8. Principles of good design
+8. [Principles of good design](temario/tema-8/) · [summary](resumen/tema-8/) · [exercises](ejercicios/tema-8/) · [exam](ejercicios/tema-8/examen/)
 9. Organising the screen
 10. Colour, type and icons
 11. Texts and forms

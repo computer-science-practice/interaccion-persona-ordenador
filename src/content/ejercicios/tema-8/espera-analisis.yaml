@@ -1,0 +1,46 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- espera-percibida
+- tiempos-de-respuesta
+- control-de-la-persona
+enunciado:
+  es: Los resultados de un análisis tardan entre 20 y 90 segundos en abrirse. Diseña lo que ve Amparo
+    durante la espera y justifícalo.
+  en: Blood test results take between 20 and 90 seconds to open. Design what Amparo sees while waiting
+    and justify it.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 60
+  max: 130
+criterios:
+- es: Responde enseguida al toque
+  en: Responds to the touch at once
+- es: Dice qué se está haciendo y cuánto puede tardar
+  en: Says what is being done and how long it may take
+- es: Permite hacer otra cosa o salir
+  en: Lets her do something else or leave
+- es: Avisa al terminar
+  en: Gives notice at the end
+- es: Las palabras las entiende Amparo
+  en: Amparo understands the words
+ejemplo:
+  es: 'Nada más tocar, la pantalla diría: "Estamos trayendo sus resultados del laboratorio. Puede tardar
+    un minuto y medio". Debajo, una barra con los pasos: "Encontrados", "Comprobando", "Listos". No pondría
+    un porcentaje, porque no sabemos cuánto va a tardar y una barra parada pone nerviosa a cualquiera.
+    Añadiría: "Puede cerrar. Le avisamos con un mensaje cuando estén". Así no tiene que quedarse mirando,
+    que es cuando más larga se hace la espera, sobre todo si está preocupada. Y si pasan los 90 segundos,
+    lo diría claro, con el teléfono del centro.'
+  en: 'As soon as she touches it, the screen would say: "We are fetching your results from the laboratory.
+    It may take a minute and a half". Below, a bar with the steps: "Found", "Checking", "Ready". I would
+    not show a percentage, because we do not know how long it will take and a stuck bar makes anyone nervous.
+    I would add: "You can close this. We will send you a message when they are ready". So she does not
+    have to sit watching, which is when a wait feels longest, especially if she is worried. And if 90
+    seconds go by, it would say so clearly, with the centre''s phone number.'
+pistas:
+- es: 'Más de 10 segundos: no la dejes mirando la pantalla.'
+  en: 'Over 10 seconds: do not leave her staring at the screen.'
+explicacion:
+  es: Une respuesta inmediata, información honrada y libertad para irse.
+  en: It joins an immediate response, honest information and freedom to leave.

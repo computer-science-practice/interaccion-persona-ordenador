@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- control-de-la-persona
+enunciado:
+  es: Al abrir una noticia empieza a sonar un vídeo. ¿Qué principio se incumple?
+  en: On opening a news story, a video starts playing with sound. Which principle is broken?
+opciones:
+- texto:
+    es: Control de la persona
+    en: User control
+  correcta: true
+  porque:
+    es: Algo pasa solo y sin pedirlo.
+    en: Something happens by itself and unasked.
+- texto:
+    es: Visibilidad
+    en: Visibility
+  porque:
+    es: El vídeo se ve de sobra.
+    en: The video is all too visible.
+- texto:
+    es: Flexibilidad
+    en: Flexibility
+  porque:
+    es: No es cuestión de tener dos caminos.
+    en: It is not about having two paths.
+- texto:
+    es: Consistencia
+    en: Consistency
+  porque:
+    es: Puede hacerlo en todas las noticias.
+    en: It may do so in every story.
+pistas:
+- es: ¿Quién ha decidido que suene?
+  en: Who decided it should play?
+explicacion:
+  es: Con [[control-de-la-persona|control]], el vídeo espera a que se le dé.
+  en: With [[control-de-la-persona|control]], the video waits to be started.

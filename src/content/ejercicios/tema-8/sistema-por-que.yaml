@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- sistema-de-diseno
+- consistencia
+enunciado:
+  es: Un ayuntamiento tiene 14 webs hechas por 14 empresas. Cada una tiene sus botones y sus fallos de
+    contraste. ¿Qué gana con un sistema de diseño común?
+  en: A town council has 14 websites made by 14 companies. Each has its own buttons and contrast faults.
+    What does it gain from a shared design system?
+opciones:
+- texto:
+    es: Que solo una empresa pueda trabajar
+    en: That only one company can work
+  porque:
+    es: Sirve justo para que trabajen varias.
+    en: It is precisely so that several can.
+- texto:
+    es: Arregla una pieza una vez y mejora en las 14
+    en: It fixes a part once and it improves on all 14
+  correcta: true
+  porque:
+    es: Y todas se reconocen.
+    en: And all are recognisable.
+- texto:
+    es: Que las 14 webs digan lo mismo
+    en: That all 14 websites say the same
+  porque:
+    es: Comparten piezas, no contenidos.
+    en: They share parts, not content.
+- texto:
+    es: No tener que probar nunca más con personas
+    en: Never having to test with people again
+  porque:
+    es: Las piezas buenas se pueden usar mal.
+    en: Good parts can be used badly.
+pistas:
+- es: ¿Cuántas veces hay que arreglar hoy el mismo fallo?
+  en: How many times must the same fault be fixed today?
+explicacion:
+  es: 'Piezas y reglas comunes: eso es un [[sistema-de-diseno|sistema de diseño]].'
+  en: 'Shared parts and rules: that is a [[sistema-de-diseno|design system]].'

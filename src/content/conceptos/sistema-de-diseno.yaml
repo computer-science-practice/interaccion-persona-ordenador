@@ -1,0 +1,6 @@
+nombre: { es: "Sistema de diseño", en: "Design system" }
+tipo: definicion
+definicion:
+  es: "Colección de piezas de interfaz ya resueltas, con reglas de cuándo usar cada una."
+  en: "A collection of ready-made interface parts, with rules on when to use each one."
+relacionados: [consistencia]

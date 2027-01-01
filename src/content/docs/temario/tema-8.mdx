@@ -1,0 +1,184 @@
+---
+title: 'Tema 8. Principios de un buen diseño'
+description: 'Que se vea qué se puede hacer y qué ha pasado, que todo siga las mismas reglas, que se pueda volver atrás y que no sobre nada.'
+sidebar:
+  label: '8. Principios de un buen diseño'
+  order: 8
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Rubén pulsa "Pedir cita". No pasa nada. Pulsa otra vez. Nada. Pulsa tres veces más y de pronto tiene tres citas. El sistema estaba trabajando, pero no lo dijo. Un solo principio, responder siempre, habría bastado.
+
+Los principios de este tema son **guías**, no leyes: ayudan a decidir y a explicar por qué. A veces chocan entre ellos.
+
+## Que se vea
+
+<Explica concepto="visibilidad">
+
+
+**Visibilidad**: lo que se puede hacer y el estado del sistema **están a la vista** cuando hacen falta.
+
+No quiere decir enseñarlo todo a la vez. Quiere decir que quien lo necesita lo encuentra **sin adivinar**. Una función escondida, para mucha gente, no existe.
+
+
+</Explica>
+
+<Explica concepto="retroalimentacion">
+
+
+**Retroalimentación** (en inglés, *feedback*): cada acción tiene una **respuesta** que dice que se ha recibido y qué ha pasado.
+
+Una buena respuesta es:
+
+- **Inmediata.** Si llega tarde, se pulsa otra vez.
+- **En el sitio** donde se actúa.
+- **A la medida.** Un cambio de color para un clic; un mensaje para un pago.
+- **Clara.** "Cita pedida: martes 14, 9:30" es mejor que "Operación realizada".
+
+
+</Explica>
+
+<Explica concepto="tiempos-de-respuesta">
+
+
+Cuánto se puede tardar en responder. Las tres cifras las popularizó Jakob Nielsen a partir de estudios anteriores:
+
+| Tiempo | Qué se nota | Qué hacer |
+|---|---|---|
+| Hasta 0,1 s | Parece inmediato | Nada más que el resultado |
+| Hasta 1 s | Se nota, pero no se pierde el hilo | Basta con que se vea que ha empezado |
+| Hasta 10 s | La atención aguanta a duras penas | Indicar que se trabaja y, si se puede, cuánto falta |
+| Más de 10 s | Se va a hacer otra cosa | Progreso, poder cancelar y avisar al acabar |
+
+Son órdenes de tamaño, no fronteras exactas.
+
+
+</Explica>
+
+<Explica concepto="espera-percibida">
+
+
+El tiempo que se **siente** no es el del reloj. Una espera se hace más corta si:
+
+- Se sabe **cuánto falta**.
+- Se sabe **por qué** se espera.
+- Ya se ve **algo**: el texto antes que las fotos.
+- Hay **algo que hacer** mientras tanto.
+
+Una barra de progreso que se queda quieta en el 99% hace lo contrario.
+
+
+</Explica>
+
+## Las mismas reglas
+
+<Explica concepto="consistencia">
+
+
+**Consistencia**: lo mismo se ve igual, se llama igual y hace lo mismo.
+
+- **Interna**: dentro del mismo producto. Si en una pantalla es "Anular", que no sea "Cancelar" en otra.
+- **Externa**: con los demás. Es respetar las [[convenciones|convenciones]].
+
+La consistencia ahorra aprender. Pero no es un fin: dos cosas que **hacen cosas distintas** tienen que verse distintas.
+
+
+</Explica>
+
+<Explica concepto="sistema-de-diseno">
+
+
+Para mantener la consistencia entre muchas pantallas y personas se usa un **sistema de diseño**: una colección de piezas ya resueltas (botones, campos, colores, textos) con **reglas de cuándo usar cada una**.
+
+Ahorra discutir dos veces lo mismo. Y si una pieza se arregla, se arregla en todas partes.
+
+
+</Explica>
+
+## Que mande la persona
+
+<Explica concepto="control-de-la-persona">
+
+
+**Control**: la persona decide y el sistema obedece. Necesita:
+
+- Una **salida** siempre a la vista: cerrar, volver, cancelar.
+- Poder [[deshacer-o-confirmar|deshacer]].
+- Que **nada pase solo** sin avisar: ni vídeos que arrancan, ni cambios de página, ni datos que se borran.
+- Poder **parar** lo que tarda.
+
+
+</Explica>
+
+<Explica concepto="flexibilidad">
+
+
+**Flexibilidad**: el mismo sistema sirve a quien empieza y a quien lleva años. Hay más de un camino y se puede adaptar.
+
+- **Atajos** que quien empieza puede no ver.
+- **Repetir** lo último o lo más frecuente.
+- **Ajustar** el tamaño de la letra o el orden.
+
+Lo que viene puesto tiene que servir sin ajustar nada. Poder configurarlo todo no arregla un mal punto de partida.
+
+
+</Explica>
+
+## Que no sobre
+
+<Explica concepto="simplicidad">
+
+
+Algo es **simple** cuando pide poco esfuerzo para lo que se quiere hacer. No es tener poco: un mando con un solo botón que hace doce cosas según cuántas veces se pulse es difícil.
+
+Cada cosa añadida tiene un **coste** para todo el mundo, también para quien no la usa: hay que verla y descartarla. La pregunta es si el **beneficio** lo compensa: a cuántas personas ayuda, cuántas veces y cuánto.
+
+
+</Explica>
+
+<Explica concepto="maneras-de-simplificar">
+
+
+Cuatro maneras, por este orden:
+
+1. **Quitar** lo que no aporta.
+2. **Organizar** lo que queda: agrupar y ordenar.
+3. **Esconder** lo poco frecuente, dejando claro dónde está.
+4. **Mover** trabajo al sistema: que calcule, recuerde o complete.
+
+
+</Explica>
+
+<Explica concepto="mostrar-poco-a-poco">
+
+
+**Mostrar poco a poco**: primero lo que usa casi todo el mundo y, tras un botón claro, lo demás. "Buscar" y, debajo, "Más opciones".
+
+Falla en dos casos: si lo que se esconde hace falta **a menudo** y si el botón no dice **qué hay** detrás.
+
+
+</Explica>
+
+## Cuando los principios chocan
+
+<Explica concepto="principios-en-conflicto">
+
+
+Enseñarlo todo choca con la simplicidad. Los atajos, con la consistencia. Evitar errores, con la rapidez.
+
+No hay un orden fijo. Se decide con tres preguntas:
+
+1. **¿Quién** lo usa y cuántas veces?
+2. **¿Qué pasa** si sale mal?
+3. **¿Qué dicen** las pruebas con personas?
+
+**Ejemplo.** En la aplicación de citas, Amparo entra dos veces al año: manda la claridad. En el programa de Nieves, con 200 citas al día, mandan los atajos. El mismo botón puede estar bien en uno y mal en el otro.
+
+
+</Explica>
+
+## Para practicar
+
+- Elige una aplicación y mide cuánto tarda en responder a tres acciones. ¿Qué enseña mientras?
+- Busca dos palabras distintas para lo mismo dentro de un solo programa.

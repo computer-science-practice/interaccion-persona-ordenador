@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- espera-percibida
+- retroalimentacion
+enunciado:
+  es: Una barra avanza deprisa hasta el 90% y allí se queda un minuto. ¿Qué es lo mejor?
+  en: A bar moves quickly to 90% and stays there for a minute. What is best?
+opciones:
+- texto:
+    es: Que avance según el trabajo hecho y diga en qué paso va
+    en: Having it advance with the work done and say which step it is on
+  correcta: true
+  porque:
+    es: Es verdad y se entiende la pausa.
+    en: It is true and the pause makes sense.
+- texto:
+    es: Que avance al azar para que parezca que trabaja
+    en: Having it advance at random so that it seems to be working
+  porque:
+    es: Engaña, y se nota.
+    en: It misleads, and it shows.
+- texto:
+    es: Quitarla y dejar la pantalla en blanco
+    en: Removing it and leaving the screen blank
+  porque:
+    es: Peor que una barra mala.
+    en: Worse than a bad bar.
+- texto:
+    es: Que llegue al 100% y siga esperando
+    en: Having it reach 100% and keep waiting
+  porque:
+    es: Ya ha dicho que ha acabado.
+    en: It has already said it is finished.
+pistas:
+- es: ¿Qué necesita saber quien espera?
+  en: What does the person waiting need to know?
+explicacion:
+  es: 'Una barra es [[retroalimentacion|respuesta]]: si no dice la verdad, no sirve.'
+  en: 'A bar is [[retroalimentacion|feedback]]: if it does not tell the truth, it is useless.'

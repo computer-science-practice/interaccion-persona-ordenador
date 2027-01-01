@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- consistencia
+- semejanza
+enunciado:
+  es: Para ser consistente, un equipo hace idénticos "Enviar", "Imprimir" y "Vaciar el archivo para siempre".
+    ¿Qué está mal?
+  en: To be consistent, a team makes "Send", "Print" and "Empty the archive forever" identical. What is
+    wrong?
+opciones:
+- texto:
+    es: 'Nada: todos los botones tienen que ser iguales'
+    en: 'Nothing: all buttons must be the same'
+  porque:
+    es: No si uno es peligroso.
+    en: Not if one is dangerous.
+- texto:
+    es: Hacen cosas muy distintas y parecen lo mismo
+    en: They do very different things and look the same
+  correcta: true
+  porque:
+    es: La consistencia es para lo que es igual.
+    en: Consistency is for things that are the same.
+- texto:
+    es: Que "Imprimir" debería ser un icono
+    en: '"Print" should be an icon'
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: Que hay tres botones y deberían ser dos
+    en: There are three buttons and there should be two
+  porque:
+    es: El número no importa.
+    en: The number does not matter.
+pistas:
+- es: ¿Cuál no querrías pulsar por error?
+  en: Which one would you not want to press by mistake?
+explicacion:
+  es: 'Lo que hace algo distinto se ve distinto: así se entiende la [[consistencia|consistencia]].'
+  en: 'What does something different looks different: that is how [[consistencia|consistency]] works.'

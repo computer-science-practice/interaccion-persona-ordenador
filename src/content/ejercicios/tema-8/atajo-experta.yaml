@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- flexibilidad
+enunciado:
+  es: Nieves usa un atajo de teclado que quien empieza no ve. ¿Qué principio es?
+  en: Nieves uses a keyboard shortcut that beginners do not see. Which principle is it?
+opciones:
+- texto:
+    es: Simplicidad
+    en: Simplicity
+  porque:
+    es: Ayuda, pero habla de esfuerzo en general.
+    en: It helps, but that is about effort in general.
+- texto:
+    es: Retroalimentación
+    en: Feedback
+  porque:
+    es: No es una respuesta.
+    en: It is not a response.
+- texto:
+    es: Visibilidad
+    en: Visibility
+  porque:
+    es: El atajo puede no verse.
+    en: The shortcut need not be visible.
+- texto:
+    es: Flexibilidad
+    en: Flexibility
+  correcta: true
+  porque:
+    es: Dos caminos para lo mismo.
+    en: Two paths to the same thing.
+pistas:
+- es: Uno para cada tipo de persona.
+  en: One for each kind of person.
+explicacion:
+  es: La [[flexibilidad|flexibilidad]] sirve a quien empieza y a quien ya sabe.
+  en: '[[flexibilidad|Flexibility]] works for beginners and experts.'

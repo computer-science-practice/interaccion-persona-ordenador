@@ -1,0 +1,31 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- retroalimentacion
+enunciado:
+  es: Nombra una acción en una aplicación o aparato que no te diga si ha funcionado. ¿Qué respuesta pondrías?
+  en: Name an action in an app or device that does not tell you whether it worked. What response would
+    you add?
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 60
+criterios:
+- es: Dice la acción y dónde
+  en: Says the action and where
+- es: Propone una respuesta concreta
+  en: Suggests a specific response
+- es: Es inmediata y está en el sitio
+  en: It is immediate and in place
+ejemplo:
+  es: En la puerta de mi garaje pulso el mando y tarda unos segundos en moverse, así que pulso otra vez
+    y se para. Pondría una luz en el mando que se encienda en cuanto la puerta recibe la orden.
+  en: At my garage door I press the remote and it takes a few seconds to move, so I press again and it
+    stops. I would put a light on the remote that comes on as soon as the door receives the order.
+pistas:
+- es: ¿Cuándo pulsas dos veces "por si acaso"?
+  en: When do you press twice "just in case"?
+explicacion:
+  es: La respuesta llega antes que el resultado y evita repetir.
+  en: The response comes before the result and avoids repeating.

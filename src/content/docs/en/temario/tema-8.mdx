@@ -1,0 +1,184 @@
+---
+title: 'Topic 8. Principles of good design'
+description: 'Showing what can be done and what has happened, keeping to the same rules, letting people go back and leaving nothing unnecessary.'
+sidebar:
+  label: '8. Principles of good design'
+  order: 8
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Rubén presses "Book". Nothing happens. He presses again. Nothing. He presses three more times and suddenly has three appointments. The system was working, but did not say so. A single principle, always responding, would have been enough.
+
+The principles in this topic are **guides**, not laws: they help you decide and explain why. Sometimes they clash with each other.
+
+## Make it visible
+
+<Explica concepto="visibilidad">
+
+
+**Visibility**: what can be done and the state of the system **are in view** when they are needed.
+
+It does not mean showing everything at once. It means that those who need it find it **without guessing**. For many people, a hidden feature does not exist.
+
+
+</Explica>
+
+<Explica concepto="retroalimentacion">
+
+
+**Feedback**: each action has a **response** that says it has been received and what has happened.
+
+A good response is:
+
+- **Immediate.** If it comes late, people press again.
+- **In the place** where they are acting.
+- **In proportion.** A change of colour for a click; a message for a payment.
+- **Clear.** "Appointment booked: Tuesday 14, 9:30" is better than "Operation completed".
+
+
+</Explica>
+
+<Explica concepto="tiempos-de-respuesta">
+
+
+How long a response can take. The three figures were made popular by Jakob Nielsen from earlier studies:
+
+| Time | What is noticed | What to do |
+|---|---|---|
+| Up to 0.1 s | It seems immediate | Nothing but the result |
+| Up to 1 s | It is noticed, but the thread is not lost | It is enough to see that it has started |
+| Up to 10 s | Attention barely holds | Show that it is working and, if possible, how long is left |
+| Over 10 s | People go and do something else | Progress, a way to cancel and a notice at the end |
+
+They are orders of magnitude, not exact borders.
+
+
+</Explica>
+
+<Explica concepto="espera-percibida">
+
+
+The time you **feel** is not the clock's. A wait seems shorter if:
+
+- You know **how long is left**.
+- You know **why** you are waiting.
+- You can already see **something**: the text before the photos.
+- There is **something to do** meanwhile.
+
+A progress bar stuck at 99% does the opposite.
+
+
+</Explica>
+
+## The same rules
+
+<Explica concepto="consistencia">
+
+
+**Consistency**: the same thing looks the same, has the same name and does the same.
+
+- **Internal**: within the same product. If it is "Cancel" on one screen, it should not be "Annul" on another.
+- **External**: with everyone else. It means respecting [[convenciones|conventions]].
+
+Consistency saves learning. But it is not an end in itself: two things that **do different jobs** have to look different.
+
+
+</Explica>
+
+<Explica concepto="sistema-de-diseno">
+
+
+To keep consistency across many screens and people, a **design system** is used: a collection of ready-made parts (buttons, fields, colours, texts) with **rules on when to use each one**.
+
+It saves having the same discussion twice. And if a part is fixed, it is fixed everywhere.
+
+
+</Explica>
+
+## The person is in charge
+
+<Explica concepto="control-de-la-persona">
+
+
+**Control**: the person decides and the system obeys. It needs:
+
+- A **way out** always in view: close, go back, cancel.
+- Being able to [[deshacer-o-confirmar|undo]].
+- **Nothing happening by itself** without warning: no videos starting, no page changes, no data deleted.
+- Being able to **stop** what takes long.
+
+
+</Explica>
+
+<Explica concepto="flexibilidad">
+
+
+**Flexibility**: the same system works for beginners and for those with years of use. There is more than one path and it can be adapted.
+
+- **Shortcuts** that beginners need not see.
+- **Repeating** the last or most frequent thing.
+- **Adjusting** the type size or the order.
+
+The default has to work without adjusting anything. Being able to configure everything does not fix a bad starting point.
+
+
+</Explica>
+
+## Nothing unnecessary
+
+<Explica concepto="simplicidad">
+
+
+Something is **simple** when it takes little effort to do what you want. It is not having little: a remote with a single button that does twelve things depending on how many times you press it is hard.
+
+Each added thing has a **cost** for everyone, including those who do not use it: they have to see it and discard it. The question is whether the **benefit** makes up for it: how many people it helps, how often and how much.
+
+
+</Explica>
+
+<Explica concepto="maneras-de-simplificar">
+
+
+Four ways, in this order:
+
+1. **Remove** what adds nothing.
+2. **Organise** what is left: group and order.
+3. **Hide** what is seldom used, making clear where it is.
+4. **Move** work to the system: let it calculate, remember or complete.
+
+
+</Explica>
+
+<Explica concepto="mostrar-poco-a-poco">
+
+
+**Progressive disclosure**: first what almost everyone uses and, behind a clear button, the rest. "Search" and, below, "More options".
+
+It fails in two cases: if what is hidden is needed **often**, and if the button does not say **what is** behind it.
+
+
+</Explica>
+
+## When principles clash
+
+<Explica concepto="principios-en-conflicto">
+
+
+Showing everything clashes with simplicity. Shortcuts, with consistency. Preventing errors, with speed.
+
+There is no fixed order. Decide with three questions:
+
+1. **Who** uses it and how often?
+2. **What happens** if it goes wrong?
+3. **What do** tests with people say?
+
+**Example.** In the appointments app, Amparo comes twice a year: clarity rules. In Nieves's program, with 200 appointments a day, shortcuts rule. The same button can be right in one and wrong in the other.
+
+
+</Explica>
+
+## Practice
+
+- Choose an app and time how long it takes to respond to three actions. What does it show meanwhile?
+- Find two different words for the same thing within a single program.

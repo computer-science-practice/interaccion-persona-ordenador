@@ -1,0 +1,73 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- visibilidad
+- consistencia
+- control-de-la-persona
+enunciado:
+  es: ¿Qué principio cumple cada diseño?
+  en: Which principle does each design follow?
+grupos:
+- id: vi
+  nombre:
+    es: Visibilidad
+    en: Visibility
+- id: co
+  nombre:
+    es: Consistencia
+    en: Consistency
+- id: ct
+  nombre:
+    es: Control de la persona
+    en: User control
+elementos:
+- texto:
+    es: La papelera significa borrar en toda la aplicación
+    en: The bin means delete throughout the app
+  grupo: co
+  porque:
+    es: El mismo símbolo, lo mismo.
+    en: Same symbol, same thing.
+- texto:
+    es: Desde cualquier paso se puede salir sin guardar
+    en: You can leave without saving from any step
+  grupo: ct
+  porque:
+    es: Hay salida.
+    en: There is a way out.
+- texto:
+    es: El nivel de batería se ve siempre arriba
+    en: The battery level is always shown at the top
+  grupo: vi
+  porque:
+    es: El estado está a la vista.
+    en: The state is in view.
+- texto:
+    es: La fila del menú donde estás aparece marcada
+    en: The menu row you are in is marked
+  grupo: vi
+  porque:
+    es: Se ve dónde se está.
+    en: You can see where you are.
+- texto:
+    es: Una descarga larga se puede parar
+    en: A long download can be stopped
+  grupo: ct
+  porque:
+    es: Decide la persona.
+    en: The person decides.
+- texto:
+    es: '"Guardar" está en el mismo sitio en todas las pantallas'
+    en: '"Save" is in the same place on every screen'
+  grupo: co
+  porque:
+    es: Lo mismo, igual.
+    en: The same thing, the same way.
+pistas:
+- es: ¿Se ve, es igual o se puede decidir?
+  en: Is it visible, is it the same or can you decide?
+explicacion:
+  es: '[[visibilidad|Ver]], [[consistencia|reconocer]] y [[control-de-la-persona|decidir]]: tres ayudas
+    distintas.'
+  en: '[[visibilidad|Seeing]], [[consistencia|recognising]] and [[control-de-la-persona|deciding]]: three
+    different aids.'

@@ -1,0 +1,65 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- maneras-de-simplificar
+- mostrar-poco-a-poco
+enunciado:
+  es: En un procesador de textos, un estudio de un mes da estos datos. ¿Qué se hace con cada función?
+  en: In a word processor, a month's study gives this data. What should be done with each feature?
+grupos:
+- id: vi
+  nombre:
+    es: Dejar a la vista
+    en: Keep in view
+- id: es
+  nombre:
+    es: Tras "Más opciones"
+    en: Behind "More options"
+- id: qu
+  nombre:
+    es: Quitar
+    en: Remove
+elementos:
+- texto:
+    es: 'Letra que parpadea: no la ha usado nadie'
+    en: 'Blinking text: nobody has used it'
+  grupo: qu
+  porque:
+    es: Solo estorba.
+    en: It only gets in the way.
+- texto:
+    es: 'Negrita: la usa el 92%, a diario'
+    en: 'Bold: used by 92%, daily'
+  grupo: vi
+  porque:
+    es: Frecuente y para casi todos.
+    en: Frequent and for almost everyone.
+- texto:
+    es: 'Notas al pie: las usa el 6%, y las necesita'
+    en: 'Footnotes: used by 6%, who need them'
+  grupo: es
+  porque:
+    es: Pocos, pero les hace falta.
+    en: Few, but they need them.
+- texto:
+    es: 'Guardar: la usa el 99%'
+    en: 'Save: used by 99%'
+  grupo: vi
+  porque:
+    es: Imprescindible.
+    en: Essential.
+- texto:
+    es: 'Cambiar el idioma de un párrafo: 4%, sobre todo al traducir'
+    en: 'Changing a paragraph''s language: 4%, mostly when translating'
+  grupo: es
+  porque:
+    es: Útil y poco frecuente.
+    en: Useful and infrequent.
+pistas:
+- es: ¿A cuántos ayuda y con qué frecuencia?
+  en: How many does it help and how often?
+explicacion:
+  es: '[[mostrar-poco-a-poco|Esconder]] es para lo útil y poco frecuente; [[maneras-de-simplificar|quitar]],
+    para lo que no aporta.'
+  en: '[[mostrar-poco-a-poco|Hiding]] is for the useful but infrequent; [[maneras-de-simplificar|removing]],
+    for what adds nothing.'

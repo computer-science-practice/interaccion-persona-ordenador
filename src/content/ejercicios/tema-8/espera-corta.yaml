@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- espera-percibida
+enunciado:
+  es: Dos esperas duran lo mismo. ¿Cuál se hace más corta?
+  en: Two waits last the same. Which feels shorter?
+opciones:
+- texto:
+    es: '"Quedan unos 20 segundos", con una barra que avanza'
+    en: '"About 20 seconds left", with a moving bar'
+  correcta: true
+  porque:
+    es: Se sabe cuánto falta.
+    en: You know how long is left.
+- texto:
+    es: Una barra parada en el 99%
+    en: A bar stuck at 99%
+  porque:
+    es: Desespera.
+    en: It is exasperating.
+- texto:
+    es: '"Espere, por favor", sin más'
+    en: '"Please wait", and nothing else'
+  porque:
+    es: No dice cuánto.
+    en: It does not say how long.
+- texto:
+    es: Una pantalla en blanco
+    en: A blank screen
+  porque:
+    es: No se sabe ni si funciona.
+    en: You do not even know if it works.
+pistas:
+- es: ¿Con cuál sabes qué esperar?
+  en: With which one do you know what to expect?
+explicacion:
+  es: Saber cuánto falta acorta la [[espera-percibida|espera que se siente]].
+  en: Knowing how long is left shortens the [[espera-percibida|wait you feel]].

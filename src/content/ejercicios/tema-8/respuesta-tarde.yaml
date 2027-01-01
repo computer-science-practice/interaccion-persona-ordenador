@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- retroalimentacion
+- ceguera-al-cambio
+enunciado:
+  es: Al pulsar "Aplicar descuento", el total baja a los 4 segundos, arriba, fuera de la pantalla. La
+    gente cree que el código no vale. ¿Qué dos cualidades le faltan a la respuesta?
+  en: On pressing "Apply discount", the total drops after 4 seconds, at the top, off screen. People think
+    the code is not valid. Which two qualities does the response lack?
+opciones:
+- texto:
+    es: Estar en el sitio y ser amable
+    en: Being in place and being kind
+  porque:
+    es: La amabilidad no es el problema.
+    en: Kindness is not the problem.
+- texto:
+    es: Ser clara y ser a la medida
+    en: Being clear and being in proportion
+  porque:
+    es: Un total que baja es claro, si se ve.
+    en: A falling total is clear, if seen.
+- texto:
+    es: Ser inmediata y estar en el sitio
+    en: Being immediate and being in place
+  correcta: true
+  porque:
+    es: Llega tarde y lejos.
+    en: It comes late and far away.
+- texto:
+    es: Ser inmediata y ser a la medida
+    en: Being immediate and being in proportion
+  porque:
+    es: Falla el sitio, no la medida.
+    en: The place fails, not the proportion.
+pistas:
+- es: ¿Cuándo llega y dónde aparece?
+  en: When does it come and where does it appear?
+explicacion:
+  es: Las cuatro cualidades de la [[retroalimentacion|respuesta]] se revisan una a una.
+  en: The four qualities of the [[retroalimentacion|response]] are checked one by one.

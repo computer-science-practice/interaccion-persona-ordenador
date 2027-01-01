@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- simplicidad
+- carga-cognitiva
+enunciado:
+  es: La pantalla A tiene 3 botones sin texto que nadie entiende. La B tiene 7 con su nombre, ordenados
+    por uso. En las pruebas, B se usa en la mitad de tiempo. ¿Qué conclusión es correcta?
+  en: Screen A has 3 buttons with no text that nobody understands. Screen B has 7 with their names, ordered
+    by use. In tests, B is used in half the time. Which conclusion is right?
+opciones:
+- texto:
+    es: Hay que quitar 4 botones de B para que sea simple
+    en: 4 buttons must be removed from B to make it simple
+  porque:
+    es: Habría que ver si sobran.
+    en: You would have to see if they are unnecessary.
+- texto:
+    es: A es más simple, pero la gente no está acostumbrada
+    en: A is simpler, but people are not used to it
+  porque:
+    es: Se mide el esfuerzo, no las piezas.
+    en: Effort is measured, not parts.
+- texto:
+    es: B es más simple de usar, aunque tenga más cosas
+    en: B is simpler to use, although it has more things
+  correcta: true
+  porque:
+    es: Pide menos esfuerzo.
+    en: It takes less effort.
+- texto:
+    es: 'La prueba está mal: con menos botones se tarda menos'
+    en: 'The test is wrong: fewer buttons take less time'
+  porque:
+    es: Solo si se entienden.
+    en: Only if they are understood.
+pistas:
+- es: ¿Cuál cuesta menos?
+  en: Which one costs less effort?
+explicacion:
+  es: La [[simplicidad|simplicidad]] se mide en quien usa, no en la pantalla.
+  en: '[[simplicidad|Simplicity]] is measured in the user, not on the screen.'

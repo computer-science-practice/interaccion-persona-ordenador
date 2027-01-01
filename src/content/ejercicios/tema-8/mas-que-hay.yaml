@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- mostrar-poco-a-poco
+- visibilidad
+enunciado:
+  es: Un botón con tres puntos esconde "Compartir", que usa el 70% de la gente. ¿Qué dos fallos tiene?
+  en: A button with three dots hides "Share", which 70% of people use. Which two faults does it have?
+opciones:
+- texto:
+    es: Pide confirmación y no deja deshacer
+    en: It asks for confirmation and does not allow undo
+  porque:
+    es: No se dice.
+    en: Nothing says so.
+- texto:
+    es: Rompe una convención y no responde
+    en: It breaks a convention and does not respond
+  porque:
+    es: Los tres puntos son una convención.
+    en: The three dots are a convention.
+- texto:
+    es: Esconde algo frecuente y no dice qué hay detrás
+    en: It hides something frequent and does not say what is behind it
+  correcta: true
+  porque:
+    es: Los dos casos en que no se debe esconder.
+    en: The two cases when things should not be hidden.
+- texto:
+    es: Ocupa mucho sitio y cuesta acertar
+    en: It takes up a lot of space and is hard to hit
+  porque:
+    es: Un botón así es pequeño, pero ese no es el problema principal.
+    en: Such a button is small, but that is not the main problem.
+pistas:
+- es: Mira el 70% y mira los tres puntos.
+  en: Look at the 70% and look at the three dots.
+explicacion:
+  es: '[[mostrar-poco-a-poco|Mostrar poco a poco]] vale para lo poco frecuente y con un nombre claro.'
+  en: '[[mostrar-poco-a-poco|Progressive disclosure]] is for infrequent things, with a clear name.'

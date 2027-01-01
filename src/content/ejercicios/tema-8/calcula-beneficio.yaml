@@ -1,0 +1,28 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- simplicidad
+enunciado:
+  es: Un aviso aparece a las 10 000 personas que entran cada día y leerlo cuesta 3 segundos. Le sirve
+    a 50, y a cada una le ahorra 4 minutos. ¿Cuántos segundos se pierden de más al día? Escribe solo el
+    número.
+  en: A notice appears to the 10,000 people who come in each day, and reading it takes 3 seconds. It is
+    useful to 50, saving each 4 minutes. How many more seconds are lost than saved per day? Write only
+    the number.
+respuestas:
+  es:
+  - '18000'
+  - 18 000
+  - '18.000'
+  en:
+  - '18000'
+  - 18,000
+  - 18 000
+pistas:
+- es: 'Coste: 10 000 × 3. Beneficio: 50 × 240.'
+  en: 'Cost: 10,000 × 3. Benefit: 50 × 240.'
+explicacion:
+  es: '30 000 − 12 000 = 18 000 segundos, 5 horas al día. Solo compensa si se enseña a quien le sirve:
+    así se razona la [[simplicidad|simplicidad]].'
+  en: '30,000 − 12,000 = 18,000 seconds, 5 hours a day. It only pays off if shown to those it helps: that
+    is how to reason about [[simplicidad|simplicity]].'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- simplicidad
+enunciado:
+  es: 'Un mando tiene un solo botón: una pulsación enciende, dos cambian el canal, tres suben el volumen.
+    ¿Es simple?'
+  en: 'A remote has a single button: one press turns on, two change the channel, three raise the volume.
+    Is it simple?'
+opciones:
+- texto:
+    es: 'No: hay que recordar y contar'
+    en: 'No: you have to remember and count'
+  correcta: true
+  porque:
+    es: Pide mucho esfuerzo.
+    en: It takes a lot of effort.
+- texto:
+    es: 'No: un mando necesita al menos diez botones'
+    en: 'No: a remote needs at least ten buttons'
+  porque:
+    es: No hay un número fijo.
+    en: There is no fixed number.
+- texto:
+    es: Sí, si el botón es grande
+    en: Yes, if the button is big
+  porque:
+    es: Seguiría habiendo que contar.
+    en: You would still have to count.
+- texto:
+    es: 'Sí: cuantos menos botones, más simple es siempre'
+    en: 'Yes: the fewer buttons, the simpler it always is'
+  porque:
+    es: Cuenta el esfuerzo.
+    en: Effort is what counts.
+pistas:
+- es: ¿Cuánto cuesta subir el volumen?
+  en: How hard is it to turn the volume up?
+explicacion:
+  es: '[[simplicidad|Simple]] es lo que pide poco esfuerzo, no lo que tiene pocas piezas.'
+  en: '[[simplicidad|Simple]] is what takes little effort, not what has few parts.'

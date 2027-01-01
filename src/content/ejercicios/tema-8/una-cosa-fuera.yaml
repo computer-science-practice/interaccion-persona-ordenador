@@ -1,0 +1,30 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- simplicidad
+enunciado:
+  es: Elige una pantalla que uses a menudo y di qué quitarías, y quién lo echaría de menos.
+  en: Choose a screen you often use and say what you would remove, and who would miss it.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 60
+criterios:
+- es: Dice la pantalla y lo que quita
+  en: Says the screen and what goes
+- es: Da un motivo
+  en: Gives a reason
+- es: Piensa en a quién afecta
+  en: Considers who is affected
+ejemplo:
+  es: En la aplicación del autobús quitaría las noticias de la empresa, que ocupan media pantalla antes
+    del horario. Las echaría de menos la empresa, no quien espera en la parada. Las pondría en otra pestaña.
+  en: In the bus app I would remove the company's news, which takes up half the screen before the timetable.
+    The company would miss it, not the people waiting at the stop. I would put it in another tab.
+pistas:
+- es: ¿Qué saltas siempre con la vista?
+  en: What do your eyes always skip?
+explicacion:
+  es: Compara lo que cuesta a todos con a quién sirve.
+  en: It compares the cost to all with whom it serves.

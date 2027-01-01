@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- espera-percibida
+enunciado:
+  es: Una página tarda 4 segundos en traer fotos y 0,5 en traer el texto. ¿Qué hace la espera más corta?
+  en: A page takes 4 seconds to bring photos and 0.5 to bring the text. What makes the wait feel shorter?
+opciones:
+- texto:
+    es: Esperar a tenerlo todo y enseñarlo de golpe
+    en: Waiting for everything and showing it at once
+  porque:
+    es: Son 4 segundos de nada.
+    en: That is 4 seconds of nothing.
+- texto:
+    es: Enseñar primero las fotos borrosas y al final el texto
+    en: Showing blurred photos first and the text at the end
+  porque:
+    es: Retrasa lo que ya estaba.
+    en: It delays what was already there.
+- texto:
+    es: Poner una animación a pantalla completa
+    en: Putting a full-screen animation
+  porque:
+    es: Tapa lo que ya se podía ver.
+    en: It hides what could already be seen.
+- texto:
+    es: Enseñar el texto enseguida y dejar huecos para las fotos
+    en: Showing the text at once and leaving gaps for the photos
+  correcta: true
+  porque:
+    es: Ya hay algo que leer.
+    en: There is already something to read.
+pistas:
+- es: ¿Qué tienes ya a los 0,5 segundos?
+  en: What do you already have at 0.5 seconds?
+explicacion:
+  es: El reloj marca lo mismo; la [[espera-percibida|espera que se siente]], no.
+  en: The clock says the same; the [[espera-percibida|wait you feel]] does not.

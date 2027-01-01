@@ -1,0 +1,67 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- retroalimentacion
+- tiempos-de-respuesta
+enunciado:
+  es: ¿Qué le falta a cada respuesta?
+  en: What is missing from each response?
+grupos:
+- id: in
+  nombre:
+    es: Ser inmediata
+    en: Being immediate
+- id: si
+  nombre:
+    es: Estar en el sitio
+    en: Being in place
+- id: cl
+  nombre:
+    es: Ser clara
+    en: Being clear
+- id: me
+  nombre:
+    es: Ser a la medida
+    en: Being in proportion
+elementos:
+- texto:
+    es: Una ventana con fuegos artificiales por marcar una tarea
+    en: A window with fireworks for ticking off a task
+  grupo: me
+  porque:
+    es: Demasiado para tan poco.
+    en: Too much for so little.
+- texto:
+    es: Un puntito gris al borrar todas las fotos
+    en: A tiny grey dot on deleting all the photos
+  grupo: me
+  porque:
+    es: Demasiado poco para tanto.
+    en: Too little for so much.
+- texto:
+    es: '"Estado: 2"'
+    en: '"Status: 2"'
+  grupo: cl
+  porque:
+    es: No se entiende.
+    en: It cannot be understood.
+- texto:
+    es: El error del segundo campo sale en el pie de la página
+    en: The second field's error appears in the page footer
+  grupo: si
+  porque:
+    es: Lejos de donde se arregla.
+    en: Far from where it is fixed.
+- texto:
+    es: El botón reacciona a los 5 segundos
+    en: The button reacts after 5 seconds
+  grupo: in
+  porque:
+    es: Se pulsa otra vez.
+    en: People press again.
+pistas:
+- es: Inmediata, en el sitio, a la medida, clara.
+  en: Immediate, in place, in proportion, clear.
+explicacion:
+  es: Una respuesta puede existir y fallar en una de sus [[retroalimentacion|cuatro cualidades]].
+  en: A response can exist and fail in one of its [[retroalimentacion|four qualities]].

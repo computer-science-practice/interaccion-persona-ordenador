@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mostrar-poco-a-poco
+enunciado:
+  es: 'Un buscador de vuelos enseña origen, destino y fechas, y debajo un botón "Más opciones: escalas,
+    equipaje". ¿Cómo se llama esto?'
+  en: 'A flight search shows origin, destination and dates, and below a button "More options: stops, luggage".
+    What is this called?'
+opciones:
+- texto:
+    es: Retroalimentación
+    en: Feedback
+  porque:
+    es: No responde a una acción.
+    en: It does not respond to an action.
+- texto:
+    es: Consistencia externa
+    en: External consistency
+  porque:
+    es: No compara con otros.
+    en: It does not compare with others.
+- texto:
+    es: Espera percibida
+    en: Perceived waiting
+  porque:
+    es: Nadie espera.
+    en: Nobody is waiting.
+- texto:
+    es: Mostrar poco a poco
+    en: Progressive disclosure
+  correcta: true
+  porque:
+    es: Primero lo común; lo demás, a un toque.
+    en: First the common things; the rest, one touch away.
+pistas:
+- es: ¿Qué se ve primero y qué después?
+  en: What is seen first and what later?
+explicacion:
+  es: Funciona porque el botón [[mostrar-poco-a-poco|dice qué hay detrás]].
+  en: It works because the button [[mostrar-poco-a-poco|says what is behind it]].

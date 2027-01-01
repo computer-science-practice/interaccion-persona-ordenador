@@ -1,0 +1,78 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- visibilidad
+- consistencia
+- retroalimentacion
+enunciado:
+  es: Iria acaba de mandar un mensaje a su médica. En el resto de la aplicación, las personas que atienden
+    se llaman "profesionales". Señala los tres elementos con un fallo.
+  en: Iria has just sent a message to her doctor. In the rest of the app, the staff are called "professionals".
+    Mark the three elements with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Mensajes|Messages
+  atras: true
+  fallos: true
+  partes:
+  - tipo: texto
+    id: para
+    texto: 'Para: su agente asignado|To: your assigned agent'
+  - tipo: texto
+    id: msg
+    texto: ¿Puedo tomar las dos pastillas juntas?|Can I take both pills together?
+  - tipo: mensaje
+    id: ok
+    texto: Proceso 7 completado|Process 7 completed
+    estilo: exito
+  - tipo: boton
+    id: tres
+    texto: Más|More
+    estilo: texto
+  - tipo: texto
+    id: hora
+    texto: Enviado hoy, 10:42|Sent today, 10:42
+problemas:
+- id: palabra
+  texto:
+    es: Llama de otra manera a lo que ya tiene nombre
+    en: It gives another name to something that already has one
+- id: confusa
+  texto:
+    es: La respuesta no dice qué ha pasado
+    en: The response does not say what has happened
+- id: detras
+  texto:
+    es: No dice qué hay detrás
+    en: It does not say what is behind it
+elementos:
+- id: para
+  problema: palabra
+  porque:
+    es: '"Agente" es nuevo; en lo demás es "profesional".'
+    en: '"Agent" is new; elsewhere it is "professional".'
+- id: ok
+  problema: confusa
+  porque:
+    es: '"Proceso 7" no le dice nada a nadie.'
+    en: '"Process 7" means nothing to anyone.'
+- id: tres
+  problema: detras
+  porque:
+    es: '"Más", ¿más qué?'
+    en: '"More", more what?'
+- id: msg
+  porque:
+    es: Es lo que ha escrito.
+    en: It is what she wrote.
+- id: hora
+  porque:
+    es: Dice el estado y cuándo.
+    en: It tells the state and when.
+pistas:
+- es: Una palabra, una respuesta y un botón.
+  en: A word, a response and a button.
+explicacion:
+  es: 'Tres principios distintos: [[consistencia|consistencia]], [[retroalimentacion|respuesta]] y [[visibilidad|visibilidad]].'
+  en: 'Three different principles: [[consistencia|consistency]], [[retroalimentacion|feedback]] and [[visibilidad|visibility]].'

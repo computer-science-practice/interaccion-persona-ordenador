@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- simplicidad
+enunciado:
+  es: Se añade un botón que usará 1 de cada 1000 personas. ¿A quién le cuesta algo?
+  en: A button is added that 1 in 1,000 people will use. Who pays a cost?
+opciones:
+- texto:
+    es: A nadie, porque quien no lo quiere no lo pulsa
+    en: Nobody, because those who do not want it do not press it
+  porque:
+    es: Aun así hay que mirarlo.
+    en: They still have to look at it.
+- texto:
+    es: 'A todas: las demás lo ven y lo descartan'
+    en: 'Everyone: the rest see it and discard it'
+  correcta: true
+  porque:
+    es: Ocupa sitio y atención.
+    en: It takes up space and attention.
+- texto:
+    es: Solo a quien lo usa
+    en: Only those who use it
+  porque:
+    es: Es a quien beneficia.
+    en: They are the ones who benefit.
+- texto:
+    es: Solo a quien lo programa
+    en: Only whoever programs it
+  porque:
+    es: También, pero no solo.
+    en: Them too, but not only them.
+pistas:
+- es: ¿Qué hacen las otras 999 con el botón?
+  en: What do the other 999 do with the button?
+explicacion:
+  es: Por eso se compara el coste con el [[simplicidad|beneficio]].
+  en: That is why cost is compared with [[simplicidad|benefit]].

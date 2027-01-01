@@ -1,0 +1,51 @@
+tipo: test
+dificultad: media
+conceptos:
+- visibilidad
+enunciado:
+  es: En esta pantalla no se sabe si los avisos están puestos. ¿Qué cambio lo arregla mejor?
+  en: On this screen you cannot tell whether notices are on. Which change fixes it best?
+figura:
+  diagrama:
+    tipo: pantalla
+    aparato: movil
+    nombre: Avisos|Notices
+    atras: true
+    partes:
+    - tipo: texto
+      texto: Avisos de citas|Appointment notices
+    - tipo: boton
+      texto: Cambiar|Change
+      ancho: 268.0
+opciones:
+- texto:
+    es: 'Una pregunta: "¿Seguro que quieres cambiarlo?"'
+    en: 'A question: "Are you sure you want to change it?"'
+  porque:
+    es: ¿Cambiarlo a qué?
+    en: Change it to what?
+- texto:
+    es: Un interruptor con "Puestos" o "Quitados" al lado
+    en: A switch with "On" or "Off" next to it
+  correcta: true
+  porque:
+    es: Enseña el estado y permite cambiarlo.
+    en: It shows the state and lets you change it.
+- texto:
+    es: Poner el botón en la parte de arriba
+    en: Putting the button at the top
+  porque:
+    es: No dice nada más.
+    en: It says nothing more.
+- texto:
+    es: Llamar al botón "Cambiar el estado de los avisos"
+    en: Calling the button "Change the notices' state"
+  porque:
+    es: Sigue sin decir cuál es.
+    en: It still does not say what it is.
+pistas:
+- es: ¿Están puestos ahora?
+  en: Are they on now?
+explicacion:
+  es: El estado del sistema tiene que ser [[visibilidad|visible]].
+  en: The system's state has to be [[visibilidad|visible]].

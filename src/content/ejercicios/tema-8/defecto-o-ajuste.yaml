@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- flexibilidad
+enunciado:
+  es: 'Mucha gente se queja de que la letra de una aplicación es diminuta. El equipo contesta: "Se puede
+    cambiar en Ajustes". ¿Qué falla?'
+  en: 'Many people complain that an app''s text is tiny. The team replies: "You can change it in Settings".
+    What is wrong?'
+opciones:
+- texto:
+    es: Los ajustes son siempre una mala idea
+    en: Settings are always a bad idea
+  porque:
+    es: Van bien para quien necesita algo distinto.
+    en: They are good for those who need something different.
+- texto:
+    es: Lo que viene puesto tiene que servir a casi todo el mundo
+    en: The default has to work for almost everyone
+  correcta: true
+  porque:
+    es: Un ajuste no arregla un mal comienzo.
+    en: A setting does not fix a bad start.
+- texto:
+    es: Falta explicar los ajustes en un vídeo
+    en: The settings need explaining in a video
+  porque:
+    es: Más trabajo para la persona.
+    en: More work for the person.
+- texto:
+    es: 'Nada: la aplicación es flexible'
+    en: 'Nothing: the app is flexible'
+  porque:
+    es: La flexibilidad no es una excusa.
+    en: Flexibility is not an excuse.
+pistas:
+- es: ¿Cuántos cambian lo que viene puesto?
+  en: How many people change the default?
+explicacion:
+  es: La [[flexibilidad|flexibilidad]] se suma a un buen punto de partida; no lo sustituye.
+  en: '[[flexibilidad|Flexibility]] adds to a good starting point; it does not replace it.'

@@ -1,0 +1,67 @@
+tipo: encontrar-fallos
+dificultad: media
+conceptos:
+- tiempos-de-respuesta
+- control-de-la-persona
+enunciado:
+  es: Esta descarga tarda unos 6 minutos. La pantalla no deja hacer nada más. Señala los dos elementos
+    con un fallo.
+  en: This download takes about 6 minutes. The screen lets you do nothing else. Mark the two elements
+    with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Mapa de Soria|Map of Soria
+  fallos: true
+  partes:
+  - tipo: texto
+    id: tam
+    texto: Mapa sin conexión, 840 MB|Offline map, 840 MB
+  - tipo: progreso
+    id: prog
+    texto: Espere|Wait
+  - tipo: mensaje
+    id: 'no'
+    texto: No se puede cancelar ni salir|You cannot cancel or leave
+    estilo: aviso
+  - tipo: texto
+    id: uso
+    texto: Sirve para usarlo sin internet|For using it without the internet
+problemas:
+- id: cuanto
+  texto:
+    es: No dice cuánto falta en una espera larga
+    en: It does not say how long is left in a long wait
+- id: encierra
+  texto:
+    es: Quita el control a la persona
+    en: It takes control away from the person
+- id: raro
+  texto:
+    es: Usa una palabra que nadie entiende
+    en: It uses a word nobody understands
+elementos:
+- id: prog
+  problema: cuanto
+  porque:
+    es: 'Para 6 minutos hace falta el avance: "210 de 840 MB, unos 4 minutos".'
+    en: 'For 6 minutes progress is needed: "210 of 840 MB, about 4 minutes".'
+- id: 'no'
+  problema: encierra
+  porque:
+    es: Lo que tarda se tiene que poder parar.
+    en: What takes long must be stoppable.
+- id: tam
+  porque:
+    es: Ayuda a saber cuánto pesa.
+    en: It helps to know the size.
+- id: uso
+  porque:
+    es: Explica para qué sirve.
+    en: It explains what it is for.
+pistas:
+- es: 'Más de 10 segundos: ¿qué hace falta?'
+  en: 'Over 10 seconds: what is needed?'
+explicacion:
+  es: 'Por encima de 10 segundos: [[tiempos-de-respuesta|avance]], poder cancelar y poder irse.'
+  en: 'Above 10 seconds: [[tiempos-de-respuesta|progress]], a way to cancel and being able to leave.'

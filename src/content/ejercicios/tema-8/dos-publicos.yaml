@@ -1,0 +1,66 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- principios-en-conflicto
+- flexibilidad
+- mostrar-poco-a-poco
+enunciado:
+  es: Una biblioteca tiene un solo programa para el personal, que presta 400 libros al día, y para el
+    público, que busca uno de vez en cuando. Alguien quiere una sola pantalla para todos "por simplicidad".
+    Decide qué harías y defiéndelo.
+  en: A library has a single program for staff, who lend 400 books a day, and for the public, who look
+    for one now and then. Someone wants a single screen for everyone "for simplicity". Decide what you
+    would do and defend it.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 110
+  max: 200
+criterios:
+- es: Describe qué necesita cada público
+  en: Describes what each group needs
+- es: Nombra al menos dos principios que chocan
+  en: Names at least two principles that clash
+- es: Toma una decisión clara
+  en: Makes a clear decision
+- es: Dice qué se comparte y qué no
+  en: Says what is shared and what is not
+- es: Dice cómo comprobaría que acierta
+  en: Says how to check that it works
+ejemplo:
+  es: 'Haría dos pantallas con las mismas piezas. El personal repite lo mismo 400 veces: leer el carné,
+    leer el libro, siguiente. Necesita que todo funcione con el lector y el teclado, sin mensajes de bienvenida.
+    El público viene con una duda vaga, "el libro azul que vi aquí", y necesita un buscador grande, fotos
+    de las cubiertas y saber en qué estante está. Aquí chocan la flexibilidad para quien es experto y
+    la claridad para quien empieza, y una sola pantalla solo puede darle la razón a uno.
+
+    No es menos simple: cada persona ve menos cosas. Lo que sería complicado es una pantalla con todo,
+    porque el público vería botones que no puede usar.
+
+    Compartiría lo que hace falta entender una vez: los nombres ("prestado", "reservado"), los colores
+    de cada estado y la ficha del libro. Así, cuando alguien del personal ayuda a un lector, los dos hablan
+    de lo mismo.
+
+    Lo comprobaría con dos medidas: cuántos segundos cuesta un préstamo en el mostrador y cuántas personas
+    encuentran su libro sin preguntar. Si una mejora y la otra empeora, algo de lo compartido sobra.'
+  en: 'I would make two screens from the same parts. Staff repeat the same thing 400 times: read the card,
+    read the book, next. They need everything to work with the scanner and the keyboard, with no welcome
+    messages. The public come with a vague question, "the blue book I saw here", and need a big search
+    box, photos of the covers and to know which shelf it is on. Flexibility for experts and clarity for
+    beginners clash here, and a single screen can only side with one.
+
+    It is no less simple: each person sees fewer things. What would be complicated is a screen with everything,
+    because the public would see buttons they cannot use.
+
+    I would share what has to be understood once: the names ("on loan", "reserved"), the colours for each
+    state and the book''s record. That way, when a member of staff helps a reader, both are talking about
+    the same thing.
+
+    I would check it with two measures: how many seconds a loan takes at the desk and how many people
+    find their book without asking. If one improves and the other gets worse, something shared is unnecessary.'
+pistas:
+- es: Cuenta cuántas veces al día hace cada cual lo mismo.
+  en: Count how many times a day each does the same thing.
+explicacion:
+  es: Simple para cada persona no es lo mismo que una sola pantalla.
+  en: Simple for each person is not the same as a single screen.

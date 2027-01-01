@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- espera-percibida
+enunciado:
+  es: Un informe tarda 40 segundos. Ordena estas pantallas de la que hace la espera más llevadera a la
+    que menos.
+  en: A report takes 40 seconds. Put these screens in order, from the one that makes the wait most bearable
+    to the one that makes it least.
+pasos:
+- es: '"Juntando los datos de 3 centros: llevamos 2. Puedes seguir trabajando"'
+  en: '"Collecting data from 3 centres: 2 done. You can carry on working"'
+- es: Una barra que avanza, sin texto
+  en: A moving bar, with no text
+- es: Un círculo que gira
+  en: A spinning circle
+- es: Una pantalla en blanco
+  en: A blank screen
+pistas:
+- es: Cuánto falta, por qué y qué se puede hacer mientras.
+  en: How long is left, why, and what can be done meanwhile.
+explicacion:
+  es: Cada paso hacia abajo quita una ayuda a la [[espera-percibida|espera]].
+  en: Each step down removes one aid to [[espera-percibida|waiting]].

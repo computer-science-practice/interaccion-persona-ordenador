@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sistema-de-diseno
+- simplicidad
+enunciado:
+  es: Un equipo usa un sistema de diseño muy bueno. Una pantalla tiene 11 botones principales, todos correctos
+    según la pieza "botón". En las pruebas, nadie sabe cuál pulsar. ¿Qué enseña?
+  en: A team uses a very good design system. One screen has 11 main buttons, all correct according to
+    the "button" part. In tests, nobody knows which to press. What does this show?
+opciones:
+- texto:
+    es: Con un sistema de diseño no hace falta probar
+    en: With a design system there is no need to test
+  porque:
+    es: Se acaba de ver que sí.
+    en: We have just seen that there is.
+- texto:
+    es: Las piezas buenas no dicen qué hay que poner ni cuánto
+    en: Good parts do not say what to put or how much
+  correcta: true
+  porque:
+    es: Faltan las reglas de uso.
+    en: The rules for use are missing.
+- texto:
+    es: Hay que hacer cada botón de un color distinto
+    en: Each button should be a different colour
+  porque:
+    es: Seguirían siendo 11.
+    en: There would still be 11.
+- texto:
+    es: El sistema de diseño está mal hecho y hay que tirarlo
+    en: The design system is badly made and should be thrown out
+  porque:
+    es: La pieza es correcta.
+    en: The part is right.
+pistas:
+- es: ¿Qué parte del sistema falta usar?
+  en: Which part of the system is not being used?
+explicacion:
+  es: 'Un [[sistema-de-diseno|sistema de diseño]] son piezas más reglas: por ejemplo, "un solo botón principal
+    por pantalla".'
+  en: 'A [[sistema-de-diseno|design system]] is parts plus rules: for example, "one main button per screen".'

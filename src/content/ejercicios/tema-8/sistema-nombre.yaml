@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- sistema-de-diseno
+enunciado:
+  es: Una empresa tiene una colección de botones, campos y colores con reglas de cuándo usar cada uno.
+    ¿Cómo se llama?
+  en: A company has a collection of buttons, fields and colours with rules on when to use each one. What
+    is it called?
+respuestas:
+  es:
+  - sistema de diseño
+  - un sistema de diseño
+  en:
+  - design system
+  - a design system
+pistas:
+- es: 'No es solo una colección: lleva reglas.'
+  en: 'It is not just a collection: it has rules.'
+explicacion:
+  es: Un [[sistema-de-diseno|sistema de diseño]] mantiene la consistencia entre muchas personas.
+  en: A [[sistema-de-diseno|design system]] keeps consistency across many people.

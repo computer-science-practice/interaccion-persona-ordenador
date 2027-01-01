@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- consistencia
+enunciado:
+  es: ¿Qué consistencia se rompe en cada caso?
+  en: Which consistency is broken in each case?
+grupos:
+- id: in
+  nombre:
+    es: Interna
+    en: Internal
+- id: ex
+  nombre:
+    es: Externa
+    en: External
+elementos:
+- texto:
+    es: El botón principal es azul en unas pantallas y verde en otras
+    en: The main button is blue on some screens and green on others
+  grupo: in
+  porque:
+    es: Cambia dentro del producto.
+    en: It changes within the product.
+- texto:
+    es: '"Anular", "Cancelar" y "Eliminar" son la misma acción en tres pantallas'
+    en: '"Cancel", "Annul" and "Remove" are the same action on three screens'
+  grupo: in
+  porque:
+    es: Dentro del mismo producto.
+    en: Within the same product.
+- texto:
+    es: El carro de la compra se dibuja como un barco
+    en: The shopping basket is drawn as a boat
+  grupo: ex
+  porque:
+    es: Fuera se usa un carro.
+    en: Everyone else uses a basket.
+- texto:
+    es: Ctrl y C pega, en vez de copiar
+    en: Ctrl and C pastes instead of copying
+  grupo: ex
+  porque:
+    es: En todas partes copia.
+    en: It copies everywhere else.
+pistas:
+- es: ¿Choca con sus propias pantallas o con otros programas?
+  en: Does it clash with its own screens or with other programs?
+explicacion:
+  es: La [[consistencia|consistencia]] externa es respetar las convenciones.
+  en: External [[consistencia|consistency]] means respecting conventions.

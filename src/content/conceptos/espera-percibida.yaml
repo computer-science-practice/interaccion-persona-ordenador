@@ -1,0 +1,6 @@
+nombre: { es: "Espera percibida", en: "Perceived waiting" }
+tipo: definicion
+definicion:
+  es: "El tiempo que se siente al esperar, que puede ser más o menos que el del reloj."
+  en: "The time you feel when waiting, which may be more or less than the clock's."
+relacionados: [tiempos-de-respuesta]

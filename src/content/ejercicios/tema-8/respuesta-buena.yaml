@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- retroalimentacion
+enunciado:
+  es: Alguien acaba de pagar la luz. ¿Cuál es la mejor respuesta?
+  en: Someone has just paid the electricity bill. Which is the best response?
+opciones:
+- texto:
+    es: Volver a la portada sin decir nada
+    en: Going back to the home page without a word
+  porque:
+    es: No se sabe si ha pagado.
+    en: You do not know whether you have paid.
+- texto:
+    es: Un cambio leve en el color del botón
+    en: A slight change in the button's colour
+  porque:
+    es: Poco para un pago.
+    en: Too little for a payment.
+- texto:
+    es: '"Pagados 48,20 €. Recibo enviado a tu correo"'
+    en: '"Paid €48.20. Receipt sent to your email"'
+  correcta: true
+  porque:
+    es: Dice qué ha pasado y qué queda.
+    en: It says what happened and what comes next.
+- texto:
+    es: '"Operación realizada con éxito en el sistema"'
+    en: '"Operation successfully completed in the system"'
+  porque:
+    es: No dice cuál.
+    en: It does not say which.
+pistas:
+- es: Tiene que ser clara y a la medida de un pago.
+  en: It has to be clear and in proportion to a payment.
+explicacion:
+  es: La [[retroalimentacion|respuesta]] se ajusta a lo que importa la acción.
+  en: The [[retroalimentacion|response]] matches how much the action matters.

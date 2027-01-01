@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- tiempos-de-respuesta
+enunciado:
+  es: ¿Qué conviene enseñar según lo que tarda?
+  en: What should be shown, depending on how long it takes?
+grupos:
+- id: na
+  nombre:
+    es: Solo el resultado
+    en: Just the result
+- id: em
+  nombre:
+    es: Una señal de que ha empezado
+    en: A sign that it has started
+- id: pr
+  nombre:
+    es: Progreso y poder cancelar
+    en: Progress and a way to cancel
+elementos:
+- texto:
+    es: 'Marcar una casilla: 0,05 s'
+    en: 'Ticking a box: 0.05 s'
+  grupo: na
+  porque:
+    es: Parece inmediato.
+    en: It seems immediate.
+- texto:
+    es: 'Subir un vídeo: 3 minutos'
+    en: 'Uploading a video: 3 minutes'
+  grupo: pr
+  porque:
+    es: Muy por encima de 10 s.
+    en: Well above 10 s.
+- texto:
+    es: 'Instalar una actualización: 12 minutos'
+    en: 'Installing an update: 12 minutes'
+  grupo: pr
+  porque:
+    es: Se irá a otra cosa.
+    en: They will go and do something else.
+- texto:
+    es: 'Abrir una lista: 0,8 s'
+    en: 'Opening a list: 0.8 s'
+  grupo: em
+  porque:
+    es: Se nota, pero no corta el hilo.
+    en: It is noticed, but does not break the thread.
+- texto:
+    es: 'Abrir un menú: 0,08 s'
+    en: 'Opening a menu: 0.08 s'
+  grupo: na
+  porque:
+    es: Por debajo de 0,1 s.
+    en: Below 0.1 s.
+pistas:
+- es: Los límites son 0,1, 1 y 10 segundos.
+  en: The limits are 0.1, 1 and 10 seconds.
+explicacion:
+  es: Cuanto más se tarda, más tiene que contar la [[tiempos-de-respuesta|respuesta]].
+  en: The longer it takes, the more the [[tiempos-de-respuesta|response]] has to tell.

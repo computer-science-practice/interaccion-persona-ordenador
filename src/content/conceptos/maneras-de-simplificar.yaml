@@ -1,0 +1,6 @@
+nombre: { es: "Maneras de simplificar", en: "Ways of simplifying" }
+tipo: metodo
+definicion:
+  es: "Quitar, organizar, esconder lo poco frecuente y mover trabajo al sistema, por ese orden."
+  en: "Remove, organise, hide what is seldom used and move work to the system, in that order."
+relacionados: [simplicidad, mostrar-poco-a-poco, repartir-la-carga]

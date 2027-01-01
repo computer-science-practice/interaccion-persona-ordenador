@@ -1,0 +1,68 @@
+tipo: encontrar-fallos
+dificultad: media
+conceptos:
+- consistencia
+enunciado:
+  es: En el resto de la aplicación, el botón principal dice "Guardar", el que quita algo es rojo y el
+    cliente se llama "paciente". Señala los dos elementos con un fallo.
+  en: In the rest of the app, the main button says "Save", the one that removes something is red and the
+    customer is called "patient". Mark the two elements with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: ordenador
+  nombre: Nuevo aviso|New notice
+  fallos: true
+  partes:
+  - tipo: campo
+    id: pac
+    etiqueta: Paciente|Patient
+    valor: Hugo S.
+  - tipo: campo
+    id: txt
+    etiqueta: Texto del aviso al usuario|Text of the notice to the user
+    valor: Traiga la tarjeta|Bring your card
+  - tipo: fila
+    alinea: derecha
+    partes:
+    - tipo: boton
+      id: quita
+      texto: Quitar aviso|Remove notice
+      estilo: peligro
+    - tipo: boton
+      id: ok
+      texto: Almacenar|Store
+problemas:
+- id: palabra
+  texto:
+    es: Llama de otra manera a lo que ya tiene nombre
+    en: It gives another name to something that already has one
+- id: color
+  texto:
+    es: El color no es el que se usa para eso
+    en: The colour is not the one used for that
+elementos:
+- id: txt
+  problema: palabra
+  porque:
+    es: '"Usuario" es el "paciente" de siempre.'
+    en: '"User" is the usual "patient".'
+- id: ok
+  problema: palabra
+  porque:
+    es: En las demás pantallas es "Guardar".
+    en: On the other screens it is "Save".
+- id: pac
+  porque:
+    es: La palabra de toda la aplicación.
+    en: The word used throughout the app.
+- id: quita
+  porque:
+    es: Rojo para quitar, como en las demás.
+    en: Red for removing, as elsewhere.
+pistas:
+- es: Compara cada palabra con las del enunciado.
+  en: Compare each word with those in the question.
+explicacion:
+  es: 'La [[consistencia|consistencia]] interna también es de palabras: dos nombres hacen pensar en dos
+    cosas.'
+  en: 'Internal [[consistencia|consistency]] is also about words: two names suggest two things.'

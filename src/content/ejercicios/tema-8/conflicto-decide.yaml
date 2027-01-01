@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- principios-en-conflicto
+enunciado:
+  es: ¿Qué debería pesar más en cada caso?
+  en: What should weigh more in each case?
+grupos:
+- id: ra
+  nombre:
+    es: Rapidez y atajos
+    en: Speed and shortcuts
+- id: cl
+  nombre:
+    es: Claridad para quien no lo conoce
+    en: Clarity for newcomers
+- id: se
+  nombre:
+    es: Evitar un error grave
+    en: Preventing a serious error
+elementos:
+- texto:
+    es: La web para pedir una ayuda que se pide una vez en la vida
+    en: The website for a grant you apply for once in a lifetime
+  grupo: cl
+  porque:
+    es: No habrá segunda vez.
+    en: There will be no second time.
+- texto:
+    es: Una máquina de aparcamiento en una ciudad turística
+    en: A parking machine in a tourist town
+  grupo: cl
+  porque:
+    es: Casi todos la usan por primera vez.
+    en: Almost everyone is using it for the first time.
+- texto:
+    es: La bomba que regula una medicina en la UCI
+    en: The pump that regulates a medicine in intensive care
+  grupo: se
+  porque:
+    es: El daño puede ser irreparable.
+    en: The harm may be irreparable.
+- texto:
+    es: La pantalla que abre una presa
+    en: The screen that opens a dam
+  grupo: se
+  porque:
+    es: Equivocarse es gravísimo.
+    en: A mistake is extremely serious.
+- texto:
+    es: El programa con el que se atienden 300 llamadas al día
+    en: The program used to answer 300 calls a day
+  grupo: ra
+  porque:
+    es: Se repite muchísimo.
+    en: It is repeated a great deal.
+pistas:
+- es: ¿Cuántas veces se usa y qué pasa si sale mal?
+  en: How often is it used and what happens if it goes wrong?
+explicacion:
+  es: 'Los [[principios-en-conflicto|principios no tienen un orden fijo]]: lo decide el caso.'
+  en: '[[principios-en-conflicto|Principles have no fixed order]]: the case decides.'

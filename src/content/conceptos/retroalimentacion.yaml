@@ -1,0 +1,7 @@
+nombre: { es: "Retroalimentación", en: "Feedback" }
+tipo: regla
+definicion:
+  es: "Cada acción tiene una respuesta inmediata, en su sitio, a la medida y clara."
+  en: "Each action has a response that is immediate, in place, in proportion and clear."
+alias: { es: ["feedback, respuesta del sistema"], en: ["system response"] }
+relacionados: [dos-golfos, tiempos-de-respuesta]

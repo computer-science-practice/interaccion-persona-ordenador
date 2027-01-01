@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- retroalimentacion
+- prevenir-errores
+enunciado:
+  es: Pagar tarda 3 segundos. ¿Qué debe ocurrir al pulsar "Pagar 30 €"?
+  en: Paying takes 3 seconds. What should happen on pressing "Pay €30"?
+opciones:
+- texto:
+    es: El botón cambia a "Pagando…" al momento y no se puede repetir
+    en: The button changes to "Paying…" at once and cannot be pressed again
+  correcta: true
+  porque:
+    es: Responde y evita el pago doble.
+    en: It responds and prevents a double payment.
+- texto:
+    es: El botón se queda igual y suena un pitido
+    en: The button stays the same and a beep sounds
+  porque:
+    es: Muchos tienen el sonido apagado.
+    en: Many have the sound off.
+- texto:
+    es: 'Sale una ventana: "¿Seguro que quiere pagar?"'
+    en: 'A window appears: "Are you sure you want to pay?"'
+  porque:
+    es: No dice que esté trabajando.
+    en: It does not say it is working.
+- texto:
+    es: Nada hasta que el banco conteste
+    en: Nothing until the bank answers
+  porque:
+    es: Se pulsará otra vez.
+    en: They will press again.
+pistas:
+- es: 'Dos cosas: que se note y que no se repita.'
+  en: 'Two things: that it is noticed and not repeated.'
+explicacion:
+  es: La [[retroalimentacion|respuesta]] inmediata dice "lo he recibido", aunque el resultado tarde.
+  en: The immediate [[retroalimentacion|response]] says "I have received it", even if the result takes
+    time.

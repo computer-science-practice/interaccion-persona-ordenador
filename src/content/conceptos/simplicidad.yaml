@@ -1,0 +1,6 @@
+nombre: { es: "Simplicidad", en: "Simplicity" }
+tipo: regla
+definicion:
+  es: "Pedir poco esfuerzo para lo que se quiere hacer. No es lo mismo que tener pocas cosas."
+  en: "Asking for little effort to do what is wanted. It is not the same as having few things."
+relacionados: [maneras-de-simplificar, carga-cognitiva]

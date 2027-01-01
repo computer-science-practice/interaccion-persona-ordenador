@@ -1,0 +1,64 @@
+tipo: encontrar-fallos
+dificultad: baja
+conceptos:
+- control-de-la-persona
+enunciado:
+  es: Señala el elemento con un fallo. La flecha de arriba funciona.
+  en: Mark the element with a fault. The arrow at the top works.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Valóranos|Rate us
+  atras: true
+  fallos: true
+  partes:
+  - tipo: titulo
+    id: tit
+    texto: ¿Qué tal la cita?|How was it?
+  - tipo: lista
+    id: op
+    items:
+    - Bien|Good
+    - Regular|So-so
+    - Mal|Bad
+  - tipo: boton
+    id: env
+    texto: Enviar|Send
+    ancho: 268.0
+  - tipo: mensaje
+    id: av
+    texto: Esta pantalla no se cerrará hasta que contestes|This screen will not close until you answer
+    estilo: aviso
+problemas:
+- id: obliga
+  texto:
+    es: 'Quita el control: obliga a hacer algo que no hace falta'
+    en: 'It removes control: it forces something unnecessary'
+- id: palabra
+  texto:
+    es: Usa otra palabra para lo mismo
+    en: It uses another word for the same thing
+elementos:
+- id: av
+  problema: obliga
+  porque:
+    es: 'Opinar es un favor: tiene que poder dejarse.'
+    en: 'Giving an opinion is a favour: it must be possible to skip it.'
+- id: tit
+  porque:
+    es: Pregunta corta y clara.
+    en: A short, clear question.
+- id: op
+  porque:
+    es: Tres opciones a la vista.
+    en: Three options in view.
+- id: env
+  porque:
+    es: Dice lo que hace.
+    en: It says what it does.
+pistas:
+- es: ¿Cuál no deja decidir?
+  en: Which one does not let you decide?
+explicacion:
+  es: Sin salida no hay [[control-de-la-persona|control]].
+  en: Without a way out there is no [[control-de-la-persona|control]].

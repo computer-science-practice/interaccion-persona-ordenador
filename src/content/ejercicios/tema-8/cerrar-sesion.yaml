@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- control-de-la-persona
+- principios-en-conflicto
+enunciado:
+  es: La web de un banco cierra la sesión sola a los 5 minutos, por seguridad. Hay quien pierde lo que
+    escribía. ¿Cómo se respeta el control sin perder seguridad?
+  en: A bank's website logs people out after 5 minutes, for security. Some lose what they were typing.
+    How can control be respected without losing security?
+opciones:
+- texto:
+    es: Avisar antes, dejar alargarla y guardar lo escrito
+    en: Warning beforehand, letting them extend it and keeping what was typed
+  correcta: true
+  porque:
+    es: Decide la persona y no se pierde nada.
+    en: The person decides and nothing is lost.
+- texto:
+    es: No cerrarla nunca
+    en: Never logging them out
+  porque:
+    es: Pierde la seguridad.
+    en: That loses the security.
+- texto:
+    es: Cerrarla al minuto, para que se acostumbren
+    en: Logging them out after a minute, so they get used to it
+  porque:
+    es: Peor.
+    en: Worse.
+- texto:
+    es: Explicar en la ayuda que se cierra a los 5 minutos
+    en: Explaining in the help that it happens after 5 minutes
+  porque:
+    es: No lo leerán.
+    en: They will not read it.
+pistas:
+- es: 'Hay dos principios: busca lo que cuide los dos.'
+  en: 'There are two principles: find what looks after both.'
+explicacion:
+  es: Cuando [[principios-en-conflicto|chocan]], a veces hay una salida que respeta los dos.
+  en: When they [[principios-en-conflicto|clash]], sometimes one solution respects both.

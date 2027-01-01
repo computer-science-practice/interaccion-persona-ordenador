@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- retroalimentacion
+enunciado:
+  es: Rubén pulsa "Pedir cita" cinco veces porque no pasa nada, y se crean tres citas. ¿Qué principio
+    faltó?
+  en: Rubén presses "Book" five times because nothing happens, and three appointments are created. Which
+    principle was missing?
+opciones:
+- texto:
+    es: Consistencia
+    en: Consistency
+  porque:
+    es: No hay dos cosas que comparar.
+    en: There are not two things to compare.
+- texto:
+    es: Simplicidad
+    en: Simplicity
+  porque:
+    es: La pantalla puede ser sencilla.
+    en: The screen may be simple.
+- texto:
+    es: Retroalimentación
+    en: Feedback
+  correcta: true
+  porque:
+    es: El sistema no dijo que lo había recibido.
+    en: The system did not say it had received it.
+- texto:
+    es: Flexibilidad
+    en: Flexibility
+  porque:
+    es: No pide otro camino.
+    en: He is not asking for another path.
+pistas:
+- es: ¿Qué le habría hecho parar tras la primera pulsación?
+  en: What would have made him stop after the first press?
+explicacion:
+  es: Con [[retroalimentacion|retroalimentación]] inmediata, pulsa una vez.
+  en: With immediate [[retroalimentacion|feedback]], he presses once.

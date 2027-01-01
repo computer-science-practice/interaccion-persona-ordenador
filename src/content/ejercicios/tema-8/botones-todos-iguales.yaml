@@ -1,0 +1,38 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- consistencia
+enunciado:
+  es: Una compañera propone que todos los botones de la aplicación sean idénticos "por consistencia",
+    también "Borrar la cuenta". Contesta.
+  en: A colleague suggests making all the app's buttons identical "for consistency", including "Delete
+    account". Reply.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 50
+  max: 110
+criterios:
+- es: Reconoce para qué sirve la consistencia
+  en: Recognises what consistency is for
+- es: Explica por qué no vale para lo que hace algo distinto
+  en: Explains why it does not apply to things that do something different
+- es: Propone una regla que se pueda seguir
+  en: Suggests a rule that can be followed
+ejemplo:
+  es: 'Tienes razón en que los botones que hacen lo mismo deben ser iguales: así nadie los aprende dos
+    veces. Pero la consistencia también dice lo contrario: si dos botones son iguales, la gente entiende
+    que son de la misma clase. "Borrar la cuenta" no es como "Guardar". Propongo una regla con tres tipos:
+    uno principal por pantalla, los secundarios con borde y los peligrosos en rojo y separados. Siempre
+    los mismos tres, en todas las pantallas. Eso sí que es consistente.'
+  en: 'You are right that buttons doing the same should be the same: that way nobody learns them twice.
+    But consistency also says the opposite: if two buttons are the same, people understand they are of
+    the same kind. "Delete account" is not like "Save". I suggest a rule with three types: one main button
+    per screen, secondary ones with a border and dangerous ones in red and set apart. Always the same
+    three, on every screen. That really is consistent.'
+pistas:
+- es: ¿Qué promete que dos cosas sean iguales?
+  en: What does it promise when two things are the same?
+explicacion:
+  es: Usa el mismo principio para defender la diferencia.
+  en: It uses the same principle to defend the difference.

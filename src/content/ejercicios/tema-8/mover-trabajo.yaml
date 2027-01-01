@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- maneras-de-simplificar
+enunciado:
+  es: Una declaración pide 12 datos. ¿Qué cambio mueve trabajo al sistema, en vez de esconderlo u organizarlo?
+  en: A tax form asks for 12 pieces of data. Which change moves work to the system, rather than hiding
+    or organising it?
+opciones:
+- texto:
+    es: Traer ya puestos los 9 que la administración tiene
+    en: Having the 9 the administration already holds filled in
+  correcta: true
+  porque:
+    es: La persona solo comprueba.
+    en: The person only checks.
+- texto:
+    es: Repartir los 12 en tres pantallas
+    en: Spreading the 12 over three screens
+  porque:
+    es: Eso organiza.
+    en: That organises.
+- texto:
+    es: Dejar 9 tras "Ver más datos"
+    en: Leaving 9 behind "See more data"
+  porque:
+    es: 'Eso esconde: hay que rellenarlos igual.'
+    en: 'That hides: they still have to be filled in.'
+- texto:
+    es: Agruparlos por tipo, con un título
+    en: Grouping them by type, with a heading
+  porque:
+    es: Eso organiza.
+    en: That organises.
+pistas:
+- es: ¿Quién escribe los datos después del cambio?
+  en: Who types the data after the change?
+explicacion:
+  es: De las [[maneras-de-simplificar|cuatro maneras]], es la que más quita, si los datos son buenos.
+  en: Of the [[maneras-de-simplificar|four ways]], it is the one that removes the most, if the data is
+    good.

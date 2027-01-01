@@ -24,3 +24,7 @@ Exams include two of them, at the end, and they do not count either.
 5. [Remembering and deciding](tema-5/) · [exam](tema-5/examen/)
 6. [Why we make mistakes](tema-6/) · [exam](tema-6/examen/)
 7. [Mental models, metaphors and clues for use](tema-7/) · [exam](tema-7/examen/)
+
+## Designing the interface
+
+8. [Principles of good design](tema-8/) · [exam](tema-8/examen/)

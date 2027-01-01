@@ -1,0 +1,6 @@
+nombre: { es: "Mostrar poco a poco", en: "Progressive disclosure" }
+tipo: metodo
+definicion:
+  es: "Enseñar primero lo que usa casi todo el mundo y dejar el resto tras un botón claro."
+  en: "Showing first what almost everyone uses and leaving the rest behind a clear button."
+relacionados: [maneras-de-simplificar, visibilidad]

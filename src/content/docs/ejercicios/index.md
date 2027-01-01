@@ -24,3 +24,7 @@ En los exámenes salen dos, al final, y tampoco cuentan.
 5. [Recordar y decidir](tema-5/) · [examen](tema-5/examen/)
 6. [Por qué nos equivocamos](tema-6/) · [examen](tema-6/examen/)
 7. [Modelos mentales, metáforas y pistas de uso](tema-7/) · [examen](tema-7/examen/)
+
+## Diseñar la interfaz
+
+8. [Principios de un buen diseño](tema-8/) · [examen](tema-8/examen/)

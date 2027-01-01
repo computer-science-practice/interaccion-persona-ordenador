@@ -1,0 +1,6 @@
+nombre: { es: "Flexibilidad", en: "Flexibility" }
+tipo: regla
+definicion:
+  es: "Más de un camino para lo mismo, de forma que sirva a quien empieza y a quien ya sabe."
+  en: "More than one path to the same thing, so that it works for beginners and experts."
+relacionados: [elegir-estilo]

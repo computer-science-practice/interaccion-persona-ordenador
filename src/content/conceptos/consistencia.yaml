@@ -1,0 +1,9 @@
+nombre: { es: "Consistencia", en: "Consistency" }
+tipo: regla
+definicion:
+  es: "Lo mismo se ve igual, se llama igual y hace lo mismo, dentro del producto (interna) y respecto a los demás (externa)."
+  en: "The same thing looks the same, has the same name and does the same, within the product (internal) and with respect to others (external)."
+relacionados: [convenciones, semejanza, sistema-de-diseno]
+errores:
+  - es: "Hacer iguales dos cosas que hacen cosas distintas."
+    en: "Making two things that do different jobs look the same."

@@ -23,7 +23,7 @@ A full explanation of each topic in the subject.
 
 ## Designing the interface
 
-8. Principles of good design
+8. [Principles of good design](tema-8/)
 9. Organising the screen
 10. Colour, type and icons
 11. Texts and forms

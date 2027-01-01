@@ -1,0 +1,6 @@
+nombre: { es: "Control de la persona", en: "User control" }
+tipo: regla
+definicion:
+  es: "La persona decide: hay salida, se puede deshacer y parar, y nada pasa solo sin avisar."
+  en: "The person decides: there is a way out, things can be undone and stopped, and nothing happens by itself without warning."
+relacionados: [deshacer-o-confirmar]

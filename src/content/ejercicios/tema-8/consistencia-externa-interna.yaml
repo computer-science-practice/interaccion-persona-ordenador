@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- consistencia
+- principios-en-conflicto
+enunciado:
+  es: En una aplicación de hace diez años, "Guardar" se hace con un atajo propio. El resto de los programas
+    usan otro. Hay 4000 personas que ya usan el propio. ¿Qué es lo más sensato?
+  en: In a ten-year-old app, "Save" has its own shortcut. All other programs use a different one. 4,000
+    people already use the app's own. What is most sensible?
+opciones:
+- texto:
+    es: Quitar los atajos y dejar el menú
+    en: Removing shortcuts and keeping the menu
+  porque:
+    es: Perjudica a quien más lo usa.
+    en: It harms heavy users.
+- texto:
+    es: Dejar solo el propio, que es el consistente
+    en: Keeping only its own, which is the consistent one
+  porque:
+    es: Solo es consistente por dentro.
+    en: It is only consistent internally.
+- texto:
+    es: Aceptar los dos
+    en: Accepting both
+  correcta: true
+  porque:
+    es: Nadie pierde y quien llega acierta.
+    en: Nobody loses and newcomers get it right.
+- texto:
+    es: Cambiar al de los demás de un día para otro
+    en: Switching to everyone else's overnight
+  porque:
+    es: 4000 personas cometerán deslices.
+    en: 4,000 people will make slips.
+pistas:
+- es: ¿De verdad hay que elegir?
+  en: Do you really have to choose?
+explicacion:
+  es: Cuando la [[consistencia|consistencia]] interna y la externa chocan, a veces caben las dos.
+  en: When internal and external [[consistencia|consistency]] clash, sometimes both fit.

@@ -1,0 +1,28 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- retroalimentacion
+- simplicidad
+- principios-en-conflicto
+enunciado:
+  es: En una prueba salen cuatro problemas. Ordénalos del que arreglarías primero al último, por a cuántos
+    afecta y por su daño.
+  en: A test reveals four problems. Put them in order, from the first you would fix to the last, by how
+    many they affect and how much harm they do.
+pasos:
+- es: Al 60% se le duplica el pago porque el botón no responde
+  en: 60% are charged twice because the button does not respond
+- es: El 60% tarda un minuto más porque no encuentra el recibo
+  en: 60% take a minute longer because they cannot find the receipt
+- es: El 5% tarda un minuto más porque no ve el atajo
+  en: 5% take a minute longer because they do not see the shortcut
+- es: A una persona no le gusta el tono del azul
+  en: One person dislikes the shade of blue
+pistas:
+- es: Primero el daño; con el mismo daño, a cuántos.
+  en: Harm first; with equal harm, how many.
+explicacion:
+  es: Un pago doble es grave y frecuente; el azul, ninguna de las dos cosas. Así se [[principios-en-conflicto|decide]]
+    con datos.
+  en: A double charge is serious and frequent; the blue, neither. That is how to [[principios-en-conflicto|decide]]
+    with data.

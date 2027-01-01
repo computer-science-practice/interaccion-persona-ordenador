@@ -1,0 +1,6 @@
+nombre: { es: "Principios en conflicto", en: "Principles in conflict" }
+tipo: metodo
+definicion:
+  es: "Cuando dos principios chocan, se decide por quién lo usa, qué pasa si sale mal y qué dicen las pruebas."
+  en: "When two principles clash, decide by who uses it, what happens if it goes wrong and what tests say."
+relacionados: [contexto-de-uso, elegir-estilo]

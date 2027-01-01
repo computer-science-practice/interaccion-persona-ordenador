@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- visibilidad
+enunciado:
+  es: ¿Verdadero o falso? El principio de visibilidad pide que todas las funciones del programa estén
+    siempre en la pantalla.
+  en: True or false? The principle of visibility asks for all the program's features to be on the screen
+    all the time.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Cabría todo? ¿Se encontraría algo?
+  en: Would it all fit? Would anything be found?
+explicacion:
+  es: '[[visibilidad|Visible]] quiere decir que se encuentra sin adivinar cuando hace falta.'
+  en: '[[visibilidad|Visible]] means it can be found without guessing when it is needed.'

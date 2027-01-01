@@ -1,0 +1,6 @@
+nombre: { es: "Visibilidad", en: "Visibility" }
+tipo: regla
+definicion:
+  es: "Lo que se puede hacer y el estado del sistema están a la vista cuando hacen falta."
+  en: "What can be done and the system's state are in view when needed."
+relacionados: [significantes, retroalimentacion]

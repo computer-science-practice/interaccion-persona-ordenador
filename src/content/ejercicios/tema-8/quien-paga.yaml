@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- simplicidad
+- maneras-de-simplificar
+enunciado:
+  es: 'Un restaurante "simplifica" su carta digital: quita los alérgenos y pone "Pregunte al personal".
+    ¿Qué ha hecho en realidad?'
+  en: 'A restaurant "simplifies" its digital menu: it removes the allergens and puts "Ask the staff".
+    What has it really done?'
+opciones:
+- texto:
+    es: Quitar algo que no aportaba
+    en: Removing something that added nothing
+  porque:
+    es: Para algunas personas es vital.
+    en: For some people it is vital.
+- texto:
+    es: Mejorar la consistencia con otras cartas
+    en: Improving consistency with other menus
+  porque:
+    es: No se habla de otras.
+    en: Others are not mentioned.
+- texto:
+    es: Mostrar poco a poco
+    en: Progressive disclosure
+  porque:
+    es: La información ya no está detrás de nada.
+    en: The information is no longer behind anything.
+- texto:
+    es: Pasar el trabajo al personal y a quien tiene alergia
+    en: Passing the work to the staff and to people with allergies
+  correcta: true
+  porque:
+    es: El esfuerzo no ha desaparecido.
+    en: The effort has not disappeared.
+pistas:
+- es: ¿Quién hace ahora el trabajo?
+  en: Who does the work now?
+explicacion:
+  es: '[[simplicidad|Simplificar]] es quitar esfuerzo, no cambiarlo de manos. Aquí iba bien un filtro
+    de alérgenos.'
+  en: '[[simplicidad|Simplifying]] is removing effort, not passing it on. An allergen filter would have
+    worked here.'

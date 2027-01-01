@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- control-de-la-persona
+enunciado:
+  es: ¿Cuál de estas ayudas automáticas quita el control?
+  en: Which of these automatic aids takes control away?
+opciones:
+- texto:
+    es: El programa guarda solo cada minuto y deja ver versiones anteriores
+    en: The program saves every minute and lets you see earlier versions
+  porque:
+    es: Se puede volver.
+    en: You can go back.
+- texto:
+    es: El mapa propone otra ruta y espera a que se acepte
+    en: The map suggests another route and waits for you to accept
+  porque:
+    es: Decide la persona.
+    en: The person decides.
+- texto:
+    es: El correo sugiere el final de la frase en gris
+    en: The email suggests the end of the sentence in grey
+  porque:
+    es: Se puede no aceptar.
+    en: You can decline.
+- texto:
+    es: El corrector cambia un nombre propio y no deja volver a ponerlo
+    en: The spellchecker changes a proper name and will not let you put it back
+  correcta: true
+  porque:
+    es: No hay salida.
+    en: There is no way out.
+pistas:
+- es: ¿En cuál no puedes decir que no?
+  en: In which one can you not say no?
+explicacion:
+  es: Ayudar está bien si la [[control-de-la-persona|última palabra]] es de la persona.
+  en: Helping is fine if the person has the [[control-de-la-persona|last word]].

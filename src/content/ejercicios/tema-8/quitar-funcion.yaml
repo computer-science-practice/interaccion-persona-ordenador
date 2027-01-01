@@ -1,0 +1,58 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- simplicidad
+- maneras-de-simplificar
+enunciado:
+  es: El 3% de la gente usa "Exportar a hoja de cálculo" en una aplicación de gastos. El equipo quiere
+    quitarla para simplificar. Escribe qué preguntarías antes, qué opciones hay y qué harías si ese 3%
+    son asesorías que pagan la mitad de los ingresos.
+  en: 3% of people use "Export to spreadsheet" in an expenses app. The team wants to remove it to simplify.
+    Write what you would ask first, what the options are and what you would do if that 3% are accountancy
+    firms paying half the income.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 100
+  max: 190
+criterios:
+- es: Hace preguntas sobre quién la usa y para qué
+  en: Asks who uses it and what for
+- es: Distingue frecuencia de importancia
+  en: Distinguishes frequency from importance
+- es: Recorre al menos tres opciones además de quitar
+  en: Goes through at least three options besides removing
+- es: Decide para el caso de las asesorías
+  en: Decides for the accountancy case
+ejemplo:
+  es: 'Antes preguntaría tres cosas: quién es ese 3%, cada cuánto la usa y qué haría si no estuviera.
+    Un 3% puede ser gente que la tocó por curiosidad o gente que no puede trabajar sin ella. El porcentaje
+    dice con qué frecuencia se usa, no lo que importa.
+
+    Opciones hay varias. Quitarla, si nadie la necesita. Esconderla en el menú del informe, donde la buscaría
+    quien exporta, para que deje de estar en la pantalla principal. Enseñarla solo a las cuentas de empresa.
+    O hacerla innecesaria: si exportan para mandarlo a alguien, quizá baste con un acceso para esa persona.
+
+    Si son asesorías, no la quitaría. La sacaría de la pantalla de todos, que es lo que molesta al 97%,
+    y la mejoraría para ellas: exportar todos los clientes a la vez el día 1. Así la pantalla común queda
+    más limpia y quien paga la mitad de los ingresos sale ganando. Antes de tocar nada hablaría con dos
+    asesorías, porque igual lo que les sobra es la hoja de cálculo.'
+  en: 'First I would ask three things: who that 3% is, how often they use it and what they would do without
+    it. 3% may be people who touched it out of curiosity or people who cannot work without it. The percentage
+    says how often it is used, not how much it matters.
+
+    There are several options. Removing it, if nobody needs it. Hiding it in the report''s menu, where
+    anyone exporting would look for it, so that it is no longer on the main screen. Showing it only to
+    business accounts. Or making it unnecessary: if they export to send it to someone, perhaps giving
+    that person access is enough.
+
+    If they are accountancy firms, I would not remove it. I would take it off everyone''s screen, which
+    is what bothers the 97%, and improve it for them: exporting all clients at once on the 1st. That way
+    the common screen is cleaner and those who pay half the income gain. Before touching anything I would
+    talk to two firms, because perhaps what they do not need is the spreadsheet.'
+pistas:
+- es: Poco usado no es lo mismo que poco importante.
+  en: Seldom used is not the same as unimportant.
+explicacion:
+  es: El porcentaje abre la pregunta; no la contesta.
+  en: The percentage opens the question; it does not answer it.

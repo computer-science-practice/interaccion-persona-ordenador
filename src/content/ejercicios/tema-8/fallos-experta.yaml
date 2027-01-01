@@ -1,0 +1,84 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- principios-en-conflicto
+- flexibilidad
+- simplicidad
+enunciado:
+  es: Nieves apunta 200 citas al día con esta pantalla. Señala los dos elementos que son un fallo para
+    ella.
+  en: Nieves enters 200 appointments a day on this screen. Mark the two elements that are a fault for
+    her.
+pantalla:
+  tipo: pantalla
+  aparato: ordenador
+  nombre: Apuntar cita|Enter appointment
+  fallos: true
+  partes:
+  - tipo: mensaje
+    id: bien
+    texto: ¡Hola! Aquí puedes apuntar una cita. Pulsa aquí para cerrar este mensaje|Hi! Here you can enter
+      an appointment. Press here to close this message
+  - tipo: fila
+    partes:
+    - tipo: campo
+      id: ape
+      etiqueta: Apellidos|Surname
+      foco: true
+    - tipo: campo
+      id: hora
+      etiqueta: Hora|Time
+      ayuda: Propone la primera libre|Suggests the first one free
+  - tipo: fila
+    alinea: derecha
+    partes:
+    - tipo: boton
+      id: ok
+      texto: Guardar y siguiente (Ctrl S)|Save and next (Ctrl S)
+  - tipo: texto
+    id: conf
+    texto: Al guardar se pedirá confirmación tres veces|You will be asked to confirm three times on saving
+problemas:
+- id: cadavez
+  texto:
+    es: Repite en cada uso algo que solo ayuda la primera vez
+    en: It repeats on every use something that only helps the first time
+- id: frena
+  texto:
+    es: Frena una acción frecuente que se puede corregir
+    en: It slows down a frequent action that can be corrected
+- id: oculto
+  texto:
+    es: Esconde algo que usa siempre
+    en: It hides something she always uses
+elementos:
+- id: bien
+  problema: cadavez
+  porque:
+    es: Hay que cerrarlo 200 veces.
+    en: It has to be closed 200 times.
+- id: conf
+  problema: frena
+  porque:
+    es: Son 600 confirmaciones al día, y una cita se puede cambiar.
+    en: That is 600 confirmations a day, and an appointment can be changed.
+- id: ape
+  porque:
+    es: 'El cursor ya está ahí: empieza a escribir.'
+    en: 'The cursor is already there: she starts typing.'
+- id: hora
+  porque:
+    es: El sistema hace parte del trabajo.
+    en: The system does part of the work.
+- id: ok
+  porque:
+    es: Une dos pasos y enseña el atajo.
+    en: It joins two steps and shows the shortcut.
+pistas:
+- es: Multiplica cada cosa por 200.
+  en: Multiply each thing by 200.
+explicacion:
+  es: 'Lo que ayuda a Amparo puede estorbar a Nieves: [[principios-en-conflicto|depende de quién y cuántas
+    veces]].'
+  en: 'What helps Amparo can get in Nieves''s way: [[principios-en-conflicto|it depends on who and how
+    often]].'

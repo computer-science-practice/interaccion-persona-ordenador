@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tiempos-de-respuesta
+enunciado:
+  es: Una letra aparece 0,05 segundos después de pulsar la tecla. ¿Cómo se siente?
+  en: A letter appears 0.05 seconds after pressing the key. How does it feel?
+opciones:
+- texto:
+    es: Inmediato
+    en: Immediate
+  correcta: true
+  porque:
+    es: Está por debajo de 0,1 s.
+    en: It is below 0.1 s.
+- texto:
+    es: Lento, pero sin perder el hilo
+    en: Slow, but without losing the thread
+  porque:
+    es: Eso es hacia 1 s.
+    en: That is around 1 s.
+- texto:
+    es: Da tiempo a pensar en otra cosa
+    en: There is time to think of something else
+  porque:
+    es: Es muy poco tiempo.
+    en: It is a very short time.
+- texto:
+    es: Hace falta una barra de progreso
+    en: A progress bar is needed
+  porque:
+    es: No daría tiempo a verla.
+    en: There would be no time to see it.
+pistas:
+- es: Compáralo con 0,1 s.
+  en: Compare it with 0.1 s.
+explicacion:
+  es: Hasta 0,1 s, la [[tiempos-de-respuesta|respuesta]] parece instantánea.
+  en: Up to 0.1 s, the [[tiempos-de-respuesta|response]] seems instant.

@@ -1,0 +1,22 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- maneras-de-simplificar
+enunciado:
+  es: Ordena las maneras de simplificar una pantalla, de la primera que se prueba a la última.
+  en: Put the ways of simplifying a screen in order, from the first to try to the last.
+pasos:
+- es: Quitar lo que no aporta
+  en: Remove what adds nothing
+- es: Agrupar y ordenar lo que queda
+  en: Group and order what is left
+- es: Dejar lo poco frecuente tras "Más opciones"
+  en: Leave the seldom used behind "More options"
+- es: Que el sistema calcule o complete lo que pueda
+  en: Let the system calculate or complete what it can
+pistas:
+- es: ¿Para qué ordenar algo que se va a quitar?
+  en: Why order something that will be removed?
+explicacion:
+  es: Es el orden de las [[maneras-de-simplificar|cuatro maneras]].
+  en: That is the order of the [[maneras-de-simplificar|four ways]].

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- mostrar-poco-a-poco
+- principios-en-conflicto
+enunciado:
+  es: Para que quede limpia, una web de alquiler esconde la tasa de limpieza tras "Ver detalles". En las
+    pruebas, todo el mundo se queja al pagar. ¿Por qué no es un buen caso de mostrar poco a poco?
+  en: To keep it clean, a rental website hides the cleaning fee behind "See details". In tests, everyone
+    complains on paying. Why is this not a good case of progressive disclosure?
+opciones:
+- texto:
+    es: Hace falta para decidir, y a todo el mundo
+    en: Everyone needs it to decide
+  correcta: true
+  porque:
+    es: No es poco frecuente ni secundario.
+    en: It is neither infrequent nor secondary.
+- texto:
+    es: El botón debería llamarse "Más opciones"
+    en: The button should be called "More options"
+  porque:
+    es: Seguiría escondida.
+    en: It would still be hidden.
+- texto:
+    es: Hay que poner las tasas en la ayuda
+    en: The fees should go in the help
+  porque:
+    es: Más escondidas todavía.
+    en: Even more hidden.
+- texto:
+    es: Nunca se debe esconder nada en una web
+    en: Nothing should ever be hidden on a website
+  porque:
+    es: Sí lo poco frecuente.
+    en: Infrequent things may be.
+pistas:
+- es: ¿Quién necesita ese dato y para qué?
+  en: Who needs that fact and what for?
+explicacion:
+  es: La limpieza visual no justifica [[mostrar-poco-a-poco|esconder]] lo que cambia la decisión.
+  en: Visual cleanliness does not justify [[mostrar-poco-a-poco|hiding]] what changes the decision.
