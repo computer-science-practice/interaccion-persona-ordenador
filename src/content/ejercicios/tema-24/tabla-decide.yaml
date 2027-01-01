@@ -1,0 +1,61 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- sacar-conclusiones
+- gravedad
+enunciado:
+  es: 'Resultados de cinco personas pidiendo un taxi: 4 no ven el precio antes de aceptar; 1 pide el taxi
+    a la dirección equivocada y no se da cuenta; 3 tardan en encontrar cómo escribir al conductor. Escribe
+    qué cambias, en qué orden y qué no sabes.'
+  en: 'Results from five people ordering a taxi: 4 do not see the price before accepting; 1 orders the
+    taxi to the wrong address without noticing; 3 take time to find how to message the driver. Write what
+    you change, in what order and what you do not know.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 80
+  max: 180
+criterios:
+- es: Ordena con frecuencia y gravedad
+  en: Sorts by frequency and severity
+- es: Propone un cambio para cada uno
+  en: Suggests a change for each
+- es: No da porcentajes de toda la gente
+  en: Gives no percentages for everyone
+- es: Dice qué falta por saber
+  en: Says what remains unknown
+ejemplo:
+  es: '1. La dirección equivocada (1 de 5). Solo le pasó a una, pero no se enteró, y habría esperado bajo
+    la lluvia un coche que iba a otra calle. Cambio: antes de pedir, un mapa pequeño y la frase "Te recogemos
+    en la calle Sol, 12", grande.
+
+    2. El precio (4 de 5). Aceptan algo que no han visto: además de un enfado, puede ser una reclamación.
+    Cambio: el precio dentro del botón, "Pedir por unos 9 €".
+
+    3. Escribir al conductor (3 de 5). Molesta, pero lo acaban encontrando. Cambio: el botón, junto a
+    su nombre.
+
+    No sé por qué se equivocó de dirección: pudo ser la ubicación del móvil o que no leyó. Lo miro en
+    el vídeo y pongo esa tarea la primera en la segunda ronda. Tampoco sé si les pasaría a quienes lo
+    usan cada día: las cinco eran nuevas. Con cinco personas no digo qué parte de la gente falla; digo
+    que pasa.'
+  en: '1. The wrong address (1 of 5). It happened to only one, but they did not notice, and would have
+    waited in the rain for a car going to another street. Change: before ordering, a small map and the
+    sentence "We''ll pick you up at 12 Sun Street", in large type.
+
+    2. The price (4 of 5). They accept something they have not seen: besides annoyance, it may be a complaint.
+    Change: the price inside the button, "Order for about €9".
+
+    3. Messaging the driver (3 of 5). It is annoying, but they end up finding it. Change: the button next
+    to the driver''s name.
+
+    I do not know why they got the address wrong: it may have been the phone''s location or not reading.
+    I will check the video and put that task first in the second round. Nor do I know whether it would
+    happen to daily users: all five were new. With five people I do not say what share of people fails;
+    I say that it happens.'
+pistas:
+- es: ¿Cuál no se nota hasta que es tarde?
+  en: Which one is not noticed until it is too late?
+explicacion:
+  es: Pone primero el que menos se repite, y explica por qué.
+  en: It puts first the one that repeats least, and explains why.

@@ -1,0 +1,6 @@
+nombre: { es: "Saber callar", en: "Keeping quiet" }
+tipo: regla
+definicion:
+  es: "No ayudar, esperar y devolver la pregunta. Si lo pasa mal, se para."
+  en: "Not helping, waiting and handing the question back. If they are having a bad time, you stop."
+relacionados: [escuchar]

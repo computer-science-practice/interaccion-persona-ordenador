@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ensayo
+enunciado:
+  es: ¿Para qué sirve el ensayo?
+  en: What is the rehearsal for?
+opciones:
+- texto:
+    es: Para decidir quién del equipo se ha ganado poder moderar
+    en: To decide who on the team has earned the right to moderate
+  porque:
+    es: No es un premio.
+    en: It is not a prize.
+- texto:
+    es: Para sacar ya las conclusiones
+    en: To draw the conclusions already
+  porque:
+    es: Aún no.
+    en: Not yet.
+- texto:
+    es: Para encontrar los fallos de la prueba
+    en: To find the test's own faults
+  correcta: true
+  porque:
+    es: Tareas confusas, cosas que no abren.
+    en: Confusing tasks, things that do not open.
+- texto:
+    es: Para que la persona se aprenda la tarea
+    en: For the person to learn the task
+  porque:
+    es: Entonces ya no valdría.
+    en: Then they would no longer be any use.
+pistas:
+- es: Es una prueba de la prueba.
+  en: It is a test of the test.
+explicacion:
+  es: '[[ensayo|Siempre sale algo]].'
+  en: '[[ensayo|Something always comes up]].'

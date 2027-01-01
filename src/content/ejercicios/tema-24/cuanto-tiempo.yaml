@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- plan-de-prueba
+enunciado:
+  es: Cinco pruebas de 45 minutos con 15 de descanso entre una y otra. ¿Cuántos minutos dura la jornada,
+    de la primera a la última? Escribe solo el número.
+  en: Five 45-minute tests with a 15-minute break between them. How many minutes does the day last, from
+    first to last? Write only the number.
+respuestas:
+  es:
+  - '285'
+  en:
+  - '285'
+pistas:
+- es: 5 × 45 y 4 descansos.
+  en: 5 × 45 and 4 breaks.
+explicacion:
+  es: '225 + 60 = 285: casi cinco horas. Los descansos son para [[sacar-conclusiones|apuntar en caliente]].'
+  en: '225 + 60 = 285: almost five hours. The breaks are for [[sacar-conclusiones|noting things straight
+    away]].'

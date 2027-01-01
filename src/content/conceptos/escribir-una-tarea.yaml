@@ -1,0 +1,6 @@
+nombre: { es: "Escribir una tarea", en: "Writing a task" }
+tipo: metodo
+definicion:
+  es: "Una situación y una meta, sin decir el camino ni usar las palabras de la pantalla."
+  en: "A situation and a goal, without giving the path or using the screen's words."
+relacionados: [escenario, preguntas-que-no-dirigen]

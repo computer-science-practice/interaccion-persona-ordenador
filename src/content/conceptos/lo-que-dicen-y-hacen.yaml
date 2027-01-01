@@ -1,0 +1,6 @@
+nombre: { es: "Manda lo que hacen", en: "What they do rules" }
+tipo: regla
+definicion:
+  es: "Si alguien se atasca y dice \"muy fácil\", cuenta el atasco."
+  en: "If someone gets stuck and says \"very easy\", what counts is the getting stuck."
+relacionados: [dicen-o-hacen]

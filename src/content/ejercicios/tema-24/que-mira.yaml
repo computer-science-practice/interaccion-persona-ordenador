@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- prueba-con-usuarios
+enunciado:
+  es: ¿Qué interesa sobre todo en la prueba?
+  en: What matters most in the test?
+opciones:
+- texto:
+    es: Cuánto pagaría
+    en: How much they would pay
+  porque:
+    es: Es otra pregunta.
+    en: That is another question.
+- texto:
+    es: Lo que hace la persona
+    en: What the person does
+  correcta: true
+  porque:
+    es: Dónde toca, dónde se para.
+    en: Where they touch, where they stop.
+- texto:
+    es: Que acabe diciendo algo bueno del equipo que la ha hecho
+    en: That they end up saying something nice about the team
+  porque:
+    es: No sirve para mejorar.
+    en: It is no help in improving.
+- texto:
+    es: Si le gusta el color
+    en: Whether they like the colour
+  porque:
+    es: Es una opinión.
+    en: That is an opinion.
+pistas:
+- es: Mirar, no preguntar.
+  en: Watch, do not ask.
+explicacion:
+  es: La opinión va [[lo-que-dicen-y-hacen|después]], y pesa menos.
+  en: The opinion comes [[lo-que-dicen-y-hacen|afterwards]], and weighs less.

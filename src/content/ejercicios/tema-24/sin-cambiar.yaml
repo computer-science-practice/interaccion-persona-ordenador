@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cinco-personas
+- iterar
+enunciado:
+  es: En la primera ronda, 5 de 5 no ven "Anular". Lo cambiáis. En la segunda, 5 de 5 lo ven, pero 3 lo
+    tocan sin querer. ¿Qué se concluye?
+  en: In the first round, 5 of 5 do not see "Cancel". You change it. In the second, 5 of 5 see it, but
+    3 touch it by mistake. What is the conclusion?
+opciones:
+- texto:
+    es: Que era mejor la primera
+    en: That the first was better
+  porque:
+    es: Nadie podía anular.
+    en: Nobody could cancel.
+- texto:
+    es: 'Que ya está: la primera ronda era el problema y se ha solucionado'
+    en: 'That it is done: the first round was the problem and it is solved'
+  porque:
+    es: Tres anularían sin querer.
+    en: Three would cancel by mistake.
+- texto:
+    es: 'El arreglo resolvió un problema y creó otro: hay que ajustar y probar'
+    en: 'The fix solved one problem and created another: adjust and test'
+  correcta: true
+  porque:
+    es: Para eso era la segunda ronda.
+    en: That is what the second round was for.
+- texto:
+    es: Que la prueba está mal hecha
+    en: That the test was badly run
+  porque:
+    es: Ha enseñado lo que pasa.
+    en: It showed what happens.
+pistas:
+- es: ¿Lo habrías sabido sin volver a probar?
+  en: Would you have known without testing again?
+explicacion:
+  es: Cada arreglo es [[iterar|una hipótesis nueva]].
+  en: Each fix is [[iterar|a new hypothesis]].

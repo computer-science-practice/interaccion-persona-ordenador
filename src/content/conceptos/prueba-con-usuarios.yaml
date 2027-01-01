@@ -1,0 +1,7 @@
+nombre: { es: "Prueba con usuarios", en: "User test" }
+tipo: metodo
+definicion:
+  es: "Una persona parecida a las que usarán el producto intenta una tarea mientras alguien mira sin ayudar."
+  en: "A person similar to those who will use the product tries a task while someone watches without helping."
+alias: { es: ["test de usabilidad", "prueba de usabilidad"], en: ["usability test"] }
+relacionados: [expertos-y-usuarios, observar]

@@ -1,0 +1,36 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- consentimiento
+enunciado:
+  es: Escribe lo esencial del permiso para una prueba de media hora en la que se graba la pantalla y la
+    voz.
+  en: Write the essentials of the consent for a half-hour test where the screen and voice are recorded.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 35
+  max: 100
+criterios:
+- es: Dice qué se graba
+  en: Says what is recorded
+- es: Dice quién lo verá y cuándo se borra
+  en: Says who will see it and when it is deleted
+- es: Dice que puede parar
+  en: Says they can stop
+- es: Se entiende a la primera
+  en: Understandable first time
+ejemplo:
+  es: Vamos a probar una aplicación durante media hora. Grabaremos la pantalla y su voz, no su cara. Lo
+    verán las cuatro personas del equipo y lo borraremos el 30 de junio. Puede parar cuando quiera, sin
+    decir por qué, y le pagaremos igual. Si mañana prefiere que lo borremos antes, llame a este número.
+  en: We are going to test an app for half an hour. We will record the screen and your voice, not your
+    face. The four people on the team will see it and we will delete it on 30 June. You can stop whenever
+    you like, without saying why, and we will pay you all the same. If tomorrow you would rather we deleted
+    it sooner, ring this number.
+pistas:
+- es: Qué, quién, hasta cuándo, parar.
+  en: What, who, until when, stopping.
+explicacion:
+  es: Sin una sola palabra de abogado.
+  en: Without a single legal word.

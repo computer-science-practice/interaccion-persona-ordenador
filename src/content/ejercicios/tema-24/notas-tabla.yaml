@@ -1,0 +1,55 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sacar-conclusiones
+enunciado:
+  es: Cinco personas, tres problemas. ¿Cuál se arregla primero?
+  en: Five people, three problems. Which is fixed first?
+figura:
+  codigo:
+    es: 'Problema                               Personas  Qué pasa
+
+      A. Duda al elegir el color del aviso   5 de 5    Tarda 3 s más
+
+      B. Confirma la cita de otra persona    2 de 5    Alguien se queda sin cita
+
+      C. No ve el enlace "Aviso legal"       4 de 5    Nadie lo buscaba'
+    en: 'Problem                                People    What happens
+
+      A. Hesitates over the notice colour    5 of 5    Takes 3 s longer
+
+      B. Confirms another person''s booking   2 of 5    Someone loses their slot
+
+      C. Does not see the "Legal" link       4 of 5    Nobody was looking for it'
+opciones:
+- texto:
+    es: C
+    en: C
+  porque:
+    es: No les impedía nada.
+    en: It did not prevent anything.
+- texto:
+    es: Los tres a la vez, porque todos salieron en la misma prueba
+    en: All three at once, because they came up in the same test
+  porque:
+    es: Hay que ordenar.
+    en: You have to put them in order.
+- texto:
+    es: B
+    en: B
+  correcta: true
+  porque:
+    es: Le pasa a dos y las consecuencias son graves.
+    en: It happens to two and the consequences are severe.
+- texto:
+    es: A
+    en: A
+  porque:
+    es: Les pasa a todas, pero casi no cuesta.
+    en: It happens to all, but costs hardly anything.
+pistas:
+- es: No mires solo la columna de en medio.
+  en: Do not look only at the middle column.
+explicacion:
+  es: El [[sacar-conclusiones|número]] no decide solo.
+  en: The [[sacar-conclusiones|number]] does not decide alone.

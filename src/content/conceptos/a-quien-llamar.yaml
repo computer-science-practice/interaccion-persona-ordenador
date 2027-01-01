@@ -1,0 +1,6 @@
+nombre: { es: "A quién llamar", en: "Who to call" }
+tipo: regla
+definicion:
+  es: "Personas como las que lo usarán, pagadas, también con productos de apoyo; no compañeros ni familia."
+  en: "People like those who will use it, paid, including some with assistive products; not colleagues or family."
+relacionados: [a-quien-preguntar, persona]

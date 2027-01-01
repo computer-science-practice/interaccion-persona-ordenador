@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lo-que-dicen-y-hacen
+enunciado:
+  es: 'Una persona se atasca cuatro veces, no acaba la tarea y dice: "Muy fácil". ¿Qué se apunta como
+    resultado?'
+  en: 'A person gets stuck four times, does not finish the task and says: "Very easy". What is noted as
+    the result?'
+opciones:
+- texto:
+    es: Conseguida, porque lo dice ella
+    en: Achieved, because she says so
+  porque:
+    es: Quiere ser amable.
+    en: She wants to be kind.
+- texto:
+    es: No se apunta, porque lo que dice y lo que hace no coinciden
+    en: It is not noted, because what she says and does differ
+  porque:
+    es: Eso es justo lo interesante.
+    en: That is precisely the interesting part.
+- texto:
+    es: No conseguida
+    en: Not achieved
+  correcta: true
+  porque:
+    es: Manda lo que ha pasado.
+    en: What happened rules.
+- texto:
+    es: La mitad
+    en: Half
+  porque:
+    es: No acabó.
+    en: She did not finish.
+pistas:
+- es: ¿Acabó?
+  en: Did she finish?
+explicacion:
+  es: La frase también [[lo-que-dicen-y-hacen|se guarda]], aparte.
+  en: The quote is [[lo-que-dicen-y-hacen|kept too]], apart.

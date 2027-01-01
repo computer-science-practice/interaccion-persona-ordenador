@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dato-o-interpretacion
+- que-apuntar
+enunciado:
+  es: 'Nota de un observador: "Minuto 3: no entiende el menú porque es mayor". ¿Qué se corrige?'
+  en: 'An observer''s note: "Minute 3: doesn''t understand the menu because he is old". What is corrected?'
+opciones:
+- texto:
+    es: '"Minuto 3: fallo del usuario"'
+    en: '"Minute 3: user error"'
+  porque:
+    es: Culpa a la persona.
+    en: It blames the person.
+- texto:
+    es: '"Minuto 3: abre el menú, lo lee entero, lo cierra y vuelve a abrirlo"'
+    en: '"Minute 3: opens the menu, reads it all, closes it and opens it again"'
+  correcta: true
+  porque:
+    es: Un hecho, sin causa inventada.
+    en: A fact, without an invented cause.
+- texto:
+    es: '"Minuto 3: el menú es demasiado moderno para alguien de su edad"'
+    en: '"Minute 3: the menu is too modern for someone his age"'
+  porque:
+    es: Otra causa inventada.
+    en: Another invented cause.
+- texto:
+    es: '"Minuto 3: no entiende el menú"'
+    en: '"Minute 3: doesn''t understand the menu"'
+  porque:
+    es: Sigue siendo una idea.
+    en: Still an idea.
+pistas:
+- es: ¿Qué se vería en el vídeo?
+  en: What would the video show?
+explicacion:
+  es: La causa se busca [[que-apuntar|después]], con las cinco delante.
+  en: The cause is sought [[que-apuntar|afterwards]], with all five in front of you.

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- pensar-en-voz-alta
+- a-quien-llamar
+enunciado:
+  es: Iria prueba la web con su lector de pantalla. ¿Cuándo se le pide que cuente lo que piensa?
+  en: Iria tests the website with her screen reader. When do you ask her to say what she is thinking?
+opciones:
+- texto:
+    es: Mientras el lector habla
+    en: While the reader is talking
+  porque:
+    es: Dos voces a la vez.
+    en: Two voices at once.
+- texto:
+    es: Nunca
+    en: Never
+  porque:
+    es: Se perderían los porqués.
+    en: The whys would be lost.
+- texto:
+    es: Al acabar cada tarea
+    en: At the end of each task
+  correcta: true
+  porque:
+    es: Mientras, está escuchando al lector.
+    en: Meanwhile, she is listening to the reader.
+- texto:
+    es: Antes de empezar, para que diga lo que va a pensar
+    en: Before starting, so that she says what she is going to think
+  porque:
+    es: Aún no ha pasado nada.
+    en: Nothing has happened yet.
+pistas:
+- es: ¿Qué está haciendo su oído?
+  en: What is her ear doing?
+explicacion:
+  es: La técnica se [[pensar-en-voz-alta|adapta a la persona]].
+  en: The technique [[pensar-en-voz-alta|adapts to the person]].

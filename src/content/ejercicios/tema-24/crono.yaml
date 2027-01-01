@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- pensar-en-voz-alta
+enunciado:
+  es: Quieres saber cuántos segundos cuesta la tarea. ¿Por qué no pides a la vez que piensen en voz alta?
+  en: You want to know how many seconds the task takes. Why not ask them to think aloud at the same time?
+opciones:
+- texto:
+    es: Porque está prohibido
+    en: Because it is forbidden
+  porque:
+    es: No.
+    en: No.
+- texto:
+    es: Porque hablar hace ir más despacio
+    en: Because talking slows people down
+  correcta: true
+  porque:
+    es: El tiempo ya no sería el suyo.
+    en: The time would no longer be theirs.
+- texto:
+    es: Porque el ruido molesta
+    en: Because the noise is annoying
+  porque:
+    es: No es eso.
+    en: That is not it.
+- texto:
+    es: Porque quien habla mientras hace algo nunca lo consigue
+    en: Because nobody who talks while doing something manages it
+  porque:
+    es: Lo consigue, pero más despacio.
+    en: They do, but more slowly.
+pistas:
+- es: Prueba a contar en alto mientras escribes.
+  en: Try counting aloud while writing.
+explicacion:
+  es: 'Se hacen [[pensar-en-voz-alta|dos pruebas]]: una para entender y otra para medir.'
+  en: 'You run [[pensar-en-voz-alta|two tests]]: one to understand and another to measure.'

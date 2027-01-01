@@ -1,0 +1,81 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- que-apuntar
+- lo-que-dicen-y-hacen
+- saber-callar
+enunciado:
+  es: 'Lee este trozo y analízalo: "P: Quiero devolver los zapatos… aquí pone Mis pedidos, será aquí.
+    (Toca.) Vale. ¿Y ahora? — M: Más abajo hay un botón. — P: Ah, Incidencias. No me habría atrevido,
+    suena a problema gordo. (Toca.) Ya está, qué fácil". Di qué hizo mal quien moderaba, qué se aprende
+    y cómo se apunta.'
+  en: 'Read this extract and analyse it: "P: I want to return the shoes… here it says My orders, it must
+    be here. (Touches.) Right. And now? — M: There''s a button lower down. — P: Oh, Incidents. I wouldn''t
+    have dared, it sounds like big trouble. (Touches.) Done, how easy". Say what the moderator did wrong,
+    what is learnt and how it is noted.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 110
+  max: 240
+criterios:
+- es: Detecta la ayuda y lo que estropea
+  en: Detects the help and what it spoils
+- es: Aprovecha lo que dice sobre la palabra
+  en: Uses what is said about the word
+- es: Apunta el resultado correcto
+  en: Notes the correct result
+- es: No se cree el "qué fácil"
+  en: Does not believe the "how easy"
+ejemplo:
+  es: 'Quien modera ayudó demasiado pronto. A "¿Y ahora?" tendría que haber callado, o preguntado "¿Qué
+    haría en casa?". Con "más abajo hay un botón" ya no sabremos si lo habría visto sin que se lo dijeran.
+
+    Aun así se aprende mucho:
+
+    - "Mis pedidos" funciona: fue directa, sin dudar.
+
+    - Llega y no sabe seguir: nada en esa pantalla dice "devolver".
+
+    - "Incidencias" es la peor parte. Lo lee y dice que no se habría atrevido: le suena a algo grave.
+    Aunque lo hubiera encontrado sola, es probable que no lo hubiera tocado.
+
+    Lo apunto así: "Devolver zapatos: conseguida CON AYUDA. Encuentra Mis pedidos a la primera. Se para
+    en la lista. Tras la pista, toca Incidencias: ''no me habría atrevido, suena a problema gordo''. Al
+    final: ''qué fácil''".
+
+    El "qué fácil" lo guardo, pero no lo cuento como dato de que lo sea: se lo habían dicho todo, y la
+    gente es amable.
+
+    Cambio que propondría: un botón "Devolver o cambiar" en cada pedido. Y en la siguiente prueba modera
+    otra persona o se ensaya antes el silencio, porque con cinco personas no podemos permitirnos perder
+    la mitad de una.'
+  en: 'The moderator helped too soon. To "And now?" they should have kept quiet, or asked "What would
+    you do at home?". With "there''s a button lower down" we will never know whether the person would
+    have seen it without being told.
+
+    Even so, much is learnt:
+
+    - "My orders" works: they went straight there, without hesitating.
+
+    - They arrive and do not know how to go on: nothing on that screen says "return".
+
+    - "Incidents" is the worst part. They read it and say they would not have dared: it sounds like something
+    serious. Even if they had found it alone, they would probably not have touched it.
+
+    I note it like this: "Returning shoes: achieved WITH HELP. Finds My orders first time. Stops at the
+    list. After the hint, touches Incidents: ''I wouldn''t have dared, it sounds like big trouble''. At
+    the end: ''how easy''".
+
+    I keep the "how easy", but do not count it as evidence that it is: they had been told everything,
+    and people are kind.
+
+    The change I would suggest: a "Return or exchange" button on each order. And in the next test someone
+    else moderates or the silence is rehearsed first, because with five people we cannot afford to lose
+    half of one.'
+pistas:
+- es: ¿En qué frase se pierde la prueba y en cuál se gana?
+  en: In which sentence is the test lost, and in which is it won?
+explicacion:
+  es: Separa lo que la ayuda estropeó de lo que aún vale.
+  en: It separates what the help spoiled from what is still valid.

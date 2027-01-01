@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- cinco-personas
+- a-quien-llamar
+enunciado:
+  es: La aplicación la usan pacientes y administrativas, que hacen cosas distintas. Quieres cinco de cada
+    grupo y una de más en cada uno por si alguien falla. ¿A cuántas personas llamas? Escribe solo el número.
+  en: The app is used by patients and administrators, who do different things. You want five from each
+    group and one extra in each in case someone does not turn up. How many people do you call? Write only
+    the number.
+respuestas:
+  es:
+  - '12'
+  en:
+  - '12'
+pistas:
+- es: 2 × (5 + 1).
+  en: 2 × (5 + 1).
+explicacion:
+  es: 12. Son cinco [[cinco-personas|por grupo]], no cinco en total.
+  en: 12. It is five [[cinco-personas|per group]], not five in all.

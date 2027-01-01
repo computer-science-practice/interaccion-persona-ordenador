@@ -1,0 +1,85 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- plan-de-prueba
+- sacar-conclusiones
+- cinco-personas
+enunciado:
+  es: 'Hay que decidir si la aplicación de citas está lista para salir en tres semanas. Organiza las pruebas:
+    a quién, cuántas rondas, qué tareas, qué se apunta y con qué criterio dirás "lista" o "no lista".'
+  en: 'You have to decide whether the appointments app is ready to launch in three weeks. Organise the
+    tests: who, how many rounds, which tasks, what is noted and on what criterion you will say "ready"
+    or "not ready".'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 140
+  max: 290
+criterios:
+- es: Reparte a las personas por grupos
+  en: Shares people out by group
+- es: Hay más de una ronda con arreglos entre medias
+  en: There is more than one round with fixes in between
+- es: Las tareas cubren lo frecuente y lo grave
+  en: The tasks cover the frequent and the serious
+- es: El criterio se fija antes
+  en: The criterion is set beforehand
+- es: Incluye productos de apoyo
+  en: Includes assistive products
+ejemplo:
+  es: 'Semana 1. Cinco pacientes: dos mayores de 70, dos madres o padres con niños y una persona que usa
+    lector. Y dos administrativas del centro. Lunes, ensayo con alguien de otra oficina. Martes y miércoles,
+    pruebas de 40 minutos. Jueves y viernes, arreglar.
+
+    Semana 2. Otras cinco pacientes con el mismo reparto y las mismas dos administrativas, que ya habrán
+    olvidado poco: con ellas me interesa si van más deprisa. Arreglar.
+
+    Semana 3. Tres personas más, solo para lo que falló. El miércoles se decide.
+
+    Tareas de pacientes: pedir para esta semana; cambiarla porque surge algo; anular; y una con trampa,
+    el día que quieren está lleno. Tareas de administrativas: dar cinco citas seguidas con el teléfono
+    sonando y arreglar una dada a quien no era.
+
+    Apuntamos: conseguida, con ayuda o no; si creyó que lo había hecho; primer toque; y las frases tal
+    cual.
+
+    Criterio, escrito hoy y firmado por quien decide: está lista si en la segunda y la tercera ronda nadie
+    se va creyendo que tiene una cita que no tiene; si todas consiguen pedir y anular sin ayuda, también
+    con lector; y si no queda ningún problema de gravedad 4. Si falla una de las tres, no sale: se sigue
+    con el teléfono, que funciona.
+
+    Lo que moleste pero no impida sale con la aplicación y con fecha de arreglo.
+
+    Con trece pacientes no sabré qué porcentaje tendrá problemas en todo el pueblo: la primera semana
+    de uso, alguien mirará cuántas citas se quedan a medias.'
+  en: 'Week 1. Five patients: two over 70, two parents with children and one person who uses a reader.
+    And two of the centre''s administrators. Monday, rehearsal with someone from another office. Tuesday
+    and Wednesday, 40-minute tests. Thursday and Friday, fixing.
+
+    Week 2. Another five patients with the same mix and the same two administrators, who will have forgotten
+    little: with them I am interested in whether they are faster. Fixing.
+
+    Week 3. Three more people, just for what failed. On Wednesday we decide.
+
+    Patients'' tasks: booking for this week; changing it because something comes up; cancelling; and one
+    with a catch, the day they want is full. Administrators'' tasks: giving five appointments in a row
+    with the phone ringing and fixing one given to the wrong person.
+
+    We note: achieved, with help or not; whether they believed they had done it; first touch; and quotes
+    word for word.
+
+    Criterion, written today and signed by whoever decides: it is ready if in the second and third rounds
+    nobody leaves believing they have an appointment they do not have; if everyone manages to book and
+    cancel without help, also with a reader; and if no severity 4 problem remains. If one of the three
+    fails, it does not launch: we carry on with the phone, which works.
+
+    Whatever is annoying but does not prevent goes out with the app and a date for fixing.
+
+    With thirteen patients I will not know what percentage will have problems in the whole town: in the
+    first week of use, someone will look at how many appointments are left half done.'
+pistas:
+- es: ¿Qué fallo no puede ocurrir ni una vez?
+  en: Which fault cannot happen even once?
+explicacion:
+  es: 'El criterio se firma antes: así nadie lo ajusta al resultado.'
+  en: 'The criterion is signed beforehand: that way nobody adjusts it to the result.'

@@ -1,0 +1,6 @@
+nombre: { es: "Quién hace qué", en: "Who does what" }
+tipo: regla
+definicion:
+  es: "Una persona modera y una o dos apuntan en silencio."
+  en: "One person moderates and one or two take notes in silence."
+relacionados: [prueba-con-usuarios]

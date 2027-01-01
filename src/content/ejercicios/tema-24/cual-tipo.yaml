@@ -1,0 +1,55 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- a-distancia
+enunciado:
+  es: ¿Qué tipo de prueba conviene?
+  en: Which kind of test is best?
+grupos:
+- id: pe
+  nombre:
+    es: En persona, con alguien delante
+    en: In person, with someone present
+- id: di
+  nombre:
+    es: A distancia, con alguien al otro lado
+    en: Remote, with someone on the other end
+- id: gr
+  nombre:
+    es: A distancia y grabada, sin nadie
+    en: Remote and recorded, with nobody
+elementos:
+- texto:
+    es: Ver si Amparo ve la pantalla de la sala de espera
+    en: Seeing whether Amparo can see the waiting room screen
+  grupo: pe
+  porque:
+    es: Hay que estar allí.
+    en: You have to be there.
+- texto:
+    es: Repetir la misma tarea corta con mucha gente por poco dinero
+    en: Repeating the same short task with many people for little money
+  grupo: gr
+  porque:
+    es: Nadie tiene que estar.
+    en: Nobody has to be there.
+- texto:
+    es: Saber en cuál de dos menús encuentran antes una cosa 80 personas
+    en: Finding out in which of two menus 80 people find something sooner
+  grupo: gr
+  porque:
+    es: Muchas y una tarea muy clara.
+    en: Many, and a very clear task.
+- texto:
+    es: Hablar con cinco personas de cinco provincias y preguntarles por qué
+    en: Talking to five people from five provinces and asking them why
+  grupo: di
+  porque:
+    es: Lejos, pero con preguntas.
+    en: Far away, but with questions.
+pistas:
+- es: ¿Hace falta estar?, ¿hace falta preguntar?
+  en: Do you need to be there? Do you need to ask?
+explicacion:
+  es: Sin nadie delante se pierde el [[a-distancia|"¿por qué?"]].
+  en: With nobody present you lose the [[a-distancia|"why?"]].

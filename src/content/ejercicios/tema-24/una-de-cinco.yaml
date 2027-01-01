@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- sacar-conclusiones
+- gravedad
+enunciado:
+  es: Solo una persona de cinco pulsó "Borrar historial" creyendo que era "Ver historial", y lo perdió
+    todo. ¿Qué se hace?
+  en: Only one person out of five pressed "Delete history" believing it was "See history", and lost everything.
+    What do you do?
+opciones:
+- texto:
+    es: Esperar a que les pase a tres
+    en: Wait until it happens to three
+  porque:
+    es: Tres personas más sin historial.
+    en: More people without their history.
+- texto:
+    es: Quitarla de los datos, porque ha salido distinta de las demás
+    en: Remove her from the data, because she came out different
+  porque:
+    es: Es un dato como los otros.
+    en: It is data like the rest.
+- texto:
+    es: 'Nada: es solo una'
+    en: 'Nothing: it is only one'
+  porque:
+    es: Falta mirar la gravedad.
+    en: Severity has to be looked at.
+- texto:
+    es: 'Arreglarlo de los primeros: la consecuencia es muy grave'
+    en: 'Fix it among the first: the consequence is very severe'
+  correcta: true
+  porque:
+    es: Una de cinco puede ser mucha gente.
+    en: One in five may be a lot of people.
+pistas:
+- es: Cuántas, y qué les pasa.
+  en: How many, and what happens to them.
+explicacion:
+  es: '[[sacar-conclusiones|Frecuencia y gravedad]], las dos.'
+  en: '[[sacar-conclusiones|Frequency and severity]], both.'

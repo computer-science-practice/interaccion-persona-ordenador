@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- escribir-una-tarea
+enunciado:
+  es: Se prueba una web de trenes. ¿Qué tarea está bien escrita?
+  en: A train website is being tested. Which task is well written?
+opciones:
+- texto:
+    es: '"Mire la web un rato"'
+    en: '"Look at the website for a while"'
+  porque:
+    es: No hay meta.
+    en: There is no goal.
+- texto:
+    es: '"¿Qué le parece el formulario de búsqueda de trenes?"'
+    en: '"What do you think of the train search form?"'
+  porque:
+    es: Es una opinión.
+    en: That is an opinion.
+- texto:
+    es: '"El viernes tiene que estar en Cuenca a la hora de comer"'
+    en: '"You have to be in Cuenca by lunchtime on Friday"'
+  correcta: true
+  porque:
+    es: Situación y meta, sin el camino.
+    en: Situation and goal, without the path.
+- texto:
+    es: '"Pulse Horarios y luego Buscar"'
+    en: '"Press Timetables and then Search"'
+  porque:
+    es: Le da el camino.
+    en: It gives the path.
+pistas:
+- es: ¿Cuál no dice qué tocar y se sabe cuándo acaba?
+  en: Which one does not say what to touch, and has a clear ending?
+explicacion:
+  es: Como un [[escribir-una-tarea|trozo de la vida]], no como unas instrucciones.
+  en: Like a [[escribir-una-tarea|piece of life]], not like instructions.

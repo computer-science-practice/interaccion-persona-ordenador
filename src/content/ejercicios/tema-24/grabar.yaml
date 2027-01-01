@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- consentimiento
+enunciado:
+  es: ¿Verdadero o falso? Se puede grabar la pantalla y la voz sin decirlo, si luego no se publica.
+  en: True or false? You may record the screen and voice without saying so, if it is not published afterwards.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿De quién es la voz?
+  en: Whose voice is it?
+explicacion:
+  es: 'Se dice [[consentimiento|antes y por escrito]]: qué, para qué, quién lo ve y cuándo se borra.'
+  en: 'You say so [[consentimiento|beforehand and in writing]]: what, what for, who sees it and when it
+    is deleted.'

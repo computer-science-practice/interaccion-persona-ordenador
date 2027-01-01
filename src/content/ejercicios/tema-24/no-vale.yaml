@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- a-quien-llamar
+enunciado:
+  es: ¿A quién no conviene llamar para probar la aplicación de citas?
+  en: Who should you not call to test the appointments app?
+opciones:
+- texto:
+    es: A un padre con prisa
+    en: A father in a hurry
+  porque:
+    es: La usará.
+    en: He will use it.
+- texto:
+    es: A una persona ciega que pide sus citas por teléfono
+    en: A blind person who books appointments by phone
+  porque:
+    es: Hace mucha falta.
+    en: Much needed.
+- texto:
+    es: A la compañera que ha escrito sus textos
+    en: The colleague who wrote its text
+  correcta: true
+  porque:
+    es: Sabe demasiado.
+    en: They know too much.
+- texto:
+    es: A una paciente de 80 años
+    en: An 80-year-old patient
+  porque:
+    es: La usará.
+    en: They will use it.
+pistas:
+- es: ¿Quién ya conoce el truco?
+  en: Who already knows the trick?
+explicacion:
+  es: Ni equipo [[a-quien-llamar|ni familia]].
+  en: Neither team [[a-quien-llamar|nor family]].

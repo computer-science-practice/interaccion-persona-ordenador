@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- consentimiento
+- contenido-real
+enunciado:
+  es: En una prueba se pide a la persona que entre con su propia tarjeta sanitaria "para que sea más real".
+    ¿Qué se hace en su lugar?
+  en: In a test, the person is asked to sign in with their own health card "to make it more real". What
+    should be done instead?
+opciones:
+- texto:
+    es: Tapar la pantalla con la mano
+    en: Cover the screen with a hand
+  porque:
+    es: No serviría.
+    en: That would not work.
+- texto:
+    es: Dar una tarjeta inventada, con citas inventadas
+    en: Give them a made-up card, with made-up appointments
+  correcta: true
+  porque:
+    es: El equipo no tiene que ver su salud.
+    en: The team does not need to see their health.
+- texto:
+    es: Pedirla y prometer que nadie mirará
+    en: Ask for it and promise nobody will look
+  porque:
+    es: Se está grabando.
+    en: It is being recorded.
+- texto:
+    es: Pedirla solo a quien no tenga ninguna enfermedad importante
+    en: Ask only those without any major illness
+  porque:
+    es: Habría que preguntarlo.
+    en: You would have to ask.
+pistas:
+- es: ¿Necesitas saber qué le pasa?
+  en: Do you need to know what is wrong with them?
+explicacion:
+  es: Parecido a lo real, [[contenido-real|pero inventado]].
+  en: Like the real thing, [[contenido-real|but made up]].

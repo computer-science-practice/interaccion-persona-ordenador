@@ -1,0 +1,50 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- a-distancia
+enunciado:
+  es: Tienes que probar la web de un ayuntamiento de montaña con vecinos de seis pueblos, algunos con
+    mala conexión. Decide si en persona, a distancia o las dos, y explica qué ganas y qué pierdes.
+  en: You have to test a mountain council's website with residents from six villages, some with poor connections.
+    Decide whether in person, remotely or both, and explain what you gain and lose.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 170
+criterios:
+- es: Elige con motivos del caso
+  en: Chooses with reasons from the case
+- es: Dice qué se pierde
+  en: Says what is lost
+- es: Tiene en cuenta la mala conexión
+  en: Takes the poor connection into account
+- es: No deja fuera a quien peor lo tiene
+  en: Does not leave out those worst off
+ejemplo:
+  es: 'Las dos, pero empezando en persona. Si pruebo solo a distancia, los que tienen mala conexión no
+    podrán ni entrar en la llamada, y son justo quienes más me interesan. Así que dedico dos días a ir
+    a tres pueblos, a la casa o al bar, con la conexión que haya. Gano ver lo que pasa de verdad: que
+    la página tarda medio minuto, que el móvil es compartido, que alguien tiene el número del carné en
+    un papel. Pierdo tiempo y kilómetros.
+
+    Después, tres llamadas con pantalla compartida a vecinos de los otros tres pueblos que puedan. Gano
+    variedad sin viajar; pierdo el contexto, y no veré su cara cuando duden.
+
+    No haría pruebas grabadas sin nadie: con tan poca gente, lo que necesito es preguntar por qué.'
+  en: 'Both, but starting in person. If I test only remotely, those with a poor connection will not even
+    be able to join the call, and they are the very ones who interest me most. So I spend two days going
+    to three villages, to their homes or the café, with whatever connection there is. I gain seeing what
+    really happens: that the page takes half a minute, that the phone is shared, that someone has their
+    card number on a piece of paper. I lose time and miles.
+
+    Then, three calls with a shared screen with residents of the other three villages who can. I gain
+    variety without travelling; I lose the context, and will not see their faces when they hesitate.
+
+    I would not do recorded tests with nobody present: with so few people, what I need is to ask why.'
+pistas:
+- es: ¿A quién no verías en una videollamada?
+  en: Who would you not see on a video call?
+explicacion:
+  es: El método a distancia elige por ti a los que tienen buena conexión.
+  en: The remote method picks for you those with a good connection.

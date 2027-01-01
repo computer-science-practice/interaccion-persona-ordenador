@@ -1,0 +1,206 @@
+---
+title: 'Topic 24. User testing'
+description: 'Watching real people trying to do something: who to call, which task to give, what to say and what to keep quiet, what to note down and what to do with it all.'
+sidebar:
+  label: '24. User testing'
+  order: 24
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+The team was proud of the "Manage" button. Amparo sat down, read the whole screen, picked up the phone and rang her daughter. It took two minutes, and nobody defended "Manage" again.
+
+## What it is and when
+
+<Explica concepto="prueba-con-usuarios">
+
+
+In a **user test**, a person similar to those who will use the product tries to do **a task** while someone **watches and does not help**. It is not a survey or a demonstration: what matters is not whether they like it, but **what they do**, where they stop and what they expect.
+
+It is the design that is tested, **not the person**. If they make a mistake, they have found a fault.
+
+
+</Explica>
+
+<Explica concepto="plan-de-prueba">
+
+
+It is written beforehand, on one page:
+
+1. **What we want to know**: "Can they cancel an appointment without ringing?".
+2. **Who** and how many people.
+3. **Which tasks**: three or four, half an hour.
+4. **With what**: the prototype or the app, on their own device if possible.
+5. **What is noted down** and what will count as achieved.
+6. **What will change** depending on what comes out. If nothing is going to change, you do not test.
+
+The templates page has one.
+
+
+</Explica>
+
+## The people
+
+<Explica concepto="cinco-personas">
+
+
+A classic study by Nielsen and Landauer saw that each person shows, on average, 31% of the problems, and many are repeats:
+
+| People | Problems seen |
+|---|---|
+| 1 | 31% |
+| 3 | 67% |
+| 5 | 84% |
+| 15 | over 99% |
+
+That is why you test with **about five**, fix and **test again**: three rounds of five are worth more than one of fifteen, because the second already tests the fixes. It is five **for each different group**: five patients and five administrators. And it is for **finding problems**, not for giving percentages.
+
+
+</Explica>
+
+<Explica concepto="a-quien-llamar">
+
+
+People similar to [[persona|those who were defined]], with a few short questions to choose them: "When did you last book an appointment?". Colleagues and family will not do: they know too much and want to please. Always someone who uses **assistive products**. They are paid for their time, and you call one extra in case someone does not turn up.
+
+
+</Explica>
+
+<Explica concepto="consentimiento">
+
+
+Before starting, in writing and in ordinary words: what will be done, **whether it is recorded** and what, who will see it, when it is deleted and that they **can stop whenever they like** without giving reasons or losing the payment. Made-up data is used. With minors, their parents or guardians sign too, and the minor has to want to.
+
+
+</Explica>
+
+## The task
+
+<Explica concepto="escribir-una-tarea">
+
+
+A good task tells a **situation** and a goal, without giving the path or using **the words on the screen**:
+
+| Bad | Good |
+|---|---|
+| "Press Manage and cancel the appointment" | "Your sister is coming on Tuesday and you can't go to the doctor. Do what you would do at home" |
+| "Explore the app" | "You want your son to be seen this week" |
+| "Do you like the calendar?" | "Find a day that suits you" |
+
+It has a **clear ending**: you know whether they have achieved it.
+
+
+</Explica>
+
+<Explica concepto="ensayo">
+
+
+Before the first real person you do a **rehearsal** with anyone. Something always comes up: a task that is not understood, a prototype that does not open, half an hour that turns out to be fifty minutes.
+
+
+</Explica>
+
+## During the test
+
+<Explica concepto="como-empezar">
+
+
+The first thing you say decides the rest:
+
+> "Thank you for coming. We are testing the app, not you: if something doesn't work, it's our fault. I didn't design it, so you can tell me the bad things. I'm not going to help you, even if it seems odd, because I want to see what you would do without me."
+
+"I didn't design it" is said **only if it is true**. Then, an easy question to break the ice.
+
+
+</Explica>
+
+<Explica concepto="pensar-en-voz-alta">
+
+
+You ask them to **say what they are thinking**: "I'm looking for… let's see… this looks like an advert". That way you know **why** they do what they do. It is hard at first: you show it with an example and prompt with "what are you looking at?". It has a price: talking slows people down, so you **do not time** them at the same time. With a screen reader, they tell it at the end, because the reader is already talking.
+
+
+</Explica>
+
+<Explica concepto="saber-callar">
+
+
+The hardest thing is **not helping**. When the person stops, you count to ten. When they ask, you hand the question back:
+
+| The person says | You answer |
+|---|---|
+| "Do I touch here?" | "What do you think will happen?" |
+| "I don't know what to do" | "What would you do if you were at home?" |
+| "Did I do it right?" | "You are helping us a lot" |
+
+No "very good!" and no faces. You help only to move on to another task, and you note that they **needed help**. If they are having a bad time, **you stop**: no answer is worth that.
+
+
+</Explica>
+
+<Explica concepto="quien-hace-que">
+
+
+- **One person moderates**: talks, keeps company and keeps quiet.
+- **One or two take notes**, without speaking. Better if they are whoever designs and whoever programs: seeing Amparo is more convincing than a report.
+
+More than three people around make anyone nervous. The rest watch from another room or on video.
+
+
+</Explica>
+
+<Explica concepto="a-distancia">
+
+
+| | With someone present | With nobody (recorded) |
+|---|---|---|
+| **In person** | You see gestures and context | Uncommon |
+| **Remote** | People from anywhere, at home | Many people, cheap |
+| You lose | Someone's time | Being able to ask "why?" |
+
+With nobody present, the task has to be fully understandable on its own: there is no one to clarify it.
+
+
+</Explica>
+
+## Afterwards
+
+<Explica concepto="que-apuntar">
+
+
+**Facts**, with their minute: "04:10, touches the title three times". Ideas, apart and marked. Each task ends in one of three:
+
+- **Achieved**.
+- **Achieved with help**.
+- **Not achieved**. This includes those who **believe** they have done it and have not: it is the most serious, because they will not try again.
+
+
+</Explica>
+
+<Explica concepto="sacar-conclusiones">
+
+
+At the end of each test, five minutes: the three things that stood out most. At the end, you make a table of problems and people:
+
+| Problem | A | B | C | D | E | |
+|---|---|---|---|---|---|---|
+| Does not see "Cancel" | × | × | × | | × | 4 of 5 |
+| Believes it is already booked | | × | | | | 1 of 5 |
+
+You look at **how many** it happens to and **how severe** it is. Its happening to only one does not erase it: if that person is left without a doctor, it goes first. And you say "4 of 5", not "80% of patients".
+
+
+</Explica>
+
+<Explica concepto="lo-que-dicen-y-hacen">
+
+
+Many people get stuck four times and at the end say "very easy". They are not lying: they are being kind, or they blame themselves. When what they say and what they do differ, **what they do rules**. Quotes are kept in order to understand why.
+
+
+</Explica>
+
+## Practice
+
+- Ask someone to set a timer on a phone that is not theirs. Say nothing for three minutes. Note only facts.
+- Write two tasks for testing your library's website without using any word that appears on it.

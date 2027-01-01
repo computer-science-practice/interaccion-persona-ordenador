@@ -1,0 +1,22 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- saber-callar
+enunciado:
+  es: Una persona se queda parada. Ordena lo que haces, de lo primero a lo último.
+  en: A person gets stuck. Put what you do in order, from first to last.
+pasos:
+- es: Callar y contar hasta diez
+  en: Keep quiet and count to ten
+- es: '"¿Qué está mirando?"'
+  en: '"What are you looking at?"'
+- es: '"¿Qué haría si estuviera en casa?"'
+  en: '"What would you do if you were at home?"'
+- es: Ayudar para pasar a otra cosa, y apuntarlo
+  en: Help in order to move on, and note it down
+pistas:
+- es: De menos a más ayuda.
+  en: From least to most help.
+explicacion:
+  es: La [[saber-callar|ayuda]] es lo último, y cambia el resultado.
+  en: '[[saber-callar|Help]] comes last, and changes the result.'

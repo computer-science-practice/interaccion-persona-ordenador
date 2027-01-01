@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- saber-callar
+enunciado:
+  es: 'La persona pregunta: "¿Toco aquí?". ¿Qué contestas?'
+  en: 'The person asks: "Do I touch here?". What do you answer?'
+opciones:
+- texto:
+    es: '"Sí"'
+    en: '"Yes"'
+  porque:
+    es: Ya no sabrás si lo habría encontrado.
+    en: You will never know whether they would have found it.
+- texto:
+    es: '"Eso lo tendría que saber"'
+    en: '"You should know that"'
+  porque:
+    es: La haces sentir mal.
+    en: You make them feel bad.
+- texto:
+    es: '"No, más abajo"'
+    en: '"No, lower down"'
+  porque:
+    es: 'Peor: le das el camino.'
+    en: 'Worse: you give the path.'
+- texto:
+    es: '"¿Qué cree que pasará?"'
+    en: '"What do you think will happen?"'
+  correcta: true
+  porque:
+    es: Devuelve la pregunta y te enseña qué espera.
+    en: It hands the question back and shows you what they expect.
+pistas:
+- es: No ayudes, pero no la dejes sola.
+  en: Do not help, but do not leave them alone.
+explicacion:
+  es: '[[saber-callar|Callar]] es la parte más difícil.'
+  en: '[[saber-callar|Keeping quiet]] is the hardest part.'

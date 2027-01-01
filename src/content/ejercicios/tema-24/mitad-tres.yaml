@@ -1,0 +1,25 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- cinco-personas
+enunciado:
+  es: Si cada persona enseñara la mitad de los problemas al azar, tres se dejarían 0,5 × 0,5 × 0,5. ¿Qué
+    tanto por ciento enseñarían entre las tres? Escribe el número con una cifra decimal.
+  en: If each person showed half of the problems at random, three would miss 0.5 × 0.5 × 0.5. What percentage
+    would the three show together? Write the number with one decimal.
+respuestas:
+  es:
+  - 87,5
+  - '87.5'
+  - 87,5%
+  en:
+  - '87.5'
+  - 87,5
+  - 87.5%
+pistas:
+- es: 0,125 se quedan sin ver.
+  en: 0.125 go unseen.
+explicacion:
+  es: 1 − 0,125 = 0,875. Cuanto más [[cinco-personas|evidentes]] son los fallos, menos personas hacen
+    falta.
+  en: 1 − 0.125 = 0.875. The more [[cinco-personas|obvious]] the faults, the fewer people are needed.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- como-empezar
+enunciado:
+  es: Quien modera es quien ha diseñado la aplicación. ¿Qué dice al empezar?
+  en: The moderator is the one who designed the app. What do they say at the start?
+opciones:
+- texto:
+    es: '"La he hecho yo sola y con mucho cariño"'
+    en: '"I made it all myself, with great care"'
+  porque:
+    es: Nadie se atreverá a criticar.
+    en: Nobody will dare to criticise.
+- texto:
+    es: '"Yo no la he diseñado"'
+    en: '"I didn''t design it"'
+  porque:
+    es: Es mentira.
+    en: That is a lie.
+- texto:
+    es: '"La hice yo; me ayuda mucho oír lo malo"'
+    en: '"I made it; hearing the bad things helps me"'
+  correcta: true
+  porque:
+    es: Es verdad y quita el miedo.
+    en: It is true and removes the fear.
+- texto:
+    es: No lo dice, y si se lo preguntan, cambia de tema
+    en: They do not say, and if asked, change the subject
+  porque:
+    es: Ocultarlo tampoco es honrado.
+    en: Hiding it is not honest either.
+pistas:
+- es: Ni mentir ni dar pena.
+  en: Neither lie nor ask for sympathy.
+explicacion:
+  es: 'Mejor aún: que [[quien-hace-que|modere otra persona]].'
+  en: 'Better still: have [[quien-hace-que|someone else moderate]].'

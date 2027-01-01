@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- saber-callar
+- consentimiento
+enunciado:
+  es: 'Un señor lleva seis minutos atascado, suda y dice: "Soy un inútil". ¿Qué haces?'
+  en: 'A man has been stuck for six minutes, is sweating and says: "I''m useless". What do you do?'
+opciones:
+- texto:
+    es: 'Seguir callada: hay que ser neutral'
+    en: 'Keep quiet: you have to be neutral'
+  porque:
+    es: Una persona vale más que un dato.
+    en: A person is worth more than a piece of data.
+- texto:
+    es: Decirle que los demás lo hicieron bien
+    en: Tell him the others did it well
+  porque:
+    es: Le hundes más.
+    en: That makes it worse.
+- texto:
+    es: Parar esa tarea y decirle que el fallo es de la pantalla
+    en: Stop that task and tell him the fault is the screen's
+  correcta: true
+  porque:
+    es: Ya sabes lo que querías saber.
+    en: You already know what you wanted to know.
+- texto:
+    es: Darle otros seis minutos, para estar del todo seguros del dato
+    en: Give him another six minutes, to be quite sure of the data
+  porque:
+    es: No aporta nada más.
+    en: It adds nothing.
+pistas:
+- es: ¿Qué más vas a aprender?
+  en: What more will you learn?
+explicacion:
+  es: '[[saber-callar|Callar]] tiene un límite.'
+  en: '[[saber-callar|Keeping quiet]] has a limit.'

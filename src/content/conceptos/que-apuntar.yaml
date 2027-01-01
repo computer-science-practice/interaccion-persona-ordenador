@@ -1,0 +1,6 @@
+nombre: { es: "Qué apuntar", en: "What to note down" }
+tipo: regla
+definicion:
+  es: "Hechos con su minuto, y si la tarea se consigue, se consigue con ayuda o no."
+  en: "Facts with their minute, and whether the task is achieved, achieved with help or not."
+relacionados: [dato-o-interpretacion]

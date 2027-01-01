@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cinco-personas
+enunciado:
+  es: ¿Con cuántas personas de un mismo grupo se suele hacer una ronda de pruebas para encontrar problemas?
+  en: With how many people from one group is a round of tests for finding problems usually done?
+opciones:
+- texto:
+    es: Una
+    en: One
+  porque:
+    es: Enseña cerca de un tercio.
+    en: They show about a third.
+- texto:
+    es: Quinientas
+    en: Five hundred
+  porque:
+    es: No hace falta.
+    en: No need.
+- texto:
+    es: Ninguna
+    en: None
+  porque:
+    es: Entonces no hay prueba.
+    en: Then there is no test.
+- texto:
+    es: Unas cinco
+    en: About five
+  correcta: true
+  porque:
+    es: Enseñan la mayoría.
+    en: They show most of them.
+pistas:
+- es: Después se arregla y se repite.
+  en: Then you fix and repeat.
+explicacion:
+  es: Mejor [[cinco-personas|varias rondas pequeñas]].
+  en: Better [[cinco-personas|several small rounds]].

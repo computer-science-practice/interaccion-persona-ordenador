@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- escribir-una-tarea
+enunciado:
+  es: ¿Qué le pasa a cada tarea?
+  en: What is wrong with each task?
+grupos:
+- id: ca
+  nombre:
+    es: Da el camino
+    en: It gives the path
+- id: me
+  nombre:
+    es: No tiene meta
+    en: It has no goal
+- id: bi
+  nombre:
+    es: Está bien
+    en: It is fine
+elementos:
+- texto:
+    es: '"Abra el menú y entre en Mis facturas"'
+    en: '"Open the menu and go into My bills"'
+  grupo: ca
+  porque:
+    es: Dice dónde tocar.
+    en: It says where to touch.
+- texto:
+    es: '"Su sobrina cumple 6 años y quiere gastar unos 20 €"'
+    en: '"Your niece is turning 6 and you want to spend about €20"'
+  grupo: bi
+  porque:
+    es: Cada cual buscará a su manera.
+    en: Each will search their own way.
+- texto:
+    es: '"Le han cobrado de más en enero. Averigüe cuánto pagó"'
+    en: '"You were overcharged in January. Find out how much you paid"'
+  grupo: bi
+  porque:
+    es: Situación, meta y final claro.
+    en: Situation, goal and clear ending.
+- texto:
+    es: '"Dé una vuelta por la web"'
+    en: '"Have a wander round the website"'
+  grupo: me
+  porque:
+    es: No se sabe cuándo acaba.
+    en: There is no telling when it ends.
+- texto:
+    es: '"Use el filtro de precio para ver los de menos de 20 €"'
+    en: '"Use the price filter to see those under €20"'
+  grupo: ca
+  porque:
+    es: Nombra el filtro.
+    en: It names the filter.
+pistas:
+- es: ¿Se sabe qué hacer, y no cómo?
+  en: Do you know what to do, and not how?
+explicacion:
+  es: La palabra del botón en la [[escribir-una-tarea|tarea]] estropea la prueba.
+  en: The button's word in the [[escribir-una-tarea|task]] spoils the test.

@@ -1,0 +1,6 @@
+nombre: { es: "Consentimiento", en: "Consent" }
+tipo: regla
+definicion:
+  es: "Por escrito y claro: qué se hace, qué se graba, quién lo ve, cuándo se borra y que puede parar."
+  en: "In writing and clear: what is done, what is recorded, who sees it, when it is deleted and that they can stop."
+relacionados: [permiso-y-cuidado]

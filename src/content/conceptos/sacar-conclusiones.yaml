@@ -1,0 +1,6 @@
+nombre: { es: "Sacar conclusiones", en: "Drawing conclusions" }
+tipo: metodo
+definicion:
+  es: "Tabla de problemas y personas: a cuántas les pasa y qué gravedad tiene."
+  en: "A table of problems and people: how many it happens to and how severe it is."
+relacionados: [gravedad, agrupar-lo-oido]

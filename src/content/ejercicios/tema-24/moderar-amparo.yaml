@@ -1,0 +1,52 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- como-empezar
+- saber-callar
+enunciado:
+  es: Escribe lo que le dices a Amparo los dos primeros minutos y cómo respondes si, a mitad de una tarea,
+    coge el teléfono para llamar a su hija.
+  en: Write what you say to Amparo in the first two minutes and how you respond if, halfway through a
+    task, she picks up the phone to ring her daughter.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 80
+  max: 180
+criterios:
+- es: Quita el miedo sin mentir
+  en: Removes fear without lying
+- es: Explica que no va a ayudar
+  en: Explains that there will be no help
+- es: Habla de forma que Amparo entienda
+  en: Speaks so that Amparo understands
+- es: La llamada se trata como un dato, no como un fallo
+  en: The call is treated as data, not a failure
+ejemplo:
+  es: '"Buenos días, Amparo, gracias por venir. Estamos haciendo una aplicación para pedir cita y queremos
+    ver si se entiende. No la examinamos a usted: si algo no sale, es que lo hemos hecho mal, y nos viene
+    muy bien saberlo. Le voy a contar una situación y usted haga lo que haría en su cocina. Vaya diciéndome
+    lo que mira y lo que piensa, aunque le parezca una tontería. Yo voy a estar callada; no es que esté
+    enfadada, es que quiero aprender de usted. Y si se cansa, lo dejamos."
+
+    Cuando coge el teléfono, no se lo impido. Espero un segundo y pregunto: "¿Qué le diría a su hija?".
+    Lo que conteste es oro: "Que no sé cuál es la mía" me dice qué no se ve en la pantalla. Apunto "en
+    el minuto 2, ante la lista de citas, llama a su hija" y pasamos a la siguiente tarea con una sonrisa.
+    En su casa habría hecho justo eso.'
+  en: '"Good morning, Amparo, thank you for coming. We are making an app for booking appointments and
+    we want to see whether it is understood. We are not examining you: if something doesn''t work, it''s
+    because we did it wrong, and it helps us a lot to know. I''m going to tell you a situation, and you
+    do what you would do in your kitchen. Tell me what you''re looking at and thinking as you go, even
+    if it seems silly. I''m going to be quiet; I''m not cross, I just want to learn from you. And if you
+    get tired, we''ll stop."
+
+    When she picks up the phone, I do not stop her. I wait a second and ask: "What would you tell your
+    daughter?". Whatever she answers is gold: "That I don''t know which one is mine" tells me what cannot
+    be seen on the screen. I note "at minute 2, facing the list of appointments, rings her daughter" and
+    we move on to the next task with a smile. At home she would have done exactly that.'
+pistas:
+- es: ¿Qué haría en su casa?
+  en: What would she do at home?
+explicacion:
+  es: '"¿Qué le diría a su hija?" le da la vuelta al atasco.'
+  en: '"What would you tell your daughter?" turns the sticking point round.'

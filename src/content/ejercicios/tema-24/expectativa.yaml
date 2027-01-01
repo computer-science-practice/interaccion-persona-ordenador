@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- pensar-en-voz-alta
+- modelo-mental
+enunciado:
+  es: 'Alguien toca el icono del corazón y dice: "Ah, creía que era para llamar a urgencias". En esa aplicación,
+    es "Favoritos". ¿Qué se ha descubierto?'
+  en: 'Someone touches the heart icon and says: "Oh, I thought it was for calling the emergency line".
+    In that app it is "Favourites". What has been discovered?'
+opciones:
+- texto:
+    es: Que esa persona no sabe usar un móvil
+    en: That the person does not know how to use a phone
+  porque:
+    es: Lo ha interpretado con lógica.
+    en: Their reading was logical.
+- texto:
+    es: Que en una aplicación de salud ese icono se entiende de otra manera
+    en: That in a health app that icon is understood differently
+  correcta: true
+  porque:
+    es: Su [[modelo-mental|modelo]] no es el del equipo.
+    en: Their [[modelo-mental|model]] is not the team's.
+- texto:
+    es: Que el icono es demasiado pequeño para verlo bien a esa distancia
+    en: That the icon is too small to be seen well at that distance
+  porque:
+    es: Lo ha visto.
+    en: They saw it.
+- texto:
+    es: Que hay que llamar a urgencias
+    en: That you have to call the emergency line
+  porque:
+    es: No.
+    en: No.
+pistas:
+- es: ¿Por qué lo pensó?
+  en: Why did they think so?
+explicacion:
+  es: Sin [[pensar-en-voz-alta|oírla]], solo habrías visto un toque de más.
+  en: Without [[pensar-en-voz-alta|hearing them]], you would only have seen an extra touch.

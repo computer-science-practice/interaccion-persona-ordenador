@@ -1,0 +1,206 @@
+---
+title: 'Tema 24. Pruebas con usuarios'
+description: 'Ver a personas de verdad intentando hacer algo: a quién llamar, qué tarea dar, qué decir y qué callar, qué apuntar y qué hacer después con todo eso.'
+sidebar:
+  label: '24. Pruebas con usuarios'
+  order: 24
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+El equipo estaba orgulloso del botón "Gestionar". Amparo se sentó, leyó la pantalla entera, cogió el teléfono y llamó a su hija. Duró dos minutos, y nadie volvió a defender "Gestionar".
+
+## Qué es y cuándo
+
+<Explica concepto="prueba-con-usuarios">
+
+
+En una **prueba con usuarios**, una persona parecida a las que usarán el producto intenta hacer **una tarea** mientras alguien **mira y no ayuda**. No es una encuesta ni una demostración: no importa si le gusta, sino **qué hace**, dónde se para y qué espera.
+
+Se prueba el diseño, **no a la persona**. Si se equivoca, ha encontrado un fallo.
+
+
+</Explica>
+
+<Explica concepto="plan-de-prueba">
+
+
+Se escribe antes, en una página:
+
+1. **Qué queremos saber**: "¿Sabe anular una cita sin llamar?".
+2. **Quién** y cuántas personas.
+3. **Qué tareas**: tres o cuatro, media hora.
+4. **Con qué**: el prototipo o la aplicación, en su propio aparato si se puede.
+5. **Qué se apunta** y qué contará como conseguido.
+6. **Qué cambiará** según lo que salga. Si nada va a cambiar, no se prueba.
+
+La página de plantillas tiene una.
+
+
+</Explica>
+
+## Las personas
+
+<Explica concepto="cinco-personas">
+
+
+Un estudio clásico de Nielsen y Landauer vio que cada persona enseña, de media, un 31% de los problemas, y muchos se repiten:
+
+| Personas | Problemas vistos |
+|---|---|
+| 1 | 31% |
+| 3 | 67% |
+| 5 | 84% |
+| 15 | más del 99% |
+
+Por eso se prueba con **unas cinco**, se arregla y **se prueba otra vez**: tres rondas de cinco valen más que una de quince, porque la segunda ya prueba los arreglos. Son cinco **por cada grupo distinto**: cinco pacientes y cinco administrativas. Y es para **encontrar problemas**, no para dar porcentajes.
+
+
+</Explica>
+
+<Explica concepto="a-quien-llamar">
+
+
+Personas parecidas a [[persona|las que se definieron]], con unas preguntas cortas para elegirlas: "¿Cuándo pidió la última cita?". No valen compañeros ni familia: saben demasiado y quieren quedar bien. Alguna persona que use **productos de apoyo**, siempre. Se les paga el tiempo, y se llama a una de más por si falla alguien.
+
+
+</Explica>
+
+<Explica concepto="consentimiento">
+
+
+Antes de empezar, por escrito y en palabras normales: qué se va a hacer, **si se graba** y qué, quién lo verá, cuándo se borra y que **puede parar cuando quiera** sin dar motivos ni perder el pago. Se usan datos inventados. Con menores, firman también sus padres o tutores, y el menor tiene que querer.
+
+
+</Explica>
+
+## La tarea
+
+<Explica concepto="escribir-una-tarea">
+
+
+Una buena tarea cuenta una **situación** y una meta, sin decir el camino ni usar **las palabras de la pantalla**:
+
+| Mal | Bien |
+|---|---|
+| "Pulse en Gestionar y anule la cita" | "El martes viene su hermana y no puede ir al médico. Haga lo que haría en su casa" |
+| "Explore la aplicación" | "Quiere que vean a su hijo esta semana" |
+| "¿Le gusta el calendario?" | "Busque un día que le venga bien" |
+
+Tiene un **final claro**: se sabe si lo ha conseguido.
+
+
+</Explica>
+
+<Explica concepto="ensayo">
+
+
+Antes de la primera persona de verdad se hace un **ensayo** con cualquiera. Siempre sale algo: una tarea que no se entiende, un prototipo que no abre, media hora que son cincuenta minutos.
+
+
+</Explica>
+
+## Durante la prueba
+
+<Explica concepto="como-empezar">
+
+
+Lo primero que se dice decide el resto:
+
+> "Gracias por venir. Estamos probando la aplicación, no a usted: si algo no sale, es culpa nuestra. Yo no la he diseñado, así que puede decirme lo malo. No le voy a ayudar, aunque parezca raro, porque quiero ver qué haría sin mí."
+
+Lo de "yo no la he diseñado" se dice **solo si es verdad**. Después, una pregunta fácil para romper el hielo.
+
+
+</Explica>
+
+<Explica concepto="pensar-en-voz-alta">
+
+
+Se le pide que **diga lo que va pensando**: "Busco… a ver… esto parece un anuncio". Así se sabe **por qué** hace lo que hace. Cuesta al principio: se enseña con un ejemplo y se recuerda con un "¿qué está mirando?". Tiene un precio: hablar hace ir más despacio, así que **no se cronometra** a la vez. Con lector de pantalla, se cuenta al acabar, porque el lector ya está hablando.
+
+
+</Explica>
+
+<Explica concepto="saber-callar">
+
+
+Lo más difícil es **no ayudar**. Cuando la persona se para, se cuenta hasta diez. Cuando pregunta, se devuelve la pregunta:
+
+| La persona dice | Se contesta |
+|---|---|
+| "¿Toco aquí?" | "¿Qué cree que pasará?" |
+| "No sé qué hacer" | "¿Qué haría si estuviera en casa?" |
+| "¿Lo he hecho bien?" | "Nos está ayudando mucho" |
+
+Nada de "¡muy bien!" ni de caras. Se ayuda solo para pasar a otra tarea, y se apunta que **necesitó ayuda**. Si lo pasa mal, **se para**: ninguna respuesta vale eso.
+
+
+</Explica>
+
+<Explica concepto="quien-hace-que">
+
+
+- **Una persona modera**: habla, acompaña y calla.
+- **Una o dos apuntan**, sin hablar. Mejor si son quien diseña y quien programa: ver a Amparo convence más que un informe.
+
+Más de tres personas alrededor ponen nervioso a cualquiera. Las demás miran desde otra sala o en vídeo.
+
+
+</Explica>
+
+<Explica concepto="a-distancia">
+
+
+| | Con alguien delante | Sin nadie (grabada) |
+|---|---|---|
+| **En persona** | Se ven gestos y contexto | Poco frecuente |
+| **A distancia** | Gente de cualquier sitio, en su casa | Muchas personas, barato |
+| Se pierde | Tiempo de alguien | Poder preguntar "¿por qué?" |
+
+Sin nadie delante, la tarea tiene que entenderse sola del todo: no hay quien la aclare.
+
+
+</Explica>
+
+## Después
+
+<Explica concepto="que-apuntar">
+
+
+**Hechos**, con su minuto: "04:10, toca el título tres veces". Las ideas, aparte y marcadas. Cada tarea acaba en una de tres:
+
+- **Conseguida**.
+- **Conseguida con ayuda**.
+- **No conseguida**. Cuenta también quien **cree** que lo ha hecho y no: es lo más grave, porque no volverá a intentarlo.
+
+
+</Explica>
+
+<Explica concepto="sacar-conclusiones">
+
+
+Al acabar cada prueba, cinco minutos: las tres cosas que más han llamado la atención. Al final, se hace una tabla de problemas y personas:
+
+| Problema | A | B | C | D | E | |
+|---|---|---|---|---|---|---|
+| No ve "Anular" | × | × | × | | × | 4 de 5 |
+| Cree que ya está pedida | | × | | | | 1 de 5 |
+
+Se mira **a cuántas** les pasa y **qué gravedad** tiene. Que le pase a una sola no lo borra: si esa persona se queda sin médico, va la primera. Y se dice "4 de 5", no "el 80% de los pacientes".
+
+
+</Explica>
+
+<Explica concepto="lo-que-dicen-y-hacen">
+
+
+Mucha gente se atasca cuatro veces y al final dice "muy fácil". No miente: es amable, o se echa la culpa. Cuando lo que dice y lo que hace no coinciden, **manda lo que hace**. Las frases se guardan para entender por qué.
+
+
+</Explica>
+
+## Para practicar
+
+- Pide a alguien que ponga un temporizador en un móvil que no sea el suyo. No digas nada durante tres minutos. Apunta solo hechos.
+- Escribe dos tareas para probar la web de tu biblioteca sin usar ninguna palabra que salga en ella.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- escribir-una-tarea
+enunciado:
+  es: 'Tarea: "Suscríbase al boletín". En la web hay un botón enorme que pone "Suscríbase al boletín".
+    Las cinco lo consiguen en 4 segundos. ¿Qué se ha medido?'
+  en: 'Task: "Subscribe to the newsletter". On the website there is a huge button saying "Subscribe to
+    the newsletter". All five manage in 4 seconds. What was measured?'
+opciones:
+- texto:
+    es: Si saben encontrar unas palabras iguales
+    en: Whether they can find matching words
+  correcta: true
+  porque:
+    es: Un juego de parejas.
+    en: A matching game.
+- texto:
+    es: Que el boletín interesa mucho
+    en: That the newsletter is very interesting
+  porque:
+    es: Se lo pediste tú.
+    en: You asked them to.
+- texto:
+    es: Nada, porque cuatro segundos es demasiado poco tiempo para medirlo
+    en: Nothing, because four seconds is too short to measure
+  porque:
+    es: Se puede medir.
+    en: It can be measured.
+- texto:
+    es: Que la web es fácil
+    en: That the website is easy
+  porque:
+    es: Solo esa tarea escrita así.
+    en: Only that task, worded like that.
+pistas:
+- es: ¿Y si dijera "Quiere enterarse de los conciertos"?
+  en: What if it said "You want to hear about the concerts"?
+explicacion:
+  es: La tarea no lleva [[escribir-una-tarea|las palabras de la pantalla]].
+  en: The task does not carry [[escribir-una-tarea|the screen's words]].

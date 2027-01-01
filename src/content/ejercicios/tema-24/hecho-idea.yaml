@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- que-apuntar
+enunciado:
+  es: ¿Es un hecho o una idea de quien apunta?
+  en: Is it a fact or an idea of whoever is taking notes?
+grupos:
+- id: he
+  nombre:
+    es: Hecho
+    en: Fact
+- id: id
+  nombre:
+    es: Idea
+    en: Idea
+elementos:
+- texto:
+    es: '"No le gusta el menú"'
+    en: '"He doesn''t like the menu"'
+  grupo: id
+  porque:
+    es: Nadie lo ha dicho.
+    en: Nobody said so.
+- texto:
+    es: '"Toca el logotipo dos veces"'
+    en: '"Touches the logo twice"'
+  grupo: he
+  porque:
+    es: Se ha visto.
+    en: It was seen.
+- texto:
+    es: '"Está cansada"'
+    en: '"She is tired"'
+  grupo: id
+  porque:
+    es: Lo supones.
+    en: You assume it.
+- texto:
+    es: '"Tarda 40 segundos en tocar algo"'
+    en: '"Takes 40 seconds to touch anything"'
+  grupo: he
+  porque:
+    es: Se ha medido.
+    en: It was measured.
+- texto:
+    es: '"Dice: esto no era"'
+    en: '"Says: this wasn''t it"'
+  grupo: he
+  porque:
+    es: Se ha oído.
+    en: It was heard.
+pistas:
+- es: ¿Lo enseñaría un vídeo?
+  en: Would a video show it?
+explicacion:
+  es: Las ideas valen, pero [[que-apuntar|aparte]].
+  en: Ideas are fine, but [[que-apuntar|apart]].

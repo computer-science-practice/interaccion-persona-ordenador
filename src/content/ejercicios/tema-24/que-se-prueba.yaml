@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- prueba-con-usuarios
+enunciado:
+  es: En una prueba con usuarios, ¿qué se está probando?
+  en: In a user test, what is being tested?
+opciones:
+- texto:
+    es: El diseño
+    en: The design
+  correcta: true
+  porque:
+    es: Si alguien se equivoca, ha encontrado un fallo.
+    en: If someone makes a mistake, they have found a fault.
+- texto:
+    es: Si la persona se ha leído bien el manual
+    en: Whether the person has read the manual properly
+  porque:
+    es: No se le da.
+    en: They are not given one.
+- texto:
+    es: Lo rápido que es el ordenador
+    en: How fast the computer is
+  porque:
+    es: No.
+    en: No.
+- texto:
+    es: La inteligencia de la persona
+    en: The person's intelligence
+  porque:
+    es: Nunca.
+    en: Never.
+pistas:
+- es: ¿Quién tiene que cambiar si sale mal?
+  en: Who has to change if it goes wrong?
+explicacion:
+  es: Y [[prueba-con-usuarios|se le dice]] al empezar.
+  en: And [[prueba-con-usuarios|you say so]] at the start.

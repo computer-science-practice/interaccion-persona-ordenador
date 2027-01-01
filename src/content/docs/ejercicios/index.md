@@ -52,3 +52,4 @@ En los exámenes salen dos, al final, y tampoco cuentan.
 ## Evaluar
 
 23. [Evaluar con expertos](tema-23/) · [examen](tema-23/examen/)
+24. [Pruebas con usuarios](tema-24/) · [examen](tema-24/examen/)

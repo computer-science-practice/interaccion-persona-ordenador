@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- quien-hace-que
+enunciado:
+  es: Hay cinco personas del equipo que quieren ver la prueba. ¿Qué es mejor?
+  en: Five people on the team want to see the test. What is best?
+opciones:
+- texto:
+    es: Que no la vea nadie más, y que después lean el informe
+    en: Nobody else watches, and they read the report later
+  porque:
+    es: Ver convence más.
+    en: Seeing is more convincing.
+- texto:
+    es: Una modera, otra apunta y el resto mira en vídeo
+    en: One moderates, another takes notes and the rest watch on video
+  correcta: true
+  porque:
+    es: La persona no se siente rodeada.
+    en: The person does not feel surrounded.
+- texto:
+    es: Las cinco alrededor
+    en: All five around them
+  porque:
+    es: Ponen nervioso a cualquiera.
+    en: That makes anyone nervous.
+- texto:
+    es: Las cinco hacen preguntas por turnos
+    en: All five ask questions in turn
+  porque:
+    es: Un examen.
+    en: An exam.
+pistas:
+- es: ¿Cómo estarías tú con cinco personas mirando?
+  en: How would you feel with five people watching?
+explicacion:
+  es: '[[quien-hace-que|Dos]] en la sala bastan.'
+  en: '[[quien-hace-que|Two]] in the room are enough.'

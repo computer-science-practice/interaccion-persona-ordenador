@@ -1,0 +1,80 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- plan-de-prueba
+- escribir-una-tarea
+- consentimiento
+enunciado:
+  es: Plan de una prueba. Señala los tres apartados que hay que corregir antes de empezar.
+  en: Plan for a test. Mark the three sections that have to be corrected before starting.
+pantalla:
+  tipo: pantalla
+  aparato: ordenador
+  nombre: Plan de prueba|Test plan
+  fallos: true
+  partes:
+  - tipo: texto
+    id: sab
+    texto: Saber si encuentran cómo cambiar de médico|Find out whether they can see how to change doctor
+  - tipo: texto
+    id: qui
+    texto: 'Quién: cinco pacientes, una con lector|Who: five patients, one with a screen reader'
+  - tipo: texto
+    id: tar
+    texto: 'Tarea: pulse en Cambiar de médico|Task: press Change doctor'
+  - tipo: texto
+    id: gra
+    texto: Se graba sin avisar para que no se corten|Recorded without warning, so they act naturally
+  - tipo: texto
+    id: exi
+    texto: 'Conseguido: el nuevo médico sale en la ficha|Achieved: the new doctor appears on the record'
+  - tipo: texto
+    id: cam
+    texto: 'Después: no se cambiará nada|Afterwards: nothing will be changed'
+problemas:
+- id: camino
+  texto:
+    es: Da el camino o las palabras de la pantalla
+    en: It gives the path or the screen's words
+- id: permiso
+  texto:
+    es: No respeta a la persona
+    en: It does not respect the person
+- id: inutil
+  texto:
+    es: Hace que la prueba no sirva para nada
+    en: It makes the test pointless
+elementos:
+- id: tar
+  problema: camino
+  porque:
+    es: '"Su médica se jubila y quiere ir con la doctora Ruiz".'
+    en: '"Your doctor is retiring and you want to go to Dr Ruiz".'
+- id: gra
+  problema: permiso
+  porque:
+    es: Se avisa antes y por escrito.
+    en: You say so beforehand and in writing.
+- id: cam
+  problema: inutil
+  porque:
+    es: Si nada va a cambiar, no se prueba.
+    en: If nothing is going to change, you do not test.
+- id: sab
+  porque:
+    es: Una pregunta que se contesta mirando.
+    en: A question answered by watching.
+- id: qui
+  porque:
+    es: Parecidas a quien la usará.
+    en: Similar to those who will use it.
+- id: exi
+  porque:
+    es: Se sabe si lo ha conseguido.
+    en: You know whether it was achieved.
+pistas:
+- es: Una pista, un secreto y un para nada.
+  en: A hint, a secret and a what-for.
+explicacion:
+  es: Se corrige en cinco minutos; [[ensayo|después de la prueba]], ya no.
+  en: It is corrected in five minutes; [[ensayo|after the test]], no longer.

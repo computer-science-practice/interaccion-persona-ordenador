@@ -1,0 +1,6 @@
+nombre: { es: "Prueba a distancia", en: "Remote test" }
+tipo: definicion
+definicion:
+  es: "Con alguien al otro lado o grabada sin nadie. Llega a más gente y se pierden los porqués si no hay nadie."
+  en: "With someone on the other end or recorded with nobody. It reaches more people and loses the whys if nobody is there."
+relacionados: [prueba-con-usuarios]

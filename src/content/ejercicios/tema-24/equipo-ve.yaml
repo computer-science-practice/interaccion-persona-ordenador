@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- quien-hace-que
+- lo-que-dicen-y-hacen
+enunciado:
+  es: El programador vio tres pruebas desde otra sala. Antes decía que los usuarios no leen; ahora propone
+    cambiar el botón. ¿Qué enseña esto?
+  en: The programmer watched three tests from another room. He used to say that users do not read; now
+    he suggests changing the button. What does this show?
+opciones:
+- texto:
+    es: Que ver una prueba convence más que un informe
+    en: That watching a test is more convincing than a report
+  correcta: true
+  porque:
+    es: Lo ha visto pasar.
+    en: He saw it happen.
+- texto:
+    es: Que los usuarios por fin han aprendido a leer las pantallas
+    en: That users have finally learnt to read screens
+  porque:
+    es: Ha cambiado él.
+    en: It is he who has changed.
+- texto:
+    es: Que los informes no sirven
+    en: That reports are useless
+  porque:
+    es: Sirven, pero convencen menos.
+    en: They are useful, but less convincing.
+- texto:
+    es: Que tendría que moderar él
+    en: That he should moderate
+  porque:
+    es: No se sigue.
+    en: That does not follow.
+pistas:
+- es: ¿Qué cambió de verdad?
+  en: What really changed?
+explicacion:
+  es: Por eso se [[quien-hace-que|invita al equipo]], en silencio.
+  en: That is why [[quien-hace-que|the team is invited]], in silence.

@@ -66,6 +66,6 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 ### Evaluar
 
 23. [Evaluar con expertos](temario/tema-23/) · [resumen](resumen/tema-23/) · [ejercicios](ejercicios/tema-23/) · [examen](ejercicios/tema-23/examen/)
-24. Pruebas con usuarios
+24. [Pruebas con usuarios](temario/tema-24/) · [resumen](resumen/tema-24/) · [ejercicios](ejercicios/tema-24/) · [examen](ejercicios/tema-24/examen/)
 25. Medir y comparar
 

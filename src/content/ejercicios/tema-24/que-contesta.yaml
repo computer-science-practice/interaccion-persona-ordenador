@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- saber-callar
+enunciado:
+  es: ¿Qué le contestas sin ayudar ni dejarla sola?
+  en: What do you answer without helping or leaving them alone?
+grupos:
+- id: qu
+  nombre:
+    es: '"¿Qué esperaba encontrar?"'
+    en: '"What did you expect to find?"'
+- id: ca
+  nombre:
+    es: '"¿Qué haría si estuviera en casa?"'
+    en: '"What would you do if you were at home?"'
+- id: lu
+  nombre:
+    es: '"Se lo cuento al final"'
+    en: '"I''ll tell you at the end"'
+elementos:
+- texto:
+    es: '"¿Los demás lo encontraron?"'
+    en: '"Did the others find it?"'
+  grupo: lu
+  porque:
+    es: Compararse la pone nerviosa.
+    en: Comparing makes them nervous.
+- texto:
+    es: '"¿Y dónde estaba entonces el botón?"'
+    en: '"So where was the button?"'
+  grupo: lu
+  porque:
+    es: Si lo dices ahora, estropeas las tareas que faltan.
+    en: If you say it now, you spoil the remaining tasks.
+- texto:
+    es: '"Me he perdido, no sé seguir"'
+    en: '"I''m lost, I don''t know how to go on"'
+  grupo: ca
+  porque:
+    es: 'Enseña su siguiente paso de verdad: volver, llamar, dejarlo.'
+    en: 'It shows their real next step: going back, ringing, giving up.'
+- texto:
+    es: '"¡Uy! Me ha llevado a otro sitio"'
+    en: '"Oh! It''s taken me somewhere else"'
+  grupo: qu
+  porque:
+    es: Otra sorpresa.
+    en: Another surprise.
+- texto:
+    es: '"Ah, esto no es lo que quería"'
+    en: '"Oh, this isn''t what I wanted"'
+  grupo: qu
+  porque:
+    es: 'Ha habido una sorpresa: pregunta por ella.'
+    en: 'There was a surprise: ask about it.'
+pistas:
+- es: ¿Se ha sorprendido, se ha parado o quiere saber la solución?
+  en: Were they surprised, have they stopped, or do they want the solution?
+explicacion:
+  es: Cada momento tiene su [[saber-callar|respuesta neutra]].
+  en: Each moment has its [[saber-callar|neutral answer]].

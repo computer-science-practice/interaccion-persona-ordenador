@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- pensar-en-voz-alta
+enunciado:
+  es: ¿Cómo se llama pedir a la persona que diga lo que va pensando mientras hace la tarea?
+  en: What is asking the person to say what they are thinking while doing the task called?
+respuestas:
+  es:
+  - pensar en voz alta
+  en:
+  - thinking aloud
+  - think aloud
+  - thinking out loud
+pistas:
+- es: Lo contrario de pensar en silencio.
+  en: The opposite of thinking in silence.
+explicacion:
+  es: Enseña [[pensar-en-voz-alta|por qué]] hace lo que hace.
+  en: It shows [[pensar-en-voz-alta|why]] they do what they do.

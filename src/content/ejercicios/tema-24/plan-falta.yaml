@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- plan-de-prueba
+enunciado:
+  es: 'Un plan dice: "Probaremos la web con cinco personas el jueves". ¿Qué es lo primero que le falta?'
+  en: 'A plan says: "We will test the website with five people on Thursday". What is the first thing missing?'
+opciones:
+- texto:
+    es: Qué se quiere saber
+    en: What we want to know
+  correcta: true
+  porque:
+    es: De ahí salen las personas y las tareas.
+    en: The people and tasks come from that.
+- texto:
+    es: El nombre y los apellidos de las cinco personas que vendrán
+    en: The full names of the five people coming
+  porque:
+    es: No van en el plan.
+    en: They do not go in the plan.
+- texto:
+    es: El color de las sillas
+    en: The colour of the chairs
+  porque:
+    es: No.
+    en: No.
+- texto:
+    es: Las conclusiones
+    en: The conclusions
+  porque:
+    es: Salen después.
+    en: They come afterwards.
+pistas:
+- es: Sin eso, ¿qué tareas pondrías?
+  en: Without that, which tasks would you set?
+explicacion:
+  es: La [[plan-de-prueba|primera línea]] del plan es una pregunta.
+  en: The [[plan-de-prueba|first line]] of the plan is a question.

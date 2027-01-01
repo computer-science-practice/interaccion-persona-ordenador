@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- a-distancia
+- ensayo
+enunciado:
+  es: Una prueba grabada, sin nadie, con 60 personas. La tarea decía "Cambie la dirección" y 25 cambiaron
+    la del correo electrónico en vez de la de casa. ¿Qué lo habría evitado?
+  en: A recorded test, with nobody present, with 60 people. The task said "Change the address" and 25
+    changed their email address instead of their home one. What would have prevented it?
+opciones:
+- texto:
+    es: Poner la tarea en mayúsculas
+    en: Putting the task in capitals
+  porque:
+    es: Sigue teniendo dos sentidos.
+    en: It still has two meanings.
+- texto:
+    es: Llamar a 200
+    en: Calling 200
+  porque:
+    es: Se equivocarían más.
+    en: More would get it wrong.
+- texto:
+    es: Un ensayo con dos o tres personas antes de mandarla
+    en: A rehearsal with two or three people before sending it
+  correcta: true
+  porque:
+    es: El doble sentido habría salido enseguida.
+    en: The double meaning would have come up at once.
+- texto:
+    es: Quitar a las 25 del resultado y quedarse con las 35 que acertaron
+    en: Removing the 25 and keeping the 35 who got it right
+  porque:
+    es: Estropearía los datos.
+    en: That would spoil the data.
+pistas:
+- es: Sin nadie delante, ¿quién aclara?
+  en: With nobody present, who clarifies?
+explicacion:
+  es: En una prueba [[a-distancia|sin nadie]], la tarea no puede tener dudas.
+  en: In a test [[a-distancia|with nobody]], the task cannot leave any doubt.

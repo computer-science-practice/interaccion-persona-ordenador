@@ -1,0 +1,63 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- saber-callar
+- preguntas-que-no-dirigen
+enunciado:
+  es: ¿Qué hace mal quien modera?
+  en: What is the moderator doing wrong?
+grupos:
+- id: ay
+  nombre:
+    es: Ayuda
+    en: Helping
+- id: di
+  nombre:
+    es: Dirige la respuesta
+    en: Leading the answer
+- id: bi
+  nombre:
+    es: Lo hace bien
+    en: Doing it right
+elementos:
+- texto:
+    es: '"Pruebe en el menú de arriba"'
+    en: '"Try the menu at the top"'
+  grupo: ay
+  porque:
+    es: Ya no se sabe si lo habría visto.
+    en: Nobody will know whether they would have seen it.
+- texto:
+    es: '"¿Verdad que así está más claro?"'
+    en: '"It''s clearer like this, isn''t it?"'
+  grupo: di
+  porque:
+    es: Pide un sí.
+    en: It asks for a yes.
+- texto:
+    es: '"¡Muy bien, perfecto!"'
+    en: '"Very good, perfect!"'
+  grupo: di
+  porque:
+    es: Le dice qué es acertar.
+    en: It tells them what getting it right is.
+- texto:
+    es: Se calla y cuenta hasta diez
+    en: Keeps quiet and counts to ten
+  grupo: bi
+  porque:
+    es: Deja que pase algo.
+    en: Lets something happen.
+- texto:
+    es: '"¿Qué esperaba que pasara?"'
+    en: '"What did you expect to happen?"'
+  grupo: bi
+  porque:
+    es: Abierta y neutra.
+    en: Open and neutral.
+pistas:
+- es: ¿Cambia lo que va a hacer la persona?
+  en: Does it change what the person will do?
+explicacion:
+  es: También un gesto puede ser una [[saber-callar|pista]].
+  en: A gesture can be a [[saber-callar|hint]] too.

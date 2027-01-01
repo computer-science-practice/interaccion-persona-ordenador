@@ -52,3 +52,4 @@ Exams include two of them, at the end, and they do not count either.
 ## Evaluating
 
 23. [Evaluating with experts](tema-23/) · [exam](tema-23/examen/)
+24. [User testing](tema-24/) · [exam](tema-24/examen/)

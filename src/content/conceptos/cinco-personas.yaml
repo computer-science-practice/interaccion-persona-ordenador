@@ -1,0 +1,9 @@
+nombre: { es: "Unas cinco personas", en: "About five people" }
+tipo: ley
+definicion:
+  es: "Cinco personas de un mismo grupo enseñan la mayoría de los problemas; se arregla y se repite."
+  en: "Five people from one group show most of the problems; you fix and repeat."
+relacionados: [varias-personas, iterar]
+errores:
+  - es: "Usarlas para dar porcentajes."
+    en: "Using them to give percentages."

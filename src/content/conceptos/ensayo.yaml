@@ -1,0 +1,7 @@
+nombre: { es: "Ensayo", en: "Rehearsal" }
+tipo: metodo
+definicion:
+  es: "Una prueba de la prueba, antes de la primera persona de verdad."
+  en: "A test of the test, before the first real person."
+alias: { es: ["prueba piloto"], en: ["pilot test"] }
+relacionados: [plan-de-prueba]

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- que-apuntar
+enunciado:
+  es: Una persona dice "Listo, ya está pedida" y cierra la aplicación. La cita no se ha guardado. ¿Cómo
+    se apunta y por qué importa tanto?
+  en: A person says "Done, it's booked" and closes the app. The appointment was not saved. How is it noted
+    and why does it matter so much?
+opciones:
+- texto:
+    es: Con ayuda, porque casi llega
+    en: With help, because they almost made it
+  porque:
+    es: Nadie ayudó.
+    en: Nobody helped.
+- texto:
+    es: 'No se cuenta: ha sido un despiste suyo'
+    en: 'It does not count: it was their oversight'
+  porque:
+    es: El diseño le hizo creer que sí.
+    en: The design made them believe it.
+- texto:
+    es: No conseguida; es grave porque no volverá a intentarlo
+    en: Not achieved; it is severe because they will not try again
+  correcta: true
+  porque:
+    es: Irá al centro sin cita.
+    en: They will go to the centre without an appointment.
+- texto:
+    es: 'Conseguida: hizo todo lo que tenía que hacer'
+    en: 'Achieved: they did all they had to'
+  porque:
+    es: La cita no existe.
+    en: The appointment does not exist.
+pistas:
+- es: ¿Qué pasará el martes?
+  en: What will happen on Tuesday?
+explicacion:
+  es: Un error del que [[que-apuntar|nadie se entera]] es el peor.
+  en: An error [[que-apuntar|nobody notices]] is the worst.

@@ -1,0 +1,27 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- como-empezar
+- que-apuntar
+enunciado:
+  es: Ordena una prueba con una persona.
+  en: Put a test with one person in order.
+pasos:
+- es: Recibirla y explicar qué se va a hacer
+  en: Welcome them and explain what will be done
+- es: Firmar el consentimiento
+  en: Sign the consent
+- es: Una pregunta fácil para romper el hielo
+  en: An easy question to break the ice
+- es: Las tareas
+  en: The tasks
+- es: Preguntas finales y agradecimiento
+  en: Final questions and thanks
+- es: Apuntar lo que más ha llamado la atención
+  en: Note down what stood out most
+pistas:
+- es: No se graba nada antes de firmar.
+  en: Nothing is recorded before signing.
+explicacion:
+  es: 'Lo último, [[sacar-conclusiones|en caliente]]: a la hora ya se olvida.'
+  en: 'The last step, [[sacar-conclusiones|straight away]]: an hour later it is forgotten.'

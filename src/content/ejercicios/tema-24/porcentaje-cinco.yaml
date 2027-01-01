@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- sacar-conclusiones
+- cinco-personas
+enunciado:
+  es: En una ronda de cinco personas, cuatro no ven el botón. ¿Cómo se escribe en el informe?
+  en: In a round of five people, four do not see the button. How do you write it in the report?
+opciones:
+- texto:
+    es: '"El 80% de los usuarios no lo ve"'
+    en: '"80% of users do not see it"'
+  porque:
+    es: Cinco no dan para hablar de todos.
+    en: Five are not enough to speak for everyone.
+- texto:
+    es: '"Casi nadie lo verá nunca"'
+    en: '"Hardly anyone will ever see it"'
+  porque:
+    es: Predice.
+    en: It predicts.
+- texto:
+    es: '"El botón tiene un 20% de eficacia, con un margen de error pequeño"'
+    en: '"The button is 20% effective, with a small margin of error"'
+  porque:
+    es: Con cinco, el margen es enorme.
+    en: With five, the margin is huge.
+- texto:
+    es: '"4 de 5 no lo vieron"'
+    en: '"4 of 5 did not see it"'
+  correcta: true
+  porque:
+    es: Dice lo que ha pasado.
+    en: It says what happened.
+pistas:
+- es: ¿A cuántas personas has visto?
+  en: How many people have you seen?
+explicacion:
+  es: Basta para [[sacar-conclusiones|arreglarlo]], no para dar porcentajes.
+  en: It is enough to [[sacar-conclusiones|fix it]], not to give percentages.

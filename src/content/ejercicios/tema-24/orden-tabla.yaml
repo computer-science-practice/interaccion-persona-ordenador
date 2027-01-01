@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- sacar-conclusiones
+enunciado:
+  es: Ordena lo que se hace con las notas de cinco pruebas.
+  en: Put in order what is done with the notes from five tests.
+pasos:
+- es: Repasar los hechos apuntados en cada prueba
+  en: Go over the facts noted in each test
+- es: Juntar los que son el mismo problema
+  en: Join those that are the same problem
+- es: Contar a cuántas personas les pasó cada uno
+  en: Count how many people each happened to
+- es: Poner la gravedad
+  en: Give the severity
+- es: Decidir qué se cambia antes de la siguiente ronda
+  en: Decide what changes before the next round
+pistas:
+- es: Primero juntar; después contar.
+  en: First join; then count.
+explicacion:
+  es: Y se [[iterar|prueba otra vez]].
+  en: And you [[iterar|test again]].

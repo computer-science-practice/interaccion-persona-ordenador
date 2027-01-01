@@ -1,0 +1,6 @@
+nombre: { es: "Cómo empezar la prueba", en: "How to start the test" }
+tipo: regla
+definicion:
+  es: "Decir que se prueba la aplicación y no a la persona, y que no se la va a ayudar."
+  en: "Saying that the app is being tested and not the person, and that they will not be helped."
+relacionados: [entrevista]

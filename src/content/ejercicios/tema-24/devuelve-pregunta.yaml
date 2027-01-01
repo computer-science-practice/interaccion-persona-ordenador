@@ -1,0 +1,30 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- saber-callar
+enunciado:
+  es: 'La persona dice: "Esto no funciona, ¿verdad?". Escribe qué contestas y por qué.'
+  en: 'The person says: "This doesn''t work, does it?". Write what you answer and why.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 15
+  max: 60
+criterios:
+- es: No dice si funciona o no
+  en: Does not say whether it works
+- es: Invita a seguir hablando
+  en: Invites them to keep talking
+- es: Da un motivo
+  en: Gives a reason
+ejemplo:
+  es: '"¿Qué esperaba que pasara?" Así no le digo si se ha equivocado, y me cuenta qué creía que hacía
+    el botón, que es lo que necesito saber.'
+  en: '"What did you expect to happen?" That way I do not tell them whether they got it wrong, and they
+    tell me what they thought the button did, which is what I need to know.'
+pistas:
+- es: Ni sí ni no.
+  en: Neither yes nor no.
+explicacion:
+  es: La respuesta vale para casi cualquier sorpresa.
+  en: The answer works for almost any surprise.

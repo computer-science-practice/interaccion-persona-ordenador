@@ -1,0 +1,64 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- plan-de-prueba
+- escribir-una-tarea
+enunciado:
+  es: Escribe el plan, en una página, para probar si la gente sabe reservar un libro en la aplicación
+    de una biblioteca.
+  en: Write the one-page plan for testing whether people know how to reserve a book in a library's app.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 90
+  max: 200
+criterios:
+- es: Tiene una pregunta clara
+  en: Has a clear question
+- es: Dice quién y cuántas personas, con motivo
+  en: Says who and how many, with a reason
+- es: Las tareas no dan pistas
+  en: The tasks give no hints
+- es: Dice qué es conseguirlo y qué cambiará
+  en: Says what achieving it means and what will change
+ejemplo:
+  es: 'Qué queremos saber: si alguien que nunca ha reservado lo consigue sin preguntar en el mostrador.
+
+    Quién: cinco socios que no hayan usado la aplicación; dos, mayores de 65, y una persona que use la
+    letra grande o un lector. Llamamos a seis.
+
+    Con qué: la aplicación real con una cuenta inventada, en su propio móvil.
+
+    Tareas: 1. "Su hermano le ha hablado de una novela, El faro. En la biblioteca la tiene otra persona.
+    Haga que se la guarden para usted". 2. "Ya la ha leído en casa de una amiga y no la quiere". 3. "¿Cuándo
+    podría recogerla?".
+
+    Conseguido: la reserva sale en la cuenta; anulada en la 2; en la 3, dice la fecha que pone.
+
+    Apuntamos: primer toque, paradas de más de diez segundos, palabras que lee en alto y si hubo ayuda.
+
+    Qué cambiará: si dos o más no encuentran la reserva, la sacamos a la ficha del libro antes de septiembre.
+    La semana siguiente, otras cinco.'
+  en: 'What we want to know: whether someone who has never reserved manages it without asking at the desk.
+
+    Who: five members who have not used the app; two over 65, and one person who uses large text or a
+    reader. We call six.
+
+    With what: the real app with a made-up account, on their own phone.
+
+    Tasks: 1. "Your brother has told you about a novel, The Lighthouse. Someone else has the library''s
+    copy. Get them to keep it for you". 2. "You have read it at a friend''s house and no longer want it".
+    3. "When could you pick it up?".
+
+    Achieved: the reservation appears in the account; cancelled in 2; in 3, they say the date shown.
+
+    We note: first touch, stops of over ten seconds, words read aloud and whether there was help.
+
+    What will change: if two or more do not find the reservation, we move it to the book''s page before
+    September. The following week, another five.'
+pistas:
+- es: La pregunta, primero.
+  en: The question first.
+explicacion:
+  es: 'La tarea 1 no dice "reservar": esa es la palabra que se quiere probar.'
+  en: 'Task 1 does not say "reserve": that is the word being tested.'

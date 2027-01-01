@@ -1,0 +1,6 @@
+nombre: { es: "Plan de prueba", en: "Test plan" }
+tipo: metodo
+definicion:
+  es: "Una página con qué se quiere saber, quién, tareas, qué se apunta y qué cambiará."
+  en: "A page with what you want to know, who, tasks, what is noted and what will change."
+relacionados: [que-quiero-saber]

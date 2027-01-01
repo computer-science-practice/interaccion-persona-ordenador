@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- a-quien-llamar
+- cinco-personas
+enunciado:
+  es: En la segunda ronda llamas a las mismas cinco personas de la primera. ¿Qué problema hay?
+  en: In the second round you call the same five people as in the first. What is the problem?
+opciones:
+- texto:
+    es: 'Ya conocen la pantalla: no sabrás si es fácil la primera vez'
+    en: 'They already know the screen: you will not know whether it is easy the first time'
+  correcta: true
+  porque:
+    es: Han aprendido.
+    en: They have learnt.
+- texto:
+    es: Que se aburren
+    en: That they get bored
+  porque:
+    es: No es lo principal.
+    en: That is not the main thing.
+- texto:
+    es: 'Ninguno: así se comparan mejor los dos diseños'
+    en: 'None: that way the two designs compare better'
+  porque:
+    es: Parte de la mejora sería práctica.
+    en: Part of the improvement would be practice.
+- texto:
+    es: Que habría que pagarles el doble por venir dos veces
+    en: That they would have to be paid double for coming twice
+  porque:
+    es: Se les paga cada vez, y no es el problema.
+    en: They are paid each time, and that is not the problem.
+pistas:
+- es: ¿Qué saben que una persona nueva no sabe?
+  en: What do they know that a newcomer does not?
+explicacion:
+  es: Sirve repetir con ellas si lo que quieres saber es [[componentes-de-la-usabilidad|si se acuerdan]].
+  en: Repeating with them is useful if what you want to know is [[componentes-de-la-usabilidad|whether
+    they remember]].

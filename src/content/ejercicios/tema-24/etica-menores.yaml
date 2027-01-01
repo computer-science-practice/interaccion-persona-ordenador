@@ -1,0 +1,66 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- consentimiento
+- a-quien-llamar
+- saber-callar
+enunciado:
+  es: Vas a probar un juego de matemáticas con niñas y niños de 8 años en su colegio. Explica qué cambias
+    respecto a una prueba con adultos y qué no harías nunca.
+  en: You are going to test a maths game with 8-year-olds at their school. Explain what you change compared
+    with a test with adults and what you would never do.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 110
+  max: 240
+criterios:
+- es: El permiso es de las familias y también del niño
+  en: Consent comes from the families and from the child too
+- es: Adapta la tarea, el tiempo y la manera de hablar
+  en: Adapts the task, the time and the way of speaking
+- es: Cuida que nadie se sienta examinado
+  en: Makes sure nobody feels examined
+- es: Dice límites claros
+  en: States clear limits
+ejemplo:
+  es: 'El permiso lo firman las familias, con las fechas y lo que se graba, y además se lo pregunto a
+    cada niña y cada niño: "¿Te apetece? Puedes decir que no, y nadie se enfada". Si dice que no, aunque
+    la familia haya firmado, no se hace. El colegio lo sabe y hay siempre una maestra a la vista; no me
+    quedo a solas con nadie en una sala cerrada.
+
+    Cambia la prueba: quince minutos en vez de cuarenta. De dos en dos, porque entre amigos hablan solos
+    y no hace falta pedirles que piensen en voz alta. La tarea es "enséñame cómo se juega", no "resuelva
+    el nivel 3". No pregunto si les gusta, porque a un adulto le dicen que sí: miro si quieren seguir
+    cuando digo que hemos acabado.
+
+    En un juego de matemáticas el miedo es a quedar de tonto. Empiezo diciendo que el juego está a medias
+    y que necesito que me ayuden a encontrar lo que está mal. Si alguien falla una cuenta, no la corrijo
+    ni pongo cara.
+
+    No haría nunca esto: comparar a unos con otros, decirle a la maestra quién falló, grabar la cara sin
+    necesidad, dar el premio solo a quien acaba, ni insistir con quien se aburre. Aburrirse también es
+    un resultado, y de los importantes.'
+  en: 'Consent is signed by the families, with the dates and what is recorded, and I also ask each child:
+    "Would you like to? You can say no, and nobody will mind". If they say no, even if the family has
+    signed, it is not done. The school knows and there is always a teacher in sight; I am never alone
+    with anyone in a closed room.
+
+    The test changes: fifteen minutes instead of forty. In pairs, because friends talk on their own and
+    there is no need to ask them to think aloud. The task is "show me how to play", not "solve level 3".
+    I do not ask whether they like it, because they say yes to an adult: I watch whether they want to
+    go on when I say we have finished.
+
+    In a maths game the fear is of looking stupid. I start by saying the game is half finished and that
+    I need them to help me find what is wrong. If someone gets a sum wrong, I neither correct it nor pull
+    a face.
+
+    I would never do this: compare some with others, tell the teacher who got things wrong, record faces
+    without need, give the prize only to those who finish, or insist with someone who is bored. Getting
+    bored is a result too, and an important one.'
+pistas:
+- es: ¿A quién le cuesta decir que no?
+  en: Who finds it hard to say no?
+explicacion:
+  es: La firma de la familia permite preguntar; no obliga al niño.
+  en: The family's signature allows you to ask; it does not oblige the child.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- como-empezar
+enunciado:
+  es: ¿Qué frase conviene decir al empezar?
+  en: Which sentence should be said at the start?
+opciones:
+- texto:
+    es: '"Tiene que acabar en cinco minutos"'
+    en: '"You have to finish in five minutes"'
+  porque:
+    es: Mete prisa.
+    en: It adds pressure.
+- texto:
+    es: '"Es muy fácil, ya verá"'
+    en: '"It''s very easy, you''ll see"'
+  porque:
+    es: Si no le sale, se sentirá torpe.
+    en: If it does not work, they will feel clumsy.
+- texto:
+    es: '"Probamos la aplicación, no a usted"'
+    en: '"We are testing the app, not you"'
+  correcta: true
+  porque:
+    es: Quita el miedo a equivocarse.
+    en: It removes the fear of getting it wrong.
+- texto:
+    es: '"La he diseñado yo y llevo un año trabajando en ella"'
+    en: '"I designed it myself and have been working on it for a year"'
+  porque:
+    es: No se atreverá a criticarla.
+    en: They will not dare to criticise it.
+pistas:
+- es: ¿Con cuál se sentiría más tranquila la persona?
+  en: Which would make the person feel calmest?
+explicacion:
+  es: '[[como-empezar|Lo primero]] que se oye decide el resto.'
+  en: '[[como-empezar|The first thing]] heard decides the rest.'

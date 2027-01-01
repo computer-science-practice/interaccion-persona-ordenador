@@ -1,0 +1,56 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- lo-que-dicen-y-hacen
+- que-apuntar
+enunciado:
+  es: Resultados de cuatro personas. ¿Cómo se apunta la tarea de cada una?
+  en: Results for four people. How is each one's task noted?
+grupos:
+- id: co
+  nombre:
+    es: Conseguida
+    en: Achieved
+- id: ay
+  nombre:
+    es: Con ayuda
+    en: With help
+- id: 'no'
+  nombre:
+    es: No conseguida
+    en: Not achieved
+elementos:
+- texto:
+    es: Dijo "yo aquí llamaría por teléfono" y paró
+    en: He said "I'd ring at this point" and stopped
+  grupo: 'no'
+  porque:
+    es: En su casa habría llamado.
+    en: At home he would have rung.
+- texto:
+    es: Acabó convencida, pero envió el formulario vacío
+    en: She finished convinced, but sent the form empty
+  grupo: 'no'
+  porque:
+    es: Cree que sí, y no.
+    en: She thinks she did, and did not.
+- texto:
+    es: Lo envió después de que le dijeran "mire abajo"
+    en: She sent it after being told "look lower down"
+  grupo: ay
+  porque:
+    es: Hubo una pista.
+    en: There was a hint.
+- texto:
+    es: Dio tres vueltas y protestó, pero lo envió bien
+    en: He went round three times and complained, but sent it correctly
+  grupo: co
+  porque:
+    es: Lo consiguió; el rodeo se apunta aparte.
+    en: Achieved; the detour is noted separately.
+pistas:
+- es: ¿Está enviado?, ¿sola?
+  en: Is it sent? On their own?
+explicacion:
+  es: Lo que [[lo-que-dicen-y-hacen|dicen]] no cambia la casilla.
+  en: What [[lo-que-dicen-y-hacen|they say]] does not change the box.

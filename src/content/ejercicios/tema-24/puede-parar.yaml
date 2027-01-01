@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- consentimiento
+enunciado:
+  es: Una persona quiere irse a mitad de la prueba. ¿Qué se hace?
+  en: A person wants to leave halfway through the test. What do you do?
+opciones:
+- texto:
+    es: Darle las gracias y pagarle igual
+    en: Thank them and pay them all the same
+  correcta: true
+  porque:
+    es: Se le dijo al empezar.
+    en: They were told so at the start.
+- texto:
+    es: Preguntarle el motivo y apuntarlo en el informe con su nombre
+    en: Ask why and write it in the report with their name
+  porque:
+    es: No tiene que dar motivos.
+    en: They do not have to give reasons.
+- texto:
+    es: No pagarle
+    en: Not pay them
+  porque:
+    es: Sería castigarla.
+    en: That would be punishing them.
+- texto:
+    es: Pedirle que acabe
+    en: Ask them to finish
+  porque:
+    es: Puede parar cuando quiera.
+    en: They can stop whenever they like.
+pistas:
+- es: ¿Qué firmaron las dos partes?
+  en: What did both sides sign?
+explicacion:
+  es: Es parte del [[consentimiento|consentimiento]].
+  en: It is part of [[consentimiento|consent]].

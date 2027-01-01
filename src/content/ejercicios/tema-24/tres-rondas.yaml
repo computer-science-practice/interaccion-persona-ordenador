@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- cinco-personas
+enunciado:
+  es: Hay dinero para 15 personas. ¿Qué plan enseña más?
+  en: There is money for 15 people. Which plan shows most?
+opciones:
+- texto:
+    es: Las quince de una vez
+    en: All fifteen at once
+  porque:
+    es: Las últimas repiten lo mismo.
+    en: The last ones repeat the same.
+- texto:
+    es: Las quince juntas en una sala, cada una con su móvil
+    en: All fifteen together in a room, each with their phone
+  porque:
+    es: Se copian y no se las puede mirar.
+    en: They copy each other and cannot be watched.
+- texto:
+    es: Una persona cada mes
+    en: One person a month
+  porque:
+    es: Muy lento.
+    en: Very slow.
+- texto:
+    es: Cinco, arreglar; cinco, arreglar; cinco
+    en: Five, fix; five, fix; five
+  correcta: true
+  porque:
+    es: La segunda ronda prueba los arreglos.
+    en: The second round tests the fixes.
+pistas:
+- es: ¿Qué pasa después de arreglar?
+  en: What happens after fixing?
+explicacion:
+  es: Arreglar puede [[cinco-personas|crear fallos nuevos]].
+  en: Fixing can [[cinco-personas|create new faults]].

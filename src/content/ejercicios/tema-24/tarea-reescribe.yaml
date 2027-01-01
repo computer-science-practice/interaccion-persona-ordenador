@@ -1,0 +1,30 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- escribir-una-tarea
+enunciado:
+  es: 'Reescribe esta tarea: "Entre en Mi perfil y cambie el número de teléfono en Datos de contacto".'
+  en: 'Rewrite this task: "Go into My profile and change the phone number in Contact details".'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 12
+  max: 50
+criterios:
+- es: Cuenta una situación
+  en: Tells a situation
+- es: No usa las palabras de la pantalla
+  en: Does not use the screen's words
+- es: Se sabe cuándo acaba
+  en: It is clear when it ends
+ejemplo:
+  es: '"Ha perdido el móvil y le han dado otro con un número distinto. Haga que el centro le pueda avisar
+    en el nuevo, que es 600 000 000."'
+  en: '"You have lost your phone and been given another with a different number. Make sure the centre
+    can reach you on the new one, which is 600 000 000."'
+pistas:
+- es: ¿Cuándo cambia alguien de número?
+  en: When does someone change their number?
+explicacion:
+  es: Da el número, para que nadie escriba el suyo.
+  en: It gives the number, so that nobody types their own.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cinco-personas
+- a-quien-llamar
+enunciado:
+  es: '"Hemos probado con cinco personas, así que ya hemos visto casi todo." Las cinco eran estudiantes
+    de informática. La aplicación es para toda la ciudad. ¿Qué falla?'
+  en: '"We tested with five people, so we have seen almost everything." All five were computing students.
+    The app is for the whole city. What is wrong?'
+opciones:
+- texto:
+    es: Nada, cinco son suficientes
+    en: Nothing, five is enough
+  porque:
+    es: Por grupo.
+    en: Per group.
+- texto:
+    es: Que los estudiantes de informática nunca encuentran ningún problema
+    en: That computing students never find any problem
+  porque:
+    es: Encuentran los suyos.
+    en: They find their own.
+- texto:
+    es: Tendrían que ser cincuenta estudiantes
+    en: It should be fifty students
+  porque:
+    es: Más de lo mismo.
+    en: More of the same.
+- texto:
+    es: 'Las cinco se parecen: falta gente mayor, con prisa, con lector…'
+    en: 'The five are alike: older people, people in a hurry or with a reader are missing…'
+  correcta: true
+  porque:
+    es: Se ha visto casi todo lo de ese grupo.
+    en: They saw almost everything for that group.
+pistas:
+- es: ¿A quién no se ha visto?
+  en: Who was not seen?
+explicacion:
+  es: La cuenta de las [[cinco-personas|cinco]] supone que son parecidas a quien la usará.
+  en: The sum for [[cinco-personas|five]] assumes they are like those who will use it.

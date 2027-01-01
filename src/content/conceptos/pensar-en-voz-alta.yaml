@@ -1,0 +1,6 @@
+nombre: { es: "Pensar en voz alta", en: "Thinking aloud" }
+tipo: metodo
+definicion:
+  es: "La persona dice lo que piensa mientras hace la tarea. Enseña los porqués, pero la frena."
+  en: "The person says what they are thinking while doing the task. It shows the whys, but slows them down."
+relacionados: [modelo-mental]
