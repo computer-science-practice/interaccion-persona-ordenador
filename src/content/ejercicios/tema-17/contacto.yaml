@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- puntos-de-contacto
+enunciado:
+  es: ¿Cuál de estos es un punto de contacto entre una persona y su banco?
+  en: Which of these is a touchpoint between a person and their bank?
+opciones:
+- texto:
+    es: Una reunión interna de directivos sobre las oficinas
+    en: An internal managers' meeting about the branches
+  porque:
+    es: La persona no está.
+    en: The person is not there.
+- texto:
+    es: Una carta que llega a casa
+    en: A letter that arrives at home
+  correcta: true
+  porque:
+    es: La persona se encuentra con el banco.
+    en: The person meets the bank.
+- texto:
+    es: El edificio de la competencia
+    en: A competitor's building
+  porque:
+    es: No es su banco.
+    en: It is not their bank.
+- texto:
+    es: El programa de las nóminas de los empleados
+    en: The staff payroll program
+  porque:
+    es: Tampoco la ve.
+    en: They do not see that either.
+pistas:
+- es: Tiene que tocar a la persona.
+  en: It has to reach the person.
+explicacion:
+  es: 'Web, carta, cajero, teléfono: todos son [[puntos-de-contacto|puntos de contacto]].'
+  en: 'Website, letter, cash machine, phone: all are [[puntos-de-contacto|touchpoints]].'

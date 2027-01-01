@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- para-quien-primero
+enunciado:
+  es: ¿Verdadero o falso? Hacen falta unas veinte personas inventadas para que ningún grupo quede fuera.
+  en: True or false? About twenty personas are needed so that no group is left out.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Te acordarías de las veinte en una reunión?
+  en: Would you remember all twenty in a meeting?
+explicacion:
+  es: De tres a cinco, con una [[para-quien-primero|principal]].
+  en: Three to five, with one [[para-quien-primero|primary]].

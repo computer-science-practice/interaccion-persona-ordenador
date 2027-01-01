@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- escenario
+enunciado:
+  es: '"Clara reparte pan en furgoneta a las cinco de la mañana. Con guantes y a oscuras, tiene que apuntar
+    cuántas barras deja en cada bar sin despertar a nadie." ¿Qué requisito sale de aquí?'
+  en: '"Clara delivers bread by van at five in the morning. With gloves and in the dark, she has to note
+    how many loaves she leaves at each bar without waking anyone." Which requirement comes out of this?'
+opciones:
+- texto:
+    es: Apuntar sin sonidos y con botones grandes
+    en: Noting it silently and with large buttons
+  correcta: true
+  porque:
+    es: Guantes, silencio y oscuridad.
+    en: Gloves, silence and darkness.
+- texto:
+    es: Ver fotos de los bares
+    en: Seeing photos of the bars
+  porque:
+    es: No sale de la historia.
+    en: It does not come from the story.
+- texto:
+    es: Dictar las cantidades en voz alta
+    en: Dictating the quantities aloud
+  porque:
+    es: Despertaría a la gente.
+    en: It would wake people.
+- texto:
+    es: Un botón verde de 48 píxeles en la esquina inferior derecha de la pantalla
+    en: A green 48-pixel button in the bottom right corner of the screen
+  porque:
+    es: Es una solución, no un requisito.
+    en: That is a solution, not a requirement.
+pistas:
+- es: ¿Qué le impone la situación?
+  en: What does the situation impose on her?
+explicacion:
+  es: Del [[escenario|escenario]] sale el qué; el cómo viene después.
+  en: The [[escenario|scenario]] gives the what; the how comes later.

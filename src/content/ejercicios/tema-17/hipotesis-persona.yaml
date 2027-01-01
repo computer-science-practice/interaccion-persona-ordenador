@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- de-donde-sale
+- que-hacer-con-todo
+enunciado:
+  es: 'La persona principal de una aplicación de pesca se hizo hace cinco años: pescador de barco, 55
+    años. El registro dice que hoy el 60% la usa desde la orilla y son familias. ¿Qué se hace?'
+  en: 'A fishing app''s primary persona was made five years ago: a boat fisherman, 55. The log says that
+    today 60% use it from the shore and are families. What should be done?'
+opciones:
+- texto:
+    es: Seguir con ella, porque se hizo con datos
+    en: Keep it, because it was made with data
+  porque:
+    es: Con datos de hace cinco años.
+    en: With five-year-old data.
+- texto:
+    es: Quitar las personas y usar solo el registro
+    en: Drop personas and use only the log
+  porque:
+    es: El registro no dice qué quieren.
+    en: The log does not say what they want.
+- texto:
+    es: Volver a investigar y rehacer las personas
+    en: Research again and remake the personas
+  correcta: true
+  porque:
+    es: Las fichas caducan.
+    en: Cards expire.
+- texto:
+    es: Cambiarle la edad y el nombre y no tocar lo demás
+    en: Change the age and name and leave the rest
+  porque:
+    es: Lo que quieren es distinto.
+    en: What they want is different.
+pistas:
+- es: El registro avisa de que algo ha cambiado, no de qué necesitan.
+  en: The log warns that something has changed, not what they need.
+explicacion:
+  es: Una cantidad para notar el cambio y [[de-donde-sale|entrevistas]] para entenderlo.
+  en: A quantity to notice the change and [[de-donde-sale|interviews]] to understand it.

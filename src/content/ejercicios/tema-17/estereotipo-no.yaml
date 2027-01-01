@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- persona-y-estereotipo
+enunciado:
+  es: '"Lola, 70 años: no entiende la tecnología y hace punto." ¿Qué le pasa a esta ficha?'
+  en: '"Lola, 70: does not understand technology and knits." What is wrong with this card?'
+opciones:
+- texto:
+    es: Le falta el apellido
+    en: Her surname is missing
+  porque:
+    es: No hace falta.
+    en: It is not needed.
+- texto:
+    es: Es demasiado larga
+    en: It is too long
+  porque:
+    es: Es cortísima.
+    en: It is very short.
+- texto:
+    es: Es un estereotipo
+    en: It is a stereotype
+  correcta: true
+  porque:
+    es: Una idea hecha, sin nada que ayude a decidir.
+    en: A ready-made idea, with nothing that helps to decide.
+- texto:
+    es: Nada, porque muchas personas de 70 años son así de verdad
+    en: Nothing, because many 70-year-olds really are like that
+  porque:
+    es: Muchas no; y no dice qué quiere.
+    en: Many are not; and it does not say what she wants.
+pistas:
+- es: ¿Qué quiere conseguir Lola?
+  en: What does Lola want to achieve?
+explicacion:
+  es: Se agrupa por lo que [[persona-y-estereotipo|hacen y quieren]].
+  en: You group by what people [[persona-y-estereotipo|do and want]].

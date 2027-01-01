@@ -1,0 +1,48 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- persona
+- que-lleva-una-persona
+enunciado:
+  es: Escribe la ficha de una persona que use la lavandería de autoservicio de tu barrio. Cinco líneas
+    como mucho.
+  en: Write the card of a persona who uses your local launderette. Five lines at most.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 25
+  max: 80
+criterios:
+- es: Tiene nombre y situación
+  en: It has a name and a situation
+- es: Dice qué quiere y qué le cuesta
+  en: It says what they want and find hard
+- es: Todo lo que pone ayuda a decidir
+  en: Everything in it helps to decide
+- es: Evita los estereotipos
+  en: It avoids stereotypes
+ejemplo:
+  es: 'Bilal, 41 años. Lava para cinco los domingos, con los dos pequeños al lado.
+
+    Quiere: acabar en una visita.
+
+    Le cuesta: saber si habrá dos máquinas libres antes de cargar las bolsas.
+
+    Hace: llama a un amigo que vive enfrente para que mire.
+
+    Dice: "Vengo cargado y me vuelvo cargado".'
+  en: 'Bilal, 41. Washes for five on Sundays, with his two youngest beside him.
+
+    Wants: to finish in one visit.
+
+    Finds hard: knowing whether two machines are free before loading the bags.
+
+    Does: rings a friend who lives opposite to have a look.
+
+    Says: "I come loaded and go back loaded".'
+pistas:
+- es: ¿Qué hace ahora para arreglarse?
+  en: What do they do now to manage?
+explicacion:
+  es: La llamada al amigo dice lo que hay que diseñar.
+  en: The call to the friend says what has to be designed.

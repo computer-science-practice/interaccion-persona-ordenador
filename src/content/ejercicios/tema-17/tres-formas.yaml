@@ -1,0 +1,41 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- para-hoy-para-siempre
+enunciado:
+  es: Elige una dificultad (no ver bien, no poder leer, no poder hablar) y pon un caso permanente, uno
+    temporal y uno del momento. Propón algo que sirva a los tres en un cajero automático.
+  en: Choose a difficulty (not seeing well, not being able to read, not being able to speak) and give
+    a permanent, a temporary and a situational case. Suggest something that helps all three at a cash
+    machine.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 110
+criterios:
+- es: Da los tres casos
+  en: Gives the three cases
+- es: Los casos son de la misma dificultad
+  en: The cases are of the same difficulty
+- es: La propuesta sirve a los tres
+  en: The proposal helps all three
+ejemplo:
+  es: 'No poder leer la pantalla. Permanente: una persona que nunca aprendió a leer. Temporal: alguien
+    a quien acaban de dilatarle las pupilas. Del momento: un turista que no conoce el idioma.
+
+    En el cajero pondría cuatro botones con dibujo y color para lo que más se hace, billetes dibujados
+    para elegir la cantidad y un botón de auriculares que lo lea en voz alta en varios idiomas. Con los
+    billetes dibujados, los tres sacan 50 € sin leer una palabra.'
+  en: 'Not being able to read the screen. Permanent: someone who never learnt to read. Temporary: someone
+    who has just had their pupils dilated. Situational: a tourist who does not know the language.
+
+    At the cash machine I would put four buttons with a drawing and colour for the most common operations,
+    pictures of banknotes for choosing the amount and a headphone button that reads aloud in several languages.
+    With the pictures, all three withdraw €50 without reading a word.'
+pistas:
+- es: Empieza por el caso del momento, que es el más fácil de ver.
+  en: Start with the situational case, which is the easiest to see.
+explicacion:
+  es: Un mismo cambio sirve a tres personas que no se conocen.
+  en: The same change helps three people who have never met.

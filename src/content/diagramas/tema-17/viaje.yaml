@@ -1,0 +1,29 @@
+tipo: recorrido-persona
+fases:
+- nombre: Acordarse|Remembering
+  siente: 0
+  hace: Mira el papel de la nevera|Looks at the paper on the fridge
+  piensa: ¿Era este mes?|Was it this month?
+  mejora: Un aviso a tiempo|A timely notice
+- nombre: Pedir cita|Booking
+  siente: -2
+  hace: Llama cuatro veces|Rings four times
+  piensa: Nunca lo cogen|They never answer
+  mejora: Pedirla sin llamar|Booking without ringing
+- nombre: Esperar el día|Waiting for the day
+  siente: -1
+  hace: Apunta la hora|Writes down the time
+  piensa: ¿Lo he apuntado bien?|Did I write it right?
+  mejora: Algo que pueda guardar|Something she can keep
+- nombre: Ir al centro|Going to the centre
+  siente: 1
+  hace: Va andando|Walks there
+  piensa: Llego con tiempo|I have plenty of time
+  mejora: Decir en qué consulta|Say which room
+- nombre: La consulta|The appointment
+  siente: 2
+  hace: Habla con la enfermera|Talks to the nurse
+  piensa: Qué bien me trata|She treats me so well
+  mejora: Salir con la próxima cita|Leave with the next appointment
+persona: Amparo
+objetivo: Ir a su revisión|Going to her check-up

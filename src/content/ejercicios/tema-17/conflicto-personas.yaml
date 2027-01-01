@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- para-quien-primero
+enunciado:
+  es: 'Una biblioteca tiene dos personas: Max, 9 años, que quiere ver portadas y tocar; y Julia, investigadora,
+    que busca por signatura. Alguien propone un buscador "para los dos", con portadas y signatura. ¿Qué
+    es mejor?'
+  en: 'A library has two personas: Max, 9, who wants to see covers and touch; and Julia, a researcher,
+    who searches by shelf mark. Someone suggests a search "for both", with covers and shelf marks. What
+    is better?'
+opciones:
+- texto:
+    es: 'Dos entradas: una para curiosear y otra para buscar'
+    en: 'Two ways in: one for browsing and one for searching'
+  correcta: true
+  porque:
+    es: Hacen tareas distintas.
+    en: They do different tasks.
+- texto:
+    es: Solo el de Julia, porque su trabajo es más importante
+    en: Only Julia's, because her work is more important
+  porque:
+    es: Max también es usuario.
+    en: Max is a user too.
+- texto:
+    es: El buscador para los dos, que sale más barato
+    en: The search for both, which is cheaper
+  porque:
+    es: Ninguno estaría cómodo.
+    en: Neither would be comfortable.
+- texto:
+    es: 'Hacer la media: portadas pequeñas'
+    en: 'Averaging: small covers'
+  porque:
+    es: No sirve a ninguno.
+    en: It suits neither.
+pistas:
+- es: ¿Hacen lo mismo?
+  en: Do they do the same thing?
+explicacion:
+  es: Necesidades opuestas piden [[para-quien-primero|diseños separados]].
+  en: Opposite needs call for [[para-quien-primero|separate designs]].

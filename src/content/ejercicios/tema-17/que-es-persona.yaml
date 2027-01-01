@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- persona
+enunciado:
+  es: ¿Qué es una "persona" en diseño?
+  en: What is a "persona" in design?
+opciones:
+- texto:
+    es: Un personaje que representa a un grupo real
+    en: A character who represents a real group
+  correcta: true
+  porque:
+    es: Con nombre, situación y motivos.
+    en: With a name, a situation and motives.
+- texto:
+    es: Cualquiera que entra en la web y deja sus datos en un formulario
+    en: Anyone who visits the website and leaves their details in a form
+  porque:
+    es: Eso es un visitante.
+    en: That is a visitor.
+- texto:
+    es: La persona que dirige el proyecto
+    en: The person who runs the project
+  porque:
+    es: No.
+    en: No.
+- texto:
+    es: Una persona a la que se ha entrevistado
+    en: Someone who has been interviewed
+  porque:
+    es: Junta lo de varias.
+    en: It combines several.
+pistas:
+- es: Es inventada, pero no de la nada.
+  en: It is invented, but not out of nothing.
+explicacion:
+  es: Una [[persona|persona]] pone cara a los datos.
+  en: A [[persona|persona]] puts a face to the data.

@@ -1,0 +1,6 @@
+nombre: { es: "Punto de contacto", en: "Touchpoint" }
+tipo: definicion
+definicion:
+  es: "Cada momento en que la persona se encuentra con el servicio."
+  en: "Each moment when the person meets the service."
+relacionados: [recorrido]

@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- recorrido-actual-o-futuro
+- recorrido
+- puntos-de-contacto
+enunciado:
+  es: ¿Qué le falla a cada mapa de recorrido?
+  en: What is wrong with each journey map?
+grupos:
+- id: so
+  nombre:
+    es: Solo mira la pantalla
+    en: It looks only at the screen
+- id: in
+  nombre:
+    es: Es inventado
+    en: It is made up
+- id: me
+  nombre:
+    es: Mezcla personas
+    en: It mixes people
+elementos:
+- texto:
+    es: Empieza al abrir la aplicación y acaba al cerrarla
+    en: It starts on opening the app and ends on closing it
+  grupo: so
+  porque:
+    es: ¿Y antes y después?
+    en: What about before and after?
+- texto:
+    es: Dice "recorrido actual" y es como les gustaría que fuera
+    en: It says "current journey" and is how they would like it to be
+  grupo: in
+  porque:
+    es: Es el futuro disfrazado.
+    en: It is the future in disguise.
+- texto:
+    es: No sale la llamada que hacen todos para confirmar
+    en: The call everyone makes to confirm does not appear
+  grupo: so
+  porque:
+    es: Pasa fuera de la web.
+    en: It happens off the website.
+- texto:
+    es: Lo que "siente" lo escribió el equipo una tarde, sin hablar con nadie
+    en: What they "feel" was written by the team one afternoon, without talking to anyone
+  grupo: in
+  porque:
+    es: No hay datos.
+    en: There is no data.
+- texto:
+    es: En la fase 2 habla quien vende y en la 3, quien compra
+    en: In phase 2 the seller speaks and in phase 3 the buyer
+  grupo: me
+  porque:
+    es: Son dos recorridos.
+    en: Those are two journeys.
+pistas:
+- es: ¿Le falta mundo, le faltan datos o le sobra gente?
+  en: Is it short of world, short of data or too crowded?
+explicacion:
+  es: 'Un [[recorrido|recorrido]]: una persona, un objetivo, de principio a fin y con datos.'
+  en: 'A [[recorrido|journey]]: one person, one goal, start to finish and with data.'

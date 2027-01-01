@@ -1,0 +1,6 @@
+nombre: { es: "Permanente, temporal o del momento", en: "Permanent, temporary or situational" }
+tipo: definicion
+definicion:
+  es: "Las tres formas de una misma dificultad. Diseñar para la primera ayuda a las tres."
+  en: "The three forms of the same difficulty. Designing for the first helps all three."
+relacionados: [accesibilidad]

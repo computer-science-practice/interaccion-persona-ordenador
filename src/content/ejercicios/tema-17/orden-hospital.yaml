@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- recorrido
+- puntos-de-contacto
+enunciado:
+  es: Ordena las fases del recorrido de quien lleva a su madre a una operación.
+  en: Put the phases of the journey of someone taking their mother for an operation in order.
+pasos:
+- es: Recibir la carta con la fecha
+  en: Receiving the letter with the date
+- es: Preparar la bolsa y los papeles
+  en: Preparing the bag and the papers
+- es: Encontrar dónde aparcar y la entrada
+  en: Finding where to park and the entrance
+- es: Esperar sin noticias durante la operación
+  en: Waiting without news during the operation
+- es: Entender las instrucciones para casa
+  en: Understanding the instructions for home
+pistas:
+- es: Empieza mucho antes del hospital y acaba después.
+  en: It starts long before the hospital and ends after.
+explicacion:
+  es: El [[recorrido|recorrido]] de quien acompaña también existe, y casi nunca se dibuja.
+  en: The [[recorrido|journey]] of the companion exists too, and is hardly ever drawn.

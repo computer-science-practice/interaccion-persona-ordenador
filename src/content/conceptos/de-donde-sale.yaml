@@ -1,0 +1,7 @@
+nombre: { es: "De dónde sale una persona", en: "Where a persona comes from" }
+tipo: regla
+definicion:
+  es: "De datos, juntando a quienes se comportan igual. Inventada, es una suposición con nombre."
+  en: "From data, putting together those who behave alike. If invented, it is an assumption with a name."
+alias: { es: ["persona provisional"], en: ["proto-persona"] }
+relacionados: [agrupar-lo-oido]

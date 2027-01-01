@@ -1,0 +1,10 @@
+nombre: { es: "Persona", en: "Persona" }
+tipo: definicion
+definicion:
+  es: "Personaje inventado que representa a un grupo de gente real, con nombre, situación y motivos."
+  en: "An invented character who represents a group of real people, with a name, a situation and motives."
+alias: { es: ["arquetipo de usuario"], en: ["user archetype"] }
+relacionados: [perfil-de-usuario, de-donde-sale]
+errores:
+  - es: "Confundirla con una persona de verdad entrevistada: junta lo de varias."
+    en: "Confusing it with a real person interviewed: it combines several."

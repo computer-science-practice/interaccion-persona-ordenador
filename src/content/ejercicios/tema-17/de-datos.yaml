@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- de-donde-sale
+enunciado:
+  es: ¿De dónde tiene que salir una persona?
+  en: Where should a persona come from?
+opciones:
+- texto:
+    es: De la ficha que usó otra empresa para un producto parecido
+    en: The card another company used for a similar product
+  porque:
+    es: Sus usuarios son otros.
+    en: Its users are different.
+- texto:
+    es: De lo que se ha visto en la investigación
+    en: What was seen in research
+  correcta: true
+  porque:
+    es: Junta a quienes se comportan igual.
+    en: It brings together those who behave alike.
+- texto:
+    es: De un personaje de una serie
+    en: A character in a series
+  porque:
+    es: No representa a tus usuarios.
+    en: It does not represent your users.
+- texto:
+    es: De la imaginación de quien diseña
+    en: The designer's imagination
+  porque:
+    es: Sería una suposición.
+    en: That would be an assumption.
+pistas:
+- es: ¿Qué se hizo en el tema anterior?
+  en: What was done in the previous topic?
+explicacion:
+  es: Sin [[de-donde-sale|datos]], es una suposición con nombre.
+  en: Without [[de-donde-sale|data]], it is an assumption with a name.

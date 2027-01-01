@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- para-hoy-para-siempre
+enunciado:
+  es: En un pueblo, 6 personas no pueden usar un brazo nunca, 30 lo tienen escayolado a lo largo del año
+    y 800 llevan a diario algo en una mano. Nadie está en dos grupos. ¿A cuántas ayuda poder usar la aplicación
+    con una mano? Escribe solo el número.
+  en: In a village, 6 people can never use one arm, 30 have it in plaster during the year and 800 carry
+    something in one hand every day. Nobody is in two groups. How many does one-handed use of the app
+    help? Write only the number.
+respuestas:
+  es:
+  - '836'
+  en:
+  - '836'
+pistas:
+- es: Suma las tres.
+  en: Add all three.
+explicacion:
+  es: 6 + 30 + 800 = 836. Un caso que parecía de seis [[para-hoy-para-siempre|es de casi todo el pueblo]].
+  en: 6 + 30 + 800 = 836. A case that looked like six [[para-hoy-para-siempre|is almost the whole village]].

@@ -1,0 +1,25 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- recorrido
+- cuantas-personas
+enunciado:
+  es: En un recorrido, cada fase la completa el 90% de quienes llegan a ella. Hay 4 fases. ¿Qué porcentaje
+    llega al final? Escribe el número, redondeado a la unidad.
+  en: In a journey, each phase is completed by 90% of those who reach it. There are 4 phases. What percentage
+    reach the end? Write the number, rounded to the nearest whole.
+respuestas:
+  es:
+  - '66'
+  - 66%
+  - 66 %
+  en:
+  - '66'
+  - 66%
+  - 66 %
+pistas:
+- es: 0,9 multiplicado cuatro veces.
+  en: 0.9 multiplied four times.
+explicacion:
+  es: 0,9 × 0,9 × 0,9 × 0,9 = 0,656. Cuatro fases "buenas" pierden a [[recorrido|un tercio]] de la gente.
+  en: 0.9 × 0.9 × 0.9 × 0.9 = 0.656. Four "good" phases lose [[recorrido|a third]] of the people.

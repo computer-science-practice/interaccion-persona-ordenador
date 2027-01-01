@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- historia-de-usuario
+- diseno-centrado-en-el-usuario
+enunciado:
+  es: '"Como profesora, quiero exportar las notas a una hoja de cálculo para calcular la media." ¿Qué
+    solución cumple el "para" con menos trabajo para ella?'
+  en: '"As a teacher, I want to export the marks to a spreadsheet so that I can work out the average."
+    Which solution meets the "so that" with least work for her?'
+opciones:
+- texto:
+    es: Exportar a cinco formatos distintos, para que pueda elegir el que quiera
+    en: Exporting to five different formats, so that she can choose
+  porque:
+    es: Cinco maneras de hacer lo que sobra.
+    en: Five ways of doing what is unnecessary.
+- texto:
+    es: Un botón "Exportar" más grande
+    en: A bigger "Export" button
+  porque:
+    es: Sigue teniendo que calcularla.
+    en: She still has to work it out.
+- texto:
+    es: Un curso de hojas de cálculo
+    en: A spreadsheet course
+  porque:
+    es: Más trabajo.
+    en: More work.
+- texto:
+    es: Enseñar la media en la misma pantalla
+    en: Showing the average on the same screen
+  correcta: true
+  porque:
+    es: Ya no hace falta exportar.
+    en: No need to export any more.
+pistas:
+- es: ¿Qué quiere tener al final?
+  en: What does she want to end up with?
+explicacion:
+  es: El "quiero" es su idea; el [[historia-de-usuario|para]], su necesidad.
+  en: The "I want" is her idea; the [[historia-de-usuario|so that]], her need.

@@ -1,0 +1,6 @@
+nombre: { es: "Estereotipo", en: "Stereotype" }
+tipo: definicion
+definicion:
+  es: "Una idea hecha sobre un grupo. Se evita agrupando por lo que hacen y quieren."
+  en: "A ready-made idea about a group. You avoid it by grouping by what people do and want."
+relacionados: [persona]

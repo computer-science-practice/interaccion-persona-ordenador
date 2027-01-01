@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- puntos-de-contacto
+- recorrido
+enunciado:
+  es: Se pide la cita en la web, muy bien. Al llegar, el cartel dice "Consulta B-12" y en la web ponía
+    "Sala 3". ¿Dónde está el fallo?
+  en: Booking on the website goes very well. On arrival, the sign says "Consulting room B-12" and the
+    website said "Room 3". Where is the fault?
+opciones:
+- texto:
+    es: En la web, que tendría que haberse diseñado en otro color
+    en: On the website, which should have been designed in another colour
+  porque:
+    es: No es el color.
+    en: It is not the colour.
+- texto:
+    es: En el cartel, porque es pequeño
+    en: On the sign, because it is small
+  porque:
+    es: No se dice.
+    en: That is not stated.
+- texto:
+    es: En la persona, que no se fija
+    en: In the person, who is not paying attention
+  porque:
+    es: 'Se fija: por eso no cuadra.'
+    en: 'They are: that is why it does not add up.'
+- texto:
+    es: En el hueco entre dos puntos de contacto
+    en: In the gap between two touchpoints
+  correcta: true
+  porque:
+    es: Cada uno está bien por separado.
+    en: Each is fine on its own.
+pistas:
+- es: Nadie ve las dos cosas a la vez, menos quien viene.
+  en: Nobody sees both at once, except the visitor.
+explicacion:
+  es: Por eso el [[puntos-de-contacto|recorrido]] mira lo que hay entre medias.
+  en: That is why the [[puntos-de-contacto|journey]] looks at what is in between.

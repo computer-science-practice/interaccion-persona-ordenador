@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- perfil-de-usuario
+- persona
+- escenario
+enunciado:
+  es: ¿Qué es cada texto?
+  en: What is each text?
+grupos:
+- id: pf
+  nombre:
+    es: Perfil
+    en: Profile
+- id: pe
+  nombre:
+    es: Persona
+    en: Persona
+- id: es
+  nombre:
+    es: Escenario
+    en: Scenario
+elementos:
+- texto:
+    es: '"Uso medio: 9 viajes por semana"'
+    en: '"Average use: 9 trips a week"'
+  grupo: pf
+  porque:
+    es: Una cantidad.
+    en: A quantity.
+- texto:
+    es: '"Teo, 29 años, quiere llegar sin sudar; odia los trasbordos"'
+    en: '"Teo, 29, wants to arrive without sweating; hates changing lines"'
+  grupo: pe
+  porque:
+    es: Un personaje.
+    en: A character.
+- texto:
+    es: '"Teo sale tarde, llueve y el metro está parado"'
+    en: '"Teo leaves late, it is raining and the underground is stopped"'
+  grupo: es
+  porque:
+    es: Le está pasando algo.
+    en: Something is happening to him.
+- texto:
+    es: '"En la parada, sin paraguas, Teo busca otra manera de llegar antes de las nueve"'
+    en: '"At the stop, with no umbrella, Teo looks for another way to arrive before nine"'
+  grupo: es
+  porque:
+    es: Situación y objetivo.
+    en: A situation and a goal.
+- texto:
+    es: '"Entre 20 y 35 años, el 80% con abono mensual"'
+    en: '"Aged 20 to 35, 80% with a monthly pass"'
+  grupo: pf
+  porque:
+    es: Datos de un grupo.
+    en: Data on a group.
+pistas:
+- es: ¿Un grupo, alguien o una historia?
+  en: A group, someone or a story?
+explicacion:
+  es: '[[perfil-de-usuario|Grupo]], [[persona|alguien]], [[escenario|historia]].'
+  en: '[[perfil-de-usuario|Group]], [[persona|someone]], [[escenario|story]].'

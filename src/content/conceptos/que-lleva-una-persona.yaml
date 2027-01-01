@@ -1,0 +1,6 @@
+nombre: { es: "Qué lleva la ficha", en: "What the card holds" }
+tipo: regla
+definicion:
+  es: "Solo lo que ayuda a decidir: qué quiere, qué le cuesta, qué hace, dónde y una frase."
+  en: "Only what helps to decide: what they want, find hard and do, where, and a sentence."
+relacionados: [persona]

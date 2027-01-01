@@ -1,0 +1,57 @@
+tipo: test
+dificultad: media
+conceptos:
+- recorrido
+enunciado:
+  es: Según este recorrido, ¿qué mejora ataca la causa del punto más bajo?
+  en: According to this journey, which improvement tackles the cause of the lowest point?
+figura:
+  diagrama:
+    tipo: recorrido-persona
+    fases:
+    - nombre: Decidir|Deciding
+      siente: 0
+      hace: Se los prueba en casa|Tries them on at home
+      piensa: Me aprietan|They are tight
+    - nombre: Pedir la devolución|Requesting the return
+      siente: 1
+      hace: Dos toques en la web|Two touches on the website
+      piensa: Qué fácil|So easy
+    - nombre: Esperar el dinero|Waiting for the money
+      siente: -2
+      hace: Mira el banco cada día|Checks the bank every day
+      piensa: ¿Les habrán llegado?|Did they arrive?
+    persona: Inma
+    objetivo: Devolver unos zapatos|Returning some shoes
+opciones:
+- texto:
+    es: Quitar la opción de devolver
+    en: Removing the option to return
+  porque:
+    es: Empeora todo.
+    en: It makes everything worse.
+- texto:
+    es: Avisar de que los zapatos han llegado y cuándo se paga
+    en: Telling her that the shoes arrived and when she will be paid
+  correcta: true
+  porque:
+    es: Su duda es si han llegado.
+    en: Her doubt is whether they arrived.
+- texto:
+    es: Hacer más bonita la pantalla de pedir la devolución
+    en: Making the return request screen prettier
+  porque:
+    es: Ya va bien.
+    en: That already goes well.
+- texto:
+    es: Regalarle unos calcetines
+    en: Giving her some socks
+  porque:
+    es: No contesta a su duda.
+    en: It does not answer her doubt.
+pistas:
+- es: Lee lo que piensa en el punto bajo.
+  en: Read what she thinks at the low point.
+explicacion:
+  es: Lo que [[recorrido|piensa]] da la causa.
+  en: What she [[recorrido|thinks]] gives the cause.

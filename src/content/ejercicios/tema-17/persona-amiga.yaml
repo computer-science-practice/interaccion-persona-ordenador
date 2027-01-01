@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- persona-y-estereotipo
+- de-donde-sale
+enunciado:
+  es: Una ficha dice que Kofi, 24 años, "siempre va con el móvil, es muy digital y quiere que todo sea
+    instantáneo". En las entrevistas, cuatro de los seis jóvenes pedían hablar con alguien. ¿Qué pasó?
+  en: A card says Kofi, 24, "always has his phone, is very digital and wants everything instantly". In
+    the interviews, four out of six young people asked to talk to someone. What happened?
+opciones:
+- texto:
+    es: Hace falta entrevistar a más jóvenes, hasta que digan lo esperado
+    en: More young people must be interviewed, until they say what was expected
+  porque:
+    es: Es buscar tener razón.
+    en: That is looking to be right.
+- texto:
+    es: Se escribió la idea hecha y no lo que salió
+    en: They wrote the ready-made idea and not what came up
+  correcta: true
+  porque:
+    es: Los datos decían otra cosa.
+    en: The data said otherwise.
+- texto:
+    es: Los jóvenes entrevistados eran raros
+    en: The young people interviewed were odd
+  porque:
+    es: Son los que hay.
+    en: They are the ones there are.
+- texto:
+    es: 'Nada: una persona puede ser distinta de los datos'
+    en: 'Nothing: a persona can differ from the data'
+  porque:
+    es: Entonces no representa a nadie.
+    en: Then it represents nobody.
+pistas:
+- es: Compara la ficha con las notas.
+  en: Compare the card with the notes.
+explicacion:
+  es: Los [[persona-y-estereotipo|estereotipos]] también pueden ser simpáticos.
+  en: '[[persona-y-estereotipo|Stereotypes]] can be flattering too.'

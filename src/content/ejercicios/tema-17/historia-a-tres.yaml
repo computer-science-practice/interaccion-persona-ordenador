@@ -1,0 +1,51 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- historia-de-usuario
+enunciado:
+  es: '"Como padre, quiero la cámara de la guardería en directo para saber que mi hijo está bien." Propón
+    tres soluciones distintas que cumplan el "para" y di cuál preferirías.'
+  en: '"As a father, I want the nursery''s live camera so that I know my son is all right." Suggest three
+    different solutions that meet the "so that" and say which you would prefer.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 60
+  max: 140
+criterios:
+- es: Son tres y distintas
+  en: There are three, and different
+- es: Las tres cumplen el para qué
+  en: All three meet the purpose
+- es: Piensa en las demás personas de la escena
+  en: Considers the other people in the scene
+- es: Elige una con motivo
+  en: Chooses one with a reason
+ejemplo:
+  es: '1. Un mensaje a media mañana: "Ha comido bien y está durmiendo".
+
+    2. Una foto al día, con permiso de las familias de quien salga.
+
+    3. Que la guardería solo escriba si algo va mal, y lo diga el primer día: "Si no sabes nada, es que
+    está bien".
+
+    Prefiero la primera. Lo que quiere el padre es estar tranquilo, y una cámara no tranquiliza: si lo
+    ve llorar dos minutos, pasará la mañana mirando. Además, en la imagen salen otros niños y las educadoras,
+    que no han pedido que las miren. El mensaje cuesta poco si se marca con tres toques mientras duermen
+    la siesta.'
+  en: '1. A message mid-morning: "He ate well and is asleep".
+
+    2. One photo a day, with permission from the families of whoever appears.
+
+    3. The nursery writes only if something is wrong, and says so on the first day: "No news is good news".
+
+    I prefer the first. What the father wants is peace of mind, and a camera does not give it: if he sees
+    him cry for two minutes, he will spend the morning watching. Besides, other children and the staff
+    appear in the picture, and they did not ask to be watched. The message takes little if it is ticked
+    with three touches during the nap.'
+pistas:
+- es: ¿Quién más sale en esa cámara?
+  en: Who else appears on that camera?
+explicacion:
+  es: Mira a quien pide y también a quien saldría en la pantalla.
+  en: It looks at who is asking and also at who would be on the screen.

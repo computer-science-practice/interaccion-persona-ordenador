@@ -1,0 +1,177 @@
+---
+title: 'Topic 17. Personas, scenarios and journeys'
+description: 'Turning research into something the whole team can use: invented people based on real data, stories of use and the full journey, with its good and bad moments.'
+sidebar:
+  label: '17. Personas, scenarios and journeys'
+  order: 17
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+After twenty interviews there are forty pages of notes nobody is going to read. In the meeting, someone says "the user will want a calendar". Which user? Each person in the room imagines a different one, who looks a lot like themselves. They need a face.
+
+## Who for?
+
+<Explica concepto="perfil-de-usuario">
+
+
+A **user profile** describes a **group** with data: ages, experience, devices, how often they use it. "People over 65, with one or two appointments a year, half of them with a smartphone". It is exact and moves nobody.
+
+
+</Explica>
+
+<Explica concepto="persona">
+
+
+A **persona** is an invented character who **represents a group of real people**. It has a name, a situation and motives, taken from research. The idea is Alan Cooper's.
+
+> **Amparo, 78.** Two appointments a year. Lives alone; her daughter rings every afternoon.
+> **Wants**: not to depend on anyone to book.
+> **Finds hard**: small type and knowing whether "it is done".
+> **Does**: writes everything on a piece of paper on the fridge.
+> **Says**: "If I make a mistake, who do I tell?"
+
+In meetings nobody argues any more about what "the user" wants, but about whether **Amparo** could do it.
+
+
+</Explica>
+
+<Explica concepto="que-lleva-una-persona">
+
+
+The card holds **what helps to decide**: what they want to achieve, what they find hard, what they do now, where and with what they use it, a sentence of theirs. Anything that changes no design is unnecessary: star sign, make of car, the dog's name.
+
+Quick test: if you change that detail and the design stays the same, **remove it**.
+
+
+</Explica>
+
+<Explica concepto="de-donde-sale">
+
+
+A persona comes from **data**: you look at the interviews and put together those who **behave alike**, even if they differ in age. If it is invented in a meeting, it is an **assumption with a name**. It can do to start with ("provisional persona"), as long as you say so and check it later.
+
+
+</Explica>
+
+<Explica concepto="persona-y-estereotipo">
+
+
+A **stereotype** is a ready-made idea: "old, so she cannot use a phone". A well-made persona is slightly surprising, because real people are. You avoid stereotypes by grouping by **what people do and want**, not by age, sex or origin.
+
+
+</Explica>
+
+<Explica concepto="para-quien-primero">
+
+
+Three to five personas are enough. One is the **primary** one: the one who, if satisfied, does not leave the others badly off. If two need opposite things, like Amparo and Nieves, **two screens** are needed, not a compromise.
+
+It is also worth writing down who the product is **not** for.
+
+
+</Explica>
+
+<Explica concepto="para-hoy-para-siempre">
+
+
+A difficulty can be **permanent**, **temporary** or **situational**:
+
+| | With only one hand |
+|---|---|
+| Permanent | Is missing an arm |
+| Temporary | Has it in plaster |
+| Situational | Rubén, holding Leo |
+
+Designing for the first helps all three. It shows how many people are behind a "rare" case.
+
+
+</Explica>
+
+## In what situation?
+
+<Explica concepto="escenario">
+
+
+A **scenario** is a short story: a person, in a situation, **tries to achieve something**. It tells what happens and how they feel, and **does not describe the screen**.
+
+> It is a quarter past eight. Rubén is taking Leo to school when he notices he has a fever. He picks him up. He needs him to be seen today, before eleven, when he starts work. Coverage is poor and he cannot remember his patient number.
+
+Requirements come out of this: few touches, today's slots first, getting in without the number, coping without a connection. None says **how** yet.
+
+
+</Explica>
+
+<Explica concepto="historia-de-usuario">
+
+
+A **user story** sums up a need in one line that agile teams use to share out work:
+
+"**As** a working mother, **I want** to see the afternoon slots first **so that** I don't miss work."
+
+The part that gets forgotten is the **so that**, which is what allows a better solution to be found.
+
+
+</Explica>
+
+<Explica concepto="guion-grafico">
+
+
+A **storyboard** tells the scenario in panels, like a comic. It shows what the text leaves out: the place, the hands, who else is there. You do not need to draw well.
+
+
+</Explica>
+
+## The whole journey
+
+<Explica concepto="recorrido">
+
+
+A **journey map** puts in one line **everything** a person goes through to achieve something, including what happens **off** the screen. In each phase: what they **do**, what they **think** and how they **feel**.
+
+<Diagrama nombre="tema-17/viaje" />
+
+The line goes up and down. The **low points** say where to work first.
+
+
+</Explica>
+
+<Explica concepto="puntos-de-contacto">
+
+
+A **touchpoint** is each moment when the person meets the service: the website, the phone, the sign, the letter, the staff. The journey shows the **gaps between one and the next**: the website says one thing and the sign another. Each department looks after its own part and nobody looks at the gap.
+
+
+</Explica>
+
+<Explica concepto="recorrido-actual-o-futuro">
+
+
+A journey can tell **how things are now**, with data, or **how they should be**. You make both, in that order, and say which is which. The second is a proposal: it has to be tested.
+
+One per persona and goal. Nieves's, with 200 appointments a day, is nothing like it.
+
+
+</Explica>
+
+<Explica concepto="que-hacer-con-todo">
+
+
+These tools are useful if **they are used to decide**:
+
+- To design: "Could Rubén do it with one hand?"
+- To choose: if it helps no persona, it is not done.
+- To test: you look for similar people for the tests in topic 24.
+
+A lovely card on the wall that nobody mentions is decoration. And they expire: they are revised when new data arrives.
+
+
+</Explica>
+
+## Practice
+
+- Write the scenario of the last time something went wrong for you with a machine or a website.
+- Draw your journey for renewing a card, from remembering to having it. Where is the lowest point?
+
+The templates page has one for making a persona card and its journey.

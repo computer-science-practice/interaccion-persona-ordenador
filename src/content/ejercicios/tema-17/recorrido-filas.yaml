@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- recorrido
+enunciado:
+  es: ¿Qué tres cosas se ponen en cada fase de un mapa de recorrido?
+  en: Which three things go in each phase of a journey map?
+opciones:
+- texto:
+    es: El color, la letra y el icono
+    en: The colour, the type and the icon
+  porque:
+    es: Eso es la pantalla.
+    en: That is the screen.
+- texto:
+    es: Edad, sexo y profesión de cada persona que participa
+    en: Age, sex and job of each person involved
+  porque:
+    es: Eso es un perfil.
+    en: That is a profile.
+- texto:
+    es: Qué hace, qué piensa y cómo se siente
+    en: What they do, think and feel
+  correcta: true
+  porque:
+    es: Y de ahí, qué mejorar.
+    en: And from there, what to improve.
+- texto:
+    es: Cuánto cuesta, quién lo paga y cuándo
+    en: How much it costs, who pays and when
+  porque:
+    es: Es un presupuesto.
+    en: That is a budget.
+pistas:
+- es: Cabeza, manos y corazón.
+  en: Head, hands and heart.
+explicacion:
+  es: El [[recorrido|recorrido]] cuenta la experiencia entera.
+  en: The [[recorrido|journey]] tells the whole experience.

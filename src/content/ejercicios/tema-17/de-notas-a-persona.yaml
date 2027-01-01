@@ -1,0 +1,60 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- de-donde-sale
+- persona-y-estereotipo
+- persona
+enunciado:
+  es: 'Notas de cuatro entrevistas sobre usar el autobús: "salgo media hora antes por si acaso" (Ana,
+    19), "si falla uno, pierdo el trabajo" (Dani, 50), "me da igual, leo" (Sole, 72), "siempre voy con
+    margen, no me fío" (Paco, 66). Haz las personas que salgan y explica cómo has agrupado.'
+  en: 'Notes from four interviews about using the bus: "I leave half an hour early just in case" (Ana,
+    19), "if one fails, I lose my job" (Dani, 50), "I don''t mind, I read" (Sole, 72), "I always allow
+    extra time, I don''t trust it" (Paco, 66). Make the personas that emerge and explain how you grouped.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 60
+  max: 150
+criterios:
+- es: Agrupa por comportamiento, no por edad
+  en: Groups by behaviour, not by age
+- es: Cada persona tiene un motivo
+  en: Each persona has a motive
+- es: Explica la agrupación
+  en: Explains the grouping
+- es: Reconoce que son pocos datos
+  en: Acknowledges that there is little data
+ejemplo:
+  es: 'Salen dos.
+
+    "Marga va con margen": sale media hora antes porque una vez llegó tarde y lo pagó caro. Quiere una
+    promesa en la que pueda confiar. Junta a Ana, Dani y Paco, que tienen 19, 50 y 66 años y hacen lo
+    mismo por el mismo motivo.
+
+    "Félix viaja leyendo": no tiene hora. Quiere ir sentado y con luz. Sale de Sole.
+
+    He agrupado por lo que les pasa si el autobús falla. Por edad habría puesto juntos a Paco y a Sole,
+    que no se parecen en nada.
+
+    Son cuatro entrevistas, y Félix sale de una sola. Las marcaría como provisionales y buscaría a dos
+    o tres personas más sin hora fija antes de darlo por bueno.'
+  en: 'Two emerge.
+
+    "Marga allows extra time": she leaves half an hour early because she was once late and paid dearly.
+    She wants a promise she can rely on. She combines Ana, Dani and Paco, who are 19, 50 and 66 and do
+    the same thing for the same reason.
+
+    "Félix reads on the way": he has no set time. He wants a seat and light. He comes from Sole.
+
+    I grouped by what happens to them if the bus fails. By age I would have put Paco and Sole together,
+    who are nothing alike.
+
+    It is four interviews, and Félix comes from just one. I would mark them as provisional and look for
+    two or three more people with no set time before accepting it.'
+pistas:
+- es: ¿Qué le pasa a cada cual si el autobús no viene?
+  en: What happens to each of them if the bus does not come?
+explicacion:
+  es: Junta a una chica de 19 con un señor de 66, que es lo que un estereotipo no haría.
+  en: It puts a 19-year-old with a 66-year-old, which a stereotype would not do.

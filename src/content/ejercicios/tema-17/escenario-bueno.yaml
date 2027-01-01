@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- escenario
+enunciado:
+  es: ¿Cuál es un escenario?
+  en: Which one is a scenario?
+opciones:
+- texto:
+    es: '"Marta, de noche y con sueño, quiere saber si puede darle más jarabe a su hija"'
+    en: '"Marta, at night and sleepy, wants to know whether she can give her daughter more syrup"'
+  correcta: true
+  porque:
+    es: Persona, situación y objetivo.
+    en: Person, situation and goal.
+- texto:
+    es: '"La aplicación debe ser rápida"'
+    en: '"The app must be fast"'
+  porque:
+    es: Es un requisito, y vago.
+    en: That is a requirement, and a vague one.
+- texto:
+    es: '"El usuario pulsa el botón azul y se abre el menú de medicamentos disponibles"'
+    en: '"The user presses the blue button and the menu of available medicines opens"'
+  porque:
+    es: Describe la pantalla.
+    en: It describes the screen.
+- texto:
+    es: '"Mujeres de 30 a 40 años con hijos"'
+    en: '"Women aged 30 to 40 with children"'
+  porque:
+    es: Es un perfil.
+    en: That is a profile.
+pistas:
+- es: ¿Quién, dónde y qué quiere conseguir?
+  en: Who, where and what do they want to achieve?
+explicacion:
+  es: Un [[escenario|escenario]] no habla de botones.
+  en: A [[escenario|scenario]] does not talk about buttons.

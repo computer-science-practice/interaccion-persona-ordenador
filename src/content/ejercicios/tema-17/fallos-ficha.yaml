@@ -1,0 +1,80 @@
+tipo: encontrar-fallos
+dificultad: media
+conceptos:
+- que-lleva-una-persona
+- persona-y-estereotipo
+- de-donde-sale
+enunciado:
+  es: Ficha para una aplicación de huertos urbanos. Señala los dos elementos con un fallo.
+  en: A card for an urban gardening app. Mark the two elements with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: ordenador
+  nombre: Ficha de persona|Persona card
+  fallos: true
+  partes:
+  - tipo: titulo
+    id: nom
+    texto: Pilar, 61 años|Pilar, 61
+  - tipo: texto
+    id: q
+    texto: Quiere saber si hoy toca regar.|She wants to know whether to water today.
+  - tipo: texto
+    id: h
+    texto: Mira el cielo y toca la tierra con el dedo.|She looks at the sky and feels the soil with her
+      finger.
+  - tipo: texto
+    id: e
+    texto: Como es mayor, no sabe usar el móvil.|As she is older, she cannot use a phone.
+  - tipo: texto
+    id: c
+    texto: Su coche es un utilitario gris.|Her car is a small grey one.
+  - tipo: texto
+    id: d
+    texto: De 7 entrevistas a personas con huerto.|From 7 interviews with people who have a plot.
+problemas:
+- id: idea
+  texto:
+    es: Es una idea hecha, no un dato
+    en: It is a ready-made idea, not data
+- id: sobra
+  texto:
+    es: No cambia el diseño
+    en: It does not change the design
+- id: pantalla
+  texto:
+    es: Describe una pantalla
+    en: It describes a screen
+elementos:
+- id: e
+  problema: idea
+  porque:
+    es: '"Como es mayor" no sale de ninguna entrevista.'
+    en: '"As she is older" comes from no interview.'
+- id: c
+  problema: sobra
+  porque:
+    es: No sirve para decidir nada.
+    en: It is no use for deciding anything.
+- id: nom
+  porque:
+    es: Un nombre para hablar de ella.
+    en: A name to talk about her by.
+- id: q
+  porque:
+    es: Lo que quiere conseguir.
+    en: What she wants to achieve.
+- id: h
+  porque:
+    es: Lo que hace ahora.
+    en: What she does now.
+- id: d
+  porque:
+    es: Dice de dónde sale.
+    en: It says where it comes from.
+pistas:
+- es: Uno juzga y el otro adorna.
+  en: One judges and the other decorates.
+explicacion:
+  es: Una ficha dice de dónde [[de-donde-sale|sale]].
+  en: A card says where it [[de-donde-sale|comes from]].

@@ -1,0 +1,7 @@
+nombre: { es: "Mapa de recorrido", en: "Journey map" }
+tipo: definicion
+definicion:
+  es: "Todo lo que hace, piensa y siente una persona, fase a fase, para conseguir algo."
+  en: "Everything a person does, thinks and feels, phase by phase, to achieve something."
+alias: { es: ["customer journey map"], en: ["customer journey map"] }
+relacionados: [puntos-de-contacto, experiencia-de-usuario]

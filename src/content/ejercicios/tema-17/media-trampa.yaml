@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- recorrido
+- dicen-o-hacen
+enunciado:
+  es: 'Doce personas valoran una fase de un viaje: seis la ponen muy mal (−2) y seis, muy bien (+2). El
+    mapa enseña la media: 0. ¿Qué problema hay?'
+  en: 'Twelve people rate a phase of a trip: six very bad (−2) and six very good (+2). The map shows the
+    average: 0. What is the problem?'
+opciones:
+- texto:
+    es: El mapa tendría que usar notas del 1 al 10
+    en: The map should use marks from 1 to 10
+  porque:
+    es: Pasaría lo mismo.
+    en: The same would happen.
+- texto:
+    es: Está mal calculada
+    en: It is miscalculated
+  porque:
+    es: −12 + 12 = 0.
+    en: −12 + 12 = 0.
+- texto:
+    es: Esconde dos experiencias opuestas
+    en: It hides two opposite experiences
+  correcta: true
+  porque:
+    es: Nadie la vivió como un 0.
+    en: Nobody lived it as a 0.
+- texto:
+    es: 'Ninguno: la fase es neutra y se puede dejar para el final'
+    en: 'None: the phase is neutral and can be left till last'
+  porque:
+    es: Para la mitad es lo peor.
+    en: For half of them it is the worst.
+pistas:
+- es: ¿Son el mismo tipo de persona las dos mitades?
+  en: Are both halves the same type of person?
+explicacion:
+  es: Seguramente son [[persona|dos personas]] y dos recorridos.
+  en: They are probably [[persona|two personas]] and two journeys.

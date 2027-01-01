@@ -1,0 +1,6 @@
+nombre: { es: "Persona principal", en: "Primary persona" }
+tipo: regla
+definicion:
+  es: "La que, si queda contenta, no deja mal a las demás."
+  en: "The one who, if satisfied, does not leave the others badly off."
+relacionados: [persona, principios-en-conflicto]

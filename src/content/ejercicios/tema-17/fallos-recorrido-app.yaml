@@ -1,0 +1,86 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- escenario
+- historia-de-usuario
+- que-hacer-con-todo
+enunciado:
+  es: Tablero de un equipo que hace una aplicación para compartir coche. Señala los tres elementos con
+    un fallo.
+  en: The board of a team making a car-sharing app. Mark the three elements with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: ordenador
+  nombre: Tablero|Board
+  fallos: true
+  partes:
+  - tipo: texto
+    id: pe
+    texto: 'Persona: Noa, enfermera, sale a las 6:50 y comparte gastos.|Persona: Noa, nurse, leaves at
+      6:50 and shares costs.'
+  - tipo: texto
+    id: es
+    texto: 'Escenario: Noa pulsa Buscar y luego el botón naranja.|Scenario: Noa presses Search and then
+      the orange button.'
+  - tipo: texto
+    id: hi
+    texto: 'Historia: como usuario, quiero un mapa.|Story: as a user, I want a map.'
+  - tipo: texto
+    id: re
+    texto: 'Recorrido: de la noche antes a la llegada al hospital.|Journey: from the night before to arriving
+      at the hospital.'
+  - tipo: texto
+    id: de
+    texto: 'Decisión: añadir un chat porque lo tienen las demás.|Decision: add a chat because the others
+      have one.'
+  - tipo: texto
+    id: da
+    texto: 'Datos: 9 entrevistas, en marzo.|Data: 9 interviews, in March.'
+problemas:
+- id: pantalla
+  texto:
+    es: Cuenta la pantalla y no la situación
+    en: It tells the screen and not the situation
+- id: incompleta
+  texto:
+    es: Falta quién es o para qué
+    en: Who it is or the purpose is missing
+- id: sin
+  texto:
+    es: No se apoya en ninguna persona
+    en: It is not based on any persona
+elementos:
+- id: es
+  problema: pantalla
+  porque:
+    es: ¿Dónde está Noa y qué le pasa?
+    en: Where is Noa and what is happening to her?
+- id: hi
+  problema: incompleta
+  porque:
+    es: '"Usuario" es cualquiera y no hay "para".'
+    en: '"User" is anyone and there is no "so that".'
+- id: de
+  problema: sin
+  porque:
+    es: Nadie dice a quién le sirve.
+    en: Nobody says whom it helps.
+- id: pe
+  porque:
+    es: Quién es y qué quiere.
+    en: Who she is and what she wants.
+- id: re
+  porque:
+    es: Empieza antes y acaba después de la aplicación.
+    en: It starts before and ends after the app.
+- id: da
+  porque:
+    es: Dice de dónde sale todo.
+    en: It says where everything comes from.
+pistas:
+- es: Repasa cada herramienta por separado.
+  en: Go through each tool separately.
+explicacion:
+  es: Con Noa en la ficha y nadie nombrándola al [[que-hacer-con-todo|decidir]], el trabajo se pierde.
+  en: With Noa on the card and nobody mentioning her when [[que-hacer-con-todo|deciding]], the work is
+    wasted.

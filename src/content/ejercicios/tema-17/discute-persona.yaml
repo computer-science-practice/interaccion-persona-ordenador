@@ -1,0 +1,61 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- que-hacer-con-todo
+- de-donde-sale
+enunciado:
+  es: '"Las personas son cuentos: mejor diseñar con los datos del registro." Explica en qué tiene razón
+    quien lo dice, en qué no, y cómo usarías las dos cosas juntas.'
+  en: '"Personas are fairy tales: better to design with the log data." Explain in what way whoever says
+    so is right, in what way not, and how you would use both together.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 110
+  max: 230
+criterios:
+- es: Reconoce cuándo son cuentos
+  en: Acknowledges when they are fairy tales
+- es: Dice qué no cuenta el registro
+  en: Says what the log does not tell
+- es: Propone cómo combinarlos
+  en: Suggests how to combine them
+- es: Pone un ejemplo concreto
+  en: Gives a specific example
+ejemplo:
+  es: 'Tiene razón muchas veces. Una persona inventada en una tarde, con foto de catálogo y afición al
+    surf, es un cuento, y peligroso, porque parece un dato. También acierta en que el registro no se deja
+    llevar por la simpatía.
+
+    Pero el registro cuenta lo que se hizo, no lo que se intentaba. Ve que 300 personas entraron en "Horarios"
+    y salieron a los cuatro segundos. ¿Lo encontraron enseguida o se fueron desesperadas? Tampoco ve a
+    quien no entró nunca. Y nadie en una reunión pregunta "¿qué haría el 23%?".
+
+    Los usaría así. El registro dice dónde mirar: el 40% de las anulaciones de citas se hacen la noche
+    anterior. Las entrevistas dicen por qué: quien cuida de alguien no sabe hasta última hora si podrá
+    dejarlo solo. De ahí sale Marcos, que cuida de su padre. Y con Marcos delante se decide: anular tiene
+    que poderse a medianoche y proponer otro día en el mismo paso.
+
+    Después vuelvo al registro: si acertamos, subirán los cambios de cita y bajarán las anulaciones. Si
+    no se mueve nada, Marcos era un cuento y toca volver a salir.'
+  en: 'They are often right. A persona made up in an afternoon, with a stock photo and a fondness for
+    surfing, is a fairy tale, and a dangerous one, because it looks like data. They are also right that
+    the log is not swayed by likeability.
+
+    But the log tells what was done, not what was being attempted. It sees that 300 people went into "Opening
+    hours" and left after four seconds. Did they find it at once or leave in despair? Nor does it see
+    those who never came in. And nobody in a meeting asks "what would the 23% do?".
+
+    I would use them like this. The log says where to look: 40% of cancellations are made the night before.
+    Interviews say why: carers do not know until the last moment whether they can leave the person alone.
+    That is where Marcos comes from, who cares for his father. And with Marcos in mind you decide: it
+    must be possible to cancel at midnight, and to be offered another day in the same step.
+
+    Then I go back to the log: if we were right, changes will go up and cancellations will go down. If
+    nothing moves, Marcos was a fairy tale and it is time to go out again.'
+pistas:
+- es: ¿Qué no puede ver nunca un registro?
+  en: What can a log never see?
+explicacion:
+  es: Usa el registro al principio y al final, y la persona en medio, para decidir.
+  en: It uses the log at the start and at the end, and the persona in between, to decide.

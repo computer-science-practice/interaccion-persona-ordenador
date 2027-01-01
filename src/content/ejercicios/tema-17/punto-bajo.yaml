@@ -1,0 +1,57 @@
+tipo: test
+dificultad: baja
+conceptos:
+- recorrido
+enunciado:
+  es: ¿En qué fase trabajarías primero según este recorrido?
+  en: Which phase would you work on first according to this journey?
+figura:
+  diagrama:
+    tipo: recorrido-persona
+    fases:
+    - nombre: Elegir sitio|Choosing a place
+      siente: 1
+      hace: Mira fotos|Looks at photos
+      piensa: Este tiene buena pinta|This one looks good
+    - nombre: Reservar|Booking
+      siente: 0
+      hace: Llama|Rings
+      piensa: Espero que haya mesa|I hope there is a table
+    - nombre: Pagar entre todos|Splitting the bill
+      siente: -2
+      hace: Hace cuentas en una servilleta|Does sums on a napkin
+      piensa: Siempre acabo poniendo yo|I always end up paying
+    persona: Teo
+    objetivo: Comer con sus amigos|Eating with friends
+opciones:
+- texto:
+    es: Elegir sitio
+    en: Choosing a place
+  porque:
+    es: Ya va bien.
+    en: It is already going well.
+- texto:
+    es: Reservar
+    en: Booking
+  porque:
+    es: Regular, pero no es lo peor.
+    en: So-so, but not the worst.
+- texto:
+    es: Pagar entre todos
+    en: Splitting the bill
+  correcta: true
+  porque:
+    es: Es el punto más bajo.
+    en: It is the lowest point.
+- texto:
+    es: Las tres a la vez
+    en: All three at once
+  porque:
+    es: Hay una que pide ayuda mucho más que las otras.
+    en: One calls for help far more than the others.
+pistas:
+- es: Busca dónde baja más la línea.
+  en: Look for where the line drops most.
+explicacion:
+  es: Los [[recorrido|puntos bajos]] dicen dónde empezar.
+  en: The [[recorrido|low points]] tell you where to start.

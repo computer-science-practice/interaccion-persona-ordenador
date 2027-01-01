@@ -35,7 +35,7 @@ A condensed version of each topic, for revision.
 
 15. [User-centred design](tema-15/)
 16. [Research: interviews, surveys and observation](tema-16/)
-17. Personas, scenarios and journeys
+17. [Personas, scenarios and journeys](tema-17/)
 18. Tasks and flows
 19. Prototypes
 

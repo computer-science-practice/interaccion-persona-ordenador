@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- escenario
+- contexto-de-uso
+enunciado:
+  es: '"Nadia quiere anular el gimnasio. Está en el trabajo, su jefe anda cerca y no quiere que la oigan."
+    ¿Qué diseño cumple mejor?'
+  en: '"Nadia wants to cancel the gym. She is at work, her boss is nearby and she does not want to be
+    heard." Which design meets this best?'
+opciones:
+- texto:
+    es: Un teléfono gratuito atendido por personas muy amables
+    en: A free phone line answered by very friendly people
+  porque:
+    es: La oirían.
+    en: She would be heard.
+- texto:
+    es: Un vídeo que explica cómo anular
+    en: A video explaining how to cancel
+  porque:
+    es: Con sonido y largo.
+    en: With sound, and long.
+- texto:
+    es: Una cita en el gimnasio para hablarlo
+    en: An appointment at the gym to talk about it
+  porque:
+    es: No puede ir.
+    en: She cannot go.
+- texto:
+    es: Anular en la web, sin llamar
+    en: Cancelling on the website, without ringing
+  correcta: true
+  porque:
+    es: En silencio y deprisa.
+    en: Silent and quick.
+pistas:
+- es: ¿Qué no puede hacer Nadia ahora?
+  en: What can Nadia not do right now?
+explicacion:
+  es: Lo que [[escenario|rodea]] a la persona decide tanto como lo que quiere.
+  en: What [[escenario|surrounds]] the person decides as much as what they want.

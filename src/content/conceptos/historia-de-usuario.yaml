@@ -1,0 +1,6 @@
+nombre: { es: "Historia de usuario", en: "User story" }
+tipo: definicion
+definicion:
+  es: "Una necesidad en una línea: como…, quiero…, para…"
+  en: "A need in one line: as…, I want…, so that…"
+relacionados: [escenario, con-equipos-agiles]

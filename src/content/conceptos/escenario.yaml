@@ -1,0 +1,6 @@
+nombre: { es: "Escenario", en: "Scenario" }
+tipo: definicion
+definicion:
+  es: "Historia corta de una persona que intenta conseguir algo en una situación, sin describir la pantalla."
+  en: "A short story of a person trying to achieve something in a situation, without describing the screen."
+relacionados: [persona, contexto-de-uso]

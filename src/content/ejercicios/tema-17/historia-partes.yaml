@@ -1,0 +1,20 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- historia-de-usuario
+enunciado:
+  es: Ordena las partes de una historia de usuario.
+  en: Put the parts of a user story in order.
+pasos:
+- es: Como persona que va en silla de ruedas
+  en: As a wheelchair user
+- es: quiero saber qué estaciones tienen ascensor
+  en: I want to know which stations have a lift
+- es: para no quedarme atrapada en el andén
+  en: so that I do not get stuck on the platform
+pistas:
+- es: Quién, qué y para qué.
+  en: Who, what and what for.
+explicacion:
+  es: El [[historia-de-usuario|para]] es lo que más se olvida.
+  en: The [[historia-de-usuario|so that]] is what gets forgotten most.

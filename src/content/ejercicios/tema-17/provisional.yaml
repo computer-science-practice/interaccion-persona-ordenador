@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- de-donde-sale
+enunciado:
+  es: Un equipo no ha investigado aún y tiene que empezar mañana. Escribe tres personas con lo que cree
+    saber. ¿Cuándo es aceptable?
+  en: A team has not done research yet and has to start tomorrow. It writes three personas from what it
+    thinks it knows. When is that acceptable?
+opciones:
+- texto:
+    es: Si son más de diez
+    en: If there are more than ten
+  porque:
+    es: El número no las hace ciertas.
+    en: The number does not make them true.
+- texto:
+    es: 'Nunca: es mejor no tener nada'
+    en: 'Never: it is better to have nothing'
+  porque:
+    es: Escribirlas enseña lo que se da por hecho.
+    en: Writing them reveals what is taken for granted.
+- texto:
+    es: Si lo marca como provisional y lo comprueba después
+    en: If it marks them as provisional and checks them later
+  correcta: true
+  porque:
+    es: Son suposiciones a la vista.
+    en: They are assumptions in plain view.
+- texto:
+    es: Siempre, porque la experiencia vale lo mismo que los datos
+    en: Always, because experience is worth as much as data
+  porque:
+    es: No siempre acierta.
+    en: It is not always right.
+pistas:
+- es: Una suposición escrita se puede comprobar.
+  en: A written assumption can be checked.
+explicacion:
+  es: Una [[de-donde-sale|persona provisional]] tiene fecha de caducidad.
+  en: A [[de-donde-sale|provisional persona]] has an expiry date.

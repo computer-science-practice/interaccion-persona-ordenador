@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- recorrido-actual-o-futuro
+- recorrido
+enunciado:
+  es: Un equipo hace un solo mapa de recorrido para "los usuarios del hospital", que junta a pacientes,
+    visitas y personal. ¿Qué problema tiene?
+  en: A team makes a single journey map for "hospital users", combining patients, visitors and staff.
+    What is the problem?
+opciones:
+- texto:
+    es: Que un mapa no puede tener más de cinco fases
+    en: A map cannot have more than five phases
+  porque:
+    es: No hay un límite.
+    en: There is no limit.
+- texto:
+    es: Ninguno, porque así se ve todo de un vistazo y se ahorra papel
+    en: None, because you see everything at a glance and save paper
+  porque:
+    es: Se ve una mezcla.
+    en: You see a mixture.
+- texto:
+    es: No cuenta la experiencia de nadie
+    en: It tells nobody's experience
+  correcta: true
+  porque:
+    es: Cada uno quiere algo distinto.
+    en: Each wants something different.
+- texto:
+    es: Es demasiado trabajo
+    en: It is too much work
+  porque:
+    es: Es menos que hacer tres.
+    en: It is less than making three.
+pistas:
+- es: ¿La línea sube o baja cuando la visita aparca y el paciente entra en quirófano?
+  en: Does the line go up or down when the visitor parks and the patient goes into surgery?
+explicacion:
+  es: Uno por [[recorrido|persona y objetivo]].
+  en: One per [[recorrido|persona and goal]].

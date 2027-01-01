@@ -1,0 +1,23 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- guion-grafico
+enunciado:
+  es: ¿Cómo se llama un escenario contado en viñetas?
+  en: What is a scenario told in panels called?
+respuestas:
+  es:
+  - guion gráfico
+  - storyboard
+  - guión gráfico
+  - guion grafico
+  en:
+  - storyboard
+  - story board
+  - a storyboard
+pistas:
+- es: Se usa también en el cine.
+  en: It is also used in films.
+explicacion:
+  es: El [[guion-grafico|guion gráfico]] enseña el sitio y las manos.
+  en: A [[guion-grafico|storyboard]] shows the place and the hands.

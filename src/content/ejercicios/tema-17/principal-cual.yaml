@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- para-quien-primero
+enunciado:
+  es: 'Un cajero automático tiene tres personas: Ana, que saca 20 € cada semana; Luis, que hace diez operaciones
+    raras al mes; y Emi, que lee con dificultad. Si funciona bien para Emi, a Ana le sirve. Luis puede
+    usar un menú aparte. ¿Cuál es la principal?'
+  en: 'A cash machine has three personas: Ana, who withdraws €20 a week; Luis, who does ten unusual operations
+    a month; and Emi, who reads with difficulty. If it works for Emi, it suits Ana. Luis can use a separate
+    menu. Which is the primary one?'
+opciones:
+- texto:
+    es: Una mezcla de los tres
+    en: A mix of all three
+  porque:
+    es: Nadie es así.
+    en: Nobody is like that.
+- texto:
+    es: Ana, porque es la que más gente representa
+    en: Ana, because she represents the most people
+  porque:
+    es: Diseñar solo para Ana dejaría fuera a Emi.
+    en: Designing only for Ana would leave Emi out.
+- texto:
+    es: Luis, porque es quien más lo usa
+    en: Luis, because he uses it most
+  porque:
+    es: Sus diez operaciones liarían a las otras dos.
+    en: His ten operations would confuse the other two.
+- texto:
+    es: Emi
+    en: Emi
+  correcta: true
+  porque:
+    es: Si ella puede, Ana también.
+    en: If she can, so can Ana.
+pistas:
+- es: ¿Quién, si queda contenta, no deja mal a nadie?
+  en: Who, if satisfied, leaves nobody badly off?
+explicacion:
+  es: La [[para-quien-primero|principal]] no siempre es la más frecuente.
+  en: The [[para-quien-primero|primary]] one is not always the most frequent.

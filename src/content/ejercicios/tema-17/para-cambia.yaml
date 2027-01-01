@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- historia-de-usuario
+enunciado:
+  es: '"Como conductora, quiero imprimir el mapa para no perderme cuando no hay cobertura." ¿Por qué importa
+    el "para"?'
+  en: '"As a driver, I want to print the map so that I don''t get lost when there is no coverage." Why
+    does the "so that" matter?'
+opciones:
+- texto:
+    es: Porque deja buscar algo mejor que imprimir
+    en: Because it allows something better than printing to be found
+  correcta: true
+  porque:
+    es: Por ejemplo, guardar el mapa en el móvil.
+    en: For example, saving the map on the phone.
+- texto:
+    es: Porque las frases tienen que tener tres partes
+    en: Because sentences must have three parts
+  porque:
+    es: La forma es lo de menos.
+    en: Form is the least of it.
+- texto:
+    es: Porque dice quién lo pide
+    en: Because it says who asks
+  porque:
+    es: Eso es el "como".
+    en: That is the "as".
+- texto:
+    es: Porque obliga al equipo a poner exactamente un botón de imprimir
+    en: Because it forces the team to add exactly a print button
+  porque:
+    es: Al contrario.
+    en: The opposite.
+pistas:
+- es: ¿Qué problema tiene de verdad?
+  en: What is her real problem?
+explicacion:
+  es: El [[historia-de-usuario|para]] es el problema; el quiero, una idea de solución.
+  en: The [[historia-de-usuario|so that]] is the problem; the want, one idea for a solution.

@@ -1,0 +1,30 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- historia-de-usuario
+enunciado:
+  es: Escribe una historia de usuario para una aplicación que avise de cuándo pasa la basura.
+  en: Write a user story for an app that tells you when the rubbish is collected.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 10
+  max: 35
+criterios:
+- es: Dice una persona concreta
+  en: Names a specific person
+- es: Dice qué quiere sin dar la solución
+  en: Says what they want without giving the solution
+- es: Tiene el para qué
+  en: Has the purpose
+ejemplo:
+  es: Como vecino que trabaja de noche, quiero saber hoy qué se recoge mañana para dejarlo en la calle
+    antes de irme.
+  en: As a resident who works nights, I want to know today what is collected tomorrow so that I can leave
+    it out before I go.
+pistas:
+- es: ¿A quién le fastidia más equivocarse de día?
+  en: Who suffers most from getting the day wrong?
+explicacion:
+  es: El "para" explica por qué hace falta saberlo hoy.
+  en: The "so that" explains why it needs to be known today.

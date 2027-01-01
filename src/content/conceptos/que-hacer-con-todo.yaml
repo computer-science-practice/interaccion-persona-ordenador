@@ -1,0 +1,6 @@
+nombre: { es: "Usarlas para decidir", en: "Using them to decide" }
+tipo: regla
+definicion:
+  es: "Personas y recorridos sirven para diseñar, elegir y probar; si nadie los nombra, son decoración."
+  en: "Personas and journeys are for designing, choosing and testing; if nobody mentions them, they are decoration."
+relacionados: [persona, recorrido]

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- escenario
+enunciado:
+  es: '"Ahmed abre la aplicación, pulsa el menú, elige Recargas, escribe 10 y pulsa Aceptar." ¿Por qué
+    no es un buen escenario?'
+  en: '"Ahmed opens the app, presses the menu, chooses Top-ups, types 10 and presses OK." Why is it not
+    a good scenario?'
+opciones:
+- texto:
+    es: Ahmed no tiene apellido
+    en: Ahmed has no surname
+  porque:
+    es: No importa.
+    en: It does not matter.
+- texto:
+    es: Cuenta la pantalla y no la situación
+    en: It tells the screen and not the situation
+  correcta: true
+  porque:
+    es: No se sabe por qué ni dónde.
+    en: We do not know why or where.
+- texto:
+    es: Le faltan los errores que podría cometer en cada uno de los pasos
+    en: It lacks the errors he might make at each step
+  porque:
+    es: Seguiría contando la pantalla.
+    en: It would still tell the screen.
+- texto:
+    es: Es demasiado corto
+    en: It is too short
+  porque:
+    es: Hay buenos escenarios así de cortos.
+    en: There are good scenarios this short.
+pistas:
+- es: Si rediseñas la pantalla, ¿la historia sigue valiendo?
+  en: If you redesign the screen, does the story still hold?
+explicacion:
+  es: Un buen [[escenario|escenario]] sobrevive al rediseño.
+  en: A good [[escenario|scenario]] survives a redesign.

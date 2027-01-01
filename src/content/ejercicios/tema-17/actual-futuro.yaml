@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- recorrido-actual-o-futuro
+enunciado:
+  es: ¿Qué recorrido se hace primero?
+  en: Which journey is made first?
+opciones:
+- texto:
+    es: El actual, con datos
+    en: The current one, with data
+  correcta: true
+  porque:
+    es: Hay que saber qué falla.
+    en: You need to know what is wrong.
+- texto:
+    es: El de la competencia
+    en: The competitors' one
+  porque:
+    es: Puede ayudar, pero no es el tuyo.
+    en: It may help, but it is not yours.
+- texto:
+    es: El futuro, para ilusionar al equipo
+    en: The future one, to excite the team
+  porque:
+    es: ¿Sobre qué base?
+    en: Based on what?
+- texto:
+    es: Los dos a la vez, mezclados en el mismo dibujo
+    en: Both at once, mixed in the same drawing
+  porque:
+    es: No se sabría qué es real.
+    en: You could not tell what is real.
+pistas:
+- es: Antes de mejorar hay que saber cómo es.
+  en: Before improving you need to know how it is.
+explicacion:
+  es: Primero [[recorrido-actual-o-futuro|lo que pasa]]; después, lo que debería pasar.
+  en: First [[recorrido-actual-o-futuro|what happens]]; then, what should happen.

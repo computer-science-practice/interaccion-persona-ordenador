@@ -1,0 +1,7 @@
+nombre: { es: "Guion gráfico", en: "Storyboard" }
+tipo: definicion
+definicion:
+  es: "Un escenario contado en viñetas."
+  en: "A scenario told in panels."
+alias: { es: ["storyboard"], en: ["story board"] }
+relacionados: [escenario]

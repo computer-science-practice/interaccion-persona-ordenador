@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- que-lleva-una-persona
+enunciado:
+  es: Persona para una máquina de billetes. ¿Cada dato ayuda a decidir?
+  en: A persona for a ticket machine. Does each detail help to decide?
+grupos:
+- id: si
+  nombre:
+    es: Ayuda
+    en: Helps
+- id: 'no'
+  nombre:
+    es: Sobra
+    en: Unnecessary
+elementos:
+- texto:
+    es: Estudió en Burgos
+    en: Studied in Burgos
+  grupo: 'no'
+  porque:
+    es: No cambia nada.
+    en: It changes nothing.
+- texto:
+    es: Suele llegar con el tiempo justo
+    en: Usually arrives with little time
+  grupo: si
+  porque:
+    es: Pocos pasos.
+    en: Few steps.
+- texto:
+    es: Lleva gafas para leer y se las deja en el bolso
+    en: Wears reading glasses and leaves them in her bag
+  grupo: si
+  porque:
+    es: Letra grande.
+    en: Large type.
+- texto:
+    es: Viaja una vez al mes y no recuerda los pasos
+    en: Travels once a month and does not remember the steps
+  grupo: si
+  porque:
+    es: Tiene que entenderse cada vez.
+    en: It has to be clear each time.
+- texto:
+    es: Su color favorito es el verde
+    en: Her favourite colour is green
+  grupo: 'no'
+  porque:
+    es: La máquina es para todos.
+    en: The machine is for everyone.
+pistas:
+- es: 'Cambia el dato: ¿cambia la máquina?'
+  en: 'Change the detail: does the machine change?'
+explicacion:
+  es: Una ficha corta se [[que-lleva-una-persona|usa]]; una larga se archiva.
+  en: A short card is [[que-lleva-una-persona|used]]; a long one is filed.

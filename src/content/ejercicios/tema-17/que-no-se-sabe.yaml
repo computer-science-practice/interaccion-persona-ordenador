@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- escenario
+- de-donde-sale
+enunciado:
+  es: Al escribir el escenario de Iria, el equipo no sabe si usa el móvil en la calle con auriculares
+    o sin ellos. ¿Qué hace?
+  en: On writing Iria's scenario, the team does not know whether she uses her phone in the street with
+    or without headphones. What should it do?
+opciones:
+- texto:
+    es: Poner que con auriculares, que es lo lógico
+    en: Put with headphones, which is logical
+  porque:
+    es: 'Quizá no: taparían el ruido de los coches.'
+    en: 'Perhaps not: they would mask the sound of cars.'
+- texto:
+    es: Quitar a Iria de las personas, porque se sabe muy poco de ella
+    en: Remove Iria from the personas, because little is known about her
+  porque:
+    es: Se deja fuera a quien más falta hace mirar.
+    en: That leaves out the person most in need of attention.
+- texto:
+    es: Dejarlo como duda y preguntarlo a personas ciegas
+    en: Leave it as a question and ask blind people
+  correcta: true
+  porque:
+    es: Un hueco visible se puede llenar.
+    en: A visible gap can be filled.
+- texto:
+    es: Probarlo un día con los ojos cerrados
+    en: Trying it for a day with eyes closed
+  porque:
+    es: No enseña cómo vive quien lleva años así.
+    en: It does not show how someone who has lived this way for years does it.
+pistas:
+- es: ¿De dónde sale cada dato de una persona?
+  en: Where does each detail of a persona come from?
+explicacion:
+  es: Escribir la historia enseña lo que [[de-donde-sale|no se sabe]].
+  en: Writing the story reveals what [[de-donde-sale|is not known]].

@@ -1,0 +1,6 @@
+nombre: { es: "Perfil de usuario", en: "User profile" }
+tipo: definicion
+definicion:
+  es: "Descripción de un grupo con datos: edades, experiencia, aparatos, frecuencia."
+  en: "A description of a group with data: ages, experience, devices, frequency."
+relacionados: [persona]

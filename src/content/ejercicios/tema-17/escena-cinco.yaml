@@ -1,0 +1,36 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- escenario
+enunciado:
+  es: Escribe en cuatro o cinco frases el escenario de alguien que se ha quedado sin llaves. No menciones
+    ninguna pantalla.
+  en: Write in four or five sentences the scenario of someone locked out without keys. Do not mention
+    any screen.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 30
+  max: 90
+criterios:
+- es: Hay una persona en una situación
+  en: There is a person in a situation
+- es: Se sabe qué quiere conseguir
+  en: We know what they want to achieve
+- es: Cuenta algo que complica las cosas
+  en: It tells something that complicates matters
+- es: No describe ninguna pantalla
+  en: It describes no screen
+ejemplo:
+  es: Son las once de la noche y Saúl baja la basura en zapatillas. La puerta se cierra. Lleva el móvil
+    con un 6% de batería. Dentro, el gato y una sartén que acaba de apagar. Necesita que alguien le abra
+    sin romper la puerta, y saber cuánto costará antes de decir que sí.
+  en: It is eleven at night and Saúl is taking out the rubbish in his slippers. The door shuts. He has
+    his phone with 6% battery. Inside, the cat and a pan he has just turned off. He needs someone to let
+    him in without breaking the door, and to know how much it will cost before saying yes.
+pistas:
+- es: ¿Qué lleva puesto, qué hora es y qué le preocupa?
+  en: What are they wearing, what time is it and what worries them?
+explicacion:
+  es: El 6% de batería ya es un requisito.
+  en: The 6% battery is already a requirement.

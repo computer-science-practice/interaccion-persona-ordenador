@@ -1,0 +1,80 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- recorrido-actual-o-futuro
+- recorrido
+- puntos-de-contacto
+enunciado:
+  es: Mira el recorrido de Amparo del temario. Escribe cómo debería ser, fase por fase, con un cambio
+    concreto en cada una. Di cuál probarías primero y cómo sabrías si ha mejorado.
+  en: Look at Amparo's journey in the topic. Write how it should be, phase by phase, with a specific change
+    in each. Say which you would try first and how you would know whether it has improved.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 130
+  max: 270
+criterios:
+- es: Recorre las cinco fases
+  en: Covers the five phases
+- es: Cada cambio es concreto
+  en: Each change is specific
+- es: No todo se arregla con la aplicación
+  en: Not everything is fixed with the app
+- es: Elige el primero con un motivo
+  en: Chooses the first with a reason
+- es: Propone cómo medirlo
+  en: Suggests how to measure it
+ejemplo:
+  es: 'Acordarse. Una carta un mes antes, con letra grande, para la nevera: "En febrero toca tu revisión".
+
+    Pedir cita. Tres caminos que llevan a la misma agenda: la aplicación con un botón, su hija desde la
+    suya y una llamada que, si no se coge, se devuelve en la misma mañana. En todos se le ofrecen dos
+    horas, no un calendario.
+
+    Esperar el día. Le llega un papel con la hora en grande y el nombre de la enfermera. Si se lo ha pedido
+    su hija, también. La víspera, una llamada corta con voz grabada: "Mañana a las diez y veinte".
+
+    Ir al centro. El papel dice "planta baja, puerta verde", y en el centro hay una puerta verde.
+
+    La consulta. Antes de salir, la enfermera le da la próxima cita y el papel nuevo. La primera fase
+    desaparece.
+
+    Empezaría por esto último. Es barato, no hay que programar nada y quita dos de los puntos bajos: acordarse
+    y llamar. Lo probaría un mes en una sola consulta.
+
+    Mediría tres cosas antes y después: cuántas veces llaman quienes salen con cita, cuántos no se presentan
+    y qué cuentan seis de ellos en una entrevista corta. Si bajan las llamadas pero suben los que no vienen,
+    es que salir con la cita no basta y hace falta la carta.
+
+    Es un recorrido futuro: lo que Amparo sentiría lo supongo yo, hasta que lo pruebe.'
+  en: 'Remembering. A letter a month before, in large type, for the fridge: "Your check-up is due in February".
+
+    Booking. Three ways into the same diary: the app with one button, her daughter from hers, and a phone
+    call that, if unanswered, is returned the same morning. In all of them she is offered two times, not
+    a calendar.
+
+    Waiting for the day. She receives a piece of paper with the time in large type and the nurse''s name.
+    If her daughter booked, too. The day before, a short call with a recorded voice: "Tomorrow at twenty
+    past ten".
+
+    Going to the centre. The paper says "ground floor, green door", and at the centre there is a green
+    door.
+
+    The appointment. Before leaving, the nurse gives her the next appointment and the new piece of paper.
+    The first phase disappears.
+
+    I would start with this last one. It is cheap, nothing needs programming and it removes two low points:
+    remembering and ringing. I would try it for a month in a single room.
+
+    I would measure three things before and after: how often those who leave with an appointment ring,
+    how many do not turn up and what six of them say in a short interview. If calls go down but no-shows
+    go up, leaving with the appointment is not enough and the letter is needed.
+
+    It is a future journey: what Amparo would feel is my assumption, until I test it.'
+pistas:
+- es: ¿Qué cambio haría desaparecer una fase entera?
+  en: Which change would make a whole phase disappear?
+explicacion:
+  es: Lo mejor del recorrido nuevo es la fase que ya no existe.
+  en: The best part of the new journey is the phase that no longer exists.

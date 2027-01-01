@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- para-quien-primero
+enunciado:
+  es: 'Un programa para hacer planos profesionales escribe: "No es para quien quiere dibujar su cocina
+    una vez". ¿Para qué sirve decirlo?'
+  en: 'A program for professional plans states: "It is not for someone who wants to draw their kitchen
+    once". What is the point of saying so?'
+opciones:
+- texto:
+    es: Para no tener que hacer accesible el programa a nadie
+    en: So as not to have to make the program accessible to anyone
+  porque:
+    es: 'No tiene que ver: quien es profesional también puede ser ciego o mayor.'
+    en: 'Unrelated: professionals can also be blind or older.'
+- texto:
+    es: Para insultar a quien tiene una cocina
+    en: To insult people with kitchens
+  porque:
+    es: Solo es otro producto.
+    en: It is just another product.
+- texto:
+    es: Para no llenar el programa de cosas que lo estropean
+    en: So as not to fill the program with things that spoil it
+  correcta: true
+  porque:
+    es: Ayuda a decir que no.
+    en: It helps to say no.
+- texto:
+    es: Para venderlo más caro
+    en: To sell it at a higher price
+  porque:
+    es: No se dice.
+    en: That is not stated.
+pistas:
+- es: ¿Qué pasa cuando un producto es para todo?
+  en: What happens when a product is for everything?
+explicacion:
+  es: Saber [[para-quien-primero|para quién no es]] simplifica. Nunca vale para dejar fuera a alguien
+    por una discapacidad.
+  en: Knowing [[para-quien-primero|who it is not for]] simplifies. It is never a reason to leave someone
+    out because of a disability.

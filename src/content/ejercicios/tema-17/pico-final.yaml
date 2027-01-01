@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- recorrido
+enunciado:
+  es: 'En un parque de atracciones, todo va bien salvo la salida: 50 minutos de atasco en el aparcamiento.
+    Mucha gente cuenta "un día horrible". ¿Qué sugiere el recorrido?'
+  en: 'At a theme park everything goes well except leaving: 50 minutes of traffic jam in the car park.
+    Many people report "a horrible day". What does the journey suggest?'
+opciones:
+- texto:
+    es: Arreglar el final, que pesa mucho en el recuerdo
+    en: Fixing the end, which weighs heavily in memory
+  correcta: true
+  porque:
+    es: Es el punto más bajo y el último.
+    en: It is the lowest point and the last.
+- texto:
+    es: Nada, porque el aparcamiento no es parte del parque
+    en: Nothing, because the car park is not part of the park
+  porque:
+    es: Para quien va, sí lo es.
+    en: For visitors, it is.
+- texto:
+    es: Pedir a la gente que valore el día antes de salir al aparcamiento
+    en: Asking people to rate the day before they go to the car park
+  porque:
+    es: Esconde el problema.
+    en: It hides the problem.
+- texto:
+    es: Añadir otra atracción
+    en: Adding another ride
+  porque:
+    es: Las atracciones ya iban bien.
+    en: The rides were already fine.
+pistas:
+- es: ¿Qué es lo último que viven?
+  en: What is the last thing they experience?
+explicacion:
+  es: Las fases de [[puntos-de-contacto|fuera]] cuentan igual que las de dentro.
+  en: The phases [[puntos-de-contacto|outside]] count as much as those inside.

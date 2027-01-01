@@ -1,0 +1,61 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- recorrido
+- puntos-de-contacto
+enunciado:
+  es: 'Escribe el recorrido de Nieves un lunes, desde que llega hasta que se va: cinco fases, con qué
+    hace, qué piensa y cómo se siente. Di dónde está el punto más bajo y qué harías.'
+  en: 'Write Nieves''s journey on a Monday, from arriving to leaving: five phases, with what she does,
+    thinks and feels. Say where the lowest point is and what you would do.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 80
+  max: 180
+criterios:
+- es: Tiene cinco fases en orden
+  en: It has five phases in order
+- es: Cada una dice qué hace, piensa y siente
+  en: Each says what she does, thinks and feels
+- es: Señala el punto más bajo
+  en: Points out the lowest point
+- es: La mejora ataca la causa
+  en: The improvement tackles the cause
+ejemplo:
+  es: 'Abrir, 7:45. Enciende y mira el día entero. "A ver qué hay hoy". Tranquila.
+
+    La avalancha, 8:00 a 9:30. Teléfono, ventanilla y la web a la vez. "No me da la vida". Muy mal.
+
+    Arreglar, 9:30 a 11:00. Cambia citas dobladas y busca a quien no ha venido. "Esto lo tenía que haber
+    visto antes". Regular.
+
+    Media mañana. Atiende de una en una y charla con quien conoce. "Así da gusto". Bien.
+
+    Cerrar, 15:00. Deja notas para la tarde en la libreta. "Que no se me olvide lo de Amparo". Regular.
+
+    El punto más bajo es la avalancha. No es que haya muchas citas, es que llegan por tres sitios y tiene
+    que mirar tres pantallas. Pondría todo en una sola lista del día que se actualice sola, y haría que
+    la web ofreciera antes los huecos de la tarde para repartir las llamadas.'
+  en: 'Opening, 7:45. She turns on and looks at the whole day. "Let''s see what there is today". Calm.
+
+    The rush, 8:00 to 9:30. Phone, window and website at once. "I can''t cope". Very bad.
+
+    Fixing, 9:30 to 11:00. She changes double bookings and looks for no-shows. "I should have seen this
+    before". So-so.
+
+    Mid-morning. She attends people one by one and chats with those she knows. "This is how I like it".
+    Good.
+
+    Closing, 15:00. She leaves notes for the afternoon in the notebook. "I mustn''t forget about Amparo".
+    So-so.
+
+    The lowest point is the rush. It is not that there are many appointments, but that they come from
+    three places and she has to look at three screens. I would put everything in a single list of the
+    day that updates itself, and have the website offer afternoon slots first to spread the calls.'
+pistas:
+- es: ¿A qué hora llama todo el mundo?
+  en: At what time does everyone ring?
+explicacion:
+  es: Busca la causa del punto bajo en vez de quedarse en "hay mucha gente".
+  en: It looks for the cause of the low point instead of settling for "there are many people".

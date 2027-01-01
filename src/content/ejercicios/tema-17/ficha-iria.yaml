@@ -1,0 +1,83 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- persona
+- de-donde-sale
+- persona-y-estereotipo
+- escenario
+enunciado:
+  es: Escribe la ficha de Iria, que es ciega, y un escenario con la aplicación de citas. Después di qué
+    tres cosas de las que has puesto no sabes de verdad y cómo las averiguarías.
+  en: Write a card for Iria, who is blind, and a scenario with the appointments app. Then say which three
+    things you wrote you do not really know and how you would find out.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 140
+  max: 275
+criterios:
+- es: La ficha dice qué quiere y qué hace
+  en: The card says what she wants and does
+- es: No la define solo por ser ciega
+  en: It does not define her only by being blind
+- es: El escenario no describe la pantalla
+  en: The scenario does not describe the screen
+- es: Señala tres suposiciones
+  en: Points out three assumptions
+- es: Dice cómo comprobarlas con personas reales
+  en: Says how to check them with real people
+ejemplo:
+  es: 'Iria, 34 años, profesora de música. Lleva el móvil con lector de pantalla desde hace doce años
+    y lo usa más deprisa que sus alumnos. Quiere pedir cita sola y en el recreo. Le cuestan las aplicaciones
+    que cambian de sitio las cosas y los botones sin nombre, que suenan "botón, botón, botón". Dice: "No
+    necesito ayuda, necesito que esté bien hecha".
+
+    Escenario. Es el recreo, hay ruido y le quedan doce minutos. Le duele la garganta y mañana tiene concierto.
+    Quiere una cita para esta tarde, después de las cinco, y saber a qué consulta va, porque en el centro
+    los carteles no se tocan. Si se equivoca de hora, no quiere empezar de cero.
+
+    Lo que no sé:
+
+    1. Si pone la voz en alto en un recreo o lleva un auricular. Cambia cuánto puede hablar la aplicación.
+
+    2. Si encuentra la consulta sola o pregunta en el mostrador. Quizá el problema no esté en la aplicación,
+    sino en el pasillo.
+
+    3. Si lo de la velocidad le pasa a la mayoría o solo a quien lleva muchos años.
+
+    Para saberlo hablaría con cuatro o cinco personas ciegas de edades distintas, a través de una asociación
+    y pagando su tiempo. Les pediría que me enseñaran cómo piden una cita de verdad, con su móvil y su
+    configuración. Y acompañaría a una hasta la consulta.
+
+    Hasta entonces, esta ficha es provisional y lo pondría arriba, en grande.'
+  en: 'Iria, 34, music teacher. She has used a screen reader on her phone for twelve years and is faster
+    with it than her pupils. She wants to book by herself, at break time. She finds it hard when apps
+    move things around and when buttons have no name and sound like "button, button, button". She says:
+    "I don''t need help, I need it to be well made".
+
+    Scenario. It is break time, it is noisy and she has twelve minutes left. Her throat hurts and she
+    has a concert tomorrow. She wants an appointment this afternoon, after five, and to know which room,
+    because the signs at the centre cannot be touched. If she gets the time wrong, she does not want to
+    start again.
+
+    What I do not know:
+
+    1. Whether she plays the voice aloud at break time or wears an earphone. It changes how much the app
+    can speak.
+
+    2. Whether she finds the room alone or asks at the counter. Perhaps the problem is not in the app,
+    but in the corridor.
+
+    3. Whether her speed is true of most people or only of those with many years'' practice.
+
+    To find out I would talk to four or five blind people of different ages, through an association and
+    paying for their time. I would ask them to show me how they really book an appointment, with their
+    own phone and settings. And I would go with one of them to the room.
+
+    Until then, this card is provisional and I would say so at the top, in large letters.'
+pistas:
+- es: ¿Qué más es Iria, además de ciega?
+  en: What else is Iria, besides blind?
+explicacion:
+  es: Distingue lo que sabe de lo que imagina, que es lo más difícil de una ficha.
+  en: It separates what is known from what is imagined, which is the hardest part of a card.

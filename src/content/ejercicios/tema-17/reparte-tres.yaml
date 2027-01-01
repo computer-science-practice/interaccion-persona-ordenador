@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- que-hacer-con-todo
+- para-quien-primero
+enunciado:
+  es: 'Quedan dos semanas y tres mejoras posibles. A: ayuda a la persona principal en su punto más bajo.
+    B: ayuda a las tres personas, en un punto que ya va bien. C: la pide un jefe. ¿Cuál va primero?'
+  en: 'There are two weeks left and three possible improvements. A: helps the primary persona at their
+    lowest point. B: helps all three personas, at a point that already goes well. C: a manager wants it.
+    Which comes first?'
+opciones:
+- texto:
+    es: La B, porque ayuda a más personas
+    en: B, because it helps more personas
+  porque:
+    es: En algo que ya va bien.
+    en: In something that already goes well.
+- texto:
+    es: La A
+    en: A
+  correcta: true
+  porque:
+    es: Quita lo peor a quien más importa.
+    en: It removes the worst for whoever matters most.
+- texto:
+    es: Un poco de cada una
+    en: A bit of each
+  porque:
+    es: En dos semanas no se acabaría ninguna.
+    en: In two weeks none would be finished.
+- texto:
+    es: La C, para evitar problemas
+    en: C, to avoid trouble
+  porque:
+    es: No ayuda a ninguna de las tres.
+    en: It helps none of the three.
+pistas:
+- es: Cruza la persona principal con el punto más bajo.
+  en: Cross the primary persona with the lowest point.
+explicacion:
+  es: Personas y recorrido juntos [[que-hacer-con-todo|ordenan el trabajo]].
+  en: Personas and journey together [[que-hacer-con-todo|put the work in order]].

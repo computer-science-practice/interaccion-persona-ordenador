@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- de-donde-sale
+- persona-y-estereotipo
+enunciado:
+  es: En diez entrevistas a clientes de un vivero, cinco "entran a por algo concreto y se van" y cinco
+    "pasean y preguntan". Las edades están mezcladas. ¿Qué personas harías?
+  en: In ten interviews with a garden centre's customers, five "go in for something specific and leave"
+    and five "stroll and ask". Ages are mixed. Which personas would you make?
+opciones:
+- texto:
+    es: 'Dos: quien va a tiro hecho y quien pasea'
+    en: 'Two: the one on a mission and the one who strolls'
+  correcta: true
+  porque:
+    es: Se comportan distinto.
+    en: They behave differently.
+- texto:
+    es: 'Dos: joven y mayor'
+    en: 'Two: young and old'
+  porque:
+    es: La edad no los separa.
+    en: Age does not separate them.
+- texto:
+    es: Una, con la media de todos
+    en: One, averaging everyone
+  porque:
+    es: Nadie pasea a medias.
+    en: Nobody half strolls.
+- texto:
+    es: Diez, una por cada entrevista, para no perder ningún detalle
+    en: Ten, one per interview, so as not to lose any detail
+  porque:
+    es: No resume nada.
+    en: It sums up nothing.
+pistas:
+- es: ¿Qué diferencia cambiaría la tienda?
+  en: Which difference would change the shop?
+explicacion:
+  es: Se agrupa por [[de-donde-sale|comportamiento]].
+  en: You group by [[de-donde-sale|behaviour]].

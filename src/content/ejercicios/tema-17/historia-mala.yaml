@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- historia-de-usuario
+enunciado:
+  es: ¿Qué le falla a cada historia de usuario?
+  en: What is wrong with each user story?
+grupos:
+- id: qu
+  nombre:
+    es: No dice una persona concreta
+    en: It does not name a specific person
+- id: pa
+  nombre:
+    es: Falta el para qué
+    en: The purpose is missing
+- id: so
+  nombre:
+    es: Pide una solución cerrada
+    en: It asks for a closed solution
+elementos:
+- texto:
+    es: '"Como padre, quiero recibir un mensaje"'
+    en: '"As a father, I want to receive a message"'
+  grupo: pa
+  porque:
+    es: Falta qué conseguiría.
+    en: What he would gain is missing.
+- texto:
+    es: '"Como socia, quiero un filtro por fecha"'
+    en: '"As a member, I want a date filter"'
+  grupo: pa
+  porque:
+    es: ¿Para qué?
+    en: What for?
+- texto:
+    es: '"Como usuario, quiero buscar libros para encontrarlos"'
+    en: '"As a user, I want to search for books so that I can find them"'
+  grupo: qu
+  porque:
+    es: Ese usuario puede ser cualquiera.
+    en: That user may be anyone.
+- texto:
+    es: '"Como cocinera, quiero un desplegable con 30 opciones para apuntar alergias"'
+    en: '"As a cook, I want a drop-down with 30 options so that I can note allergies"'
+  grupo: so
+  porque:
+    es: El control ya está decidido.
+    en: The control is already decided.
+- texto:
+    es: '"Como lector ciego, quiero un botón azul de 40 píxeles arriba para oír el resumen"'
+    en: '"As a blind reader, I want a blue 40-pixel button at the top so that I can hear the summary"'
+  grupo: so
+  porque:
+    es: Dice el cómo, y el color no le sirve.
+    en: It says how, and the colour is no use to them.
+pistas:
+- es: 'Como, quiero, para: mira cuál está mal.'
+  en: 'As, I want, so that: look at which is wrong.'
+explicacion:
+  es: Una buena [[historia-de-usuario|historia]] deja sitio para pensar.
+  en: A good [[historia-de-usuario|story]] leaves room for thought.

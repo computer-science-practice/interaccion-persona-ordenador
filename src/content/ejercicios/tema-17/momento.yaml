@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- para-hoy-para-siempre
+enunciado:
+  es: Alguien no oye el vídeo. ¿Es permanente, temporal o del momento?
+  en: Someone cannot hear the video. Is it permanent, temporary or situational?
+grupos:
+- id: pe
+  nombre:
+    es: Permanente
+    en: Permanent
+- id: te
+  nombre:
+    es: Temporal
+    en: Temporary
+- id: mo
+  nombre:
+    es: Del momento
+    en: Situational
+elementos:
+- texto:
+    es: Se ha dejado los auriculares en casa y va en el tren
+    en: He left his headphones at home and is on the train
+  grupo: mo
+  porque:
+    es: Es cosa de hoy.
+    en: Just today.
+- texto:
+    es: Está en un bar lleno
+    en: She is in a crowded bar
+  grupo: mo
+  porque:
+    es: Depende del sitio.
+    en: It depends on the place.
+- texto:
+    es: La acaban de operar del oído
+    en: She has just had ear surgery
+  grupo: te
+  porque:
+    es: Unas semanas.
+    en: A few weeks.
+- texto:
+    es: Es sorda de nacimiento
+    en: She was born deaf
+  grupo: pe
+  porque:
+    es: Siempre.
+    en: Always.
+- texto:
+    es: Tiene otitis esta semana
+    en: He has an ear infection this week
+  grupo: te
+  porque:
+    es: Se pasará.
+    en: It will pass.
+pistas:
+- es: ¿Durará siempre, unas semanas o un rato?
+  en: Will it last forever, a few weeks or a while?
+explicacion:
+  es: Los subtítulos sirven a [[para-hoy-para-siempre|las tres]].
+  en: Subtitles serve [[para-hoy-para-siempre|all three]].

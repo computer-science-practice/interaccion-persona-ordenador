@@ -1,0 +1,65 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- persona
+- escenario
+- recorrido
+- historia-de-usuario
+enunciado:
+  es: ¿Qué herramienta conviene a cada duda?
+  en: Which tool suits each question?
+grupos:
+- id: pe
+  nombre:
+    es: Persona
+    en: Persona
+- id: es
+  nombre:
+    es: Escenario
+    en: Scenario
+- id: re
+  nombre:
+    es: Recorrido
+    en: Journey
+elementos:
+- texto:
+    es: ¿Dónde se pierde la gente entre la web, el correo y la tienda?
+    en: Where do people get lost between the website, the email and the shop?
+  grupo: re
+  porque:
+    es: Varios puntos de contacto.
+    en: Several touchpoints.
+- texto:
+    es: ¿Le importa más el precio o el tiempo?
+    en: Do they care more about price or time?
+  grupo: pe
+  porque:
+    es: Sus motivos.
+    en: Their motives.
+- texto:
+    es: ¿Qué necesita Rubén un lunes con Leo enfermo?
+    en: What does Rubén need on a Monday with Leo ill?
+  grupo: es
+  porque:
+    es: Una situación.
+    en: A situation.
+- texto:
+    es: ¿En qué momento se enfada más quien hace una reforma?
+    en: When does someone having building work done get angriest?
+  grupo: re
+  porque:
+    es: Lo que siente, fase a fase.
+    en: What they feel, phase by phase.
+- texto:
+    es: ¿Para quién estamos diseñando?
+    en: Whom are we designing for?
+  grupo: pe
+  porque:
+    es: Alguien con nombre.
+    en: Someone with a name.
+pistas:
+- es: ¿Quién, en qué momento o todo el camino?
+  en: Who, at what moment or the whole way?
+explicacion:
+  es: 'Van juntas: la [[persona|persona]] vive el [[escenario|escenario]] y recorre el camino.'
+  en: 'They go together: the [[persona|persona]] lives the [[escenario|scenario]] and travels the way.'

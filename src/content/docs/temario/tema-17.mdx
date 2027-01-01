@@ -1,0 +1,177 @@
+---
+title: 'Tema 17. Personas, escenarios y recorridos'
+description: 'Convertir lo investigado en algo que todo el equipo pueda usar: personas inventadas con datos de verdad, historias de uso y el recorrido completo, con sus buenos y malos momentos.'
+sidebar:
+  label: '17. Personas, escenarios y recorridos'
+  order: 17
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Tras veinte entrevistas hay cuarenta páginas de notas que nadie va a leer. En la reunión, alguien dice "el usuario querrá un calendario". ¿Qué usuario? Cada persona de la sala imagina a una distinta, que se parece mucho a ella misma. Hace falta ponerle cara.
+
+## ¿Para quién?
+
+<Explica concepto="perfil-de-usuario">
+
+
+Un **perfil de usuario** describe a un **grupo** con datos: edades, experiencia, aparatos, cada cuánto lo usa. "Personas de más de 65 años, con una o dos citas al año, la mitad con móvil". Es exacto y no emociona a nadie.
+
+
+</Explica>
+
+<Explica concepto="persona">
+
+
+Una **persona** es un personaje inventado que **representa a un grupo de gente real**. Tiene nombre, situación y motivos, sacados de la investigación. La idea es de Alan Cooper.
+
+> **Amparo, 78 años.** Dos citas al año. Vive sola; su hija la llama cada tarde.
+> **Quiere**: no depender de nadie para pedir cita.
+> **Le cuesta**: las letras pequeñas y saber si "ya está hecho".
+> **Hace**: lo apunta todo en un papel de la nevera.
+> **Dice**: "Si me equivoco, ¿a quién se lo digo?"
+
+En las reuniones ya no se discute qué quiere "el usuario", sino si **Amparo** sabría hacerlo.
+
+
+</Explica>
+
+<Explica concepto="que-lleva-una-persona">
+
+
+En la ficha va **lo que ayuda a decidir**: qué quiere conseguir, qué le cuesta, qué hace ahora, dónde y con qué lo usa, una frase suya. Sobra lo que no cambia ningún diseño: el signo del zodiaco, la marca de coche, el nombre del perro.
+
+Prueba rápida: si cambias ese dato y el diseño se queda igual, **quítalo**.
+
+
+</Explica>
+
+<Explica concepto="de-donde-sale">
+
+
+Una persona sale de **datos**: se miran las entrevistas y se junta a quienes **se comportan igual**, aunque tengan distinta edad. Si se inventa en una reunión, es una **suposición con nombre**. Puede servir para empezar ("persona provisional"), siempre que se diga y se compruebe después.
+
+
+</Explica>
+
+<Explica concepto="persona-y-estereotipo">
+
+
+Un **estereotipo** es una idea hecha: "mayor, así que no sabe usar el móvil". Una persona bien hecha sorprende un poco, porque la gente de verdad sorprende. Se evita agrupando por **lo que hacen y quieren**, no por edad, sexo u origen.
+
+
+</Explica>
+
+<Explica concepto="para-quien-primero">
+
+
+Con tres a cinco personas basta. Una es la **principal**: la que, si queda contenta, no deja mal a las demás. Si dos necesitan cosas opuestas, como Amparo y Nieves, hacen falta **dos pantallas**, no un término medio.
+
+También conviene escribir para quién **no** es el producto.
+
+
+</Explica>
+
+<Explica concepto="para-hoy-para-siempre">
+
+
+Una dificultad puede ser **permanente**, **temporal** o **del momento**:
+
+| | Con una sola mano |
+|---|---|
+| Permanente | Le falta un brazo |
+| Temporal | Lo tiene escayolado |
+| Del momento | Rubén, con Leo en brazos |
+
+Diseñar para la primera ayuda a las tres. Así se ve cuánta gente hay detrás de un caso "raro".
+
+
+</Explica>
+
+## ¿En qué situación?
+
+<Explica concepto="escenario">
+
+
+Un **escenario** es una historia corta: una persona, en una situación, **intenta conseguir algo**. Cuenta qué pasa y qué siente, y **no describe la pantalla**.
+
+> Son las ocho y cuarto. Rubén lleva a Leo al colegio cuando nota que tiene fiebre. Lo coge en brazos. Necesita que lo vean hoy, antes de las once, que entra a trabajar. Hay poca cobertura y no recuerda su número de paciente.
+
+De aquí salen requisitos: pocos toques, huecos de hoy lo primero, entrar sin el número, aguantar sin conexión. Ninguno dice todavía **cómo**.
+
+
+</Explica>
+
+<Explica concepto="historia-de-usuario">
+
+
+Una **historia de usuario** resume una necesidad en una línea que los equipos ágiles usan para repartir trabajo:
+
+"**Como** madre que trabaja, **quiero** ver primero los huecos de la tarde **para** no faltar al trabajo."
+
+La parte que se olvida es el **para**, que es la que permite encontrar otra solución mejor.
+
+
+</Explica>
+
+<Explica concepto="guion-grafico">
+
+
+Un **guion gráfico** ("storyboard") cuenta el escenario en viñetas, como un cómic. Se ve lo que el texto calla: el sitio, las manos, quién más está. No hace falta dibujar bien.
+
+
+</Explica>
+
+## El recorrido entero
+
+<Explica concepto="recorrido">
+
+
+Un **mapa de recorrido** ("journey map") pone en una línea **todo** lo que vive una persona para conseguir algo, también lo que pasa **fuera** de la pantalla. En cada fase: qué **hace**, qué **piensa** y cómo **se siente**.
+
+<Diagrama nombre="tema-17/viaje" />
+
+La línea sube y baja. Los **puntos bajos** dicen dónde trabajar primero.
+
+
+</Explica>
+
+<Explica concepto="puntos-de-contacto">
+
+
+Un **punto de contacto** es cada momento en que la persona se encuentra con el servicio: la web, el teléfono, el cartel, la carta, quien atiende. El recorrido enseña los **huecos entre uno y otro**: la web dice una cosa y el cartel, otra. Cada departamento cuida lo suyo y nadie mira el hueco.
+
+
+</Explica>
+
+<Explica concepto="recorrido-actual-o-futuro">
+
+
+Un recorrido puede contar **cómo es ahora**, con datos, o **cómo debería ser**. Se hacen los dos, en ese orden, y se dice cuál es cuál. El segundo es una propuesta: hay que probarla.
+
+Uno por persona y objetivo. El de Nieves, con 200 citas al día, no se parece en nada.
+
+
+</Explica>
+
+<Explica concepto="que-hacer-con-todo">
+
+
+Estas herramientas sirven si **se usan para decidir**:
+
+- Para diseñar: "¿Podría Rubén con una mano?"
+- Para elegir: si no ayuda a ninguna persona, no se hace.
+- Para probar: se buscan personas parecidas para las pruebas del tema 24.
+
+Una ficha bonita colgada en la pared que nadie nombra es decoración. Y caducan: se revisan cuando llegan datos nuevos.
+
+
+</Explica>
+
+## Para practicar
+
+- Escribe el escenario de la última vez que algo te salió mal en una máquina o una web.
+- Dibuja tu recorrido para renovar un carné, desde que te acuerdas hasta que lo tienes. ¿Dónde está el punto más bajo?
+
+En la página de plantillas hay una para hacer la ficha de una persona y su recorrido.

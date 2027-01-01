@@ -39,3 +39,4 @@ Exams include two of them, at the end, and they do not count either.
 
 15. [User-centred design](tema-15/) · [exam](tema-15/examen/)
 16. [Research: interviews, surveys and observation](tema-16/) · [exam](tema-16/examen/)
+17. [Personas, scenarios and journeys](tema-17/) · [exam](tema-17/examen/)

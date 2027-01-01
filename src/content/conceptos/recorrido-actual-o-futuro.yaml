@@ -1,0 +1,6 @@
+nombre: { es: "Recorrido actual o futuro", en: "Current or future journey" }
+tipo: regla
+definicion:
+  es: "El actual cuenta cómo es, con datos; el futuro es una propuesta que hay que probar."
+  en: "The current one tells how it is, with data; the future one is a proposal to be tested."
+relacionados: [recorrido]

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- que-hacer-con-todo
+enunciado:
+  es: En una reunión se propone añadir un juego a la aplicación de una farmacia. ¿Qué uso de las personas
+    ayuda a decidir?
+  en: At a meeting someone suggests adding a game to a chemist's app. Which use of personas helps to decide?
+opciones:
+- texto:
+    es: '"¿A cuál de las tres le resuelve algo?"'
+    en: '"Which of the three does it solve something for?"'
+  correcta: true
+  porque:
+    es: Si a ninguna, no se hace.
+    en: If none, it is not done.
+- texto:
+    es: '"A mí me gustaría"'
+    en: '"I would like it"'
+  porque:
+    es: No eres ninguna de las tres.
+    en: You are none of the three.
+- texto:
+    es: '"Las personas no opinan de eso"'
+    en: '"Personas have no say in that"'
+  porque:
+    es: Para eso se hicieron.
+    en: That is what they were made for.
+- texto:
+    es: '"Añadamos una cuarta persona a la que le gusten mucho los juegos"'
+    en: '"Let''s add a fourth persona who loves games"'
+  porque:
+    es: Es inventar a alguien para tener razón.
+    en: That is inventing someone to be right.
+pistas:
+- es: Usa las fichas, no las cambies.
+  en: Use the cards, do not change them.
+explicacion:
+  es: Las personas [[que-hacer-con-todo|quitan]] tantas cosas como ponen.
+  en: Personas [[que-hacer-con-todo|remove]] as much as they add.

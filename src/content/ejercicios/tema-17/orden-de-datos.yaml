@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- agrupar-lo-oido
+- persona
+- escenario
+enunciado:
+  es: Ordena el camino de las entrevistas al diseño.
+  en: Put the path from interviews to design in order.
+pasos:
+- es: Juntar las notas de todas las entrevistas
+  en: Gather the notes from all the interviews
+- es: Ver quiénes se comportan igual
+  en: See who behaves alike
+- es: Escribir una persona por cada grupo
+  en: Write one persona for each group
+- es: Contar en qué situaciones se encuentran
+  en: Tell what situations they are in
+- es: Sacar qué tiene que cumplir el diseño
+  en: Draw out what the design must meet
+pistas:
+- es: Grupo, persona, escenario, requisito.
+  en: Group, persona, scenario, requirement.
+explicacion:
+  es: Cada paso resume el [[de-donde-sale|anterior]] y se puede volver a comprobar.
+  en: Each step sums up the [[de-donde-sale|previous one]] and can be checked again.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- que-lleva-una-persona
+enunciado:
+  es: Ficha de una persona para una aplicación de recetas. ¿Qué dato sobra?
+  en: A persona card for a recipe app. Which detail is unnecessary?
+opciones:
+- texto:
+    es: '"Lee la receta con las manos llenas de harina"'
+    en: '"Reads the recipe with floury hands"'
+  porque:
+    es: Cambia cómo se pasa de paso.
+    en: It changes how you move to the next step.
+- texto:
+    es: '"Cocina para cuatro"'
+    en: '"Cooks for four"'
+  porque:
+    es: Cambia las cantidades.
+    en: It changes the quantities.
+- texto:
+    es: '"Es Leo, con ascendente Virgo"'
+    en: '"He is a Leo, with Virgo rising"'
+  correcta: true
+  porque:
+    es: No cambia nada del diseño.
+    en: It changes nothing in the design.
+- texto:
+    es: '"Es alérgico a los frutos secos"'
+    en: '"Is allergic to nuts"'
+  porque:
+    es: Hace falta un filtro.
+    en: A filter is needed.
+pistas:
+- es: Cambia el dato y mira si cambia la pantalla.
+  en: Change the detail and see whether the screen changes.
+explicacion:
+  es: En la ficha, [[que-lleva-una-persona|solo lo que decide]].
+  en: On the card, [[que-lleva-una-persona|only what decides]].

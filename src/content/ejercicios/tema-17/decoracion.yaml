@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- que-hacer-con-todo
+enunciado:
+  es: Las fichas de personas están enmarcadas en el pasillo y nadie las nombra. ¿Qué son?
+  en: The persona cards are framed in the corridor and nobody mentions them. What are they?
+opciones:
+- texto:
+    es: Un requisito de la norma ISO
+    en: An ISO standard requirement
+  porque:
+    es: No lo es.
+    en: It is not.
+- texto:
+    es: Una buena práctica
+    en: Good practice
+  porque:
+    es: Solo si se usan.
+    en: Only if they are used.
+- texto:
+    es: Una prueba de que se ha investigado muy bien a los usuarios
+    en: Proof that users were very well researched
+  porque:
+    es: No lo prueba.
+    en: It does not prove it.
+- texto:
+    es: Decoración
+    en: Decoration
+  correcta: true
+  porque:
+    es: No se usan para decidir.
+    en: They are not used to decide.
+pistas:
+- es: ¿Ha cambiado alguna decisión por ellas?
+  en: Has any decision changed because of them?
+explicacion:
+  es: Sirven en las [[que-hacer-con-todo|reuniones]], no en el pasillo.
+  en: They are useful in [[que-hacer-con-todo|meetings]], not in the corridor.
