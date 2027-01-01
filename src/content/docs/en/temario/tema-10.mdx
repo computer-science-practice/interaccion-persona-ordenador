@@ -1,0 +1,192 @@
+---
+title: 'Topic 10. Colour, type and icons'
+description: 'Choosing few colours that can be told apart and mean something, type that reads without effort and icons that are understood.'
+sidebar:
+  label: '10. Colour, type and icons'
+  order: 10
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+In the appointments app, days with free slots were green and full ones were red. It seemed perfectly clear, until a neighbour rang: "Which ones are free? They all look the same to me". He cannot tell red from green, like one man in twelve. Colour helps a lot, but it can never go alone.
+
+## Colour
+
+<Explica concepto="matiz-saturacion-luminosidad">
+
+
+A colour is described by three things:
+
+- **Hue**: which one it is (red, blue, green).
+- **Saturation**: how vivid it is. With saturation 0 it is a grey.
+- **Lightness**: how light or dark it is.
+
+For two things to be told apart, **lightness** counts most. A red and a green that are equally light are confused in a black-and-white photo.
+
+On the web, a colour is often written with six digits, `#RRGGBB`: how much red, how much green and how much blue, from `00` to `FF`. `#000000` is black and `#FFFFFF`, white.
+
+
+</Explica>
+
+<Explica concepto="paleta">
+
+
+The **palette** is the set of colours an interface uses. One that works usually has:
+
+- **Neutrals** for almost everything: backgrounds, text, borders.
+- **One main colour**, for what can be pressed and what matters.
+- **State colours**: error, warning, all well.
+
+With few colours, each can mean something. A colour that is everywhere says nothing. A cautious way to start: design in greys and add colour at the end.
+
+
+</Explica>
+
+<Explica concepto="contraste">
+
+
+The **contrast** between two colours measures the difference in lightness. It is given as a ratio, from **1:1** (identical) to **21:1** (black on white).
+
+Accessibility standards ask for at least:
+
+| What | Minimum |
+|---|---|
+| Normal text | 4.5:1 |
+| Large text (from 24 px, or 18.66 px in bold) | 3:1 |
+| Icons and borders needed to understand | 3:1 |
+
+<Diagrama nombre="tema-10/contraste" />
+
+On white, the grey `#767676` just makes it: 4.54:1. `#999999` does not: 2.85:1. It is worked out with a program, not by eye.
+
+
+</Explica>
+
+<Explica concepto="color-nunca-solo">
+
+
+**Never by colour alone.** If a colour says something, there has to be **another sign** saying the same: a word, an icon, a shape or an underline.
+
+It is needed by those who cannot tell colours apart, those who use a screen reader and anyone with the sun on their screen or a black-and-white copy.
+
+The most common **colour vision deficiency** confuses reds and greens. In northern European populations about 1 in 12 men and 1 in 200 women have it.
+
+
+</Explica>
+
+<Explica concepto="significado-del-color">
+
+
+The meaning of a colour is **learnt** and depends on culture and context. Red warns of an error, but it is also a bank's brand or good luck in China.
+
+Within a product, each state colour is used **only for that**. If errors are red, the buy button cannot be.
+
+
+</Explica>
+
+<Explica concepto="modo-oscuro">
+
+
+In **dark mode** the background is dark and the text is light. It is not turning the colours round:
+
+- A very dark grey is less tiring than pure black with pure white.
+- Vivid colours are softened, because on black they "vibrate".
+- **All** contrasts have to be measured again.
+
+Some people prefer it and some read worse with it. It is offered, not imposed.
+
+
+</Explica>
+
+## Type
+
+<Explica concepto="letra-que-se-distingue">
+
+
+Two different qualities:
+
+- Each letter **can be told apart** (*legibility*): it depends on shape and size. Are `I`, `l` and `1` confused? And `O` and `0`?
+- The whole text **reads well** (*readability*): it depends on the lines, the spaces and also the words.
+
+Type that is very easy to tell apart can be in a text that is impossible to read.
+
+
+</Explica>
+
+<Explica concepto="medidas-del-texto">
+
+
+Values to start with, to be tested afterwards:
+
+| What | Value |
+|---|---|
+| Size of body text | 16 px or more |
+| Line length | 50 to 75 characters |
+| Distance between lines | 1.5 times the size |
+| Typefaces | One or two |
+
+If the line is very long, the eye gets lost coming back. If it is very short, it jumps too much.
+
+**Example.** A letter at 16 px is on average about 8 px wide. A line of 65 characters is about 65 × 8 = 520 px. On a 1400 px screen, a lot of space has to be left at the sides, and that is fine.
+
+
+</Explica>
+
+<Explica concepto="mayusculas-y-cursiva">
+
+
+**Capitals** in a long text are harder to read: every word is shaped like a rectangle. They also look like shouting. They are fine for a short label.
+
+**Italics** and **underlining** are also tiring in long texts. And on a screen, an underline means "link". To make something stand out, use **bold**, and little of it.
+
+
+</Explica>
+
+## Icons
+
+<Explica concepto="tipos-de-icono">
+
+
+By how they recall what they mean:
+
+| Type | How | Example |
+|---|---|---|
+| **Resemblance** | It draws the thing itself | A printer for printing |
+| **Association** | It draws something related | Scissors for cutting |
+| **Arbitrary** | No resemblance: it has to be learnt | The Bluetooth symbol |
+
+Things are easy to draw. Abstract ideas ("sync", "export") are hardly ever understood from a picture.
+
+
+</Explica>
+
+<Explica concepto="icono-con-texto">
+
+
+The safest rule: **an icon with its text**. The icon helps you **find** it the second time; the text helps you **understand** it the first.
+
+Very few work without text: the magnifying glass, the cross, the house. And even those need a **name in the code** for people who cannot see them.
+
+
+</Explica>
+
+<Explica concepto="iconos-que-funcionan">
+
+
+Also:
+
+- **The same style**: same thickness and same size.
+- **Simple**: they must be recognisable at 24 px.
+- **Different from each other**: two icons that are almost the same cause [[deslices|slips]].
+- **One per meaning** throughout the product.
+
+To know whether one is understood, show it without text and ask "what will happen if you touch it?", not "do you like it?".
+
+
+</Explica>
+
+## Practice
+
+- Take a screenshot and turn it black and white. Does everything still make sense?
+- Count the characters in a line on three websites. Which is easiest to read?

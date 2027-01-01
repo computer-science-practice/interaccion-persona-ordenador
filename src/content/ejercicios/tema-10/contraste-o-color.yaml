@@ -1,0 +1,63 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- contraste
+- color-nunca-solo
+enunciado:
+  es: ¿Qué regla incumple cada caso?
+  en: Which rule does each case break?
+grupos:
+- id: co
+  nombre:
+    es: Contraste mínimo
+    en: Minimum contrast
+- id: so
+  nombre:
+    es: Nunca solo con color
+    en: Never by colour alone
+- id: am
+  nombre:
+    es: Las dos
+    en: Both
+elementos:
+- texto:
+    es: Un botón con "Enviar" en blanco sobre amarillo
+    en: A button with "Send" in white on yellow
+  grupo: co
+  porque:
+    es: Casi no se lee.
+    en: It is hardly readable.
+- texto:
+    es: Campos obligatorios en azul oscuro, los demás en negro
+    en: Required fields in dark blue, the rest in black
+  grupo: so
+  porque:
+    es: Se leen, pero solo el color los separa.
+    en: They are readable, but only colour separates them.
+- texto:
+    es: En una gráfica, dos líneas del mismo grosor, verde oscuro y rojo oscuro
+    en: On a chart, two lines of the same thickness, dark green and dark red
+  grupo: so
+  porque:
+    es: Se ven bien sobre blanco, pero se confunden entre sí.
+    en: They show well on white, but are confused with each other.
+- texto:
+    es: Los nombres de quien falta, en amarillo claro sobre blanco, y los demás en negro
+    en: The names of those absent in pale yellow on white, the rest in black
+  grupo: am
+  porque:
+    es: Ni se leen ni hay otra señal.
+    en: They cannot be read and there is no other sign.
+- texto:
+    es: '"Opcional", en gris muy claro'
+    en: '"Optional", in very light grey'
+  grupo: co
+  porque:
+    es: Lo dice con una palabra, pero no se lee.
+    en: It says so in a word, but cannot be read.
+pistas:
+- es: 'Primero: ¿se lee? Después: ¿algo más dice lo mismo?'
+  en: 'First: can it be read? Then: does anything else say the same?'
+explicacion:
+  es: 'Son dos reglas distintas: [[contraste|leer]] y [[color-nunca-solo|entender]].'
+  en: 'They are two different rules: [[contraste|reading]] and [[color-nunca-solo|understanding]].'

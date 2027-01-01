@@ -1,0 +1,6 @@
+nombre: { es: "Matiz, saturación y luminosidad", en: "Hue, saturation and lightness" }
+tipo: definicion
+definicion:
+  es: "Qué color es, lo vivo que es y lo claro u oscuro que es."
+  en: "Which colour it is, how vivid it is and how light or dark it is."
+relacionados: [contraste]

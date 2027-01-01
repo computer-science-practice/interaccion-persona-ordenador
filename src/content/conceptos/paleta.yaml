@@ -1,0 +1,6 @@
+nombre: { es: "Paleta", en: "Palette" }
+tipo: definicion
+definicion:
+  es: "Los colores que usa una interfaz: neutros, uno principal y los de estado."
+  en: "The colours an interface uses: neutrals, one main colour and state colours."
+relacionados: [significado-del-color, sistema-de-diseno]

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contraste
+- figura-y-fondo
+enunciado:
+  es: Un título blanco sobre una foto mide 9:1 en la esquina de arriba y 1,8:1 donde pasa una nube. ¿Qué
+    dato vale?
+  en: A white heading on a photo measures 9:1 in the top corner and 1.8:1 where a cloud passes. Which
+    figure counts?
+opciones:
+- texto:
+    es: La media de los dos
+    en: The average of the two
+  porque:
+    es: No se lee "de media".
+    en: Nobody reads "on average".
+- texto:
+    es: 'El peor: ahí no se lee'
+    en: 'The worst: it cannot be read there'
+  correcta: true
+  porque:
+    es: Basta un trozo ilegible.
+    en: One unreadable part is enough.
+- texto:
+    es: El mejor, porque es el que ve más gente
+    en: The best, because more people see it
+  porque:
+    es: El trozo malo sigue ahí.
+    en: The bad part is still there.
+- texto:
+    es: 'Ninguno: en las fotos no se aplica'
+    en: 'Neither: it does not apply to photos'
+  porque:
+    es: Es texto.
+    en: It is text.
+pistas:
+- es: ¿Se puede leer la palabra entera?
+  en: Can the whole word be read?
+explicacion:
+  es: Una banda oscura detrás da un [[contraste|contraste]] igual en todo el título.
+  en: A dark band behind gives the heading the same [[contraste|contrast]] throughout.

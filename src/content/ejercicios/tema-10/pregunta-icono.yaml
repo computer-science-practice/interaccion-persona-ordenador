@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- iconos-que-funcionan
+enunciado:
+  es: Para saber si un icono se entiende, ¿qué se pregunta?
+  en: To find out whether an icon is understood, what do you ask?
+opciones:
+- texto:
+    es: '"¿Te gusta este icono o prefieres el otro?"'
+    en: '"Do you like this icon or do you prefer the other?"'
+  porque:
+    es: Mide el gusto.
+    en: It measures taste.
+- texto:
+    es: '"¿De qué color lo pondrías?"'
+    en: '"What colour would you make it?"'
+  porque:
+    es: Mide otra cosa.
+    en: It measures something else.
+- texto:
+    es: '"¿Verdad que se entiende que es para compartir?"'
+    en: '"You can see it is for sharing, can''t you?"'
+  porque:
+    es: Da la respuesta.
+    en: It gives the answer away.
+- texto:
+    es: '"¿Qué crees que pasará si lo tocas?"'
+    en: '"What do you think will happen if you touch it?"'
+  correcta: true
+  porque:
+    es: Mide si se entiende.
+    en: It measures understanding.
+pistas:
+- es: No des la respuesta dentro de la pregunta.
+  en: Do not put the answer in the question.
+explicacion:
+  es: Se enseña [[iconos-que-funcionan|sin texto]] y se deja hablar.
+  en: Show it [[iconos-que-funcionan|without text]] and let people talk.

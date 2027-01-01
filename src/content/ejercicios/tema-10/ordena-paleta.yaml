@@ -1,0 +1,23 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- paleta
+enunciado:
+  es: Ordena una forma prudente de elegir los colores de una aplicación.
+  en: Put a cautious way of choosing an app's colours in order.
+pasos:
+- es: Diseñar la pantalla en grises y ver si se entiende
+  en: Design the screen in greys and see if it makes sense
+- es: Elegir un color principal para lo que se pulsa
+  en: Choose a main colour for what can be pressed
+- es: Añadir los colores de estado, distintos del principal
+  en: Add the state colours, different from the main one
+- es: Medir todos los contrastes y comprobarlo en blanco y negro
+  en: Measure all the contrasts and check it in black and white
+pistas:
+- es: Primero sin color y al final se comprueba.
+  en: First without colour, and check at the end.
+explicacion:
+  es: Si funciona en grises, el color ayuda en vez de sostenerlo todo. Así nace una buena [[paleta|paleta]].
+  en: If it works in greys, colour helps instead of holding everything up. That is how a good [[paleta|palette]]
+    starts.

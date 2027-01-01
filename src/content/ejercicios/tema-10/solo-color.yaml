@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- color-nunca-solo
+enunciado:
+  es: ¿Qué diseño NO depende solo del color?
+  en: Which design does NOT depend on colour alone?
+opciones:
+- texto:
+    es: Los campos con error, con el borde rojo
+    en: Fields with errors, with a red border
+  porque:
+    es: Solo el color.
+    en: Colour only.
+- texto:
+    es: Los días llenos, en rojo, y los libres, en verde
+    en: Full days in red and free ones in green
+  porque:
+    es: Solo el color.
+    en: Colour only.
+- texto:
+    es: Los días llenos, en rojo y tachados
+    en: Full days, in red and crossed out
+  correcta: true
+  porque:
+    es: La raya dice lo mismo que el color.
+    en: The line says the same as the colour.
+- texto:
+    es: '"Los obligatorios están en azul"'
+    en: '"Required ones are in blue"'
+  porque:
+    es: Solo el color.
+    en: Colour only.
+pistas:
+- es: Imagínalo en blanco y negro.
+  en: Imagine it in black and white.
+explicacion:
+  es: Siempre [[color-nunca-solo|otra señal]] además del color.
+  en: Always [[color-nunca-solo|another sign]] besides colour.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- medidas-del-texto
+enunciado:
+  es: ¿Qué largo de línea es cómodo para leer un artículo?
+  en: What line length is comfortable for reading an article?
+opciones:
+- texto:
+    es: Unas 65 letras
+    en: About 65 characters
+  correcta: true
+  porque:
+    es: Entre 50 y 75.
+    en: Between 50 and 75.
+- texto:
+    es: Unas 15 letras
+    en: About 15 characters
+  porque:
+    es: El ojo salta sin parar.
+    en: The eye keeps jumping.
+- texto:
+    es: El ancho de la pantalla, sea el que sea
+    en: The width of the screen, whatever it is
+  porque:
+    es: En una grande es demasiado.
+    en: On a large one it is too much.
+- texto:
+    es: Unas 150 letras
+    en: About 150 characters
+  porque:
+    es: Cuesta encontrar la línea siguiente.
+    en: It is hard to find the next line.
+pistas:
+- es: Ni una columna de periódico ni un cartel.
+  en: Neither a newspaper column nor a poster.
+explicacion:
+  es: Es una de las [[medidas-del-texto|medidas]] para empezar.
+  en: It is one of the [[medidas-del-texto|measures]] to start with.

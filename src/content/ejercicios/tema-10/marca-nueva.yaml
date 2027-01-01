@@ -1,0 +1,68 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- significado-del-color
+- contraste
+- paleta
+enunciado:
+  es: Una cooperativa de taxis quiere que su aplicación sea entera amarilla y negra, "como los coches".
+    Di qué parte aceptas, qué problemas ves y qué harías con los errores, los botones y el modo oscuro.
+  en: A taxi cooperative wants its app to be entirely yellow and black, "like the cars". Say which part
+    you accept, what problems you see and what you would do about errors, buttons and dark mode.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 110
+  max: 240
+criterios:
+- es: Aprovecha algo de la idea
+  en: Uses something from the idea
+- es: Habla del contraste en las dos direcciones
+  en: Talks about contrast both ways round
+- es: Resuelve los estados sin romper la marca
+  en: Solves the states without breaking the brand
+- es: Trata el modo oscuro
+  en: Deals with dark mode
+- es: Razona con personas que usan la aplicación en la calle
+  en: Reasons with people using the app in the street
+ejemplo:
+  es: 'La idea es buena: el amarillo se reconoce de lejos, y negro sobre amarillo da un contraste enorme,
+    perfecto para leer al sol. La usaría donde importa: el botón "Pedir taxi", con fondo amarillo y letra
+    negra, y el coche en el mapa.
+
+    El problema es el amarillo sobre blanco, que casi no se ve: ni textos ni iconos amarillos. Y si todo
+    es amarillo, el botón deja de destacar. Por eso el resto sería blanco y gris, y el amarillo, solo
+    para lo que se pulsa.
+
+    Los errores no pueden ser amarillos, porque ya quiere decir "pulsa aquí". Usaría un rojo oscuro con
+    un icono y una frase: "No hay coches cerca. Lo intentamos otra vez en 1 minuto". El amarillo suele
+    significar "aviso", así que los avisos los pondría en un recuadro gris con su texto, para no mezclar.
+
+    En el modo oscuro la marca gana: amarillo sobre casi negro se lee muy bien de noche, que es cuando
+    más taxis se piden. Solo lo bajaría un poco de viveza. Los grises sí habría que medirlos otra vez.
+
+    Así la aplicación parece un taxi en cuanto se abre, pero quien busca coche a las tres de la mañana
+    encuentra el botón sin pensar.'
+  en: 'The idea is good: yellow is recognised from afar, and black on yellow gives huge contrast, perfect
+    for reading in the sun. I would use it where it matters: the "Call a taxi" button, with a yellow background
+    and black type, and the car on the map.
+
+    The problem is yellow on white, which is hardly visible: no yellow text or icons. And if everything
+    is yellow, the button stops standing out. So the rest would be white and grey, with yellow only for
+    what can be pressed.
+
+    Errors cannot be yellow, because it already means "press here". I would use a dark red with an icon
+    and a sentence: "No cars nearby. We will try again in 1 minute". Yellow usually means "warning", so
+    I would put warnings in a grey box with their text, to avoid mixing.
+
+    In dark mode the brand wins: yellow on almost black reads very well at night, which is when most taxis
+    are called. I would only tone it down slightly. The greys would have to be measured again.
+
+    That way the app looks like a taxi as soon as it opens, but someone looking for a car at three in
+    the morning finds the button without thinking.'
+pistas:
+- es: ¿Qué significa el amarillo fuera de los taxis?
+  en: What does yellow mean outside taxis?
+explicacion:
+  es: Conserva la marca donde funciona y le quita los trabajos que no puede hacer.
+  en: It keeps the brand where it works and takes away the jobs it cannot do.

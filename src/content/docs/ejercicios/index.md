@@ -29,3 +29,4 @@ En los exámenes salen dos, al final, y tampoco cuentan.
 
 8. [Principios de un buen diseño](tema-8/) · [examen](tema-8/examen/)
 9. [Organizar la pantalla](tema-9/) · [examen](tema-9/examen/)
+10. [Color, letra e iconos](tema-10/) · [examen](tema-10/examen/)

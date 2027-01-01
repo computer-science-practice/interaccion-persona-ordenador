@@ -1,0 +1,6 @@
+nombre: { es: "Medidas del texto", en: "Text measures" }
+tipo: regla
+definicion:
+  es: "16 px o más, de 50 a 75 letras por línea, 1,5 entre líneas y uno o dos tipos de letra."
+  en: "16 px or more, 50 to 75 characters per line, 1.5 between lines and one or two typefaces."
+relacionados: [letra-que-se-distingue]

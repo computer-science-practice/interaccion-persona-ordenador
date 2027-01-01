@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- medidas-del-texto
+enunciado:
+  es: Un texto ocupa 480 px de ancho y cada letra mide, de media, 8 px. ¿Cuántas letras caben por línea?
+    Escribe solo el número.
+  en: A text is 480 px wide and each character is, on average, 8 px. How many characters fit per line?
+    Write only the number.
+respuestas:
+  es:
+  - '60'
+  en:
+  - '60'
+pistas:
+- es: Divide.
+  en: Divide.
+explicacion:
+  es: 480 / 8 = 60, dentro de las 50 a 75 de las [[medidas-del-texto|medidas]].
+  en: 480 / 8 = 60, within the 50 to 75 of the [[medidas-del-texto|measures]].

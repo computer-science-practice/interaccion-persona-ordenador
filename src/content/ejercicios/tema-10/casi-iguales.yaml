@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- iconos-que-funcionan
+enunciado:
+  es: Una aplicación usa una nube con flecha arriba para subir y una nube con flecha abajo para bajar,
+    juntas y a 16 px. ¿Qué problema tendrá?
+  en: An app uses a cloud with an up arrow for uploading and a cloud with a down arrow for downloading,
+    side by side and at 16 px. What problem will it have?
+opciones:
+- texto:
+    es: Una nube es un icono arbitrario, así que nadie la conoce
+    en: A cloud is an arbitrary icon, so nobody knows it
+  porque:
+    es: Se conoce bastante.
+    en: It is fairly well known.
+- texto:
+    es: Los iconos no pueden llevar flechas
+    en: Icons cannot contain arrows
+  porque:
+    es: Sí pueden.
+    en: They can.
+- texto:
+    es: No son del mismo estilo
+    en: They are not in the same style
+  porque:
+    es: Lo son.
+    en: They are.
+- texto:
+    es: 'Se confundirán: son casi iguales'
+    en: 'They will be confused: they are almost the same'
+  correcta: true
+  porque:
+    es: A 16 px la flecha apenas se ve.
+    en: At 16 px the arrow is hardly visible.
+pistas:
+- es: Entorna los ojos.
+  en: Squint.
+explicacion:
+  es: Los iconos tienen que ser [[iconos-que-funcionan|distintos entre sí]] y verse a su tamaño real.
+  en: Icons must be [[iconos-que-funcionan|different from each other]] and work at their real size.

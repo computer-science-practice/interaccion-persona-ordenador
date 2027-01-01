@@ -1,0 +1,6 @@
+nombre: { es: "Mayúsculas, cursiva y subrayado", en: "Capitals, italics and underlining" }
+tipo: regla
+definicion:
+  es: "Se usan poco: cansan en textos largos, y el subrayado quiere decir \"enlace\". Para destacar, negrita."
+  en: "Use them sparingly: they tire in long texts, and an underline means \"link\". To stand out, bold."
+relacionados: [medidas-del-texto, significantes]

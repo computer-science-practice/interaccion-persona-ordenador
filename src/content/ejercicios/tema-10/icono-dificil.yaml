@@ -1,0 +1,30 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- tipos-de-icono
+enunciado:
+  es: Intenta describir un icono para "recordar más tarde". ¿Se entendería sin texto?
+  en: Try to describe an icon for "remind me later". Would it be understood without text?
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 60
+criterios:
+- es: Describe el dibujo
+  en: Describes the picture
+- es: Dice con qué se podría confundir
+  en: Says what it could be confused with
+- es: Decide si necesita texto
+  en: Decides whether it needs text
+ejemplo:
+  es: 'Dibujaría una campana con un reloj pequeño en la esquina. Se confundiría con "alarma" o con "avisos",
+    que ya usan la campana. Lo dejaría con su texto: "Recuérdamelo luego".'
+  en: 'I would draw a bell with a small clock in the corner. It would be confused with "alarm" or "notices",
+    which already use the bell. I would keep it with its text: "Remind me later".'
+pistas:
+- es: ¿Qué otras cosas se dibujan igual?
+  en: What other things are drawn the same way?
+explicacion:
+  es: Lo abstracto casi siempre pide palabras.
+  en: Abstract ideas almost always need words.

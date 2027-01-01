@@ -1,0 +1,82 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- contraste
+- color-nunca-solo
+- icono-con-texto
+enunciado:
+  es: Esta lista enseña qué autobuses van con retraso. Los retrasados están en rojo. Señala los tres elementos
+    con un fallo.
+  en: This list shows which buses are late. Late ones are in red. Mark the three elements with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Autobuses|Buses
+  atras: true
+  contraste: true
+  fallos: true
+  partes:
+  - tipo: texto
+    id: l3
+    texto: Línea 3, 12:10|Line 3, 12:10
+    color: '#b3261e'
+  - tipo: texto
+    id: l8
+    texto: Línea 8, 12:14 (a su hora)|Line 8, 12:14 (on time)
+    color: '#222222'
+  - tipo: texto
+    id: act
+    texto: Actualizado a las 12:06|Updated at 12:06
+    color: '#999999'
+  - tipo: icono
+    id: ic
+    icono: reloj
+    color: '#222222'
+  - tipo: boton
+    id: av
+    texto: Avisarme|Notify me
+    ancho: 268.0
+problemas:
+- id: contraste
+  texto:
+    es: No llega al contraste mínimo
+    en: It does not reach the minimum contrast
+- id: solo
+  texto:
+    es: Informa solo con el color
+    en: It informs by colour alone
+- id: mudo
+  texto:
+    es: Es un dibujo sin nombre que no se sabe qué hace
+    en: It is a picture with no name and nobody knows what it does
+elementos:
+- id: l3
+  problema: solo
+  porque:
+    es: El rojo dice "retraso" y nada más lo dice. Falta "12 min tarde".
+    en: Red says "late" and nothing else does. "12 min late" is missing.
+- id: act
+  problema: contraste
+  porque:
+    es: 2,85:1.
+    en: 2.85:1.
+- id: ic
+  problema: mudo
+  porque:
+    es: ¿Horario, historial, alarma?
+    en: Timetable, history, alarm?
+- id: l8
+  porque:
+    es: Lo dice con palabras.
+    en: It says so in words.
+- id: av
+  porque:
+    es: Dice lo que hace y se lee bien.
+    en: It says what it does and reads well.
+pistas:
+- es: Uno por número, otro por color y otro por falta de palabras.
+  en: One by number, one by colour and one by lack of words.
+explicacion:
+  es: Un texto puede tener buen [[contraste|contraste]] y aun así decir algo [[color-nunca-solo|solo con
+    color]].
+  en: Text can have good [[contraste|contrast]] and still say something [[color-nunca-solo|by colour alone]].

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraste
+enunciado:
+  es: Un gris sobre blanco tiene 3,45:1. ¿Para qué vale?
+  en: A grey on white has 3.45:1. What is it good for?
+opciones:
+- texto:
+    es: Para un título de 28 px
+    en: For a 28 px heading
+  correcta: true
+  porque:
+    es: El texto grande pide 3:1.
+    en: Large text needs 3:1.
+- texto:
+    es: Para cualquier texto, si está en negrita
+    en: For any text, if bold
+  porque:
+    es: Solo cuenta como grande desde 18,66 px.
+    en: It only counts as large from 18.66 px.
+- texto:
+    es: Para un párrafo de 16 px
+    en: For a 16 px paragraph
+  porque:
+    es: Pide 4,5:1.
+    en: It needs 4.5:1.
+- texto:
+    es: 'Para nada: nunca se puede usar'
+    en: 'For nothing: it can never be used'
+  porque:
+    es: Vale para texto grande y para iconos.
+    en: It works for large text and icons.
+pistas:
+- es: ¿Qué mínimo tiene el texto grande?
+  en: What is the minimum for large text?
+explicacion:
+  es: El mínimo de [[contraste|contraste]] depende del tamaño.
+  en: The minimum [[contraste|contrast]] depends on size.

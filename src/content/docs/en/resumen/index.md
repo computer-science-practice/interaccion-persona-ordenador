@@ -25,7 +25,7 @@ A condensed version of each topic, for revision.
 
 8. [Principles of good design](tema-8/)
 9. [Organising the screen](tema-9/)
-10. Colour, type and icons
+10. [Colour, type and icons](tema-10/)
 11. Texts and forms
 12. Menus, navigation and search
 13. Designing for mobile and for any screen

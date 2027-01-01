@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contraste
+enunciado:
+  es: 'Un texto normal tiene 4,48:1. Alguien dice: "Redondeando son 4,5: pasa". ¿Qué es lo correcto?'
+  en: 'A normal text has 4.48:1. Someone says: "Rounded, it is 4.5: it passes". What is right?'
+opciones:
+- texto:
+    es: Pasa si el texto está en mayúsculas
+    en: It passes if the text is in capitals
+  porque:
+    es: No cambia el mínimo.
+    en: That does not change the minimum.
+- texto:
+    es: 'No pasa: el mínimo no se redondea'
+    en: 'It does not pass: the minimum is not rounded'
+  correcta: true
+  porque:
+    es: 4,48 es menos que 4,5.
+    en: 4.48 is less than 4.5.
+- texto:
+    es: 'No pasa: hacen falta 7:1'
+    en: 'It does not pass: 7:1 is needed'
+  porque:
+    es: El mínimo es 4,5:1.
+    en: The minimum is 4.5:1.
+- texto:
+    es: Pasa, porque nadie nota dos centésimas
+    en: It passes, because nobody notices two hundredths
+  porque:
+    es: La regla es un límite.
+    en: The rule is a limit.
+pistas:
+- es: ¿4,48 llega a 4,5?
+  en: Does 4.48 reach 4.5?
+explicacion:
+  es: 'El gris `#777777` se queda en 4,48 y `#767676` llega a 4,54: una cifra cambia el [[contraste|resultado]].'
+  en: 'Grey `#777777` stays at 4.48 and `#767676` reaches 4.54: one digit changes the [[contraste|result]].'

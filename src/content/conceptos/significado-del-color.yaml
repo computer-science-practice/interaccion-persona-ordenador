@@ -1,0 +1,6 @@
+nombre: { es: "Significado del color", en: "Meaning of colour" }
+tipo: definicion
+definicion:
+  es: "Se aprende y depende de la cultura y del contexto. En un producto, cada color de estado se usa solo para eso."
+  en: "It is learnt and depends on culture and context. In a product, each state colour is used only for that."
+relacionados: [convenciones, paleta]

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- color-nunca-solo
+- matiz-saturacion-luminosidad
+enunciado:
+  es: Una gráfica usa un rojo y un verde igual de claros. ¿Qué pasa en una fotocopia en blanco y negro?
+  en: A chart uses a red and a green that are equally light. What happens in a black-and-white photocopy?
+opciones:
+- texto:
+    es: Salen dos grises casi iguales
+    en: Two almost identical greys come out
+  correcta: true
+  porque:
+    es: Solo queda la luminosidad.
+    en: Only lightness is left.
+- texto:
+    es: No se imprime ninguno de los dos
+    en: Neither is printed
+  porque:
+    es: Se imprimen en gris.
+    en: They are printed in grey.
+- texto:
+    es: Salen igual de distintos que en color
+    en: They come out as different as in colour
+  porque:
+    es: Se pierde el matiz.
+    en: Hue is lost.
+- texto:
+    es: El rojo sale siempre más oscuro
+    en: The red always comes out darker
+  porque:
+    es: Depende de su luminosidad.
+    en: It depends on its lightness.
+pistas:
+- es: ¿Qué parte del color desaparece?
+  en: Which part of the colour disappears?
+explicacion:
+  es: Cambiar la [[matiz-saturacion-luminosidad|luminosidad]] y añadir un nombre a cada línea lo arregla.
+  en: Changing the [[matiz-saturacion-luminosidad|lightness]] and adding a name to each line fixes it.

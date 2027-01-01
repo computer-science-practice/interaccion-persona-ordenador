@@ -1,0 +1,6 @@
+nombre: { es: "Icono con texto", en: "Icon with text" }
+tipo: regla
+definicion:
+  es: "El texto ayuda a entender la primera vez y el icono, a encontrar la segunda."
+  en: "The text helps you understand the first time and the icon helps you find it the second."
+relacionados: [tipos-de-icono, reconocer-antes-que-recordar]

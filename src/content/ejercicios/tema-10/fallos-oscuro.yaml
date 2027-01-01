@@ -1,0 +1,71 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- modo-oscuro
+- contraste
+enunciado:
+  es: Una aplicación se ha pasado al modo oscuro cambiando solo el fondo. Las letras son de tamaño normal.
+    Señala los dos elementos que han dejado de cumplir.
+  en: An app was switched to dark mode by changing only the background. The type is of normal size. Mark
+    the two elements that no longer pass.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Notas|Notes
+  contraste: true
+  fallos: true
+  partes:
+  - tipo: texto
+    id: a
+    texto: Comprar pan|Buy bread
+    color: '#ffffff'
+    fondo: '#222222'
+  - tipo: texto
+    id: b
+    texto: Leer el capítulo 4|Read chapter 4
+    color: '#0b57d0'
+    fondo: '#222222'
+  - tipo: texto
+    id: c
+    texto: Hace 2 días|2 days ago
+    color: '#9aa0a6'
+    fondo: '#222222'
+  - tipo: texto
+    id: d
+    texto: Vence hoy|Due today
+    color: '#767676'
+    fondo: '#222222'
+problemas:
+- id: contraste
+  texto:
+    es: No llega al contraste mínimo con el fondo nuevo
+    en: It does not reach the minimum contrast on the new background
+- id: solo
+  texto:
+    es: Informa solo con el color
+    en: It informs by colour alone
+elementos:
+- id: b
+  problema: contraste
+  porque:
+    es: El azul oscuro servía sobre blanco; aquí da 2,49:1.
+    en: The dark blue worked on white; here it gives 2.49:1.
+- id: d
+  problema: contraste
+  porque:
+    es: El gris del límite sobre blanco da aquí 3,5:1.
+    en: The grey at the limit on white gives 3.5:1 here.
+- id: a
+  porque:
+    es: Blanco sobre casi negro.
+    en: White on almost black.
+- id: c
+  porque:
+    es: 'Un gris claro: 6:1.'
+    en: 'A light grey: 6:1.'
+pistas:
+- es: Los que eran oscuros siguen siéndolo.
+  en: Those that were dark still are.
+explicacion:
+  es: En el [[modo-oscuro|modo oscuro]] cambian los dos lados de la proporción.
+  en: In [[modo-oscuro|dark mode]] both sides of the ratio change.

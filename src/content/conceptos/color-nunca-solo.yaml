@@ -1,0 +1,9 @@
+nombre: { es: "Nunca solo con color", en: "Never by colour alone" }
+tipo: regla
+definicion:
+  es: "Si un color dice algo, otra señal tiene que decir lo mismo."
+  en: "If a colour says something, another sign has to say the same."
+relacionados: [contraste, interaccion-multimodal]
+errores:
+  - es: "Marcar los campos con error solo con un borde rojo."
+    en: "Marking fields with errors only with a red border."

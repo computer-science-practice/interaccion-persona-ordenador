@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- modo-oscuro
+- contraste
+enunciado:
+  es: Un enlace azul tiene 6,39:1 sobre blanco. Sobre el gris casi negro del modo oscuro tiene 2,49:1.
+    ¿Qué se hace?
+  en: A blue link has 6.39:1 on white. On dark mode's almost black grey it has 2.49:1. What should be
+    done?
+opciones:
+- texto:
+    es: Quitar el enlace en el modo oscuro
+    en: Removing the link in dark mode
+  porque:
+    es: Hace falta.
+    en: It is needed.
+- texto:
+    es: Un azul más oscuro para el modo oscuro
+    en: A darker blue for dark mode
+  porque:
+    es: Se vería aún menos.
+    en: It would be even less visible.
+- texto:
+    es: Un azul más claro para el modo oscuro
+    en: A lighter blue for dark mode
+  correcta: true
+  porque:
+    es: Hay que acercarlo al blanco.
+    en: It has to move towards white.
+- texto:
+    es: 'Dejarlo: ya cumplía en el modo claro'
+    en: 'Leaving it: it already passed in light mode'
+  porque:
+    es: El fondo ha cambiado.
+    en: The background has changed.
+pistas:
+- es: ¿Cerca de qué color tiene que estar un texto sobre fondo oscuro?
+  en: What colour must text be close to on a dark background?
+explicacion:
+  es: En el [[modo-oscuro|modo oscuro]] se mide todo otra vez.
+  en: In [[modo-oscuro|dark mode]] everything is measured again.

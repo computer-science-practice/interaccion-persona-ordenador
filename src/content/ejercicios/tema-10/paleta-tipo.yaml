@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- paleta
+enunciado:
+  es: ¿Para qué se usa cada clase de color en una paleta?
+  en: What is each kind of colour in a palette used for?
+grupos:
+- id: ne
+  nombre:
+    es: Neutro
+    en: Neutral
+- id: pr
+  nombre:
+    es: Principal
+    en: Main
+- id: es
+  nombre:
+    es: De estado
+    en: State
+elementos:
+- texto:
+    es: '"Guardado"'
+    en: '"Saved"'
+  grupo: es
+  porque:
+    es: Dice que ha ido bien.
+    en: It says it went well.
+- texto:
+    es: '"Falta el correo"'
+    en: '"Email missing"'
+  grupo: es
+  porque:
+    es: Avisa de un error.
+    en: It warns of an error.
+- texto:
+    es: El botón "Reservar"
+    en: The "Book" button
+  grupo: pr
+  porque:
+    es: Lo que se pulsa y lo que importa.
+    en: What is pressed and what matters.
+- texto:
+    es: La línea que separa dos filas
+    en: The line between two rows
+  grupo: ne
+  porque:
+    es: Solo ordena.
+    en: It only arranges.
+- texto:
+    es: El fondo de la página
+    en: The page background
+  grupo: ne
+  porque:
+    es: No dice nada por sí solo.
+    en: It says nothing by itself.
+pistas:
+- es: ¿Ordena, llama a la acción o informa del estado?
+  en: Does it arrange, call to action or report a state?
+explicacion:
+  es: Con una [[paleta|paleta]] corta, cada color significa algo.
+  en: With a short [[paleta|palette]], each colour means something.

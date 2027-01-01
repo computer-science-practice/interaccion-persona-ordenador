@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- paleta
+enunciado:
+  es: Un calendario usa 14 colores, uno por tipo de cita. Nadie sabe qué es cada uno sin mirar la leyenda.
+    ¿Qué harías primero?
+  en: A calendar uses 14 colours, one per type of appointment. Nobody knows which is which without looking
+    at the key. What would you do first?
+opciones:
+- texto:
+    es: Pedir que se aprendan los colores
+    en: Ask people to learn the colours
+  porque:
+    es: Carga la memoria.
+    en: It loads memory.
+- texto:
+    es: Hacer la leyenda más grande y dejarla fija a la derecha del calendario
+    en: Make the key bigger and leave it fixed to the right of the calendar
+  porque:
+    es: Hay que consultarla igual.
+    en: It still has to be looked up.
+- texto:
+    es: Juntar los tipos en 3 o 4 grupos y escribir el tipo en la cita
+    en: Merge the types into 3 or 4 groups and write the type on the appointment
+  correcta: true
+  porque:
+    es: Menos colores y otra señal.
+    en: Fewer colours and another sign.
+- texto:
+    es: Elegir 14 colores más vivos
+    en: Choose 14 more vivid colours
+  porque:
+    es: Siguen siendo 14.
+    en: There are still 14.
+pistas:
+- es: ¿Cuántas cosas sueltas caben en la cabeza?
+  en: How many separate things fit in the head?
+explicacion:
+  es: Con pocos colores, la [[paleta|paleta]] se aprende sola.
+  en: With few colours, the [[paleta|palette]] is learnt by itself.

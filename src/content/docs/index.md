@@ -43,7 +43,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 8. [Principios de un buen diseño](temario/tema-8/) · [resumen](resumen/tema-8/) · [ejercicios](ejercicios/tema-8/) · [examen](ejercicios/tema-8/examen/)
 9. [Organizar la pantalla](temario/tema-9/) · [resumen](resumen/tema-9/) · [ejercicios](ejercicios/tema-9/) · [examen](ejercicios/tema-9/examen/)
-10. Color, letra e iconos
+10. [Color, letra e iconos](temario/tema-10/) · [resumen](resumen/tema-10/) · [ejercicios](ejercicios/tema-10/) · [examen](ejercicios/tema-10/examen/)
 11. Textos y formularios
 12. Menús, navegación y búsqueda
 13. Diseñar para móvil y para cualquier pantalla

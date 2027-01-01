@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- icono-con-texto
+enunciado:
+  es: Un icono nuevo para "Exportar" se enseña a diez personas y solo dos aciertan. ¿Qué se hace?
+  en: A new icon for "Export" is shown to ten people and only two get it right. What should be done?
+opciones:
+- texto:
+    es: Poner el texto al lado
+    en: Put the text next to it
+  correcta: true
+  porque:
+    es: Las palabras no se adivinan.
+    en: Words need no guessing.
+- texto:
+    es: Hacer el icono más grande
+    en: Make the icon bigger
+  porque:
+    es: Se ve mejor, no se entiende mejor.
+    en: It is seen better, not understood better.
+- texto:
+    es: Cambiarle el color al icono
+    en: Change the icon's colour
+  porque:
+    es: Tampoco dice qué hace.
+    en: That does not say what it does either.
+- texto:
+    es: Esperar a que la gente se acostumbre
+    en: Wait for people to get used to it
+  porque:
+    es: Mientras, no lo usan.
+    en: Meanwhile, they do not use it.
+pistas:
+- es: El problema es entender.
+  en: The problem is understanding.
+explicacion:
+  es: '[[icono-con-texto|Icono y texto]] juntos es lo más seguro.'
+  en: '[[icono-con-texto|Icon and text]] together is the safest.'

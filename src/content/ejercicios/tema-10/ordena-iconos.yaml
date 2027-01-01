@@ -1,0 +1,21 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- tipos-de-icono
+- icono-con-texto
+enunciado:
+  es: Ordena estas ideas de la que mejor se entiende con un dibujo solo a la que peor.
+  en: Put these ideas in order, from the one best understood from a picture alone to the one least understood.
+pasos:
+- es: '"Hacer una foto"'
+  en: '"Take a photo"'
+- es: '"Recortar"'
+  en: '"Crop"'
+- es: '"Revisar permisos heredados"'
+  en: '"Review inherited permissions"'
+pistas:
+- es: De lo concreto a lo abstracto.
+  en: From concrete to abstract.
+explicacion:
+  es: Una cosa se dibuja; una relación cuesta más; lo abstracto pide [[icono-con-texto|palabras]].
+  en: A thing can be drawn; an association is harder; abstract ideas need [[icono-con-texto|words]].

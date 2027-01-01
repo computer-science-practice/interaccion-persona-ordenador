@@ -1,0 +1,67 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- paleta
+- medidas-del-texto
+- iconos-que-funcionan
+enunciado:
+  es: 'Escribe una guía de estilo de una página para la aplicación de citas: colores y para qué sirve
+    cada uno, letra e iconos. Que otra persona pueda seguirla sin preguntarte.'
+  en: 'Write a one-page style guide for the appointments app: colours and what each is for, type and icons.
+    Someone else should be able to follow it without asking you.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 110
+  max: 220
+criterios:
+- es: Pocos colores, cada uno con un solo uso
+  en: Few colours, each with a single use
+- es: Da contrastes mínimos
+  en: Gives minimum contrasts
+- es: Da medidas concretas de letra
+  en: Gives specific type measures
+- es: Da reglas para los iconos
+  en: Gives rules for icons
+- es: Dice algo que no se debe hacer
+  en: Says something that must not be done
+ejemplo:
+  es: 'Colores. Negro suave para el texto y blanco de fondo. Gris medio para lo secundario, nunca más
+    claro de 4,5:1. Azul oscuro: solo lo que se puede pulsar. Rojo: solo errores y anular. Verde: solo
+    "ha salido bien". Ninguno de los tres va sin una palabra al lado. Si dudas de un color, usa gris.
+
+    Letra. Un solo tipo, el del propio móvil. Texto a 18 px, porque nuestra gente es mayor; títulos a
+    24, en negrita; nada por debajo de 14. Líneas de 60 letras como mucho, con 1,5 de separación. Ningún
+    texto en mayúsculas ni centrado, salvo el título de la pantalla.
+
+    Iconos. De línea, a 24 px, del mismo grosor, y siempre con su texto debajo. Un icono, un significado:
+    la campana es "avisos" y nada más. Si no encuentras uno que se entienda a la primera, pon solo el
+    texto.
+
+    Antes de darlo por bueno: míralo en grises, mídelo y ábrelo con la letra del móvil al máximo. Si algo
+    se sale, el fallo es del diseño, no de la persona.
+
+    Lo que no hacemos: texto encima de fotos, botones sin forma de botón y colores nuevos sin quitar otro.'
+  en: 'Colours. Soft black for text and a white background. Mid grey for secondary things, never lighter
+    than 4.5:1. Dark blue: only what can be pressed. Red: only errors and cancelling. Green: only "it
+    went well". None of the three goes without a word next to it. If in doubt about a colour, use grey.
+
+    Type. A single typeface, the phone''s own. Text at 18 px, because our people are older; headings at
+    24, in bold; nothing below 14. Lines of 60 characters at most, with 1.5 spacing. No text in capitals
+    or centred, except the screen''s heading.
+
+    Icons. Line icons, at 24 px, the same thickness, and always with their text below. One icon, one meaning:
+    the bell is "notices" and nothing else. If you cannot find one that is understood first time, use
+    only the text.
+
+    Before approving it: look at it in greys, measure it and open it with the phone''s type size at maximum.
+    If anything overflows, the fault is the design''s, not the person''s.
+
+    What we do not do: text on photos, buttons that do not look like buttons and new colours without removing
+    another.'
+pistas:
+- es: ¿Qué duda tendrá quien la siga mañana?
+  en: What question will someone following it tomorrow have?
+explicacion:
+  es: Una guía útil da usos y límites, no solo una lista de colores.
+  en: A useful guide gives uses and limits, not just a list of colours.

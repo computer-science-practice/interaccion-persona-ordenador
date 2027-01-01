@@ -1,0 +1,75 @@
+tipo: encontrar-fallos
+dificultad: media
+conceptos:
+- contraste
+enunciado:
+  es: Todos los textos son de tamaño normal. Señala los que no llegan al mínimo. El número está al lado
+    de cada uno, con un decimal.
+  en: All the texts are of normal size. Mark those that do not reach the minimum. The number is next to
+    each, with one decimal.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Entradas|Tickets
+  atras: true
+  contraste: true
+  fallos: true
+  partes:
+  - tipo: texto
+    id: tit
+    texto: Circo Valdeloma|Valdeloma Circus
+    color: '#222222'
+  - tipo: texto
+    id: fila
+    texto: Fila 8, asiento 14|Row 8, seat 14
+    color: '#767676'
+  - tipo: texto
+    id: desc
+    texto: Con descuento|Discounted
+    color: '#ff8800'
+  - tipo: texto
+    id: cond
+    texto: Sin devolución|No refunds
+    color: '#8a8a8a'
+  - tipo: boton
+    id: ok
+    texto: Pagar 12 €|Pay €12
+    ancho: 268.0
+problemas:
+- id: contraste
+  texto:
+    es: No llega al contraste mínimo de 4,5:1
+    en: It does not reach the minimum contrast of 4.5:1
+- id: solo
+  texto:
+    es: Informa solo con el color
+    en: It informs by colour alone
+elementos:
+- id: desc
+  problema: contraste
+  porque:
+    es: El naranja sobre blanco se queda en 2,39:1.
+    en: Orange on white stays at 2.39:1.
+- id: cond
+  problema: contraste
+  porque:
+    es: '3,45:1: valdría para un texto grande, no para este.'
+    en: '3.45:1: fine for large text, not for this one.'
+- id: tit
+  porque:
+    es: Le sobra contraste.
+    en: It has more than enough contrast.
+- id: fila
+  porque:
+    es: 4,54:1, justo por encima.
+    en: 4.54:1, just above.
+- id: ok
+  porque:
+    es: Blanco sobre azul oscuro, con más de 6:1.
+    en: White on dark blue, above 6:1.
+pistas:
+- es: El límite está entre la fila y las condiciones.
+  en: The limit is between the row and the conditions.
+explicacion:
+  es: Los naranjas y los grises claros son los que más fallan en [[contraste|contraste]].
+  en: Oranges and light greys are the ones that fail [[contraste|contrast]] most.

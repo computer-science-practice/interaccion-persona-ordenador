@@ -29,3 +29,4 @@ Exams include two of them, at the end, and they do not count either.
 
 8. [Principles of good design](tema-8/) · [exam](tema-8/examen/)
 9. [Organising the screen](tema-9/) · [exam](tema-9/examen/)
+10. [Colour, type and icons](tema-10/) · [exam](tema-10/examen/)

@@ -1,0 +1,6 @@
+nombre: { es: "Modo oscuro", en: "Dark mode" }
+tipo: definicion
+definicion:
+  es: "Fondo oscuro y texto claro, con colores suavizados y los contrastes medidos de nuevo."
+  en: "Dark background and light text, with softened colours and contrasts measured again."
+relacionados: [contraste, flexibilidad]

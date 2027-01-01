@@ -1,0 +1,38 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- contraste
+enunciado:
+  es: 'Un diseñador dice: "El texto en gris claro queda más elegante y se lee de sobra en mi pantalla".
+    Contesta con argumentos, sin discutir de gustos.'
+  en: 'A designer says: "Light grey text looks more elegant and reads perfectly well on my screen". Reply
+    with arguments, without arguing about taste.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 50
+  max: 110
+criterios:
+- es: Habla de quién y dónde lo leerá
+  en: Talks about who will read it and where
+- es: Da un dato que se puede medir
+  en: Gives a measurable fact
+- es: Propone una salida que conserve la intención
+  en: Suggests a way out that keeps the intention
+ejemplo:
+  es: 'En tu pantalla se lee porque es buena, estás a oscuras y ya sabes qué pone. Amparo lo leerá con
+    78 años, en la calle y con el brillo bajo. Lo he medido: ese gris da 2,8:1 sobre blanco y el mínimo
+    es 4,5:1. Creo que lo que buscas es que el texto secundario no compita con el título. Eso se consigue
+    también con un gris algo más oscuro, `#595959`, que da 7:1, y con más aire alrededor. Ponemos los
+    dos al sol y comparamos.'
+  en: 'It reads well on your screen because the screen is good, you are in the dark and you already know
+    what it says. Amparo will read it at 78, in the street and with the brightness low. I have measured
+    it: that grey gives 2.8:1 on white and the minimum is 4.5:1. I think what you want is for the secondary
+    text not to compete with the heading. That can also be done with a slightly darker grey, `#595959`,
+    which gives 7:1, and with more room around it. Let''s put both in the sun and compare.'
+pistas:
+- es: ¿Qué busca de verdad con ese gris?
+  en: What does he really want from that grey?
+explicacion:
+  es: Cambia el gusto por una medida y respeta lo que se quería conseguir.
+  en: It replaces taste with a measurement and respects the aim.

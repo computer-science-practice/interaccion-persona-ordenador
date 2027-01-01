@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- letra-que-se-distingue
+enunciado:
+  es: ¿Qué mejora cada cambio?
+  en: What does each change improve?
+grupos:
+- id: di
+  nombre:
+    es: Distinguir las letras
+    en: Telling letters apart
+- id: le
+  nombre:
+    es: Leer bien el texto
+    en: Reading the text well
+elementos:
+- texto:
+    es: Separar un poco la `r` de la `n`, que juntas parecen una `m`
+    en: Spacing out the `r` and the `n`, which together look like an `m`
+  grupo: di
+  porque:
+    es: Se confundían dos formas.
+    en: Two shapes were being confused.
+- texto:
+    es: Cambiar "procédase a la cumplimentación" por "rellena"
+    en: Changing "proceed to completion" to "fill in"
+  grupo: le
+  porque:
+    es: Son las palabras.
+    en: It is the words.
+- texto:
+    es: Un tipo de letra con el cero tachado
+    en: A typeface with a slashed zero
+  grupo: di
+  porque:
+    es: El 0 ya no parece una O.
+    en: The 0 no longer looks like an O.
+- texto:
+    es: Partir un párrafo de veinte líneas en cuatro
+    en: Splitting a twenty-line paragraph into four
+  grupo: le
+  porque:
+    es: No cambia ninguna letra.
+    en: No letter changes.
+pistas:
+- es: ¿El problema es de una letra o del conjunto?
+  en: Is the problem with a letter or with the whole?
+explicacion:
+  es: 'Son [[letra-que-se-distingue|dos cualidades]]: hacen falta las dos.'
+  en: 'They are [[letra-que-se-distingue|two qualities]]: both are needed.'

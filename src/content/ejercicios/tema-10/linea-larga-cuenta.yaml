@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- medidas-del-texto
+enunciado:
+  es: 'Una web deja el texto a todo lo ancho: 1400 px, con letras de 8 px de media. ¿Cuántas letras por
+    línea hay de más sobre el máximo recomendado de 75? Escribe solo el número.'
+  en: 'A website lets text run the full width: 1400 px, with characters averaging 8 px. How many characters
+    per line are there above the recommended maximum of 75? Write only the number.'
+respuestas:
+  es:
+  - '100'
+  en:
+  - '100'
+pistas:
+- es: 1400 / 8 = 175.
+  en: 1400 / 8 = 175.
+explicacion:
+  es: '175 − 75 = 100: más del doble. Limitar el ancho del texto es el cambio más barato de las [[medidas-del-texto|medidas]].'
+  en: '175 − 75 = 100: more than double. Limiting the text''s width is the cheapest change among the [[medidas-del-texto|measures]].'

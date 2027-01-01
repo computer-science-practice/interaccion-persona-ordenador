@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- letra-que-se-distingue
+enunciado:
+  es: En una contraseña wifi escrita en un cartel nadie sabe si pone `l`, `I` o `1`. ¿Qué falla?
+  en: On a sign with a Wi-Fi password nobody can tell whether it says `l`, `I` or `1`. What is wrong?
+opciones:
+- texto:
+    es: Las letras no se distinguen entre sí
+    en: The letters cannot be told apart
+  correcta: true
+  porque:
+    es: Depende de la forma de la letra.
+    en: It depends on the shape of the type.
+- texto:
+    es: El texto usa palabras difíciles
+    en: The text uses difficult words
+  porque:
+    es: No son palabras.
+    en: They are not words.
+- texto:
+    es: Falta espacio entre las líneas
+    en: There is not enough space between lines
+  porque:
+    es: Solo hay una.
+    en: There is only one.
+- texto:
+    es: Las líneas son demasiado largas
+    en: The lines are too long
+  porque:
+    es: Es una sola palabra.
+    en: It is a single word.
+pistas:
+- es: ¿Es la forma de la letra o el texto entero?
+  en: Is it the shape of the letter or the whole text?
+explicacion:
+  es: Es [[letra-que-se-distingue|distinguir letras]], no leer bien un texto.
+  en: It is about [[letra-que-se-distingue|telling letters apart]], not reading a text well.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- significado-del-color
+- paleta
+enunciado:
+  es: La marca de una panadería es roja, y el equipo pinta de rojo "Añadir al pedido". Los errores también
+    son rojos. ¿Qué es lo mejor?
+  en: A bakery's brand is red, and the team paints "Add to order" red. Errors are red too. What is best?
+opciones:
+- texto:
+    es: Poner los errores en verde, para que no se confundan con la marca
+    en: Making errors green, so that they are not confused with the brand
+  porque:
+    es: El verde dice "bien".
+    en: Green says "fine".
+- texto:
+    es: 'Dejarlo: la marca siempre va antes que lo demás'
+    en: 'Leaving it: the brand always comes first'
+  porque:
+    es: La gente dudará al pulsar.
+    en: People will hesitate to press.
+- texto:
+    es: Otro color para el botón y el rojo de la marca en el logotipo
+    en: Another colour for the button and the brand's red in the logo
+  correcta: true
+  porque:
+    es: Cada color, un trabajo.
+    en: Each colour, one job.
+- texto:
+    es: Quitar los mensajes de error
+    en: Removing the error messages
+  porque:
+    es: Hacen falta.
+    en: They are needed.
+pistas:
+- es: ¿Qué dos cosas dice ahora el rojo?
+  en: Which two things does red say now?
+explicacion:
+  es: Un color de [[significado-del-color|estado]] no puede tener otro trabajo.
+  en: A [[significado-del-color|state]] colour cannot have another job.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- significado-del-color
+- color-nunca-solo
+enunciado:
+  es: En las pantallas de bolsa de Europa, verde es "sube" y rojo, "baja". En China suele ser al revés.
+    Una aplicación va a los dos sitios. ¿Qué diseño funciona en ambos sin cambiar nada?
+  en: On European stock screens, green means "up" and red means "down". In China it is usually the other
+    way round. An app is going to both. Which design works in both without changing anything?
+opciones:
+- texto:
+    es: Azul para lo que sube y morado para lo que baja
+    en: Blue for up and purple for down
+  porque:
+    es: No significa nada en ningún sitio.
+    en: It means nothing anywhere.
+- texto:
+    es: Verde más vivo cuanto más sube
+    en: A more vivid green the more it rises
+  porque:
+    es: Sigue siendo el color.
+    en: It is still colour.
+- texto:
+    es: Verde y rojo, con una leyenda en cada pantalla
+    en: Green and red, with a key on every screen
+  porque:
+    es: La costumbre puede más que la leyenda.
+    en: Habit is stronger than a key.
+- texto:
+    es: ▲ 2,1% y ▼ 0,8%, en negro
+    en: ▲ 2.1% and ▼ 0.8%, in black
+  correcta: true
+  porque:
+    es: La flecha y el número no dependen de la cultura.
+    en: The arrow and number do not depend on culture.
+pistas:
+- es: ¿Qué señal no hay que aprender?
+  en: Which sign does not have to be learnt?
+explicacion:
+  es: Lo que no va [[color-nunca-solo|solo con color]] viaja mejor.
+  en: What does not go [[color-nunca-solo|by colour alone]] travels better.

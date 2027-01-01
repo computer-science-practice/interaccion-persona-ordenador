@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contraste
+- matiz-saturacion-luminosidad
+enunciado:
+  es: Un texto gris sobre fondo gris claro no llega a 4,5:1. ¿Qué dos cambios suben el contraste?
+  en: Grey text on a light grey background does not reach 4.5:1. Which two changes raise the contrast?
+opciones:
+- texto:
+    es: Aclarar el texto u oscurecer el fondo
+    en: Lightening the text or darkening the background
+  porque:
+    es: Las acercan.
+    en: They bring them closer.
+- texto:
+    es: Cambiar el gris por un azul igual de claro
+    en: Changing the grey for an equally light blue
+  porque:
+    es: La luminosidad es la misma.
+    en: The lightness is the same.
+- texto:
+    es: Oscurecer el texto o aclarar el fondo
+    en: Darkening the text or lightening the background
+  correcta: true
+  porque:
+    es: Los dos alejan las luminosidades.
+    en: Both move the lightnesses apart.
+- texto:
+    es: Oscurecer el texto y el fondo por igual
+    en: Darkening text and background equally
+  porque:
+    es: No se separan con seguridad.
+    en: They are not surely separated.
+pistas:
+- es: El contraste es distancia entre luminosidades.
+  en: Contrast is distance between lightnesses.
+explicacion:
+  es: Cambiar solo el [[matiz-saturacion-luminosidad|matiz]] no cambia el [[contraste|contraste]].
+  en: Changing only the [[matiz-saturacion-luminosidad|hue]] does not change the [[contraste|contrast]].

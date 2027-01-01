@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mayusculas-y-cursiva
+enunciado:
+  es: ¿Por qué se lee peor un párrafo entero en mayúsculas?
+  en: Why is a whole paragraph in capitals harder to read?
+opciones:
+- texto:
+    es: Todas las palabras tienen la misma forma
+    en: All the words have the same shape
+  correcta: true
+  porque:
+    es: Un rectángulo.
+    en: A rectangle.
+- texto:
+    es: Las mayúsculas tienen siempre menos contraste
+    en: Capitals always have less contrast
+  porque:
+    es: El contraste es el del color.
+    en: Contrast depends on colour.
+- texto:
+    es: Porque caben más letras en cada línea
+    en: Because more letters fit on each line
+  porque:
+    es: Caben menos.
+    en: Fewer fit.
+- texto:
+    es: Las mayúsculas no se pueden poner en negrita
+    en: Capitals cannot be made bold
+  porque:
+    es: Sí se puede.
+    en: They can.
+pistas:
+- es: Mira el contorno de "pilar" y el de "PILAR".
+  en: Look at the outline of "pillar" and that of "PILLAR".
+explicacion:
+  es: Para destacar, [[mayusculas-y-cursiva|negrita]], y poca.
+  en: To stand out, [[mayusculas-y-cursiva|bold]], and little of it.

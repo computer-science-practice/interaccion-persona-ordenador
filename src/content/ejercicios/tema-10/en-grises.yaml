@@ -1,0 +1,30 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- color-nunca-solo
+enunciado:
+  es: Busca una pantalla o un objeto que diga algo solo con color. ¿Qué otra señal añadirías?
+  en: Find a screen or object that says something by colour alone. What other sign would you add?
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 60
+criterios:
+- es: Dice qué es y qué dice el color
+  en: Says what it is and what the colour says
+- es: Añade una señal que no es color
+  en: Adds a sign that is not colour
+- es: La señal dice lo mismo
+  en: The sign says the same
+ejemplo:
+  es: Mi cargador tiene una luz roja si está cargando y verde si ha acabado. Mi hermano no distingue una
+    de otra. Haría que la luz parpadeara mientras carga y se quedara fija al terminar.
+  en: My charger has a light that is red while charging and green when finished. My brother cannot tell
+    them apart. I would make the light blink while charging and stay steady at the end.
+pistas:
+- es: Luces, mapas, gráficas, semáforos de aparcamiento.
+  en: Lights, maps, charts, parking indicators.
+explicacion:
+  es: 'Parpadeo, forma o palabra: algo que sobreviva en blanco y negro.'
+  en: 'Blinking, shape or word: something that survives in black and white.'

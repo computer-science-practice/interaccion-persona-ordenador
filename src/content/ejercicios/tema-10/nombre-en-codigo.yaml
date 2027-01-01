@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- icono-con-texto
+enunciado:
+  es: Un botón tiene solo una campana, sin texto. Iria oye "botón". ¿Qué falta?
+  en: A button has only a bell, with no text. Iria hears "button". What is missing?
+opciones:
+- texto:
+    es: Más contraste entre la campana y el fondo
+    en: More contrast between the bell and the background
+  porque:
+    es: Ayuda a otras personas, no a ella.
+    en: It helps other people, not her.
+- texto:
+    es: Un icono más grande
+    en: A bigger icon
+  porque:
+    es: Iria no lo ve.
+    en: Iria does not see it.
+- texto:
+    es: 'El nombre en el código: "Avisos"'
+    en: 'The name in the code: "Notices"'
+  correcta: true
+  porque:
+    es: El dibujo no se oye.
+    en: A picture cannot be heard.
+- texto:
+    es: Un sonido de campana al pulsarlo
+    en: A bell sound when pressed
+  porque:
+    es: Antes de pulsar no sabe qué es.
+    en: Before pressing she does not know what it is.
+pistas:
+- es: ¿Qué lee un lector de pantalla?
+  en: What does a screen reader read?
+explicacion:
+  es: Hasta los iconos que se entienden solos necesitan un [[icono-con-texto|nombre]].
+  en: Even icons that are understood by themselves need a [[icono-con-texto|name]].

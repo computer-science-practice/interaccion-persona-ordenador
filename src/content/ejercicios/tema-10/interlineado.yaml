@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- medidas-del-texto
+enunciado:
+  es: Un texto de 18 px va con una distancia entre líneas de 1,5 veces su tamaño. ¿Cuántos píxeles hay
+    de una línea a la siguiente? Escribe solo el número.
+  en: An 18 px text has a distance between lines of 1.5 times its size. How many pixels are there from
+    one line to the next? Write only the number.
+respuestas:
+  es:
+  - '27'
+  - 27 px
+  en:
+  - '27'
+  - 27 px
+pistas:
+- es: 18 × 1,5.
+  en: 18 × 1.5.
+explicacion:
+  es: 27 px. Con menos, las líneas se pegan; con mucho más, dejan de parecer un párrafo. Es una de las
+    [[medidas-del-texto|medidas]].
+  en: 27 px. With less, the lines stick together; with much more, they stop looking like a paragraph.
+    It is one of the [[medidas-del-texto|measures]].

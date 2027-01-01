@@ -1,0 +1,23 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- contraste
+enunciado:
+  es: ¿Qué contraste mínimo necesita un texto normal? Escribe el primer número de la proporción, el que
+    va antes de ":1".
+  en: What minimum contrast does normal text need? Write the first number of the ratio, the one before
+    ":1".
+respuestas:
+  es:
+  - 4,5
+  - '4.5'
+  - 4,5:1
+  en:
+  - '4.5'
+  - 4.5:1
+pistas:
+- es: El del texto grande es 3.
+  en: That of large text is 3.
+explicacion:
+  es: 4,5:1 para el [[contraste|texto normal]]; 3:1 para el grande.
+  en: 4.5:1 for [[contraste|normal text]]; 3:1 for large text.

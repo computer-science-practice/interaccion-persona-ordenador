@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- icono-con-texto
+- principios-en-conflicto
+enunciado:
+  es: Una barra tiene seis iconos y no cabe el texto en un móvil pequeño. ¿Qué propuesta cuida mejor a
+    quien entra por primera vez?
+  en: A bar has six icons and the text does not fit on a small phone. Which proposal best looks after
+    newcomers?
+opciones:
+- texto:
+    es: Seis iconos con el texto a 8 px
+    en: Six icons with text at 8 px
+  porque:
+    es: No se lee.
+    en: It cannot be read.
+- texto:
+    es: Seis iconos sin texto y un recorrido al instalar
+    en: Six icons with no text and a tour on installing
+  porque:
+    es: El recorrido se olvida.
+    en: The tour is forgotten.
+- texto:
+    es: Dejar cuatro con texto y el resto tras "Más"
+    en: Keeping four with text and the rest behind "More"
+  correcta: true
+  porque:
+    es: Cuatro que se entienden.
+    en: Four that are understood.
+- texto:
+    es: Que el texto salga al dejar el dedo puesto
+    en: Having the text appear on holding a finger down
+  porque:
+    es: Nadie lo descubre.
+    en: Nobody discovers it.
+pistas:
+- es: ¿Hacen falta los seis a la vez?
+  en: Are all six needed at once?
+explicacion:
+  es: Si no cabe el [[icono-con-texto|texto]], quizá sobran iconos.
+  en: If the [[icono-con-texto|text]] does not fit, perhaps there are too many icons.

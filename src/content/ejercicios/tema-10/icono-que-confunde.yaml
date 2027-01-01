@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-icono
+- convenciones
+enunciado:
+  es: Un equipo usa una estrella para "guardar en favoritos", una estrella para "valorar" y otra para
+    "nuevo". Las pruebas van mal. ¿Cuál es la causa?
+  en: A team uses a star for "save as favourite", a star for "rate" and another for "new". Tests go badly.
+    What is the cause?
+opciones:
+- texto:
+    es: Un icono con tres significados
+    en: One icon with three meanings
+  correcta: true
+  porque:
+    es: Cada uno, por separado, se entiende.
+    en: Each one, separately, is understood.
+- texto:
+    es: La estrella tiene demasiadas puntas para verse a 24 px
+    en: The star has too many points to be seen at 24 px
+  porque:
+    es: Se ve bien.
+    en: It looks fine.
+- texto:
+    es: Falta una estrella más grande para el más usado
+    en: A bigger star is missing for the most used one
+  porque:
+    es: Seguirían siendo tres significados.
+    en: There would still be three meanings.
+- texto:
+    es: La estrella es arbitraria y no la conoce nadie
+    en: The star is arbitrary and nobody knows it
+  porque:
+    es: Se conoce en los tres usos.
+    en: It is known in all three uses.
+pistas:
+- es: ¿Qué pasa al tocar la estrella?
+  en: What happens on touching the star?
+explicacion:
+  es: Cada [[iconos-que-funcionan|icono]], un solo significado en todo el producto.
+  en: Each [[iconos-que-funcionan|icon]], a single meaning throughout the product.

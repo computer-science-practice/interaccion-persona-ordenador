@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- matiz-saturacion-luminosidad
+enunciado:
+  es: En la web, ¿qué color es `#FFFFFF`?
+  en: On the web, which colour is `#FFFFFF`?
+opciones:
+- texto:
+    es: Rojo
+    en: Red
+  porque:
+    es: Ese es `#FF0000`.
+    en: That is `#FF0000`.
+- texto:
+    es: Gris
+    en: Grey
+  porque:
+    es: Los grises están entre medias.
+    en: Greys are in between.
+- texto:
+    es: Negro
+    en: Black
+  porque:
+    es: Ese es `#000000`.
+    en: That is `#000000`.
+- texto:
+    es: Blanco
+    en: White
+  correcta: true
+  porque:
+    es: El máximo de rojo, verde y azul.
+    en: The maximum of red, green and blue.
+pistas:
+- es: '`FF` es el máximo de cada luz.'
+  en: '`FF` is the maximum of each light.'
+explicacion:
+  es: 'Las cifras dicen cuánto rojo, verde y azul: la [[matiz-saturacion-luminosidad|mezcla]] de las tres
+    luces al máximo es blanco.'
+  en: 'The digits say how much red, green and blue: the [[matiz-saturacion-luminosidad|mix]] of all three
+    lights at maximum is white.'

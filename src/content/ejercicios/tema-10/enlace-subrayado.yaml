@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mayusculas-y-cursiva
+enunciado:
+  es: En una web, alguien subraya las palabras importantes de un texto. ¿Qué hará mucha gente?
+  en: On a website, someone underlines the important words in a text. What will many people do?
+opciones:
+- texto:
+    es: Nada en especial
+    en: Nothing special
+  porque:
+    es: Es una señal muy conocida.
+    en: It is a well-known sign.
+- texto:
+    es: Leerlas más despacio
+    en: Read them more slowly
+  porque:
+    es: Puede, pero antes las tocarán.
+    en: Perhaps, but they will touch them first.
+- texto:
+    es: Saltárselas
+    en: Skip them
+  porque:
+    es: Destacan.
+    en: They stand out.
+- texto:
+    es: Intentar pulsarlas
+    en: Try to press them
+  correcta: true
+  porque:
+    es: Un subrayado quiere decir "enlace".
+    en: An underline means "link".
+pistas:
+- es: ¿Qué está subrayado en casi todas las webs?
+  en: What is underlined on almost every website?
+explicacion:
+  es: Para destacar se usa [[mayusculas-y-cursiva|negrita]].
+  en: '[[mayusculas-y-cursiva|Bold]] is used to make things stand out.'

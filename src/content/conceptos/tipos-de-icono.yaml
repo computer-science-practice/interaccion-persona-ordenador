@@ -1,0 +1,6 @@
+nombre: { es: "Tipos de icono", en: "Types of icon" }
+tipo: definicion
+definicion:
+  es: "Por parecido, por relación o arbitrarios, según cómo recuerdan lo que significan."
+  en: "By resemblance, by association or arbitrary, depending on how they recall what they mean."
+relacionados: [icono-con-texto, metaforas]

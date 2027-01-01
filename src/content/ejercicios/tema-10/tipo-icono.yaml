@@ -1,0 +1,69 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- tipos-de-icono
+enunciado:
+  es: ¿De qué tipo es cada icono?
+  en: Which type is each icon?
+grupos:
+- id: pa
+  nombre:
+    es: Se parece
+    en: Resemblance
+- id: re
+  nombre:
+    es: Por relación
+    en: Association
+- id: ar
+  nombre:
+    es: Arbitrario
+    en: Arbitrary
+elementos:
+- texto:
+    es: Un teléfono para llamar
+    en: A phone for calling
+  grupo: pa
+  porque:
+    es: Es la propia cosa.
+    en: It is the thing itself.
+- texto:
+    es: Una cámara para hacer una foto
+    en: A camera for taking a photo
+  grupo: pa
+  porque:
+    es: Es la propia cosa.
+    en: It is the thing itself.
+- texto:
+    es: El símbolo de encendido, una raya en un círculo
+    en: The power symbol, a line in a circle
+  grupo: ar
+  porque:
+    es: Hay que aprenderlo.
+    en: It has to be learnt.
+- texto:
+    es: Un termómetro para la fiebre de un paciente
+    en: A thermometer for a patient's fever
+  grupo: re
+  porque:
+    es: Tiene que ver.
+    en: It is related.
+- texto:
+    es: Una copa para los ganadores
+    en: A cup for the winners
+  grupo: re
+  porque:
+    es: Tiene que ver con ganar.
+    en: It is related to winning.
+- texto:
+    es: El símbolo de la radiactividad
+    en: The radioactivity symbol
+  grupo: ar
+  porque:
+    es: No se parece a nada.
+    en: It looks like nothing.
+pistas:
+- es: ¿Dibuja la cosa, algo que la recuerda o nada conocido?
+  en: Does it draw the thing, something that recalls it or nothing known?
+explicacion:
+  es: Cuanto más [[tipos-de-icono|arbitrario]], más hace falta el texto.
+  en: The more [[tipos-de-icono|arbitrary]], the more text is needed.

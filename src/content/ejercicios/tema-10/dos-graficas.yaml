@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- color-nunca-solo
+- matiz-saturacion-luminosidad
+enunciado:
+  es: Hay que distinguir cuatro líneas en una gráfica, también para quien no distingue el rojo del verde.
+    ¿Qué es lo mejor?
+  en: Four lines have to be told apart on a chart, also by those who cannot tell red from green. What
+    is best?
+opciones:
+- texto:
+    es: Rojo, verde, marrón y naranja, con una leyenda debajo
+    en: Red, green, brown and orange, with a key below
+  porque:
+    es: Son los que más se confunden.
+    en: They are the most easily confused.
+- texto:
+    es: Colores de distinta luminosidad y el nombre al final de cada línea
+    en: Colours of different lightness and the name at the end of each line
+  correcta: true
+  porque:
+    es: Dos señales, y sin leyenda.
+    en: Two signs, and no key needed.
+- texto:
+    es: Los cuatro colores más vivos que haya
+    en: The four most vivid colours available
+  porque:
+    es: Vivo no es distinto.
+    en: Vivid is not different.
+- texto:
+    es: Cuatro azules parecidos
+    en: Four similar blues
+  porque:
+    es: No se distinguen.
+    en: They cannot be told apart.
+pistas:
+- es: ¿Qué queda si quitas el matiz?
+  en: What is left if you remove hue?
+explicacion:
+  es: '[[matiz-saturacion-luminosidad|Luminosidad]] para distinguir y [[color-nunca-solo|palabras]] para
+    estar seguro.'
+  en: '[[matiz-saturacion-luminosidad|Lightness]] to tell apart and [[color-nunca-solo|words]] to be sure.'

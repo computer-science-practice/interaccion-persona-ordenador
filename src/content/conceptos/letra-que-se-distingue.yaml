@@ -1,0 +1,7 @@
+nombre: { es: "Distinguir las letras y leer bien", en: "Legibility and readability" }
+tipo: definicion
+definicion:
+  es: "Distinguir cada letra depende de su forma y tamaño; leer bien el texto, de líneas, espacios y palabras."
+  en: "Telling each letter apart depends on shape and size; reading the text well, on lines, spaces and words."
+alias: { es: ["legibilidad"], en: ["legibility"] }
+relacionados: [medidas-del-texto]

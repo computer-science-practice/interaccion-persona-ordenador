@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contraste
+enunciado:
+  es: ¿Qué texto tiene más contraste?
+  en: Which text has the most contrast?
+opciones:
+- texto:
+    es: Amarillo sobre blanco
+    en: Yellow on white
+  porque:
+    es: Los dos son muy claros.
+    en: Both are very light.
+- texto:
+    es: Negro sobre blanco
+    en: Black on white
+  correcta: true
+  porque:
+    es: Es el máximo, 21:1.
+    en: It is the maximum, 21:1.
+- texto:
+    es: Azul oscuro sobre negro
+    en: Dark blue on black
+  porque:
+    es: Los dos son oscuros.
+    en: Both are dark.
+- texto:
+    es: Gris claro sobre blanco
+    en: Light grey on white
+  porque:
+    es: Los dos son claros.
+    en: Both are light.
+pistas:
+- es: Uno muy claro y otro muy oscuro.
+  en: One very light and one very dark.
+explicacion:
+  es: El [[contraste|contraste]] mide la diferencia de luminosidad, no de matiz.
+  en: '[[contraste|Contrast]] measures the difference in lightness, not in hue.'

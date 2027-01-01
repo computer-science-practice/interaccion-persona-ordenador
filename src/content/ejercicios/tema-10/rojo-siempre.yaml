@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- significado-del-color
+enunciado:
+  es: ¿Verdadero o falso? El rojo significa "peligro" para todas las personas del mundo y en cualquier
+    contexto.
+  en: True or false? Red means "danger" for everyone in the world and in any context.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Piensa en una boda china o en el logotipo de un refresco.
+  en: Think of a Chinese wedding or a soft drink's logo.
+explicacion:
+  es: El [[significado-del-color|significado]] se aprende y depende de la cultura y del contexto.
+  en: The [[significado-del-color|meaning]] is learnt and depends on culture and context.

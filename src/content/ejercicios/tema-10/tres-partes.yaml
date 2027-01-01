@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- matiz-saturacion-luminosidad
+enunciado:
+  es: ¿Qué cambia en cada caso?
+  en: What changes in each case?
+grupos:
+- id: ma
+  nombre:
+    es: Matiz
+    en: Hue
+- id: sa
+  nombre:
+    es: Saturación
+    en: Saturation
+- id: lu
+  nombre:
+    es: Luminosidad
+    en: Lightness
+elementos:
+- texto:
+    es: Un botón pasa de azul a naranja
+    en: A button goes from blue to orange
+  grupo: ma
+  porque:
+    es: Es otro color.
+    en: It is another colour.
+- texto:
+    es: Un aviso pasa de amarillo a rojo
+    en: A warning goes from yellow to red
+  grupo: ma
+  porque:
+    es: Es otro color.
+    en: It is another colour.
+- texto:
+    es: Un azul se oscurece al pasar el ratón
+    en: A blue darkens when the mouse passes over
+  grupo: lu
+  porque:
+    es: Es el mismo, más oscuro.
+    en: It is the same one, darker.
+- texto:
+    es: Un verde oscuro se convierte en un verde muy claro
+    en: A dark green turns into a very light green
+  grupo: lu
+  porque:
+    es: Se aclara.
+    en: It gets lighter.
+- texto:
+    es: Un rojo vivo se vuelve casi gris, igual de claro
+    en: A vivid red turns almost grey, equally light
+  grupo: sa
+  porque:
+    es: Pierde viveza.
+    en: It loses vividness.
+pistas:
+- es: ¿Cuál es, lo vivo que es o lo claro que es?
+  en: Which one it is, how vivid or how light?
+explicacion:
+  es: Con [[matiz-saturacion-luminosidad|tres números]] se describe cualquier color de la pantalla.
+  en: '[[matiz-saturacion-luminosidad|Three numbers]] describe any colour on the screen.'

@@ -1,0 +1,51 @@
+tipo: test
+dificultad: media
+conceptos:
+- medidas-del-texto
+- mayusculas-y-cursiva
+enunciado:
+  es: ¿Qué cambio ayuda más a leer esta pantalla?
+  en: Which change helps most to read this screen?
+figura:
+  diagrama:
+    tipo: pantalla
+    aparato: movil
+    nombre: Normas|Rules
+    partes:
+    - tipo: texto
+      texto: NO SE PUEDE ENTRAR CON COMIDA. LOS MENORES TIENEN QUE IR CON UNA PERSONA ADULTA. LAS MOCHILAS
+        SE DEJAN EN LA TAQUILLA.|FOOD IS NOT ALLOWED. CHILDREN MUST BE WITH AN ADULT. BACKPACKS MUST BE
+        LEFT IN THE LOCKERS.
+      tam: 12.0
+opciones:
+- texto:
+    es: Cambiar el negro por el rojo
+    en: Changing black to red
+  porque:
+    es: No mejora la lectura.
+    en: It does not improve reading.
+- texto:
+    es: Centrar el texto
+    en: Centring the text
+  porque:
+    es: Cada línea empezaría en un sitio.
+    en: Each line would start somewhere different.
+- texto:
+    es: Minúsculas, 16 px y una norma por línea
+    en: Lower case, 16 px and one rule per line
+  correcta: true
+  porque:
+    es: Ataca los tres problemas.
+    en: It tackles all three problems.
+- texto:
+    es: Ponerlo todo en negrita, para que se vea más
+    en: Making it all bold, so that it is more visible
+  porque:
+    es: Sigue siendo un bloque.
+    en: It is still a block.
+pistas:
+- es: Forma de las palabras, tamaño y separación.
+  en: Shape of the words, size and separation.
+explicacion:
+  es: '[[mayusculas-y-cursiva|Mayúsculas]], letra pequeña y todo seguido: tres cosas que cansan.'
+  en: '[[mayusculas-y-cursiva|Capitals]], small type and everything run together: three tiring things.'

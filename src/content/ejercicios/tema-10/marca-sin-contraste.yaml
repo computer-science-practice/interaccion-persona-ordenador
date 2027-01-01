@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contraste
+- paleta
+enunciado:
+  es: El color de una marca es un amarillo `#FFCC00`, con 1,51:1 sobre blanco. La dirección quiere textos
+    en ese amarillo. ¿Qué propuesta respeta la marca y cumple?
+  en: A brand's colour is a yellow, `#FFCC00`, with 1.51:1 on white. Management wants text in that yellow.
+    Which proposal respects the brand and passes?
+opciones:
+- texto:
+    es: Amarillo de fondo y texto blanco encima
+    en: Yellow as the background, with white text on it
+  porque:
+    es: El mismo 1,51:1.
+    en: The same 1.51:1.
+- texto:
+    es: Amarillo de fondo y texto casi negro encima
+    en: Yellow as the background, with almost black text on it
+  correcta: true
+  porque:
+    es: Da más de 10:1.
+    en: It gives over 10:1.
+- texto:
+    es: El texto amarillo con una nota que avise de que se lee mal
+    en: The yellow text with a note saying it is hard to read
+  porque:
+    es: Sigue sin leerse.
+    en: It still cannot be read.
+- texto:
+    es: El texto amarillo en negrita de 16 px
+    en: The yellow text in 16 px bold
+  porque:
+    es: Sigue en 1,51:1.
+    en: Still at 1.51:1.
+pistas:
+- es: El contraste no cambia si se intercambian los dos colores.
+  en: Contrast does not change if the two colours are swapped.
+explicacion:
+  es: 'Los colores claros van bien de fondo con texto oscuro: el [[contraste|contraste]] sale solo.'
+  en: 'Light colours work as a background with dark text: [[contraste|contrast]] comes naturally.'

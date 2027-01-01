@@ -43,7 +43,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 8. [Principles of good design](temario/tema-8/) · [summary](resumen/tema-8/) · [exercises](ejercicios/tema-8/) · [exam](ejercicios/tema-8/examen/)
 9. [Organising the screen](temario/tema-9/) · [summary](resumen/tema-9/) · [exercises](ejercicios/tema-9/) · [exam](ejercicios/tema-9/examen/)
-10. Colour, type and icons
+10. [Colour, type and icons](temario/tema-10/) · [summary](resumen/tema-10/) · [exercises](ejercicios/tema-10/) · [exam](ejercicios/tema-10/examen/)
 11. Texts and forms
 12. Menus, navigation and search
 13. Designing for mobile and for any screen

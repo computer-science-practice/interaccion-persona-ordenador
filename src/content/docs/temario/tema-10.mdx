@@ -1,0 +1,192 @@
+---
+title: 'Tema 10. Color, letra e iconos'
+description: 'Elegir pocos colores que se distingan y signifiquen algo, letra que se lea sin esfuerzo e iconos que se entiendan.'
+sidebar:
+  label: '10. Color, letra e iconos'
+  order: 10
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+En la aplicación de citas, los días con hueco salían en verde y los llenos en rojo. Parecía clarísimo, hasta que un vecino llamó: "¿Cuáles son los libres? Yo los veo todos iguales". No distingue el rojo del verde, como le pasa a uno de cada doce hombres. El color ayuda mucho, pero nunca puede ir solo.
+
+## Color
+
+<Explica concepto="matiz-saturacion-luminosidad">
+
+
+Un color se describe con tres cosas:
+
+- **Matiz**: cuál es (rojo, azul, verde).
+- **Saturación**: lo vivo que es. Con saturación 0 es un gris.
+- **Luminosidad**: lo claro u oscuro que es.
+
+Para que dos cosas se distingan, lo que más cuenta es la **luminosidad**. Un rojo y un verde igual de claros se confunden en una foto en blanco y negro.
+
+En la web, un color se escribe a menudo con seis cifras, `#RRVVAA`: cuánto rojo, cuánto verde y cuánto azul, de `00` a `FF`. `#000000` es negro y `#FFFFFF`, blanco.
+
+
+</Explica>
+
+<Explica concepto="paleta">
+
+
+La **paleta** son los colores que usa una interfaz. Una que funciona suele tener:
+
+- **Neutros** para casi todo: fondos, textos, bordes.
+- **Uno principal**, para lo que se pulsa y lo que importa.
+- **De estado**: error, aviso, todo bien.
+
+Con pocos colores, cada uno puede significar algo. Un color que sale en todas partes no dice nada. Una manera prudente de empezar: diseñar en grises y añadir el color al final.
+
+
+</Explica>
+
+<Explica concepto="contraste">
+
+
+El **contraste** entre dos colores mide la diferencia de luminosidad. Se da como una proporción, de **1:1** (iguales) a **21:1** (negro sobre blanco).
+
+Las normas de accesibilidad piden al menos:
+
+| Qué | Mínimo |
+|---|---|
+| Texto normal | 4,5:1 |
+| Texto grande (desde 24 px, o 18,66 px en negrita) | 3:1 |
+| Iconos y bordes que hacen falta para entender | 3:1 |
+
+<Diagrama nombre="tema-10/contraste" />
+
+Sobre blanco, el gris `#767676` llega justo: 4,54:1. El `#999999` no llega: 2,85:1. Se calcula con un programa, no a ojo.
+
+
+</Explica>
+
+<Explica concepto="color-nunca-solo">
+
+
+**Nunca solo con color.** Si un color dice algo, tiene que haber **otra señal** que diga lo mismo: una palabra, un icono, una forma o un subrayado.
+
+Lo necesitan quienes no distinguen colores, quienes usan un lector de pantalla y cualquiera con el sol en la pantalla o con una copia en blanco y negro.
+
+La **deficiencia de la visión del color** más común confunde rojos y verdes. En poblaciones del norte de Europa la tienen cerca de 1 de cada 12 hombres y 1 de cada 200 mujeres.
+
+
+</Explica>
+
+<Explica concepto="significado-del-color">
+
+
+El significado de un color se **aprende** y depende de la cultura y del contexto. El rojo avisa de un error, pero también es la marca de un banco o la suerte en China.
+
+Dentro de un producto, cada color de estado se usa **solo para eso**. Si los errores son rojos, el botón de comprar no puede serlo.
+
+
+</Explica>
+
+<Explica concepto="modo-oscuro">
+
+
+En el **modo oscuro** el fondo es oscuro y el texto, claro. No es darle la vuelta a los colores:
+
+- Un gris muy oscuro cansa menos que el negro puro con blanco puro.
+- Los colores vivos se suavizan, porque sobre negro "vibran".
+- Hay que volver a medir **todos** los contrastes.
+
+Hay quien lo prefiere y hay quien lee peor con él. Se ofrece, no se impone.
+
+
+</Explica>
+
+## Letra
+
+<Explica concepto="letra-que-se-distingue">
+
+
+Dos cualidades distintas:
+
+- Que **se distinga** cada letra (en inglés, *legibility*): depende de la forma y del tamaño. ¿Se confunden `I`, `l` y `1`? ¿Y `O` y `0`?
+- Que **se lea bien** el texto entero (*readability*): depende de las líneas, los espacios y también de las palabras.
+
+Una letra que se distingue muy bien puede estar en un texto imposible de leer.
+
+
+</Explica>
+
+<Explica concepto="medidas-del-texto">
+
+
+Valores para empezar, que después se prueban:
+
+| Qué | Valor |
+|---|---|
+| Tamaño del texto corrido | 16 px o más |
+| Largo de línea | De 50 a 75 letras |
+| Distancia entre líneas | 1,5 veces el tamaño |
+| Tipos de letra | Uno o dos |
+
+Si la línea es muy larga, el ojo se pierde al volver. Si es muy corta, salta demasiado.
+
+**Ejemplo.** Una letra de 16 px ocupa de media unos 8 px de ancho. Una línea de 65 letras mide unos 65 × 8 = 520 px. En una pantalla de 1400, hay que dejar mucho vacío a los lados, y está bien.
+
+
+</Explica>
+
+<Explica concepto="mayusculas-y-cursiva">
+
+
+Las **mayúsculas** en un texto largo se leen peor: todas las palabras tienen forma de rectángulo. Además, parece que se grita. Valen para una etiqueta corta.
+
+La **cursiva** y el **subrayado** también cansan en textos largos. Y el subrayado, en una pantalla, quiere decir "enlace". Para destacar, **negrita** y poca.
+
+
+</Explica>
+
+## Iconos
+
+<Explica concepto="tipos-de-icono">
+
+
+Según cómo recuerdan lo que significan:
+
+| Tipo | Cómo | Ejemplo |
+|---|---|---|
+| **Se parece** | Dibuja la propia cosa | Una impresora para imprimir |
+| **Por relación** | Dibuja algo que tiene que ver | Unas tijeras para cortar |
+| **Arbitrario** | No se parece: hay que aprenderlo | El símbolo de Bluetooth |
+
+Lo que es una cosa se dibuja fácil. Lo abstracto ("sincronizar", "exportar") casi nunca se entiende con un dibujo.
+
+
+</Explica>
+
+<Explica concepto="icono-con-texto">
+
+
+La regla más segura: **icono con su texto**. El icono ayuda a **encontrar** la segunda vez; el texto ayuda a **entender** la primera.
+
+Van bien sin texto muy pocos: la lupa, la cruz, la casa. Y aun así necesitan un **nombre en el código** para quien no los ve.
+
+
+</Explica>
+
+<Explica concepto="iconos-que-funcionan">
+
+
+Además:
+
+- **Del mismo estilo**: el mismo grosor y el mismo tamaño.
+- **Simples**: se tienen que reconocer a 24 px.
+- **Distintos entre sí**: dos iconos casi iguales provocan [[deslices|deslices]].
+- **Uno por significado** en todo el producto.
+
+Para saber si se entiende, se enseña sin texto y se pregunta "¿qué pasará si lo tocas?", no "¿te gusta?".
+
+
+</Explica>
+
+## Para practicar
+
+- Haz una captura y pásala a blanco y negro. ¿Se entiende todo?
+- Cuenta cuántas letras tiene una línea en tres webs. ¿En cuál se lee mejor?

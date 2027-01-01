@@ -1,0 +1,61 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- medidas-del-texto
+- letra-que-se-distingue
+- mayusculas-y-cursiva
+enunciado:
+  es: ¿Qué hay que cambiar según cada queja?
+  en: What has to change, by each complaint?
+grupos:
+- id: an
+  nombre:
+    es: El ancho de la línea
+    en: The line width
+- id: en
+  nombre:
+    es: La distancia entre líneas
+    en: The distance between lines
+- id: ti
+  nombre:
+    es: El tipo de letra
+    en: The typeface
+- id: re
+  nombre:
+    es: Cómo se destaca
+    en: How things are emphasised
+elementos:
+- texto:
+    es: '"Las líneas se montan unas con otras"'
+    en: '"The lines run into each other"'
+  grupo: en
+  porque:
+    es: Falta aire entre ellas.
+    en: They need room between them.
+- texto:
+    es: '"No sé si es un 8 o una B"'
+    en: '"I cannot tell if it is an 8 or a B"'
+  grupo: ti
+  porque:
+    es: Dos formas parecidas.
+    en: Two similar shapes.
+- texto:
+    es: '"Al acabar una línea no encuentro la siguiente"'
+    en: '"At the end of a line I cannot find the next one"'
+  grupo: an
+  porque:
+    es: Es demasiado larga.
+    en: It is too long.
+- texto:
+    es: '"Está todo en mayúsculas y negrita: parece que me riñe"'
+    en: '"It is all in bold capitals: it feels like being told off"'
+  grupo: re
+  porque:
+    es: Si todo destaca, nada destaca.
+    en: If everything stands out, nothing does.
+pistas:
+- es: Busca qué parte de la queja es de ancho, de alto, de forma o de énfasis.
+  en: Find whether the complaint is about width, height, shape or emphasis.
+explicacion:
+  es: Cada síntoma apunta a una de las [[medidas-del-texto|medidas]].
+  en: Each symptom points to one of the [[medidas-del-texto|measures]].

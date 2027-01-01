@@ -1,0 +1,6 @@
+nombre: { es: "Iconos que funcionan", en: "Icons that work" }
+tipo: regla
+definicion:
+  es: "Del mismo estilo, simples, distintos entre sí y uno por significado."
+  en: "Same style, simple, different from each other and one per meaning."
+relacionados: [costumbre-y-parecido, consistencia]

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modo-oscuro
+enunciado:
+  es: ¿Cómo se hace bien un modo oscuro?
+  en: How is dark mode done well?
+opciones:
+- texto:
+    es: Dando la vuelta a todos los colores de golpe, también en las fotos
+    en: Turning all the colours round at once, photos included
+  porque:
+    es: Las fotos salen en negativo.
+    en: Photos come out as negatives.
+- texto:
+    es: Poniendo negro puro y colores muy vivos
+    en: Using pure black and very vivid colours
+  porque:
+    es: Sobre negro, "vibran".
+    en: On black, they "vibrate".
+- texto:
+    es: Con colores elegidos para él y medidos
+    en: With colours chosen for it and measured
+  correcta: true
+  porque:
+    es: Cada contraste cambia.
+    en: Every contrast changes.
+- texto:
+    es: Bajando el brillo de la pantalla
+    en: Lowering the screen's brightness
+  porque:
+    es: No cambia el diseño.
+    en: That does not change the design.
+pistas:
+- es: ¿Qué pasa con los contrastes al cambiar el fondo?
+  en: What happens to contrasts when the background changes?
+explicacion:
+  es: El [[modo-oscuro|modo oscuro]] es otro diseño, con sus propias medidas.
+  en: '[[modo-oscuro|Dark mode]] is another design, with its own measurements.'

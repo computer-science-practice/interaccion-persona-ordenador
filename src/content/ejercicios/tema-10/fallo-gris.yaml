@@ -1,0 +1,56 @@
+tipo: encontrar-fallos
+dificultad: baja
+conceptos:
+- contraste
+enunciado:
+  es: Señala el texto que no llega al contraste mínimo de 4,5:1. El número está al lado de cada uno.
+  en: Mark the text that does not reach the minimum contrast of 4.5:1. The number is next to each one.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Oficina|Office
+  atras: true
+  contraste: true
+  fallos: true
+  partes:
+  - tipo: texto
+    id: dir
+    texto: Calle Mayor, 12|12 High Street
+    color: '#222222'
+  - tipo: texto
+    id: hora
+    texto: Cierra a las 14:00|Closes at 14:00
+    color: '#999999'
+  - tipo: texto
+    id: tel
+    texto: 900 000 000
+    color: '#595959'
+problemas:
+- id: contraste
+  texto:
+    es: No llega al contraste mínimo
+    en: It does not reach the minimum contrast
+- id: pequeno
+  texto:
+    es: La letra es demasiado pequeña
+    en: The type is too small
+elementos:
+- id: hora
+  problema: contraste
+  porque:
+    es: 2,85:1, muy por debajo de 4,5.
+    en: 2.85:1, well below 4.5.
+- id: dir
+  porque:
+    es: Casi negro sobre blanco.
+    en: Almost black on white.
+- id: tel
+  porque:
+    es: 7:1, le sobra.
+    en: 7:1, more than enough.
+pistas:
+- es: Compara cada número con 4,5.
+  en: Compare each number with 4.5.
+explicacion:
+  es: El [[contraste|contraste]] se mide, no se mira.
+  en: '[[contraste|Contrast]] is measured, not judged by eye.'

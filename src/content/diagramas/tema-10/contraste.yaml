@@ -1,0 +1,17 @@
+tipo: pantalla
+aparato: movil
+nombre: Contraste|Contrast
+contraste: true
+partes:
+- tipo: texto
+  texto: Gris oscuro|Dark grey
+  color: '#595959'
+- tipo: texto
+  texto: Gris en el límite|Grey at the limit
+  color: '#767676'
+- tipo: texto
+  texto: Gris claro|Light grey
+  color: '#999999'
+- tipo: texto
+  texto: Naranja|Orange
+  color: '#ff8800'

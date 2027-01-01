@@ -1,0 +1,9 @@
+nombre: { es: "Contraste", en: "Contrast" }
+tipo: definicion
+definicion:
+  es: "Proporción entre la luminosidad de dos colores, de 1:1 a 21:1. El texto normal necesita al menos 4,5:1."
+  en: "Ratio between the lightness of two colours, from 1:1 to 21:1. Normal text needs at least 4.5:1."
+ejemplo:
+  es: "`#767676` sobre blanco: 4,54:1."
+  en: "`#767676` on white: 4.54:1."
+relacionados: [matiz-saturacion-luminosidad, accesibilidad]

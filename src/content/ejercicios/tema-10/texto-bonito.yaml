@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- letra-que-se-distingue
+- medidas-del-texto
+enunciado:
+  es: Un contrato está en una letra muy clara, a 16 px, con buenas líneas. Las pruebas dicen que nadie
+    lo entiende. ¿Qué es lo más probable?
+  en: A contract is in very clear type, at 16 px, with good lines. Tests say nobody understands it. What
+    is most likely?
+opciones:
+- texto:
+    es: Hay que cambiar a una letra con adornos
+    en: It needs more decorative type
+  porque:
+    es: No cambia lo que dice.
+    en: That does not change what it says.
+- texto:
+    es: Hay que subir la letra a 24 px
+    en: The type has to go up to 24 px
+  porque:
+    es: Ya se lee.
+    en: It can already be read.
+- texto:
+    es: El problema son las palabras y las frases
+    en: The problem is the words and sentences
+  correcta: true
+  porque:
+    es: Leer bien también es eso.
+    en: Reading well is about that too.
+- texto:
+    es: Hace falta más contraste, aunque ya tenga 15:1
+    en: More contrast is needed, although it already has 15:1
+  porque:
+    es: Le sobra.
+    en: It has plenty.
+pistas:
+- es: ¿Qué parte de la lectura no es visual?
+  en: Which part of reading is not visual?
+explicacion:
+  es: Distinguir las letras no basta para [[letra-que-se-distingue|leer bien]]. El tema 11 trata de las
+    palabras.
+  en: Telling letters apart is not enough to [[letra-que-se-distingue|read well]]. Topic 11 is about words.

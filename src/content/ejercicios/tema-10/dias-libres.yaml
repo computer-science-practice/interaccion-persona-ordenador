@@ -1,0 +1,44 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- color-nunca-solo
+- paleta
+enunciado:
+  es: 'Rediseña cómo se ven los días del calendario de citas: libres, llenos, festivos y el elegido. Tiene
+    que funcionar en blanco y negro y oírse bien con un lector de pantalla.'
+  en: 'Redesign how the days look in the appointments calendar: free, full, public holidays and the chosen
+    one. It has to work in black and white and sound right with a screen reader.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 60
+  max: 130
+criterios:
+- es: Los cuatro estados se distinguen sin color
+  en: The four states can be told apart without colour
+- es: Usa pocos colores y dice para qué
+  en: Uses few colours and says what for
+- es: Dice qué se oye en cada día
+  en: Says what is heard for each day
+- es: El elegido es el más visible
+  en: The chosen one is the most visible
+ejemplo:
+  es: 'Libre: el número en negrita y, debajo, "6 huecos" en pequeño. Lleno: el número en gris, sin llegar
+    a ilegible, tachado con una raya fina. Festivo: el número dentro de un rombo, con "fiesta" debajo.
+    El elegido: un círculo azul oscuro con el número en blanco, el único color de la pantalla. Así, en
+    una fotocopia se siguen viendo cuatro cosas: negrita con texto, tachado, rombo y círculo relleno.
+    Con el lector se oiría "Martes 14, 6 huecos", "Miércoles 15, completo", "Jueves 16, festivo" y "Viernes
+    17, elegido, 3 huecos". No pondría verde y rojo: no añaden nada y confunden a quien no los distingue.'
+  en: 'Free: the number in bold and, below, "6 slots" in small type. Full: the number in grey, without
+    becoming unreadable, crossed out with a thin line. Public holiday: the number inside a diamond, with
+    "holiday" below. The chosen one: a dark blue circle with the number in white, the only colour on the
+    screen. So on a photocopy four things can still be seen: bold with text, crossed out, diamond and
+    filled circle. With the reader you would hear "Tuesday 14, 6 slots", "Wednesday 15, full", "Thursday
+    16, holiday" and "Friday 17, chosen, 3 slots". I would not use green and red: they add nothing and
+    confuse those who cannot tell them apart.'
+pistas:
+- es: Empieza en grises.
+  en: Start in greys.
+explicacion:
+  es: Cada estado tiene su forma y su palabra; el color solo refuerza uno.
+  en: Each state has its shape and its word; colour only reinforces one.

@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- color-nunca-solo
+enunciado:
+  es: ¿Qué segunda señal añadirías en cada caso?
+  en: Which second sign would you add in each case?
+grupos:
+- id: pa
+  nombre:
+    es: Una palabra
+    en: A word
+- id: fo
+  nombre:
+    es: Una forma o un trazo
+    en: A shape or a stroke
+elementos:
+- texto:
+    es: Un botón que se pone verde al guardar
+    en: A button that turns green on saving
+  grupo: pa
+  porque:
+    es: '"Guardado".'
+    en: '"Saved".'
+- texto:
+    es: Enlaces azules dentro de un texto negro
+    en: Blue links within black text
+  grupo: fo
+  porque:
+    es: El subrayado.
+    en: The underline.
+- texto:
+    es: Un plano de metro con seis líneas de colores
+    en: A metro map with six coloured lines
+  grupo: fo
+  porque:
+    es: Líneas continuas, de puntos o con números.
+    en: Solid, dotted or numbered lines.
+- texto:
+    es: Un campo con error, con el borde rojo
+    en: A field with an error, with a red border
+  grupo: pa
+  porque:
+    es: '"Falta el teléfono" dice qué pasa.'
+    en: '"Phone missing" says what is wrong.'
+pistas:
+- es: ¿Hay que explicar algo o solo distinguirlo?
+  en: Does something need explaining or just telling apart?
+explicacion:
+  es: Una palabra explica; una forma distingue. Las dos evitan depender [[color-nunca-solo|solo del color]].
+  en: A word explains; a shape tells apart. Both avoid depending on [[color-nunca-solo|colour alone]].
