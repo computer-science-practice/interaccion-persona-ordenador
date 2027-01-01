@@ -1,0 +1,61 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- posibilidades-de-uso
+- significantes
+enunciado:
+  es: ¿Es algo que se puede hacer o la señal que lo dice?
+  en: Is it something you can do or the sign that says so?
+grupos:
+- id: po
+  nombre:
+    es: Posibilidad de uso
+    en: Affordance
+- id: si
+  nombre:
+    es: Significante
+    en: Signifier
+elementos:
+- texto:
+    es: Un cristal deja ver a través
+    en: Glass lets you see through
+  grupo: po
+  porque:
+    es: Es lo que permite.
+    en: It is what it allows.
+- texto:
+    es: El subrayado de un enlace
+    en: A link's underline
+  grupo: si
+  porque:
+    es: Avisa de que se pulsa.
+    en: It tells you it can be pressed.
+- texto:
+    es: Un banco deja sentarse
+    en: A bench lets you sit
+  grupo: po
+  porque:
+    es: Es lo que permite.
+    en: It is what it allows.
+- texto:
+    es: Una flecha en el suelo
+    en: An arrow on the floor
+  grupo: si
+  porque:
+    es: Indica por dónde.
+    en: It shows the way.
+- texto:
+    es: Una raya en una esquina que dice "abrir por aquí"
+    en: A line in a corner that says "open here"
+  grupo: si
+  porque:
+    es: Dice dónde.
+    en: It says where.
+pistas:
+- es: ¿Permite algo o lo anuncia?
+  en: Does it allow something or announce it?
+explicacion:
+  es: La [[posibilidades-de-uso|posibilidad]] existe aunque nadie la vea; el [[significantes|significante]]
+    la hace ver.
+  en: The [[posibilidades-de-uso|affordance]] exists even if nobody sees it; the [[significantes|signifier]]
+    makes it visible.

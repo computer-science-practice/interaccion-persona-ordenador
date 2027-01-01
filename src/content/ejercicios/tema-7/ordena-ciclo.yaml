@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- dos-golfos
+enunciado:
+  es: Rubén quiere bajar el volumen de un vídeo. Ordena lo que ocurre, del deseo a la comprobación.
+  en: Rubén wants to turn a video down. Put what happens in order, from the wish to the check.
+pasos:
+- es: Quiere que suene menos
+  en: He wants it to be quieter
+- es: Busca con qué se baja
+  en: He looks for what turns it down
+- es: Toca el icono del altavoz
+  en: He touches the speaker icon
+- es: Oye que suena menos
+  en: He hears it is quieter
+- es: Decide que ya está bien
+  en: He decides it is fine
+pistas:
+- es: Primero se cruza el golfo de ejecución.
+  en: The gulf of execution is crossed first.
+explicacion:
+  es: Buscar y tocar es la ejecución; oír y decidir, la [[dos-golfos|evaluación]].
+  en: Looking and touching is execution; hearing and deciding, [[dos-golfos|evaluation]].

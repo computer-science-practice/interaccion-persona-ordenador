@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- posibilidades-de-uso
+- significantes
+- restricciones
+enunciado:
+  es: Una máquina de café tiene una rueda lisa. Se puede girar y también pulsar, pero casi nadie descubre
+    que se pulsa. El equipo no puede cambiar la pieza, solo la pantalla. ¿Qué hace?
+  en: A coffee machine has a smooth wheel. It can be turned and also pressed, but hardly anyone discovers
+    the pressing. The team cannot change the part, only the screen. What do they do?
+opciones:
+- texto:
+    es: Quitar todas las opciones de la pantalla
+    en: Removing all the options from the screen
+  porque:
+    es: Entonces la máquina no sirve.
+    en: Then the machine is useless.
+- texto:
+    es: Escribir "Pulsa la rueda para elegir" junto a la opción marcada
+    en: Writing "Press the wheel to choose" next to the selected option
+  correcta: true
+  porque:
+    es: La señal sale donde se mira y cuando hace falta.
+    en: The sign appears where they look and when it is needed.
+- texto:
+    es: 'Nada: si se puede pulsar, ya tiene la posibilidad de uso'
+    en: 'Nothing: if it can be pressed, it already has the affordance'
+  porque:
+    es: Sin señal no se descubre.
+    en: Without a sign it is not discovered.
+- texto:
+    es: Explicarlo en la pantalla de bienvenida del primer día
+    en: Explaining it on the first day's welcome screen
+  porque:
+    es: Quien venga mañana no lo verá.
+    en: Whoever comes tomorrow will not see it.
+pistas:
+- es: Hay posibilidad, falta señal.
+  en: The affordance is there, the sign is missing.
+explicacion:
+  es: Si el objeto no puede llevar el [[significantes|significante]], lo lleva lo que tiene al lado.
+  en: If the object cannot carry the [[significantes|signifier]], its neighbour does.

@@ -1,0 +1,12 @@
+nombre: { es: "Significante", en: "Signifier" }
+tipo: definicion
+definicion:
+  es: "Una señal que se percibe de qué se puede hacer y dónde."
+  en: "A perceivable sign of what can be done and where."
+ejemplo:
+  es: "El tirador de una puerta; el subrayado de un enlace."
+  en: "A door handle; a link's underline."
+relacionados: [posibilidades-de-uso, semejanza]
+errores:
+  - es: "Que algo parezca un botón y no lo sea."
+    en: "Making something look like a button when it is not."

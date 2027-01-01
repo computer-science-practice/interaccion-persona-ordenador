@@ -1,0 +1,42 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- metaforas
+enunciado:
+  es: 'Una aplicación guarda recuerdos de una familia: fotos, cartas y voces. Propón una metáfora para
+    ordenarlos, di qué promete y dónde la abandonarías.'
+  en: 'An app keeps a family''s memories: photos, letters and voices. Suggest a metaphor for organising
+    them, say what it promises and where you would drop it.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 60
+  max: 120
+criterios:
+- es: La metáfora es algo que la gente conoce
+  en: The metaphor is something people know
+- es: Dice al menos dos cosas que promete
+  en: Says at least two things it promises
+- es: Dice dónde deja de servir
+  en: Says where it stops working
+- es: Propone qué hacer en ese punto
+  en: Says what to do at that point
+ejemplo:
+  es: 'Usaría una caja de zapatos, la que hay en muchas casas con las fotos viejas. Promete que todo cabe
+    junto, sin orden obligatorio, y que se puede sacar una cosa y pasársela a alguien. También que nada
+    se pierde si no lo tiras tú. La abandonaría al buscar: en una caja de verdad hay que revolver, y aquí
+    se podría escribir "abuela, playa". Y al compartir: de una caja solo sale una copia, pero aquí diez
+    primos pueden ver la misma carta. En ese punto diría "Lo ven 10 personas", porque la caja no enseña
+    quién mira.'
+  en: 'I would use a shoebox, the one many homes have with old photos. It promises that everything fits
+    together, with no compulsory order, and that you can take something out and pass it to someone. Also
+    that nothing is lost unless you throw it away. I would drop it for searching: in a real box you have
+    to rummage, and here you could type "grandma, beach". And for sharing: only one copy comes out of
+    a box, but here ten cousins can see the same letter. At that point I would say "10 people can see
+    this", because a box does not show who is looking.'
+pistas:
+- es: ¿Dónde guardaba esto tu familia antes?
+  en: Where did your family use to keep this?
+explicacion:
+  es: Aprovecha lo conocido y avisa donde lo digital es distinto.
+  en: It uses the familiar and warns where the digital version is different.

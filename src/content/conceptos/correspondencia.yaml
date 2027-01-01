@@ -1,0 +1,7 @@
+nombre: { es: "Correspondencia", en: "Mapping" }
+tipo: definicion
+definicion:
+  es: "La relación entre un mando y lo que mueve. Es natural si se parecen en el sitio o en la dirección."
+  en: "The relationship between a control and what it moves. It is natural if they match in place or direction."
+alias: { es: ["correspondencia natural, mapeo"], en: ["natural mapping"] }
+relacionados: [significantes]

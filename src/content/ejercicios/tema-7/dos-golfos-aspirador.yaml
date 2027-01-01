@@ -1,0 +1,42 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- dos-golfos
+enunciado:
+  es: Un robot aspirador tiene un solo botón y una luz que cambia de color. Di un problema de cada golfo
+    que tendrá quien lo estrena y cómo lo arreglarías sin añadir una pantalla.
+  en: A robot vacuum has a single button and a light that changes colour. Describe one problem from each
+    gulf that a new owner will have, and how you would fix it without adding a screen.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 60
+  max: 120
+criterios:
+- es: El problema de ejecución es sobre cómo hacer algo
+  en: The execution problem is about how to do something
+- es: El de evaluación, sobre saber qué pasa
+  en: The evaluation one, about knowing what is going on
+- es: Cada arreglo ataca su problema
+  en: Each fix tackles its own problem
+- es: Ninguno necesita una pantalla
+  en: None needs a screen
+ejemplo:
+  es: 'Ejecución: con un solo botón no se sabe cómo se manda a cargar. Quizá sea pulsar dos veces, pero
+    nada lo dice. Pondría dos botones con dibujos, uno con una escoba y otro con una casa, que es donde
+    vuelve. Evaluación: la luz naranja puede ser "tengo poca batería" o "me he atascado", y son cosas
+    muy distintas. Haría que hablara con frases cortas: "Me he enganchado en la alfombra", que además
+    sirve a quien no distingue colores o está en otra habitación. La luz la dejaría solo para lo que no
+    urge.'
+  en: 'Execution: with a single button, you do not know how to send it to charge. Perhaps it is pressing
+    twice, but nothing says so. I would put two buttons with pictures, one with a broom and one with a
+    house, which is where it goes back. Evaluation: the orange light may mean "my battery is low" or "I
+    am stuck", and those are very different. I would make it speak in short sentences: "I am caught on
+    the rug", which also helps those who cannot tell colours apart or are in another room. I would keep
+    the light only for things that are not urgent.'
+pistas:
+- es: '"¿Cómo le digo que…?" y "¿qué le pasa ahora?".'
+  en: '"How do I tell it to…?" and "what is wrong with it now?".'
+explicacion:
+  es: Separa los dos huecos y los cruza con medios distintos.
+  en: It separates the two gaps and crosses them by different means.

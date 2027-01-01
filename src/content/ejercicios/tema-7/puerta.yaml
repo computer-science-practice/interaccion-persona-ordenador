@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- significantes
+enunciado:
+  es: Una puerta tiene un tirador, pero hay que empujarla. ¿Cuál es el fallo?
+  en: A door has a handle, but you have to push it. What is the fault?
+opciones:
+- texto:
+    es: La gente no lee los carteles
+    en: People do not read signs
+  porque:
+    es: No deberían hacer falta.
+    en: They should not be needed.
+- texto:
+    es: La señal dice lo contrario de lo que hay que hacer
+    en: The sign says the opposite of what you have to do
+  correcta: true
+  porque:
+    es: El tirador pide tirar.
+    en: The handle asks to be pulled.
+- texto:
+    es: Las puertas siempre deberían abrirse tirando
+    en: Doors should always open by pulling
+  porque:
+    es: Pueden abrirse de las dos maneras.
+    en: They can open either way.
+- texto:
+    es: Falta un cartel más grande que diga "Empujar"
+    en: A bigger sign saying "Push" is missing
+  porque:
+    es: El cartel solo tapa el problema.
+    en: The sign only covers up the problem.
+pistas:
+- es: ¿Qué te pide un tirador?
+  en: What does a handle ask of you?
+explicacion:
+  es: El tirador es un [[significantes|significante]], y engaña. Una placa lisa pediría empujar.
+  en: The handle is a [[significantes|signifier]], and it misleads. A flat plate would ask to be pushed.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- significantes
+- posibilidades-de-uso
+enunciado:
+  es: En una aplicación, para borrar un mensaje hay que deslizarlo a la izquierda, y nada lo indica. ¿Qué
+    es?
+  en: In an app, to delete a message you have to slide it to the left, and nothing shows it. What is this?
+opciones:
+- texto:
+    es: Una posibilidad oculta
+    en: A hidden affordance
+  correcta: true
+  porque:
+    es: Se puede y no se ve.
+    en: You can do it and cannot see it.
+- texto:
+    es: Una restricción lógica
+    en: A logical constraint
+  porque:
+    es: No se deduce.
+    en: It cannot be worked out.
+- texto:
+    es: Una metáfora que se queda corta
+    en: A metaphor that falls short
+  porque:
+    es: No hay metáfora.
+    en: There is no metaphor.
+- texto:
+    es: Una señal falsa
+    en: A false signifier
+  porque:
+    es: No hay ninguna señal.
+    en: There is no sign.
+pistas:
+- es: ¿Se puede hacer? ¿Algo lo anuncia?
+  en: Can it be done? Does anything announce it?
+explicacion:
+  es: 'Falta el [[significantes|significante]]: por ejemplo, un icono de papelera además del gesto.'
+  en: 'The [[significantes|signifier]] is missing: for instance, a bin icon as well as the gesture.'

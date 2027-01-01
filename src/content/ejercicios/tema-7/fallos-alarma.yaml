@@ -1,0 +1,89 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- dos-golfos
+- correspondencia
+- convenciones
+enunciado:
+  es: La alarma de una casa está puesta ahora mismo. Señala los dos elementos con un fallo.
+  en: A house alarm is on right now. Mark the two elements with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Alarma|Alarm
+  fallos: true
+  partes:
+  - tipo: icono
+    id: estado
+    icono: candado
+  - tipo: desplegable
+    id: zona
+    etiqueta: Zona|Area
+    valor: Toda la casa|Whole house
+  - tipo: fila
+    alinea: extremos
+    partes:
+    - tipo: boton
+      id: quitar
+      texto: Quitar|Disarm
+      estilo: secundario
+    - tipo: boton
+      id: poner
+      texto: Poner|Arm
+      estilo: secundario
+  - tipo: mensaje
+    id: ult
+    texto: 'Último cambio: 22:14|Last change: 22:14'
+  - tipo: boton
+    id: llamar
+    texto: Llamar a la policía|Call the police
+    estilo: texto
+    ancho: 268.0
+problemas:
+- id: estado
+  texto:
+    es: No se sabe cómo está ahora
+    en: You cannot tell its current state
+- id: debil
+  texto:
+    es: Es lo más urgente y casi no se ve como botón
+    en: It is the most urgent and hardly looks like a button
+- id: reves
+  texto:
+    es: La dirección no casa con el efecto
+    en: The direction does not match the effect
+elementos:
+- id: estado
+  problema: estado
+  porque:
+    es: Un candado solo no dice si está puesta; falta "Puesta desde las 22:14".
+    en: A padlock alone does not say whether it is on; "On since 22:14" is missing.
+- id: llamar
+  problema: debil
+  porque:
+    es: Parece un texto suelto.
+    en: It looks like loose text.
+- id: zona
+  porque:
+    es: Dice a qué afecta.
+    en: It says what it affects.
+- id: quitar
+  porque:
+    es: Dice lo que hace.
+    en: It says what it does.
+- id: poner
+  porque:
+    es: Dice lo que hace.
+    en: It says what it does.
+- id: ult
+  porque:
+    es: Da un dato que ayuda a comprobar.
+    en: It gives a fact that helps checking.
+pistas:
+- es: Uno es del golfo de evaluación; otro, del de ejecución.
+  en: One belongs to the gulf of evaluation; the other, to execution.
+explicacion:
+  es: El primero deja sin cruzar el [[dos-golfos|golfo de evaluación]]; el segundo, el de ejecución en
+    el peor momento.
+  en: The first leaves the [[dos-golfos|gulf of evaluation]] uncrossed; the second, that of execution
+    at the worst moment.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modelo-mental
+enunciado:
+  es: Alguien pulsa diez veces el botón del ascensor "para que venga antes". ¿Qué le falla?
+  en: Someone presses the lift button ten times "to make it come sooner". What is wrong?
+opciones:
+- texto:
+    es: La visión periférica
+    en: Their peripheral vision
+  porque:
+    es: Ve bien el botón.
+    en: They see the button well.
+- texto:
+    es: La puntería con el dedo
+    en: Their aim
+  porque:
+    es: Acierta las diez veces.
+    en: They hit it all ten times.
+- texto:
+    es: Su modelo de cómo funciona
+    en: Their model of how it works
+  correcta: true
+  porque:
+    es: Cree que cada pulsación empuja un poco.
+    en: They think each press pushes a little.
+- texto:
+    es: La memoria de trabajo
+    en: Their working memory
+  porque:
+    es: No tiene que recordar nada.
+    en: There is nothing to remember.
+pistas:
+- es: ¿Qué cree que pasa con cada pulsación?
+  en: What do they think happens with each press?
+explicacion:
+  es: Con su [[modelo-mental|modelo]], insistir tiene sentido.
+  en: With their [[modelo-mental|model]], insisting makes sense.

@@ -1,0 +1,56 @@
+tipo: test
+dificultad: media
+conceptos:
+- significantes
+enunciado:
+  es: En esta pantalla hay más fotos a la derecha, pero nadie las descubre. ¿Qué señal lo arregla mejor?
+  en: On this screen there are more photos to the right, but nobody discovers them. Which sign fixes it
+    best?
+figura:
+  diagrama:
+    tipo: pantalla
+    aparato: movil
+    nombre: Piso en alquiler|Flat to rent
+    atras: true
+    partes:
+    - tipo: imagen
+      texto: Foto del salón|Photo of the living room
+      alto: 120.0
+    - tipo: titulo
+      texto: 72 m², segunda planta|72 m², second floor
+      tam: 16.0
+    - tipo: boton
+      texto: Pedir visita|Ask to visit
+      ancho: 268.0
+opciones:
+- texto:
+    es: Que asome un trozo de la siguiente
+    en: Letting a piece of the next one show
+  correcta: true
+  porque:
+    es: Lo cortado dice que hay más.
+    en: What is cut off says there is more.
+- texto:
+    es: Un vídeo de ayuda la primera vez que se entra
+    en: A help video the first time someone enters
+  porque:
+    es: Casi nadie lo verá.
+    en: Hardly anyone will watch it.
+- texto:
+    es: Una foto más grande que ocupe todo el ancho
+    en: A bigger photo taking up the full width
+  porque:
+    es: Parecerá aún más que solo hay una.
+    en: It will look even more as if there is only one.
+- texto:
+    es: Cambiar el botón a "Pedir visita y ver fotos"
+    en: Changing the button to "Ask to visit and see photos"
+  porque:
+    es: Mezcla dos cosas.
+    en: It mixes two things.
+pistas:
+- es: ¿Qué pista vale sin leer nada?
+  en: Which clue works without reading anything?
+explicacion:
+  es: El borde cortado es un [[significantes|significante]] que usa el cierre del tema 4.
+  en: The cut edge is a [[significantes|signifier]] that uses closure, from topic 4.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- significantes
+- convenciones
+enunciado:
+  es: En un baño público, el agua sale al poner la mano debajo del grifo, que es un tubo liso. La gente
+    busca dónde girar. ¿Qué es lo mejor?
+  en: In a public toilet, water comes out when you put your hand under the tap, which is a smooth tube.
+    People look for something to turn. What is best?
+opciones:
+- texto:
+    es: Una rueda de adorno que no haga nada
+    en: A dummy wheel that does nothing
+  porque:
+    es: Es una señal falsa.
+    en: It is a false sign.
+- texto:
+    es: Un cartel en la puerta con las instrucciones
+    en: A sign on the door with the instructions
+  porque:
+    es: Lejos y antes de necesitarlo.
+    en: Far away and before it is needed.
+- texto:
+    es: Un dibujo de una mano justo donde hay que ponerla
+    en: A drawing of a hand right where it has to go
+  correcta: true
+  porque:
+    es: Señala qué y dónde.
+    en: It shows what and where.
+- texto:
+    es: Una voz que salude al entrar
+    en: A voice that greets people on entering
+  porque:
+    es: No dice cómo se usa.
+    en: It does not say how to use it.
+pistas:
+- es: Falta una señal, no una explicación.
+  en: A sign is missing, not an explanation.
+explicacion:
+  es: El [[significantes|significante]] va en el sitio de la acción.
+  en: The [[significantes|signifier]] goes where the action is.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dos-golfos
+enunciado:
+  es: Iria, con su lector de pantalla, pulsa "Guardar". Aparece un tic verde en una esquina y el lector
+    no dice nada. ¿Qué golfo es y para quién?
+  en: Iria, with her screen reader, presses "Save". A green tick appears in a corner and the reader says
+    nothing. Which gulf is it and for whom?
+opciones:
+- texto:
+    es: 'Ninguno: el sistema ha respondido y se ve'
+    en: 'None: the system responded and it can be seen'
+  porque:
+    es: No todo el mundo lo ve.
+    en: Not everyone sees it.
+- texto:
+    es: El de ejecución, porque no encontraba "Guardar"
+    en: Execution, because she could not find "Save"
+  porque:
+    es: Lo ha pulsado.
+    en: She pressed it.
+- texto:
+    es: El de evaluación, sobre todo para quien no ve el tic
+    en: Evaluation, above all for those who cannot see the tick
+  correcta: true
+  porque:
+    es: El sistema responde, pero a ella no le llega.
+    en: The system responds, but it does not reach her.
+- texto:
+    es: El de ejecución, porque el tic es pequeño
+    en: Execution, because the tick is small
+  porque:
+    es: El tic es la respuesta, no la acción.
+    en: The tick is the response, not the action.
+pistas:
+- es: ¿Ha podido hacerlo? ¿Sabe si ha servido?
+  en: Was she able to do it? Does she know if it worked?
+explicacion:
+  es: Una respuesta que no llega no cruza el [[dos-golfos|golfo de evaluación]].
+  en: A response that does not arrive does not cross the [[dos-golfos|gulf of evaluation]].

@@ -1,0 +1,81 @@
+tipo: encontrar-fallos
+dificultad: media
+conceptos:
+- correspondencia
+- significantes
+- dos-golfos
+enunciado:
+  es: Estos son los ajustes de una lámpara. Está encendida al 80%. "Color" abre otra pantalla al tocarlo.
+    Señala los dos elementos con un fallo.
+  en: These are a lamp's settings. It is on at 80%. "Colour" opens another screen when touched. Mark the
+    two elements with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Lámpara|Lamp
+  atras: true
+  fallos: true
+  partes:
+  - tipo: fila
+    alinea: extremos
+    partes:
+    - tipo: texto
+      id: est
+      texto: Encendida, 80%|On, 80%
+    - tipo: boton
+      id: 'off'
+      texto: Apagar|Turn off
+      estilo: secundario
+  - tipo: texto
+    id: luz
+    texto: 'Brillo: más ← → menos|Brightness: more ← → less'
+  - tipo: texto
+    id: color
+    texto: Color
+  - tipo: boton
+    id: prog
+    texto: Programar|Schedule
+    ancho: 268.0
+problemas:
+- id: reves
+  texto:
+    es: El sentido del mando va al revés de lo que se espera
+    en: The control goes the opposite way from what people expect
+- id: oculta
+  texto:
+    es: Se puede tocar y nada lo indica
+    en: It can be touched and nothing shows it
+- id: estado
+  texto:
+    es: No se sabe cómo está ahora
+    en: You cannot tell its current state
+elementos:
+- id: luz
+  problema: reves
+  porque:
+    es: Hacia la derecha se espera más.
+    en: To the right, people expect more.
+- id: color
+  problema: oculta
+  porque:
+    es: 'Parece un texto suelto: le falta una flecha o aspecto de botón.'
+    en: 'It looks like loose text: it needs an arrow or the look of a button.'
+- id: est
+  porque:
+    es: 'Dice el estado: ayuda a evaluar.'
+    en: 'It tells the state: it helps evaluation.'
+- id: 'off'
+  porque:
+    es: Parece un botón y dice lo que hace.
+    en: It looks like a button and says what it does.
+- id: prog
+  porque:
+    es: También parece lo que es.
+    en: It also looks like what it is.
+pistas:
+- es: Uno es de dirección; otro, de señal.
+  en: One is about direction; the other, about signs.
+explicacion:
+  es: '[[correspondencia|Correspondencia]] y [[significantes|significantes]] son las dos pistas que más
+    fallan.'
+  en: '[[correspondencia|Mapping]] and [[significantes|signifiers]] are the two clues that fail most.'

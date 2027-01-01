@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- posibilidades-de-uso
+- significantes
+enunciado:
+  es: 'Alguien dice: "Le he puesto una sombra al botón para darle más *affordance*". Según la distinción
+    de Norman, ¿qué es lo correcto?'
+  en: 'Someone says: "I added a shadow to the button to give it more affordance". By Norman''s distinction,
+    what is right?'
+opciones:
+- texto:
+    es: La sombra es una restricción, porque limita dónde se pulsa
+    en: The shadow is a constraint, because it limits where you press
+  porque:
+    es: No impide nada.
+    en: It prevents nothing.
+- texto:
+    es: 'La sombra es un significante: lo que se puede hacer no cambia'
+    en: 'The shadow is a signifier: what can be done does not change'
+  correcta: true
+  porque:
+    es: Ya se podía pulsar antes.
+    en: It could already be pressed before.
+- texto:
+    es: 'Está bien dicho: la sombra crea la posibilidad de pulsar'
+    en: 'It is well put: the shadow creates the affordance of pressing'
+  porque:
+    es: Sin sombra también se pulsa.
+    en: It can be pressed without a shadow too.
+- texto:
+    es: La sombra es una metáfora y no sirve de señal
+    en: The shadow is a metaphor and is no use as a sign
+  porque:
+    es: Sirve de señal.
+    en: It is useful as a sign.
+pistas:
+- es: ¿Se podía pulsar sin la sombra?
+  en: Could it be pressed without the shadow?
+explicacion:
+  es: 'Permitir y anunciar son cosas distintas: [[posibilidades-de-uso|posibilidad]] y [[significantes|significante]].'
+  en: 'Allowing and announcing are different things: [[posibilidades-de-uso|affordance]] and [[significantes|signifier]].'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- convenciones
+- significantes
+enunciado:
+  es: Una aplicación de mapas usa el gesto de separar dos dedos para alejar, al revés que las demás. Un
+    experto defiende que "se aprende en un minuto". ¿Qué objeción es la más fuerte?
+  en: A maps app uses spreading two fingers for zooming out, the opposite of the others. An expert argues
+    that "you learn it in a minute". What is the strongest objection?
+opciones:
+- texto:
+    es: Los gestos con dos dedos no tienen señal posible
+    en: Two-finger gestures cannot have a sign
+  porque:
+    es: Se pueden señalar.
+    en: They can be signalled.
+- texto:
+    es: En un minuto no se puede aprender ningún gesto
+    en: No gesture can be learnt in a minute
+  porque:
+    es: Este sí.
+    en: This one can.
+- texto:
+    es: Alejar un mapa no se usa casi nunca
+    en: Zooming out is hardly ever used
+  porque:
+    es: Se usa mucho.
+    en: It is used a lot.
+- texto:
+    es: Habrá deslices siempre, porque se alterna con otras aplicaciones
+    en: There will always be slips, because people switch with other apps
+  correcta: true
+  porque:
+    es: La costumbre de fuera se cuela.
+    en: The outside habit sneaks in.
+pistas:
+- es: ¿Qué hace la mano en la aplicación de al lado?
+  en: What does the hand do in the app next door?
+explicacion:
+  es: Una [[convenciones|convención]] rota se paga cada vez, no solo el primer día.
+  en: A broken [[convenciones|convention]] is paid for every time, not just on the first day.

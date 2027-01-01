@@ -19,7 +19,7 @@ Explicación completa de cada tema de la asignatura.
 4. [Percibir y prestar atención](tema-4/)
 5. [Recordar y decidir](tema-5/)
 6. [Por qué nos equivocamos](tema-6/)
-7. Modelos mentales, metáforas y pistas de uso
+7. [Modelos mentales, metáforas y pistas de uso](tema-7/)
 
 ## Diseñar la interfaz
 

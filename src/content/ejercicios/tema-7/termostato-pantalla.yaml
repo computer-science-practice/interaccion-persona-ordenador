@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- modelo-mental
+- tres-modelos
+enunciado:
+  es: Mucha gente pone el termostato a 30 para calentar antes. ¿Qué cambio en la pantalla corrige el modelo?
+  en: Many people set the thermostat to 30 to heat faster. Which change to the screen corrects the model?
+opciones:
+- texto:
+    es: Un botón más grande para subir la temperatura
+    en: A bigger button to raise the temperature
+  porque:
+    es: Facilita el error.
+    en: It makes the error easier.
+- texto:
+    es: Enseñar la temperatura con dos decimales
+    en: Showing the temperature to two decimal places
+  porque:
+    es: No dice nada del tiempo.
+    en: It says nothing about time.
+- texto:
+    es: No dejar que se pase de 25
+    en: Not letting people go above 25
+  porque:
+    es: Lo impide, pero siguen creyendo lo mismo.
+    en: It prevents it, but they still believe the same.
+- texto:
+    es: '"Llegará a 21 a las 18:40" al elegir 21'
+    en: '"It will reach 21 at 18:40" on choosing 21'
+  correcta: true
+  porque:
+    es: Se ve que el tiempo no depende de pedir más.
+    en: You see that the time does not depend on asking for more.
+pistas:
+- es: ¿Qué creen que ganan subiendo?
+  en: What do they think they gain by turning it up?
+explicacion:
+  es: La imagen del sistema puede [[tres-modelos|enseñar]] cómo funciona de verdad.
+  en: The system image can [[tres-modelos|teach]] how it really works.

@@ -1,0 +1,9 @@
+nombre: { es: "Convención", en: "Convention" }
+tipo: definicion
+definicion:
+  es: "Algo que se sabe porque casi todo el mundo lo hace igual."
+  en: "Something known because almost everyone does it the same way."
+ejemplo:
+  es: "La cruz cierra; la lupa busca."
+  en: "The cross closes; the magnifying glass searches."
+relacionados: [modelo-mental, significantes]

@@ -1,0 +1,9 @@
+nombre: { es: "Modelo mental", en: "Mental model" }
+tipo: definicion
+definicion:
+  es: "La idea que alguien tiene de cómo funciona algo. Le sirve para adivinar qué pasará."
+  en: "The idea someone has of how something works. They use it to guess what will happen."
+ejemplo:
+  es: "Creer que un termostato es un grifo de calor."
+  en: "Believing that a thermostat is a heat tap."
+relacionados: [tres-modelos, metaforas, equivocaciones]

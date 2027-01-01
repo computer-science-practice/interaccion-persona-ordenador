@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- dos-golfos
+enunciado:
+  es: ¿En qué golfo está cada persona?
+  en: Which gulf is each person in?
+grupos:
+- id: ej
+  nombre:
+    es: Ejecución
+    en: Execution
+- id: ev
+  nombre:
+    es: Evaluación
+    en: Evaluation
+elementos:
+- texto:
+    es: '"¿Dónde se cambia el idioma?"'
+    en: '"Where do you change the language?"'
+  grupo: ej
+  porque:
+    es: No sabe cómo hacerlo.
+    en: They do not know how to do it.
+- texto:
+    es: '"¿Esto se toca o se arrastra?"'
+    en: '"Do you touch this or drag it?"'
+  grupo: ej
+  porque:
+    es: No sabe qué acción toca.
+    en: They do not know which action applies.
+- texto:
+    es: '"¿Se ha enviado o no?"'
+    en: '"Has it been sent or not?"'
+  grupo: ev
+  porque:
+    es: No sabe qué ha pasado.
+    en: They do not know what happened.
+- texto:
+    es: '"¿La alarma está puesta?"'
+    en: '"Is the alarm on?"'
+  grupo: ev
+  porque:
+    es: No sabe cómo está.
+    en: They do not know its state.
+pistas:
+- es: ¿Antes de actuar o después?
+  en: Before acting or after?
+explicacion:
+  es: 'Son los dos [[dos-golfos|golfos]]: cómo lo hago y qué ha pasado.'
+  en: 'Those are the two [[dos-golfos|gulfs]]: how do I do it and what has happened.'

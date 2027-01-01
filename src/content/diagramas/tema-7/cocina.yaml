@@ -1,0 +1,81 @@
+tipo: pantallas
+pantallas:
+- rotulo: En línea|In a row
+  aparato: movil
+  nombre: Cocina|Hob
+  partes:
+  - tipo: fila
+    alinea: centro
+    partes:
+    - tipo: boton
+      texto: '1'
+      ancho: 100.0
+      estilo: secundario
+    - tipo: boton
+      texto: '2'
+      ancho: 100.0
+      estilo: secundario
+  - tipo: fila
+    alinea: centro
+    partes:
+    - tipo: boton
+      texto: '3'
+      ancho: 100.0
+      estilo: secundario
+    - tipo: boton
+      texto: '4'
+      ancho: 100.0
+      estilo: secundario
+  - tipo: linea
+  - tipo: fila
+    alinea: centro
+    partes:
+    - tipo: boton
+      texto: '?'
+    - tipo: boton
+      texto: '?'
+    - tipo: boton
+      texto: '?'
+    - tipo: boton
+      texto: '?'
+- rotulo: Como los fuegos|Like the rings
+  aparato: movil
+  nombre: Cocina|Hob
+  partes:
+  - tipo: fila
+    alinea: centro
+    partes:
+    - tipo: boton
+      texto: '1'
+      ancho: 100.0
+      estilo: secundario
+    - tipo: boton
+      texto: '2'
+      ancho: 100.0
+      estilo: secundario
+  - tipo: fila
+    alinea: centro
+    partes:
+    - tipo: boton
+      texto: '3'
+      ancho: 100.0
+      estilo: secundario
+    - tipo: boton
+      texto: '4'
+      ancho: 100.0
+      estilo: secundario
+  - tipo: linea
+  - tipo: fila
+    alinea: centro
+    partes:
+    - tipo: boton
+      texto: '1'
+    - tipo: boton
+      texto: '2'
+  - tipo: fila
+    alinea: centro
+    partes:
+    - tipo: boton
+      texto: '3'
+    - tipo: boton
+      texto: '4'

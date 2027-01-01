@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- modelo-mental
+- tres-modelos
+enunciado:
+  es: En un programa de facturas, "Cerrar mes" impide para siempre cambiar las facturas de ese mes. Las
+    personas nuevas creen que solo oculta el mes. Las veteranas lo saben bien. ¿Qué es lo mejor?
+  en: In an invoicing program, "Close month" permanently prevents changes to that month's invoices. New
+    people think it only hides the month. Experienced ones know well. What is best?
+opciones:
+- texto:
+    es: '"Bloquear marzo para siempre", con lo que ya no se podrá hacer'
+    en: '"Lock March forever", with what can no longer be done'
+  correcta: true
+  porque:
+    es: Corrige a unas y no molesta a las otras.
+    en: It corrects some and does not bother the others.
+- texto:
+    es: Un curso para las nuevas y el mismo botón para todas
+    en: A course for the new ones and the same button for everyone
+  porque:
+    es: Habrá nuevas siempre.
+    en: There will always be new ones.
+- texto:
+    es: Hacer que de verdad solo oculte el mes
+    en: Making it really only hide the month
+  porque:
+    es: Se pierde lo que necesitan las veteranas.
+    en: What experienced people need is lost.
+- texto:
+    es: 'Dejarlo: con la experiencia se aprende'
+    en: 'Leaving it: you learn with experience'
+  porque:
+    es: Se aprende tras un fallo sin vuelta atrás.
+    en: You learn after an irreversible failure.
+pistas:
+- es: ¿Qué parte de los tres modelos se puede cambiar sin perder nada?
+  en: Which of the three models can be changed without losing anything?
+explicacion:
+  es: Cuando los [[tres-modelos|modelos]] chocan, se arregla el que se ve.
+  en: When the [[tres-modelos|models]] clash, fix the one that is seen.

@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- restricciones
+enunciado:
+  es: ¿Qué tipo de restricción es cada una?
+  en: Which type of constraint is each one?
+grupos:
+- id: fi
+  nombre:
+    es: Física
+    en: Physical
+- id: cu
+  nombre:
+    es: Cultural
+    en: Cultural
+- id: lo
+  nombre:
+    es: Lógica
+    en: Logical
+elementos:
+- texto:
+    es: En la cola, el último se pone detrás
+    en: In a queue, the last person goes to the back
+  grupo: cu
+  porque:
+    es: Se ha aprendido.
+    en: It has been learnt.
+- texto:
+    es: La pila grande no cabe en el hueco pequeño
+    en: The big battery does not fit in the small slot
+  grupo: fi
+  porque:
+    es: Lo impide la forma.
+    en: The shape prevents it.
+- texto:
+    es: Queda un tornillo y queda un agujero
+    en: One screw is left and one hole is left
+  grupo: lo
+  porque:
+    es: No hay otra opción.
+    en: There is no other option.
+- texto:
+    es: Un pulgar hacia arriba quiere decir "bien"
+    en: A thumbs up means "good"
+  grupo: cu
+  porque:
+    es: No en todos los países.
+    en: Not in every country.
+- texto:
+    es: El tapón solo encaja en su botella
+    en: The cap only fits its bottle
+  grupo: fi
+  porque:
+    es: Lo impide la forma.
+    en: The shape prevents it.
+pistas:
+- es: ¿Lo impide la forma, la costumbre o el descarte?
+  en: Is it the shape, custom or elimination?
+explicacion:
+  es: Las [[restricciones|restricciones]] quitan caminos y así guían.
+  en: '[[restricciones|Constraints]] remove paths and so they guide.'

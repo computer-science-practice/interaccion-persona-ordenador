@@ -1,0 +1,6 @@
+nombre: { es: "Posibilidad de uso", en: "Affordance" }
+tipo: definicion
+definicion:
+  es: "Lo que una persona puede hacer con un objeto. Depende de los dos."
+  en: "What a person can do with an object. It depends on both."
+relacionados: [significantes]

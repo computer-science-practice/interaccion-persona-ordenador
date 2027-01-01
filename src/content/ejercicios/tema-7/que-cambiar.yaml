@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- tres-modelos
+enunciado:
+  es: En las pruebas, casi todo el mundo cree que "Pausar cuenta" significa darse de baja. ¿Qué hay que
+    cambiar?
+  en: In tests, almost everyone thinks "Pause account" means closing it. What should be changed?
+opciones:
+- texto:
+    es: El modelo de quien diseña, para que piense igual
+    en: The designer's model, so that they think the same
+  porque:
+    es: La pausa seguiría sin entenderse.
+    en: The pause would still not be understood.
+- texto:
+    es: 'Lo que se ve: el nombre y lo que explica'
+    en: 'What is seen: the name and what it explains'
+  correcta: true
+  porque:
+    es: Es la imagen del sistema.
+    en: It is the system image.
+- texto:
+    es: 'Nada: quien lo diseñó lo entiende bien'
+    en: 'Nothing: its designer understands it well'
+  porque:
+    es: Solo cuenta quien lo usa.
+    en: Only the user counts.
+- texto:
+    es: 'A las personas: un curso sobre cuentas'
+    en: 'The people: a course on accounts'
+  porque:
+    es: No se puede enseñar a todas.
+    en: You cannot teach everyone.
+pistas:
+- es: De los tres modelos, ¿cuál se puede tocar?
+  en: Of the three models, which can you touch?
+explicacion:
+  es: 'Se cambia la [[tres-modelos|imagen del sistema]]: "Descansar un mes (puedes volver cuando quieras)".'
+  en: 'You change the [[tres-modelos|system image]]: "Take a month off (come back whenever you like)".'

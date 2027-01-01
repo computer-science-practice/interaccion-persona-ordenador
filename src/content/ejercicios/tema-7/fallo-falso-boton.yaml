@@ -1,0 +1,62 @@
+tipo: encontrar-fallos
+dificultad: baja
+conceptos:
+- significantes
+enunciado:
+  es: Solo "Comprar" se puede pulsar en esta pantalla. Señala el elemento que engaña.
+  en: Only "Buy" can be pressed on this screen. Mark the element that misleads.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Concierto|Concert
+  atras: true
+  fallos: true
+  partes:
+  - tipo: titulo
+    id: nom
+    texto: Coro de Valdeloma|Valdeloma choir
+  - tipo: texto
+    id: dia
+    texto: Sábado, 19:30|Saturday, 19:30
+  - tipo: boton
+    id: gratis
+    texto: Menores, gratis|Children, free
+    estilo: secundario
+    ancho: 268.0
+  - tipo: boton
+    id: ok
+    texto: Comprar|Buy
+    ancho: 268.0
+problemas:
+- id: falsa
+  texto:
+    es: Parece que se puede pulsar y no se puede
+    en: It looks as if it can be pressed and it cannot
+- id: oculta
+  texto:
+    es: Se puede pulsar y no lo parece
+    en: It can be pressed and does not look like it
+elementos:
+- id: gratis
+  problema: falsa
+  porque:
+    es: Tiene forma de botón y solo es una información.
+    en: It is shaped like a button and is only information.
+- id: nom
+  porque:
+    es: Es un título y lo parece.
+    en: It is a heading and looks like one.
+- id: dia
+  porque:
+    es: Es un dato y lo parece.
+    en: It is a fact and looks like one.
+- id: ok
+  porque:
+    es: Es un botón y lo parece.
+    en: It is a button and looks like one.
+pistas:
+- es: ¿Qué tiene aspecto de botón?
+  en: What looks like a button?
+explicacion:
+  es: 'Es una señal falsa: un [[significantes|significante]] sin nada detrás.'
+  en: 'It is a false sign: a [[significantes|signifier]] with nothing behind it.'

@@ -1,0 +1,58 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- modelo-mental
+- tres-modelos
+- metaforas
+enunciado:
+  es: 'Amparo pregunta: "Si se me rompe el móvil, ¿pierdo las citas?". Escribe cómo se lo explicarías
+    en voz alta y qué cambiarías en la aplicación para que no tuviera que preguntarlo.'
+  en: 'Amparo asks: "If my phone breaks, do I lose my appointments?". Write how you would explain it out
+    loud and what you would change in the app so that she would not have to ask.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 100
+  max: 190
+criterios:
+- es: La explicación usa algo que ella conoce
+  en: The explanation uses something she knows
+- es: No contiene palabras técnicas
+  en: It contains no technical words
+- es: Dice dónde falla la comparación, si falla
+  en: Says where the comparison fails, if it does
+- es: El cambio en la aplicación sale en el momento en que surge la duda
+  en: The change in the app appears when the question arises
+- es: El cambio corrige el modelo, no solo tranquiliza
+  en: The change corrects the model, not just reassures
+ejemplo:
+  es: '"No, Amparo. Sus citas no están en el móvil: están en el centro de salud, como cuando las apuntábamos
+    en el libro. El móvil es una ventana para verlas. Si se rompe la ventana, el libro sigue ahí: llama
+    usted, o mira desde el móvil de su hija."
+
+    En eso la comparación falla un poco, porque para mirar desde otro móvil tiene que entrar con su nombre,
+    y eso se lo diría también.
+
+    En la aplicación, su duda nace al ver la lista de citas, porque parece que están guardadas ahí. Debajo
+    de la lista pondría una línea fija: "Estas citas están apuntadas en el centro de salud. Las puedes
+    ver también en otro móvil o llamando al 900 000 000". Y al pedir una cita, en lugar de "Guardado",
+    diría "Apuntada en el centro". Cambia una sola palabra, pero dice dónde está la cita, que es justo
+    lo que ella no podía saber.'
+  en: '"No, Amparo. Your appointments are not in the phone: they are at the health centre, as when we
+    wrote them down in the book. The phone is a window for seeing them. If the window breaks, the book
+    is still there: you can ring, or look from your daughter''s phone."
+
+    There the comparison fails a little, because to look from another phone she has to log in with her
+    name, and I would tell her that too.
+
+    In the app, her question comes up on seeing the list of appointments, because it looks as if they
+    are kept there. Below the list I would put a fixed line: "These appointments are written down at the
+    health centre. You can also see them on another phone or by ringing 900 000 000". And on booking,
+    instead of "Saved", it would say "Written down at the centre". Only a word changes, but it says where
+    the appointment is, which is just what she could not know.'
+pistas:
+- es: ¿Dónde se apuntaban antes las citas?
+  en: Where were appointments written down before?
+explicacion:
+  es: Explica con lo conocido y lleva la misma idea a lo que se ve.
+  en: It explains with the familiar and takes the same idea into what is seen.

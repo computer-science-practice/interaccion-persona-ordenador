@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- correspondencia
+enunciado:
+  es: Al deslizar el control del volumen hacia la derecha, el sonido baja. ¿Qué falla?
+  en: Sliding the volume control to the right lowers the sound. What is wrong?
+opciones:
+- texto:
+    es: La metáfora
+    en: The metaphor
+  porque:
+    es: No imita un objeto.
+    en: It does not imitate an object.
+- texto:
+    es: El golfo de evaluación
+    en: The gulf of evaluation
+  porque:
+    es: Se oye que baja.
+    en: You can hear it go down.
+- texto:
+    es: La correspondencia
+    en: The mapping
+  correcta: true
+  porque:
+    es: Hacia la derecha se espera más.
+    en: To the right, people expect more.
+- texto:
+    es: La restricción física
+    en: The physical constraint
+  porque:
+    es: Nada lo impide.
+    en: Nothing prevents it.
+pistas:
+- es: ¿Qué relación hay entre la dirección y el efecto?
+  en: What is the relationship between the direction and the effect?
+explicacion:
+  es: 'La [[correspondencia|correspondencia]] es mala: dirección y efecto no casan.'
+  en: 'The [[correspondencia|mapping]] is bad: direction and effect do not match.'

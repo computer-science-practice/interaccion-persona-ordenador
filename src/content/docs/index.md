@@ -37,7 +37,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 4. [Percibir y prestar atención](temario/tema-4/) · [resumen](resumen/tema-4/) · [ejercicios](ejercicios/tema-4/) · [examen](ejercicios/tema-4/examen/)
 5. [Recordar y decidir](temario/tema-5/) · [resumen](resumen/tema-5/) · [ejercicios](ejercicios/tema-5/) · [examen](ejercicios/tema-5/examen/)
 6. [Por qué nos equivocamos](temario/tema-6/) · [resumen](resumen/tema-6/) · [ejercicios](ejercicios/tema-6/) · [examen](ejercicios/tema-6/examen/)
-7. Modelos mentales, metáforas y pistas de uso
+7. [Modelos mentales, metáforas y pistas de uso](temario/tema-7/) · [resumen](resumen/tema-7/) · [ejercicios](ejercicios/tema-7/) · [examen](ejercicios/tema-7/examen/)
 
 ### Diseñar la interfaz
 

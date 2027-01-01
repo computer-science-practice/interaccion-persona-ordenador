@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- metaforas
+enunciado:
+  es: 'Una aplicación de notas imita un cuaderno: para llegar a la nota 200 hay que pasar 199 páginas.
+    ¿Qué pasa?'
+  en: 'A notes app imitates a notebook: to reach note 200 you have to turn 199 pages. What is happening?'
+opciones:
+- texto:
+    es: Las notas no se pueden presentar como un cuaderno
+    en: Notes cannot be presented as a notebook
+  porque:
+    es: Sí, con un buscador además.
+    en: They can, with a search as well.
+- texto:
+    es: Falta un significante para pasar página
+    en: A signifier for turning the page is missing
+  porque:
+    es: Se sabe pasar.
+    en: People know how to turn it.
+- texto:
+    es: La metáfora promete algo que no cumple
+    en: The metaphor promises something it does not deliver
+  porque:
+    es: Cumple demasiado.
+    en: It delivers too much.
+- texto:
+    es: La metáfora se ha llevado demasiado lejos
+    en: The metaphor has been taken too far
+  correcta: true
+  porque:
+    es: Copia también los límites del papel.
+    en: It copies paper's limits too.
+pistas:
+- es: ¿Qué puede hacer un ordenador que no puede el papel?
+  en: What can a computer do that paper cannot?
+explicacion:
+  es: Una buena [[metaforas|metáfora]] se abandona donde estorba.
+  en: A good [[metaforas|metaphor]] is dropped where it gets in the way.

@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- dos-golfos
+enunciado:
+  es: ¿Qué golfo ayuda a cruzar cada cambio?
+  en: Which gulf does each change help to cross?
+grupos:
+- id: ej
+  nombre:
+    es: Ejecución
+    en: Execution
+- id: ev
+  nombre:
+    es: Evaluación
+    en: Evaluation
+elementos:
+- texto:
+    es: Un candado cerrado junto al nombre de la red
+    en: A closed padlock next to the network's name
+  grupo: ev
+  porque:
+    es: Enseña el estado.
+    en: It shows the state.
+- texto:
+    es: Las piezas que encajan se iluminan al coger una
+    en: The pieces that fit light up when you pick one up
+  grupo: ej
+  porque:
+    es: Dice dónde ponerla.
+    en: It says where to put it.
+- texto:
+    es: La lavadora enseña los minutos que faltan
+    en: The washing machine shows the minutes left
+  grupo: ev
+  porque:
+    es: Dice cómo está.
+    en: It tells its state.
+- texto:
+    es: El botón pasa a llamarse "Añadir foto"
+    en: The button is renamed "Add photo"
+  grupo: ej
+  porque:
+    es: Dice qué hacer.
+    en: It says what to do.
+- texto:
+    es: Tras pagar, sale "Pagado. Te hemos enviado el recibo"
+    en: After paying, "Paid. We have sent you the receipt" appears
+  grupo: ev
+  porque:
+    es: Dice qué ha pasado.
+    en: It says what has happened.
+pistas:
+- es: ¿Ayuda a hacer o a saber qué ha pasado?
+  en: Does it help to do, or to know what happened?
+explicacion:
+  es: Hacer y comprobar son dos [[dos-golfos|golfos]] distintos y piden arreglos distintos.
+  en: Doing and checking are two different [[dos-golfos|gulfs]] and need different fixes.

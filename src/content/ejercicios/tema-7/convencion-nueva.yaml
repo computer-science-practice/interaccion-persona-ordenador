@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- convenciones
+enunciado:
+  es: Un equipo ha probado una forma nueva de escribir fechas. Con la práctica es un 3% más rápida que
+    la de siempre, pero la primera vez cuesta el doble. La usará gente que entra una vez al año. ¿Qué
+    se hace?
+  en: A team has tested a new way of entering dates. With practice it is 3% faster than the usual one,
+    but the first time it takes twice as long. It will be used by people who come once a year. What should
+    they do?
+opciones:
+- texto:
+    es: Poner la nueva con un vídeo de ayuda
+    en: Use the new one with a help video
+  porque:
+    es: Un vídeo por un 3%.
+    en: A video for 3%.
+- texto:
+    es: Cambiar una cada semana para que se acostumbren
+    en: Switch every week so that they get used to both
+  porque:
+    es: Vienen una vez al año.
+    en: They come once a year.
+- texto:
+    es: Dejar la de siempre
+    en: Keep the usual one
+  correcta: true
+  porque:
+    es: Nadie llegará a tener práctica.
+    en: Nobody will ever get practice.
+- texto:
+    es: 'Poner la nueva: a la larga es más rápida'
+    en: 'Use the new one: in the long run it is faster'
+  porque:
+    es: Aquí no hay "a la larga".
+    en: There is no "long run" here.
+pistas:
+- es: ¿Cuántas veces la usará cada persona?
+  en: How many times will each person use it?
+explicacion:
+  es: Romper una [[convenciones|convención]] compensa si la mejora es grande y se usa mucho.
+  en: Breaking a [[convenciones|convention]] pays off if the gain is large and it is used a lot.

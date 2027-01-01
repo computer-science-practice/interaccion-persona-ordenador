@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- correspondencia
+enunciado:
+  es: Hay cuatro fuegos en cuadrado. ¿Qué colocación de los mandos se entiende sin leer?
+  en: There are four rings in a square. Which arrangement of knobs is understood without reading?
+opciones:
+- texto:
+    es: En cuadrado, como los fuegos
+    en: In a square, like the rings
+  correcta: true
+  porque:
+    es: Cada mando está donde su fuego.
+    en: Each knob is where its ring is.
+- texto:
+    es: En fila, con un número en cada uno
+    en: In a row, with a number on each
+  porque:
+    es: Hay que leer.
+    en: You have to read.
+- texto:
+    es: En columna, del más usado al menos usado
+    en: In a column, from most to least used
+  porque:
+    es: No dice cuál es cuál.
+    en: It does not say which is which.
+- texto:
+    es: En fila, cada uno de un color
+    en: In a row, each a different colour
+  porque:
+    es: Hay que aprenderse los colores.
+    en: You have to learn the colours.
+pistas:
+- es: ¿En cuál el sitio lo dice todo?
+  en: In which one does the place say it all?
+explicacion:
+  es: Es una [[correspondencia|correspondencia natural]] por el sitio.
+  en: It is a [[correspondencia|natural mapping]] by place.

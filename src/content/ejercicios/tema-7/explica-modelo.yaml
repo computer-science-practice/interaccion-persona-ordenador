@@ -1,0 +1,32 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- modelo-mental
+enunciado:
+  es: Explica con tus palabras cómo crees que funciona "buscar" en una web. Después di algo que no sepas
+    de ello.
+  en: Explain in your own words how you think "search" works on a website. Then say something you do not
+    know about it.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 60
+criterios:
+- es: Cuenta qué crees que pasa
+  en: Says what you think happens
+- es: Dice algo que no sabes
+  en: Says something you do not know
+- es: No hace falta que sea exacto
+  en: It does not have to be exact
+ejemplo:
+  es: Creo que la web tiene una lista hecha de antes con las palabras de cada página y busca ahí, no en
+    las páginas. No sé cómo decide cuál va primera.
+  en: I think the website has a list made beforehand with each page's words and searches there, not in
+    the pages. I do not know how it decides which goes first.
+pistas:
+- es: 'No lo busques: interesa tu idea, no la verdad.'
+  en: 'Do not look it up: your idea matters, not the truth.'
+explicacion:
+  es: 'Es un modelo mental: incompleto, y aun así sirve para usar el buscador.'
+  en: 'It is a mental model: incomplete, and still good enough for using the search.'

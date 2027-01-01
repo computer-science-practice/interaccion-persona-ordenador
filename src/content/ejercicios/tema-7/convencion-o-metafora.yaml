@@ -1,0 +1,54 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- convenciones
+- metaforas
+enunciado:
+  es: ¿Qué hace que se entienda cada cosa?
+  en: What makes each thing understandable?
+grupos:
+- id: co
+  nombre:
+    es: Una convención
+    en: A convention
+- id: me
+  nombre:
+    es: Una metáfora
+    en: A metaphor
+elementos:
+- texto:
+    es: Un tablón donde se clavan notas
+    en: A board where notes are pinned
+  grupo: me
+  porque:
+    es: Como un corcho de verdad.
+    en: Like a real cork board.
+- texto:
+    es: La cruz de arriba cierra la ventana
+    en: The cross at the top closes the window
+  grupo: co
+  porque:
+    es: Es así en todas partes.
+    en: It is like that everywhere.
+- texto:
+    es: En una web, el logotipo lleva a la portada
+    en: On a website, the logo takes you to the home page
+  grupo: co
+  porque:
+    es: 'Nada lo dice: se ha aprendido.'
+    en: 'Nothing says so: it has been learnt.'
+- texto:
+    es: Un libro digital con páginas que se pasan
+    en: A digital book with pages that turn
+  grupo: me
+  porque:
+    es: Imita un libro de papel.
+    en: It imitates a paper book.
+pistas:
+- es: ¿Se parece a un objeto conocido o se ha aprendido por repetición?
+  en: Does it look like a known object or was it learnt by repetition?
+explicacion:
+  es: 'Las dos aprovechan lo que ya se sabe: la [[metaforas|metáfora]], del mundo; la [[convenciones|convención]],
+    de otros programas.'
+  en: 'Both use what is already known: the [[metaforas|metaphor]], from the world; the [[convenciones|convention]],
+    from other programs.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- restricciones
+enunciado:
+  es: Un cuestionario pide la fecha de nacimiento de un bebé. ¿Qué diseño usa una restricción parecida
+    a una física?
+  en: A questionnaire asks for a baby's date of birth. Which design uses a constraint similar to a physical
+    one?
+opciones:
+- texto:
+    es: Un texto que dice "el bebé debe tener menos de dos años"
+    en: A text saying "the baby must be under two"
+  porque:
+    es: Pide, no impide.
+    en: It asks, it does not prevent.
+- texto:
+    es: Un calendario que solo deja tocar los últimos dos años
+    en: A calendar that only lets you touch the last two years
+  correcta: true
+  porque:
+    es: Lo demás no se puede ni intentar.
+    en: The rest cannot even be tried.
+- texto:
+    es: Un campo que pone "dd/mm/aaaa"
+    en: A field that says "dd/mm/yyyy"
+  porque:
+    es: Solo dice el formato.
+    en: It only gives the format.
+- texto:
+    es: Un aviso al enviar si la fecha es muy antigua
+    en: A notice on sending if the date is too old
+  porque:
+    es: Avisa después.
+    en: It warns afterwards.
+pistas:
+- es: ¿Cuál no deja hacerlo?
+  en: Which one will not let you do it?
+explicacion:
+  es: Las [[restricciones|restricciones]] evitan el error antes de que exista.
+  en: '[[restricciones|Constraints]] prevent the error before it exists.'

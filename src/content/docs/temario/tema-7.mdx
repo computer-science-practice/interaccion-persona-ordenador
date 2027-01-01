@@ -1,0 +1,139 @@
+---
+title: 'Tema 7. Modelos mentales, metáforas y pistas de uso'
+description: 'La idea que cada persona se hace de cómo funciona algo, y las pistas que un objeto da de cómo se usa.'
+sidebar:
+  label: '7. Modelos mentales, metáforas y pistas de uso'
+  order: 7
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Amparo tira de una puerta que hay que empujar. Prueba otra vez, mira alrededor y se ríe: "Qué torpe soy". Pero la puerta tiene un tirador, y un tirador pide que se tire de él. Encima, un cartel dice "Empujar". Si una puerta necesita instrucciones, la puerta está mal.
+
+## La idea que nos hacemos
+
+<Explica concepto="modelo-mental">
+
+
+Un **modelo mental** es la idea que alguien tiene en la cabeza de cómo funciona algo. Sirve para adivinar qué pasará si se hace una cosa u otra.
+
+No tiene que ser exacto. Suele ser **incompleto**, cambia con el uso y cada persona tiene el suyo. Basta con que acierte al predecir.
+
+**Ejemplo.** Mucha gente sube el termostato a 30 grados "para que se caliente antes". Su modelo es el de un grifo: más abierto, más calor. Pero casi todos los termostatos son un interruptor: la calefacción da lo mismo y se apaga al llegar a la temperatura puesta. Con un mal modelo, se actúa mal con toda la lógica.
+
+
+</Explica>
+
+<Explica concepto="tres-modelos">
+
+
+Hay tres cosas que conviene no mezclar:
+
+- El **modelo de quien diseña**: cómo cree que se entiende.
+- El **modelo de quien lo usa**: cómo lo entiende de verdad.
+- La **imagen del sistema**: lo que se ve, se toca y se lee. Es lo único que une a los otros dos.
+
+Quien diseña no está al lado para explicarse. Si los dos modelos no coinciden, se cambia la **imagen del sistema**, no a la persona.
+
+
+</Explica>
+
+<Explica concepto="convenciones">
+
+
+Muchas cosas se saben por **convención**: porque casi todo el mundo las hace igual. La cruz cierra, la lupa busca, el carro guarda la compra.
+
+La gente pasa casi todo su tiempo en **otras** webs y aplicaciones, y espera que la tuya funcione igual. Cambiar una convención solo compensa si lo nuevo es mucho mejor. Algunas dependen de la cultura: no en todos los países se lee de izquierda a derecha.
+
+
+</Explica>
+
+<Explica concepto="metaforas">
+
+
+Una **metáfora** presenta algo nuevo como si fuera algo conocido: el escritorio, la carpeta, la papelera. Así el modelo mental ya viene medio hecho.
+
+Tiene dos riesgos:
+
+- **Promete lo que no cumple.** Si hay una papelera, se espera poder sacar lo que se tiró.
+- **Se queda corta.** Una carpeta de papel no se puede buscar por su contenido; una del ordenador, sí. Llevarla demasiado lejos impide aprovechar lo nuevo.
+
+Cuando la gente ya conoce lo digital, la metáfora pierde peso. El disquete significa "guardar" para personas que nunca han visto uno.
+
+
+</Explica>
+
+## Las pistas de uso
+
+<Explica concepto="posibilidades-de-uso">
+
+
+Una **posibilidad de uso** (en inglés, *affordance*) es algo que una persona **puede hacer** con un objeto. Depende de los dos: una silla permite sentarse a un adulto, y a un bebé, no.
+
+La palabra es del psicólogo James Gibson. Donald Norman la llevó al diseño en 1988.
+
+
+</Explica>
+
+<Explica concepto="significantes">
+
+
+Un **significante** es una **señal que se percibe** de qué se puede hacer y dónde: el tirador, el subrayado de un enlace, la flecha, el relieve de un botón.
+
+La diferencia importa. En una pantalla táctil se puede tocar **cualquier punto**: la posibilidad está siempre. Lo que falta o sobra son las señales:
+
+- Hay un gesto y nada lo anuncia: **posibilidad oculta**.
+- Parece un botón y no lo es: **señal falsa**.
+
+
+</Explica>
+
+<Explica concepto="correspondencia">
+
+
+La **correspondencia** es la relación entre un mando y lo que mueve. Es **natural** cuando se entiende sin pensar, porque se parecen en el **sitio** o en la **dirección**: se gira el volante a la derecha y el coche va a la derecha.
+
+<Diagrama nombre="tema-7/cocina" />
+
+Cuatro fuegos en cuadrado y cuatro mandos en fila: hay que leer o probar. Con los mandos en cuadrado, sobran los números.
+
+
+</Explica>
+
+<Explica concepto="restricciones">
+
+
+Una **restricción** limita lo que se puede hacer, y con eso guía:
+
+| Tipo | Qué limita | Ejemplo |
+|---|---|---|
+| Física | La forma | Una llave que solo entra en su cerradura |
+| Cultural | Lo que se ha aprendido | El rojo para parar |
+| De significado | Lo que tiene sentido | El visor de un casco va delante |
+| Lógica | Lo que queda por descarte | La última pieza va en el último hueco |
+
+En una pantalla también hay restricciones. Un calendario con los días pasados apagados hace de restricción física.
+
+
+</Explica>
+
+## Del deseo al resultado
+
+<Explica concepto="dos-golfos">
+
+
+Entre lo que se quiere y lo que pasa hay dos huecos. Norman los llama **golfos**:
+
+- El **golfo de ejecución**: "¿Cómo hago esto?". Se cruza con señales claras, buena correspondencia y restricciones.
+- El **golfo de evaluación**: "¿Ha funcionado? ¿Cómo está ahora?". Se cruza cuando el sistema responde y su estado se ve.
+
+Ante un problema, pregunta en cuál de los dos está la persona. Si no encuentra el botón, es de ejecución. Si lo ha pulsado y no sabe si ha servido, es de evaluación.
+
+
+</Explica>
+
+## Para practicar
+
+- Busca una puerta que la gente abra mal. ¿Qué señal sobra o falta?
+- Pide a dos personas que te expliquen qué pasa al "subir una foto a la nube". Compara sus modelos.

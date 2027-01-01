@@ -1,0 +1,78 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- correspondencia
+- dos-golfos
+- metaforas
+enunciado:
+  es: Una lavadora está a mitad de un lavado. En esta pantalla, "Ahora" es la fase en la que está. Señala
+    los dos elementos con un fallo.
+  en: A washing machine is halfway through a wash. On this screen, "Now" is its current phase. Mark the
+    two elements with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Lavadora|Washer
+  fallos: true
+  partes:
+  - tipo: texto
+    id: fase
+    texto: 'Ahora: fase 3|Now: phase 3'
+  - tipo: texto
+    id: queda
+    texto: Quedan 24 min|24 min left
+  - tipo: icono
+    id: para
+    icono: papelera
+  - tipo: boton
+    id: sil
+    texto: Silenciar el aviso final|Mute the final alert
+    estilo: secundario
+    ancho: 268.0
+  - tipo: texto
+    id: temp
+    texto: 40 °C, 1200 vueltas|40 °C, 1200 spin
+problemas:
+- id: vacio
+  texto:
+    es: Da un dato que no dice nada a quien lo lee
+    en: It gives a fact that means nothing to the reader
+- id: metafora
+  texto:
+    es: El dibujo promete otra cosa
+    en: The picture promises something else
+- id: reves
+  texto:
+    es: La dirección no casa con el efecto
+    en: The direction does not match the effect
+elementos:
+- id: fase
+  problema: vacio
+  porque:
+    es: '¿Tres de cuántas? ¿Qué hace? Mejor: "Aclarando".'
+    en: 'Three out of how many? Doing what? Better: "Rinsing".'
+- id: para
+  problema: metafora
+  porque:
+    es: Una papelera es para borrar; no dice "parar el lavado".
+    en: A bin is for deleting; it does not say "stop the wash".
+- id: queda
+  porque:
+    es: Dice justo lo que se quiere saber.
+    en: It says exactly what people want to know.
+- id: sil
+  porque:
+    es: Dice lo que hace.
+    en: It says what it does.
+- id: temp
+  porque:
+    es: Da los datos del programa con sus unidades.
+    en: It gives the programme's data with units.
+pistas:
+- es: Lee cada cosa como si acabaras de llegar.
+  en: Read each thing as if you had just arrived.
+explicacion:
+  es: Un dato que no se entiende no cruza el [[dos-golfos|golfo de evaluación]], y una [[metaforas|metáfora]]
+    mal elegida confunde.
+  en: A fact that is not understood does not cross the [[dos-golfos|gulf of evaluation]], and a badly
+    chosen [[metaforas|metaphor]] confuses.

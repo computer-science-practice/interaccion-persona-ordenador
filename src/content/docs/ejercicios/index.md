@@ -23,3 +23,4 @@ En los exámenes salen dos, al final, y tampoco cuentan.
 4. [Percibir y prestar atención](tema-4/) · [examen](tema-4/examen/)
 5. [Recordar y decidir](tema-5/) · [examen](tema-5/examen/)
 6. [Por qué nos equivocamos](tema-6/) · [examen](tema-6/examen/)
+7. [Modelos mentales, metáforas y pistas de uso](tema-7/) · [examen](tema-7/examen/)

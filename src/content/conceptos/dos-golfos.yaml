@@ -1,0 +1,6 @@
+nombre: { es: "Golfos de ejecución y evaluación", en: "Gulfs of execution and evaluation" }
+tipo: definicion
+definicion:
+  es: "El hueco entre lo que se quiere y cómo hacerlo, y el hueco entre lo que ha pasado y entenderlo."
+  en: "The gap between what is wanted and how to do it, and the gap between what has happened and understanding it."
+relacionados: [significantes, correspondencia, ceguera-al-cambio]

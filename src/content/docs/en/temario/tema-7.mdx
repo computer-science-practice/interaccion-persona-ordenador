@@ -1,0 +1,139 @@
+---
+title: 'Topic 7. Mental models, metaphors and clues for use'
+description: 'The idea each person forms of how something works, and the clues an object gives about how it is used.'
+sidebar:
+  label: '7. Mental models, metaphors and clues for use'
+  order: 7
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Amparo pulls a door that has to be pushed. She tries again, looks around and laughs: "How clumsy I am". But the door has a handle, and a handle asks to be pulled. Above it, a sign says "Push". If a door needs instructions, the door is wrong.
+
+## The idea we form
+
+<Explica concepto="modelo-mental">
+
+
+A **mental model** is the idea someone has in their head of how something works. It is used to guess what will happen if you do one thing or another.
+
+It does not have to be exact. It is usually **incomplete**, changes with use and everyone has their own. It only has to predict well.
+
+**Example.** Many people turn the thermostat up to 30 degrees "so that it heats faster". Their model is that of a tap: more open, more heat. But almost all thermostats are a switch: the heating gives the same and turns off on reaching the set temperature. With a bad model, people act wrongly and quite logically.
+
+
+</Explica>
+
+<Explica concepto="tres-modelos">
+
+
+There are three things that should not be mixed up:
+
+- The **designer's model**: how they think it is understood.
+- The **user's model**: how it is really understood.
+- The **system image**: what is seen, touched and read. It is the only thing linking the other two.
+
+The designer is not there to explain. If the two models do not match, you change the **system image**, not the person.
+
+
+</Explica>
+
+<Explica concepto="convenciones">
+
+
+Many things are known by **convention**: because almost everyone does them the same way. The cross closes, the magnifying glass searches, the basket holds your shopping.
+
+People spend almost all their time on **other** websites and apps, and expect yours to work the same way. Changing a convention only pays off if the new way is much better. Some depend on culture: not every country reads from left to right.
+
+
+</Explica>
+
+<Explica concepto="metaforas">
+
+
+A **metaphor** presents something new as if it were something known: the desktop, the folder, the recycle bin. That way the mental model comes half made.
+
+It has two risks:
+
+- **It promises what it does not deliver.** If there is a bin, people expect to be able to take out what they threw away.
+- **It falls short.** You cannot search a paper folder by its contents; you can with one on a computer. Taking it too far keeps people from using what is new.
+
+Once people know the digital version, the metaphor matters less. The floppy disk means "save" to people who have never seen one.
+
+
+</Explica>
+
+## Clues for use
+
+<Explica concepto="posibilidades-de-uso">
+
+
+An **affordance** is something a person **can do** with an object. It depends on both: a chair lets an adult sit, but not a baby.
+
+The word comes from the psychologist James Gibson. Donald Norman took it into design in 1988.
+
+
+</Explica>
+
+<Explica concepto="significantes">
+
+
+A **signifier** is a **perceivable sign** of what can be done and where: the handle, a link's underline, the arrow, a button's raised look.
+
+The difference matters. On a touch screen you can touch **any point**: the affordance is always there. What is missing or misplaced is the signs:
+
+- There is a gesture and nothing announces it: **hidden affordance**.
+- It looks like a button and is not one: **false signifier**.
+
+
+</Explica>
+
+<Explica concepto="correspondencia">
+
+
+**Mapping** is the relationship between a control and what it moves. It is **natural** when it is understood without thinking, because they match in **place** or **direction**: you turn the wheel to the right and the car goes right.
+
+<Diagrama nombre="tema-7/cocina" />
+
+Four rings in a square and four knobs in a row: you have to read or try. With the knobs in a square, the numbers are not needed.
+
+
+</Explica>
+
+<Explica concepto="restricciones">
+
+
+A **constraint** limits what can be done, and guides by doing so:
+
+| Type | What it limits | Example |
+|---|---|---|
+| Physical | The shape | A key that only fits its own lock |
+| Cultural | What has been learnt | Red for stopping |
+| Semantic | What makes sense | A helmet's visor goes at the front |
+| Logical | What is left by elimination | The last piece goes in the last gap |
+
+There are constraints on a screen too. A calendar with past days switched off works as a physical constraint.
+
+
+</Explica>
+
+## From wish to result
+
+<Explica concepto="dos-golfos">
+
+
+Between what is wanted and what happens there are two gaps. Norman calls them **gulfs**:
+
+- The **gulf of execution**: "How do I do this?". It is crossed with clear signs, good mapping and constraints.
+- The **gulf of evaluation**: "Did it work? What state is it in now?". It is crossed when the system responds and its state can be seen.
+
+Faced with a problem, ask which of the two the person is in. If they cannot find the button, it is execution. If they pressed it and do not know whether it worked, it is evaluation.
+
+
+</Explica>
+
+## Practice
+
+- Find a door that people open wrongly. Which sign is unnecessary or missing?
+- Ask two people to explain what happens when you "upload a photo to the cloud". Compare their models.

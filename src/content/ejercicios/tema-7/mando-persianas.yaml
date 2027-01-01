@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- correspondencia
+enunciado:
+  es: En un aula hay tres ventanas en la pared izquierda. Los tres botones de las persianas están en una
+    columna, sin nombre. ¿Qué cambio da una correspondencia natural?
+  en: A classroom has three windows along the left wall. The three blind buttons are in a column, with
+    no label. Which change gives a natural mapping?
+opciones:
+- texto:
+    es: Ponerlos en fila, en el mismo orden que las ventanas
+    en: Putting them in a row, in the same order as the windows
+  correcta: true
+  porque:
+    es: El sitio dice cuál es.
+    en: The place says which is which.
+- texto:
+    es: Numerarlos del 1 al 3 y pegar los números en las ventanas
+    en: Numbering them 1 to 3 and sticking the numbers on the windows
+  porque:
+    es: Se entiende, pero leyendo.
+    en: It can be understood, but by reading.
+- texto:
+    es: Pintar el más usado de rojo
+    en: Painting the most used one red
+  porque:
+    es: Solo destaca uno.
+    en: It only makes one stand out.
+- texto:
+    es: Hacerlos más grandes y separarlos
+    en: Making them bigger and further apart
+  porque:
+    es: Se aciertan mejor, pero no se sabe cuál es.
+    en: They are easier to hit, but you do not know which is which.
+pistas:
+- es: Natural quiere decir sin leer.
+  en: Natural means without reading.
+explicacion:
+  es: La [[correspondencia|correspondencia]] natural copia la forma del mundo.
+  en: Natural [[correspondencia|mapping]] copies the shape of the world.

@@ -1,0 +1,78 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- significantes
+- correspondencia
+- convenciones
+- metaforas
+enunciado:
+  es: ¿Qué falla en cada diseño?
+  en: What is wrong with each design?
+grupos:
+- id: fa
+  nombre:
+    es: Señal falsa
+    en: False signifier
+- id: oc
+  nombre:
+    es: Posibilidad oculta
+    en: Hidden affordance
+- id: ma
+  nombre:
+    es: Mala correspondencia
+    en: Bad mapping
+- id: co
+  nombre:
+    es: Convención rota
+    en: Broken convention
+elementos:
+- texto:
+    es: En un cajón sin tirador hay que apretar para que se abra
+    en: A drawer with no handle has to be pressed to open
+  grupo: oc
+  porque:
+    es: Nada lo anuncia.
+    en: Nothing announces it.
+- texto:
+    es: Para subir la mesa hay que girar la palanca hacia abajo
+    en: To raise the table you turn the lever down
+  grupo: ma
+  porque:
+    es: La dirección va al revés.
+    en: The direction is reversed.
+- texto:
+    es: El interruptor de la izquierda enciende la luz de la derecha
+    en: The left switch turns on the right light
+  grupo: ma
+  porque:
+    es: Sitio y efecto no casan.
+    en: Place and effect do not match.
+- texto:
+    es: Hay que agitar el móvil para deshacer, y nadie lo dice
+    en: You have to shake the phone to undo, and nobody says so
+  grupo: oc
+  porque:
+    es: Se puede y no se ve.
+    en: It can be done and is not seen.
+- texto:
+    es: Un título azul y subrayado que no lleva a nada
+    en: A blue underlined heading that goes nowhere
+  grupo: fa
+  porque:
+    es: Promete un enlace.
+    en: It promises a link.
+- texto:
+    es: En una web, el botón verde borra y el rojo guarda
+    en: On a website, the green button deletes and the red one saves
+  grupo: co
+  porque:
+    es: Se espera lo contrario.
+    en: The opposite is expected.
+pistas:
+- es: ¿Engaña, calla, no casa o rompe una costumbre?
+  en: Does it mislead, stay silent, not match or break a custom?
+explicacion:
+  es: 'Saber el nombre del fallo dice el arreglo: quitar la [[significantes|señal]], ponerla, recolocar
+    o volver a la [[convenciones|costumbre]].'
+  en: 'Knowing the fault''s name tells you the fix: remove the [[significantes|sign]], add it, move it,
+    or go back to the [[convenciones|custom]].'

@@ -1,0 +1,78 @@
+tipo: encontrar-fallos
+dificultad: media
+conceptos:
+- significantes
+- convenciones
+- dos-golfos
+enunciado:
+  es: En esta pantalla, el texto "Ida y vuelta" se puede tocar para cambiarlo, y la cruz sirve para añadir
+    un viajero. Señala los dos elementos con un fallo.
+  en: On this screen, the text "Return" can be touched to change it, and the cross is for adding a passenger.
+    Mark the two elements with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Trenes|Trains
+  atras: true
+  fallos: true
+  partes:
+  - tipo: texto
+    id: tipo
+    texto: Ida y vuelta|Return
+  - tipo: desplegable
+    id: origen
+    etiqueta: Origen|From
+    valor: Soria
+  - tipo: desplegable
+    id: destino
+    etiqueta: Destino|To
+    valor: Burgos
+  - tipo: icono
+    id: viajero
+    icono: cerrar
+  - tipo: boton
+    id: ok
+    texto: Buscar|Search
+    ancho: 268.0
+problemas:
+- id: oculta
+  texto:
+    es: Se puede tocar y nada lo indica
+    en: It can be touched and nothing shows it
+- id: convencion
+  texto:
+    es: Usa un símbolo que en todas partes significa otra cosa
+    en: It uses a symbol that means something else everywhere
+- id: falsa
+  texto:
+    es: Parece que se puede tocar y no se puede
+    en: It looks as if it can be touched and it cannot
+elementos:
+- id: tipo
+  problema: oculta
+  porque:
+    es: Parece un texto cualquiera.
+    en: It looks like ordinary text.
+- id: viajero
+  problema: convencion
+  porque:
+    es: La cruz cierra o borra; para añadir, un "+" con su nombre.
+    en: The cross closes or deletes; for adding, a "+" with its name.
+- id: origen
+  porque:
+    es: La flecha dice que se abre.
+    en: The arrow says that it opens.
+- id: destino
+  porque:
+    es: Igual que el origen.
+    en: The same as the origin.
+- id: ok
+  porque:
+    es: Parece un botón y dice lo que hace.
+    en: It looks like a button and says what it does.
+pistas:
+- es: Compara cada cosa con lo que esperarías.
+  en: Compare each thing with what you would expect.
+explicacion:
+  es: Falta un [[significantes|significante]] y se rompe una [[convenciones|convención]].
+  en: A [[significantes|signifier]] is missing and a [[convenciones|convention]] is broken.

@@ -19,7 +19,7 @@ A condensed version of each topic, for revision.
 4. [Perceiving and paying attention](tema-4/)
 5. [Remembering and deciding](tema-5/)
 6. [Why we make mistakes](tema-6/)
-7. Mental models, metaphors and clues for use
+7. [Mental models, metaphors and clues for use](tema-7/)
 
 ## Designing the interface
 

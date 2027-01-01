@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- modelo-mental
+- tres-modelos
+enunciado:
+  es: 'Un equipo ha dado nombres a los estados de un documento: "En tu móvil", "Subiendo…", "Guardado:
+    lo ves en todos tus aparatos". Antes solo había un icono que cambiaba de forma. ¿Qué gana la gente?'
+  en: 'A team has given names to a document''s states: "On your phone", "Uploading…", "Saved: you can
+    see it on all your devices". Before there was only an icon that changed shape. What do people gain?'
+opciones:
+- texto:
+    es: Menos tiempo de subida, porque el texto pesa menos
+    en: Less uploading time, because text weighs less
+  porque:
+    es: Tarda lo mismo.
+    en: It takes the same.
+- texto:
+    es: Una imagen del sistema que enseña dónde está el documento
+    en: A system image that shows where the document is
+  correcta: true
+  porque:
+    es: Forma un modelo que acierta.
+    en: It forms a model that predicts well.
+- texto:
+    es: 'Nada: el icono decía lo mismo a todo el mundo'
+    en: 'Nothing: the icon told everyone the same'
+  porque:
+    es: Había que saber leerlo.
+    en: You had to know how to read it.
+- texto:
+    es: Una restricción física contra perder el documento
+    en: A physical constraint against losing the document
+  porque:
+    es: No impide nada.
+    en: It prevents nothing.
+pistas:
+- es: ¿Qué se imagina ahora quien lo lee?
+  en: What does a reader imagine now?
+explicacion:
+  es: Lo que se ve construye el [[modelo-mental|modelo mental]].
+  en: What is seen builds the [[modelo-mental|mental model]].

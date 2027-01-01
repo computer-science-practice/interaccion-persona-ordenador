@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- metaforas
+enunciado:
+  es: Una aplicación tiene una papelera. ¿Qué espera la gente?
+  en: An app has a recycle bin. What do people expect?
+opciones:
+- texto:
+    es: Poder sacar lo que se tiró
+    en: Being able to take out what was thrown away
+  correcta: true
+  porque:
+    es: Como de una papelera de verdad.
+    en: As from a real bin.
+- texto:
+    es: Que envíe los archivos a otra persona
+    en: That it sends the files to someone else
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: Que sirva para guardar lo más importante
+    en: That it is for keeping what matters most
+  porque:
+    es: Nadie lo hace.
+    en: Nobody does that.
+- texto:
+    es: Que lo que se tira desaparezca para siempre al momento
+    en: That what is thrown away disappears forever at once
+  porque:
+    es: Eso no pasa con una papelera.
+    en: That does not happen with a bin.
+pistas:
+- es: ¿Qué haces si tiras algo por error en casa?
+  en: What do you do if you throw something away by mistake at home?
+explicacion:
+  es: 'Una [[metaforas|metáfora]] promete: hay que cumplirlo.'
+  en: 'A [[metaforas|metaphor]] makes a promise: it has to be kept.'

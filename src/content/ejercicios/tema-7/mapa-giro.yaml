@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- correspondencia
+enunciado:
+  es: Un mapa de metro colgado en la pared tiene el norte arriba. Quien lo mira está de cara al sur. La
+    salida que en el mapa está a la derecha, le queda a la izquierda. ¿Qué arreglo da una correspondencia
+    natural?
+  en: A metro map on the wall has north at the top. The person looking at it is facing south. The exit
+    that is on the right of the map is on their left. Which fix gives a natural mapping?
+opciones:
+- texto:
+    es: 'Girar el mapa: arriba, lo que se tiene delante'
+    en: 'Turning the map: what is in front goes at the top'
+  correcta: true
+  porque:
+    es: Derecha es derecha.
+    en: Right is right.
+- texto:
+    es: Añadir una rosa de los vientos en una esquina
+    en: Adding a compass rose in a corner
+  porque:
+    es: Hay que girarlo en la cabeza.
+    en: You have to turn it in your head.
+- texto:
+    es: Poner el nombre de cada salida más grande
+    en: Making each exit's name bigger
+  porque:
+    es: Se lee mejor, pero sigue al revés.
+    en: It is easier to read, but still reversed.
+- texto:
+    es: Pintar cada salida de un color
+    en: Painting each exit a colour
+  porque:
+    es: Ayuda a reconocerla, no a saber hacia dónde ir.
+    en: It helps recognise it, not know which way to go.
+pistas:
+- es: ¿Qué tiene que coincidir con qué?
+  en: What has to match what?
+explicacion:
+  es: La [[correspondencia|correspondencia]] natural evita tener que calcular.
+  en: Natural [[correspondencia|mapping]] avoids having to work it out.

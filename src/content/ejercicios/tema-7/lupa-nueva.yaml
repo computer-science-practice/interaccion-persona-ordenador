@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- convenciones
+enunciado:
+  es: Una web cambia la lupa por un catalejo, "para ser original". ¿Qué es lo más probable?
+  en: A website changes the magnifying glass for a spyglass, "to be original". What is most likely?
+opciones:
+- texto:
+    es: Que se busque más, porque llama la atención
+    en: People will search more, because it stands out
+  porque:
+    es: Primero hay que saber qué es.
+    en: First you have to know what it is.
+- texto:
+    es: Que no cambie nada, porque los dos sirven para ver
+    en: Nothing will change, because both are for seeing
+  porque:
+    es: El catalejo no es la convención.
+    en: The spyglass is not the convention.
+- texto:
+    es: Que a más gente le cueste encontrar el buscador
+    en: More people will struggle to find the search
+  correcta: true
+  porque:
+    es: Esperan la lupa.
+    en: They expect the magnifying glass.
+- texto:
+    es: Que las demás webs la copien enseguida
+    en: Other websites will copy it at once
+  porque:
+    es: No hay motivo.
+    en: There is no reason.
+pistas:
+- es: ¿Dónde pasa la gente casi todo su tiempo?
+  en: Where do people spend almost all their time?
+explicacion:
+  es: 'Una [[convenciones|convención]] ahorra aprender: cambiarla sale caro.'
+  en: 'A [[convenciones|convention]] saves learning: changing it is costly.'

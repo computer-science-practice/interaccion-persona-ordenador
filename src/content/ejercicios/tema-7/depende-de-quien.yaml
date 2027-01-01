@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- posibilidades-de-uso
+enunciado:
+  es: ¿Qué ejemplo muestra que una posibilidad de uso depende de la persona y no solo del objeto?
+  en: Which example shows that an affordance depends on the person and not just on the object?
+opciones:
+- texto:
+    es: Un botón rojo llama más la atención que uno gris
+    en: A red button stands out more than a grey one
+  porque:
+    es: Habla de una señal.
+    en: That is about a sign.
+- texto:
+    es: Una escalera deja subir a Rubén, pero no a quien va en silla de ruedas
+    en: Stairs let Rubén go up, but not someone in a wheelchair
+  correcta: true
+  porque:
+    es: El mismo objeto y dos personas.
+    en: The same object and two people.
+- texto:
+    es: Una taza con asa se coge mejor que una sin asa
+    en: A cup with a handle is easier to hold than one without
+  porque:
+    es: Cambia el objeto.
+    en: The object changes.
+- texto:
+    es: Un cartel se lee peor de noche
+    en: A sign is harder to read at night
+  porque:
+    es: Cambia la luz.
+    en: The light changes.
+pistas:
+- es: Busca el que deja fijo el objeto.
+  en: Find the one that keeps the object fixed.
+explicacion:
+  es: Por eso la pregunta es "¿qué puede hacer [[posibilidades-de-uso|esta persona]] con esto?".
+  en: That is why the question is "what can [[posibilidades-de-uso|this person]] do with this?".

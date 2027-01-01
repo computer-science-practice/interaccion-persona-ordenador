@@ -1,0 +1,61 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- restricciones
+- significantes
+- correspondencia
+enunciado:
+  es: Un cable entra en su conector solo de una forma, tiene una flecha y está debajo de la pantalla a
+    la que va. ¿Qué es cada pista?
+  en: A cable only fits its socket one way, has an arrow and is below the screen it goes to. What is each
+    clue?
+grupos:
+- id: re
+  nombre:
+    es: Restricción
+    en: Constraint
+- id: si
+  nombre:
+    es: Significante
+    en: Signifier
+- id: co
+  nombre:
+    es: Correspondencia
+    en: Mapping
+elementos:
+- texto:
+    es: Solo entra de una forma
+    en: It only fits one way
+  grupo: re
+  porque:
+    es: La forma impide lo demás.
+    en: The shape prevents the rest.
+- texto:
+    es: La flecha dice hacia dónde
+    en: The arrow says which way
+  grupo: si
+  porque:
+    es: Es una señal.
+    en: It is a sign.
+- texto:
+    es: Si se fuerza al revés, un tope lo para
+    en: If forced the wrong way, a stop blocks it
+  grupo: re
+  porque:
+    es: Impide.
+    en: It prevents.
+- texto:
+    es: Está justo debajo de su pantalla
+    en: It is right below its screen
+  grupo: co
+  porque:
+    es: El sitio lo une a lo que controla.
+    en: Its place links it to what it controls.
+pistas:
+- es: ¿Impide, anuncia o casa por el sitio?
+  en: Does it prevent, announce or match by place?
+explicacion:
+  es: Un buen objeto da varias pistas a la vez, y las [[restricciones|restricciones]] sirven aunque nadie
+    mire.
+  en: A good object gives several clues at once, and [[restricciones|constraints]] work even if nobody
+    is looking.

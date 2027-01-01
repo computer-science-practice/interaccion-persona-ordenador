@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- modelo-mental
+enunciado:
+  es: Una persona borra una foto del móvil "porque ya está en la nube", y desaparece también de la nube.
+    ¿Cuál era su modelo?
+  en: Someone deletes a photo from their phone "because it is in the cloud anyway", and it disappears
+    from the cloud too. What was their model?
+opciones:
+- texto:
+    es: Una sola foto que se ve desde dos sitios
+    en: A single photo seen from two places
+  porque:
+    es: Ese es el de verdad.
+    en: That is the real one.
+- texto:
+    es: Que borrar es lo mismo que archivar
+    en: That deleting is the same as archiving
+  porque:
+    es: Quería borrarla del móvil.
+    en: They wanted it off the phone.
+- texto:
+    es: 'Dos copias sueltas: borrar una no toca la otra'
+    en: 'Two separate copies: deleting one does not touch the other'
+  correcta: true
+  porque:
+    es: Como dos fotos en papel.
+    en: Like two paper photos.
+- texto:
+    es: Que la nube no guarda fotos
+    en: That the cloud does not store photos
+  porque:
+    es: Creía que sí.
+    en: They thought it did.
+pistas:
+- es: ¿Qué creía que pasaría?
+  en: What did they think would happen?
+explicacion:
+  es: La imagen del sistema no explica que es una sola. Un "Se borrará también de la nube" corrige el
+    [[modelo-mental|modelo]].
+  en: The system image does not explain that it is a single one. "It will also be deleted from the cloud"
+    corrects the [[modelo-mental|model]].

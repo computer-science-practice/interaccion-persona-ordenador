@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- significantes
+- restricciones
+enunciado:
+  es: Un aparcamiento quiere que se aparque solo entre las rayas. Ordena las medidas de la que menos depende
+    de que la persona se fije a la que más.
+  en: A car park wants people to park only between the lines. Put the measures in order, from the one
+    that depends least on people noticing to the one that depends most.
+pasos:
+- es: Bordillos que impiden ponerse de otra forma
+  en: Kerbs that prevent parking any other way
+- es: Rayas blancas bien pintadas en el suelo
+  en: Well-painted white lines on the ground
+- es: Un cartel en la entrada con las normas
+  en: A sign at the entrance with the rules
+pistas:
+- es: Impedir, señalar en el sitio, explicar lejos.
+  en: Prevent, show on the spot, explain from afar.
+explicacion:
+  es: Una [[restricciones|restricción]] física funciona sola; una [[significantes|señal]], si se ve; un
+    cartel, si se lee.
+  en: A physical [[restricciones|constraint]] works alone; a [[significantes|sign]], if seen; a notice,
+    if read.

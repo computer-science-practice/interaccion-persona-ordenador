@@ -1,0 +1,55 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- convenciones
+- significantes
+enunciado:
+  es: 'Una empresa quiere quitar todos los textos de los iconos de su aplicación "para que quede limpia".
+    Son: casa, campana, tres puntos, un cohete y una hoja. Escribe tu respuesta: qué iconos dejarías solos,
+    cuáles no y cómo lo comprobarías.'
+  en: 'A company wants to remove all the text from its app''s icons "to make it look clean". They are:
+    house, bell, three dots, a rocket and a leaf. Write your reply: which icons you would leave alone,
+    which not, and how you would check.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 90
+  max: 170
+criterios:
+- es: Separa los que son convención de los que no
+  en: Separates conventions from the rest
+- es: Explica el coste de adivinar
+  en: Explains the cost of guessing
+- es: Propone una prueba concreta y barata
+  en: Suggests a specific, cheap test
+- es: Ofrece una salida que también quede limpia
+  en: Offers a way out that also looks clean
+- es: Habla de quien no ve los iconos
+  en: Mentions those who cannot see the icons
+ejemplo:
+  es: 'Entiendo que queréis menos ruido. La casa y la campana las reconoce casi todo el mundo, porque
+    están en todas partes. Los tres puntos dicen "hay más", pero no qué. El cohete y la hoja no son convención
+    de nada: pueden ser "empezar", "viajes", "naturaleza" o "ahorro". Quien no lo adivine tendrá que tocar
+    para saberlo, y muchos no tocarán.
+
+    Propongo dejar el texto en los cinco, en pequeño y del mismo gris: son cinco palabras y el ojo las
+    salta si no las necesita. Si aun así queréis quitarlas, probadlo antes con ocho personas: enseñad
+    cada icono diez segundos y preguntad qué pasará al tocarlo. Si en alguno fallan más de una, ese se
+    queda con su texto. Y en todos los casos el nombre tiene que seguir en el código, porque un lector
+    de pantalla no ve un cohete: dice el nombre o dice "botón".'
+  en: 'I understand that you want less noise. Almost everyone recognises the house and the bell, because
+    they are everywhere. The three dots say "there is more", but not what. The rocket and the leaf are
+    not a convention for anything: they could be "start", "travel", "nature" or "saving". Those who cannot
+    guess will have to touch to find out, and many will not.
+
+    I suggest keeping the text on all five, small and in the same grey: it is five words and the eye skips
+    them if it does not need them. If you still want to remove them, test it first with eight people:
+    show each icon for ten seconds and ask what will happen on touching it. If more than one person gets
+    any of them wrong, that one keeps its text. And in every case the name has to stay in the code, because
+    a screen reader does not see a rocket: it says the name or it says "button".'
+pistas:
+- es: ¿Cuáles has visto en otras diez aplicaciones?
+  en: Which ones have you seen in ten other apps?
+explicacion:
+  es: Distingue lo aprendido de lo inventado y propone medirlo.
+  en: It tells the learnt from the invented and suggests measuring it.

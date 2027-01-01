@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- metaforas
+- modelo-mental
+enunciado:
+  es: En una tienda, lo que se mete en el carro queda guardado dos semanas, pero no reservado. Alguien
+    vuelve al día siguiente y ya no queda. Se enfada con razón. ¿Por qué?
+  en: In a shop, what goes in the basket is kept for two weeks, but not reserved. Someone comes back the
+    next day and there is none left. They are rightly angry. Why?
+opciones:
+- texto:
+    es: Dos semanas son pocas para guardar un carro
+    en: Two weeks is too short to keep a basket
+  porque:
+    es: Volvió al día siguiente.
+    en: They came back the next day.
+- texto:
+    es: La metáfora prometía tenerlo ya cogido
+    en: The metaphor promised that it was already taken
+  correcta: true
+  porque:
+    es: En un carro de verdad nadie te lo quita.
+    en: Nobody takes it from a real basket.
+- texto:
+    es: Faltaba un significante para encontrar el carro
+    en: A signifier for finding the basket was missing
+  porque:
+    es: Lo encontró.
+    en: They found it.
+- texto:
+    es: El carro no es una convención en las tiendas en línea
+    en: The basket is not a convention in online shops
+  porque:
+    es: Sí lo es.
+    en: It is.
+pistas:
+- es: ¿Qué pasa con lo que llevas en un carro de verdad?
+  en: What happens to what is in a real basket?
+explicacion:
+  es: 'Donde la [[metaforas|metáfora]] falla, hay que decirlo: "No está reservado. Quedan 2".'
+  en: 'Where the [[metaforas|metaphor]] fails, say so: "It is not reserved. 2 left".'

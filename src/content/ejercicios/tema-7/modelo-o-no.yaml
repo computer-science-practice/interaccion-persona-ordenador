@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modelo-mental
+enunciado:
+  es: ¿Qué es un modelo mental?
+  en: What is a mental model?
+opciones:
+- texto:
+    es: La opinión de alguien sobre si un producto es bonito
+    en: Someone's opinion on whether a product is pretty
+  porque:
+    es: No habla de cómo funciona.
+    en: It is not about how it works.
+- texto:
+    es: El plano exacto de un aparato, con todas sus piezas
+    en: The exact plan of a device, with all its parts
+  porque:
+    es: Eso es un documento.
+    en: That is a document.
+- texto:
+    es: La idea que alguien tiene de cómo funciona algo
+    en: The idea someone has of how something works
+  correcta: true
+  porque:
+    es: Puede ser incompleta.
+    en: It may be incomplete.
+- texto:
+    es: El manual que viene con un producto
+    en: The manual that comes with a product
+  porque:
+    es: Está en papel, no en la cabeza.
+    en: It is on paper, not in the head.
+pistas:
+- es: Está en la cabeza y sirve para predecir.
+  en: It is in the head and is for predicting.
+explicacion:
+  es: Con su [[modelo-mental|modelo mental]], cada persona adivina qué pasará.
+  en: With their [[modelo-mental|mental model]], each person guesses what will happen.

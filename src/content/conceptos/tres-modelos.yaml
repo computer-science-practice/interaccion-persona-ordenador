@@ -1,0 +1,7 @@
+nombre: { es: "Los tres modelos", en: "The three models" }
+tipo: definicion
+definicion:
+  es: "El de quien diseña, el de quien usa y la imagen del sistema, lo único que los une."
+  en: "The designer's, the user's and the system image, the only thing that links them."
+alias: { es: ["imagen del sistema"], en: ["system image"] }
+relacionados: [modelo-mental]

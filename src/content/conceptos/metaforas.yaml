@@ -1,0 +1,12 @@
+nombre: { es: "Metáfora", en: "Metaphor" }
+tipo: definicion
+definicion:
+  es: "Presentar algo nuevo como si fuera algo conocido."
+  en: "Presenting something new as if it were something known."
+ejemplo:
+  es: "La papelera."
+  en: "The recycle bin."
+relacionados: [modelo-mental, wimp]
+errores:
+  - es: "Que prometa algo que no cumple."
+    en: "Letting it promise something it does not deliver."

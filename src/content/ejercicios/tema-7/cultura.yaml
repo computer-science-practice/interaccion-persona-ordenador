@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- convenciones
+- restricciones
+enunciado:
+  es: Una aplicación española va a salir en un país donde se lee de derecha a izquierda. ¿Qué hay que
+    revisar por ser una convención y no una ley natural?
+  en: A Spanish app is being launched in a country that reads from right to left. What needs reviewing
+    because it is a convention and not a law of nature?
+opciones:
+- texto:
+    es: Que lo más grande se vea antes
+    en: That what is biggest is seen first
+  porque:
+    es: Le pasa a todo el mundo.
+    en: It happens to everyone.
+- texto:
+    es: Que lo cercano se vea junto
+    en: That close things look grouped
+  porque:
+    es: También.
+    en: That too.
+- texto:
+    es: Que la flecha hacia la izquierda signifique "volver"
+    en: That the left arrow means "back"
+  correcta: true
+  porque:
+    es: Depende de por dónde se empieza a leer.
+    en: It depends on where reading starts.
+- texto:
+    es: Que el dedo tape lo que toca
+    en: That the finger covers what it touches
+  porque:
+    es: Es físico.
+    en: That is physical.
+pistas:
+- es: ¿Cuál se aprende?
+  en: Which one is learnt?
+explicacion:
+  es: Las [[convenciones|convenciones]] cambian con la cultura; la percepción, mucho menos.
+  en: '[[convenciones|Conventions]] change with culture; perception, much less.'

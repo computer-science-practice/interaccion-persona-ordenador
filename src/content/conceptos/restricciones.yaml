@@ -1,0 +1,6 @@
+nombre: { es: "Restricciones", en: "Constraints" }
+tipo: definicion
+definicion:
+  es: "Límites a lo que se puede hacer que guían el uso: físicas, culturales, de significado y lógicas."
+  en: "Limits on what can be done that guide use: physical, cultural, semantic and logical."
+relacionados: [prevenir-errores, convenciones]

@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- tres-modelos
+enunciado:
+  es: ¿Qué es lo único que une lo que piensa quien diseña con lo que entiende quien usa?
+  en: What is the only thing linking what the designer thinks with what the user understands?
+respuestas:
+  es:
+  - imagen del sistema
+  - la imagen del sistema
+  en:
+  - system image
+  - the system image
+pistas:
+- es: Lo que se ve, se toca y se lee.
+  en: What is seen, touched and read.
+explicacion:
+  es: Si no se entiende, se cambia la [[tres-modelos|imagen del sistema]].
+  en: If it is not understood, change the [[tres-modelos|system image]].

@@ -1,0 +1,30 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- significantes
+enunciado:
+  es: Describe un objeto que hayas usado mal la primera vez. ¿Qué señal te engañó o te faltó?
+  en: Describe an object you used wrongly the first time. Which sign misled you or was missing?
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 60
+criterios:
+- es: Dice qué objeto y qué hiciste
+  en: Says which object and what you did
+- es: Nombra la señal que sobraba o faltaba
+  en: Names the sign that was wrong or missing
+- es: Propone un cambio
+  en: Suggests a change
+ejemplo:
+  es: 'En un hotel no supe abrir la ducha: giré el mando y solo cambiaba la temperatura. Había que tirar
+    de él. Nada lo decía. Con una ranura para meter los dedos, habría tirado sin pensar.'
+  en: 'In a hotel I could not turn on the shower: I turned the knob and it only changed the temperature.
+    You had to pull it. Nothing said so. With a groove for the fingers, I would have pulled without thinking.'
+pistas:
+- es: Duchas, puertas, cajones, grifos.
+  en: Showers, doors, drawers, taps.
+explicacion:
+  es: Busca el fallo en el objeto, no en quien lo usa.
+  en: It looks for the fault in the object, not in the user.
