@@ -1,0 +1,52 @@
+---
+title: Lessons
+description: Human-Computer Interaction lessons, topic by topic.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+A full explanation of each topic in the subject.
+
+## What it is
+
+1. [Interaction, usability and user experience](tema-1/)
+2. From typed commands to voice: a little history
+3. Interaction styles and devices
+
+## People
+
+4. Perceiving and paying attention
+5. Remembering and deciding
+6. Why we make mistakes
+7. Mental models, metaphors and clues for use
+
+## Designing the interface
+
+8. Principles of good design
+9. Organising the screen
+10. Colour, type and icons
+11. Texts and forms
+12. Menus, navigation and search
+13. Designing for mobile and for any screen
+14. Honest design: deceptive patterns
+
+## Designing with people
+
+15. User-centred design
+16. Research: interviews, surveys and observation
+17. Personas, scenarios and journeys
+18. Tasks and flows
+19. Prototypes
+
+## Designing for everyone
+
+20. Diversity and universal design
+21. Accessibility standards
+22. Reviewing the accessibility of a website
+
+## Evaluating
+
+23. Evaluating with experts
+24. User testing
+25. Measuring and comparing

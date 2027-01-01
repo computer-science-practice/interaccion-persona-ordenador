@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- eficacia-eficiencia-satisfaccion
+enunciado:
+  es: ¿Cuáles son las tres medidas de la usabilidad según la norma ISO 9241-11?
+  en: What are the three measures of usability according to the ISO 9241-11 standard?
+opciones:
+- texto:
+    es: Eficacia, eficiencia y satisfacción
+    en: Effectiveness, efficiency and satisfaction
+  correcta: true
+  porque:
+    es: Son las de la definición.
+    en: They are the ones in the definition.
+- texto:
+    es: Rapidez, belleza y precio
+    en: Speed, beauty and price
+  porque:
+    es: No salen en la norma.
+    en: They are not in the standard.
+- texto:
+    es: Color, letra y espacio
+    en: Colour, type and spacing
+  porque:
+    es: Son partes del diseño visual.
+    en: They are parts of visual design.
+- texto:
+    es: Aprendizaje, memoria y atención
+    en: Learning, memory and attention
+  porque:
+    es: Son capacidades de las personas.
+    en: They are people's abilities.
+pistas:
+- es: Dos de ellas se parecen mucho en el nombre.
+  en: Two of them have rather similar meanings.
+explicacion:
+  es: Se miden las tres porque cada una puede ir bien cuando las otras van mal.
+  en: All three are [[eficacia-eficiencia-satisfaccion|measured]] because each can go well while the others
+    go badly.

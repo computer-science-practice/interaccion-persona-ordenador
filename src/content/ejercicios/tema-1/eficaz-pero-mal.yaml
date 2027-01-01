@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- eficacia-eficiencia-satisfaccion
+enunciado:
+  es: En una prueba, las 10 personas llegan a la pantalla "Pedido enviado". Al revisarlo, 4 han enviado
+    el pedido a la dirección equivocada sin darse cuenta. ¿Cuál es la eficacia?
+  en: In a test, all 10 people reach the "Order sent" screen. On checking, 4 have sent the order to the
+    wrong address without noticing. What is the effectiveness?
+opciones:
+- texto:
+    es: No se puede saber sin medir el tiempo
+    en: It cannot be known without measuring the time
+  porque:
+    es: El tiempo es de la eficiencia.
+    en: Time belongs to efficiency.
+- texto:
+    es: 'El 60 %: 4 no han logrado el objetivo bien'
+    en: '60%: 4 have not achieved the goal correctly'
+  correcta: true
+  porque:
+    es: La eficacia mide si se logra entero y bien.
+    en: Effectiveness measures whether it is achieved completely and correctly.
+- texto:
+    es: 'El 100 %: todas llegaron al final'
+    en: '100%: they all got to the end'
+  porque:
+    es: Llegar a la última pantalla no es lograr el objetivo.
+    en: Reaching the last screen is not achieving the goal.
+- texto:
+    es: 'El 40 %: son las que fallaron'
+    en: '40%: those who failed'
+  porque:
+    es: Son los fallos, no los aciertos.
+    en: Those are the failures, not the successes.
+pistas:
+- es: '¿Cuál era el objetivo: ver el mensaje o recibir el pedido en casa?'
+  en: 'What was the goal: seeing the message or getting the order at home?'
+explicacion:
+  es: 'Precisión y totalidad: un pedido a otra casa no cuenta como [[eficacia-eficiencia-satisfaccion|eficaz]].'
+  en: 'Accuracy and completeness: an order sent to another house does not count as [[eficacia-eficiencia-satisfaccion|effective]].'

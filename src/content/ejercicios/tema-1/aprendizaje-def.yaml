@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- componentes-de-la-usabilidad
+enunciado:
+  es: ¿Qué pregunta corresponde a la facilidad de aprendizaje?
+  en: Which question corresponds to learnability?
+opciones:
+- texto:
+    es: ¿Se puede hacer algo sencillo la primera vez?
+    en: Can you do something simple the first time?
+  correcta: true
+  porque:
+    es: Habla de empezar.
+    en: It is about starting.
+- texto:
+    es: ¿Se va rápido cuando ya se conoce?
+    en: Are you quick once you know it?
+  porque:
+    es: Es la eficiencia.
+    en: That is efficiency.
+- texto:
+    es: ¿Resulta agradable de usar?
+    en: Is it pleasant to use?
+  porque:
+    es: Es la satisfacción.
+    en: That is satisfaction.
+- texto:
+    es: ¿Cuesta retomarlo después de unos meses?
+    en: Is it hard to pick up again after a few months?
+  porque:
+    es: Es la facilidad de recuerdo.
+    en: That is memorability.
+pistas:
+- es: Piensa en alguien que lo abre por primera vez.
+  en: Think of someone opening it for the first time.
+explicacion:
+  es: Es uno de los [[componentes-de-la-usabilidad|cinco componentes]] de Nielsen.
+  en: It is one of Nielsen's [[componentes-de-la-usabilidad|five components]].

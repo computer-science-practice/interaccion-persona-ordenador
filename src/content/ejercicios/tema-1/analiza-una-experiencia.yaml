@@ -1,0 +1,44 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- experiencia-de-usuario
+- usabilidad
+enunciado:
+  es: Cuenta una experiencia tuya con un servicio que tenga una parte en pantalla y otra fuera (un envío,
+    una cita, un viaje). Separa qué fue usabilidad y qué fue el resto de la experiencia, y di qué cambiarías.
+  en: Describe an experience of yours with a service that has one part on screen and another off it (a
+    delivery, an appointment, a trip). Separate what was usability from the rest of the experience, and
+    say what you would change.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 80
+  max: 160
+criterios:
+- es: Cuenta qué pasó antes, durante y después
+  en: Tells what happened before, during and after
+- es: Separa lo que falló o fue bien en la pantalla de lo demás
+  en: Separates what failed or went well on the screen from the rest
+- es: El cambio que propone ataca el problema que cuenta
+  en: The proposed change tackles the problem described
+- es: No pone datos personales reales
+  en: Includes no real personal data
+ejemplo:
+  es: 'Compré unas entradas de teatro. Antes ya iba con prisa: me habían dicho que se agotaban en minutos.
+    Durante la compra, la web fue bien: elegí el sitio en un plano y pagué en tres pasos. Hasta ahí, buena
+    usabilidad. Después llegó lo malo. Las entradas tardaron dos días en llegar al correo y nadie lo avisaba,
+    así que pasé dos días sin saber si tenía sitio. La pantalla estaba bien; lo que falló fue el silencio
+    de después. Cambiaría una cosa: al pagar, decir "Te llegarán por correo en menos de 48 horas" y enseñar
+    ya el número de los asientos.'
+  en: 'I bought some theatre tickets. Beforehand I was already in a hurry: I had been told they sold out
+    in minutes. During the purchase, the website went well: I chose my seat on a plan and paid in three
+    steps. So far, good usability. Then came the bad part. The tickets took two days to reach my email
+    and nothing said so, so I spent two days not knowing whether I had a seat. The screen was fine; what
+    failed was the silence afterwards. I would change one thing: on paying, say "You will get them by
+    email within 48 hours" and show the seat numbers right away.'
+pistas:
+- es: 'Haz tres partes: antes, durante y después.'
+  en: 'Make three parts: before, during and after.'
+explicacion:
+  es: 'El cambio es pequeño y ataca justo lo que falló: no saber qué pasaba.'
+  en: 'The change is small and tackles exactly what failed: not knowing what was going on.'

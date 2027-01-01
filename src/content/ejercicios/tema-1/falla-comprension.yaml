@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- interaccion
+enunciado:
+  es: 'Alguien guarda un documento y aparece este mensaje: "Operación 0x21 finalizada con estado 1". ¿Qué
+    parte de la interacción falla?'
+  en: 'Someone saves a document and this message appears: "Operation 0x21 finished with status 1". Which
+    part of the interaction fails?'
+opciones:
+- texto:
+    es: Que la persona entienda la respuesta
+    en: The person understanding the response
+  correcta: true
+  porque:
+    es: Hay respuesta, pero no dice si se guardó.
+    en: There is a response, but it does not say whether it was saved.
+- texto:
+    es: Que la persona quiera guardar
+    en: The person wanting to save
+  porque:
+    es: Quería.
+    en: They did.
+- texto:
+    es: Que el sistema dé una respuesta
+    en: The system giving a response
+  porque:
+    es: La da.
+    en: It gives one.
+- texto:
+    es: Que la persona sepa qué pulsar
+    en: The person knowing what to press
+  porque:
+    es: Ya lo pulsó.
+    en: They already pressed it.
+pistas:
+- es: Hay mensaje. ¿Sirve para decidir qué hacer ahora?
+  en: There is a message. Does it help decide what to do next?
+explicacion:
+  es: Una respuesta que no se entiende corta el diálogo igual que si no la hubiera.
+  en: A response nobody understands breaks the [[interaccion|dialogue]] just like having none.

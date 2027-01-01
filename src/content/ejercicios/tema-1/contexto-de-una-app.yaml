@@ -1,0 +1,37 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- contexto-de-uso
+enunciado:
+  es: Describe el contexto de uso de una aplicación para pagar el aparcamiento en la calle y di dos cosas
+    que ese contexto obliga a tener en cuenta al diseñarla.
+  en: Describe the context of use of an app for paying for street parking and name two things that this
+    context forces you to consider when designing it.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 50
+  max: 110
+criterios:
+- es: Describe la persona, el objetivo, el aparato y el entorno
+  en: Describes the person, the goal, the device and the environment
+- es: Las dos consecuencias salen de ese contexto
+  en: The two consequences come from that context
+- es: 'Son concretas: se podría comprobar si se han cumplido'
+  en: 'They are specific: you could check whether they have been met'
+ejemplo:
+  es: 'La usa alguien que acaba de aparcar, de pie en la acera, con el móvil en una mano y a menudo con
+    prisa. Puede haber sol, lluvia o poca cobertura. Quiere pagar cuanto antes e irse. De ahí salen dos
+    cosas. La matrícula y la zona tienen que quedar recordadas de la última vez, para pagar en dos pulsaciones.
+    Y el precio y la hora de fin deben verse con sol: letra grande y oscura sobre blanco, no gris claro.'
+  en: 'It is used by someone who has just parked, standing on the pavement, with the phone in one hand
+    and often in a hurry. There may be sun, rain or poor coverage. They want to pay as soon as possible
+    and leave. Two things follow. The number plate and the zone have to be remembered from last time,
+    so as to pay in two taps. And the price and the end time must be readable in the sun: large dark type
+    on white, not light grey.'
+pistas:
+- es: 'Imagina la escena: ¿qué lleva en las manos?, ¿qué tiempo hace?'
+  en: 'Picture the scene: what are they holding? What is the weather like?'
+explicacion:
+  es: 'Cada consecuencia se apoya en una parte del contexto: la prisa y el sol.'
+  en: 'Each consequence rests on one part of the context: the hurry and the sun.'

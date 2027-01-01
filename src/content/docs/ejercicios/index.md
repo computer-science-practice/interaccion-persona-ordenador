@@ -1,0 +1,17 @@
+---
+title: Ejercicios
+description: Ejercicios interactivos de Interacción Persona-Ordenador.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Ejercicios interactivos, cada uno ligado a los conceptos que practica. Muchos llevan una pantalla dibujada: unas veces preguntan por ella y
+otras hay que señalar lo que está mal y decir por qué. El enunciado da siempre el dato que decide: si dudas entre dos opciones, vuelve a leerlo.
+
+Al final de cada tema hay unos pocos para justificar un diseño o preparar un guion. No llevan nota, porque puede haber varias respuestas buenas.
+En los exámenes salen dos, al final, y tampoco cuentan.
+
+## Qué es
+
+1. [Interacción, usabilidad y experiencia de usuario](tema-1/) · [examen](tema-1/examen/)

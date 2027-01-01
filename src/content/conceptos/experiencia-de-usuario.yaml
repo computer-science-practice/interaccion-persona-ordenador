@@ -1,0 +1,10 @@
+nombre: { es: "Experiencia de usuario", en: "User experience" }
+tipo: definicion
+definicion:
+  es: "Las percepciones y respuestas de una persona que resultan de usar un sistema o de esperar usarlo (ISO 9241-210)."
+  en: "A person's perceptions and responses that result from using a system or from expecting to use it (ISO 9241-210)."
+alias: { es: ["UX"], en: ["UX"] }
+relacionados: [usabilidad]
+errores:
+  - es: "Creer que es solo el aspecto de la pantalla."
+    en: "Believing it is only the look of the screen."

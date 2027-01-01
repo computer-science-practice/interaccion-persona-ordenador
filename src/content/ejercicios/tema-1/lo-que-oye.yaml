@@ -1,0 +1,68 @@
+tipo: test
+dificultad: media
+conceptos:
+- accesibilidad
+- interfaz-de-usuario
+enunciado:
+  es: En esta pantalla, el lector de pantalla dice el nombre de cada botón. ¿Con cuál tendrá problemas
+    una persona ciega?
+  en: On this screen, the screen reader says each button's name. Which one will be a problem for a blind
+    person?
+figura:
+  diagrama:
+    tipo: pantalla
+    aparato: movil
+    nombre: Mis citas|My appointments
+    partes:
+    - tipo: tarjeta
+      partes:
+      - tipo: texto
+        texto: Martes 14, 9:30|Tuesday 14, 9:30
+        negrita: true
+      - tipo: texto
+        texto: Enfermería|Nursing
+      - tipo: fila
+        partes:
+        - tipo: boton
+          texto: Cambiar|Change
+          estilo: secundario
+        - tipo: boton
+          icono: papelera
+          estilo: secundario
+          dato: sin nombre para el lector de pantalla|no name for the screen reader
+    - tipo: boton
+      texto: Pedir otra cita|Book another
+      ancho: 268.0
+opciones:
+- texto:
+    es: Con ninguno, si se aprende la posición
+    en: None, if they learn the position
+  porque:
+    es: Nadie debería tener que aprenderla.
+    en: Nobody should have to learn it.
+- texto:
+    es: El de "Cambiar"
+    en: The "Change" one
+  porque:
+    es: El texto es su nombre.
+    en: The text is its name.
+- texto:
+    es: El de "Pedir otra cita"
+    en: The "Book another" one
+  porque:
+    es: El texto es su nombre.
+    en: The text is its name.
+- texto:
+    es: El de la papelera
+    en: The bin one
+  correcta: true
+  porque:
+    es: 'No tiene nombre: solo se oye "botón".'
+    en: 'It has no name: all you hear is "button".'
+pistas:
+- es: ¿Cuál no lleva texto?
+  en: Which one has no text?
+explicacion:
+  es: Un dibujo necesita un nombre escrito en el programa. Es lo primero que pide la [[accesibilidad|accesibilidad]].
+  en: A drawing needs a name written in the program. It is the first thing [[accesibilidad|accessibility]]
+    asks for.

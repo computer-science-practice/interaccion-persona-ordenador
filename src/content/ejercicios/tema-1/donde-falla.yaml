@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- interaccion
+- experiencia-de-usuario
+enunciado:
+  es: 'Rubén pide cita con el niño en brazos. Pulsa bien el botón, la aplicación contesta "Cita confirmada"
+    y él lo entiende. Al día siguiente, en el centro, la cita no existe: el servidor no la guardó. ¿Dónde
+    está el fallo?'
+  en: 'Rubén books an appointment with the child in his arms. He presses the right button, the app answers
+    "Appointment confirmed" and he understands it. The next day, at the centre, the appointment does not
+    exist: the server did not save it. Where is the fault?'
+opciones:
+- texto:
+    es: En la acción de Rubén, que fue precipitada
+    en: In Rubén's action, which was hasty
+  porque:
+    es: Pulsó lo correcto.
+    en: He pressed the right thing.
+- texto:
+    es: En el sistema, que dio una respuesta falsa
+    en: In the system, which gave a false response
+  correcta: true
+  porque:
+    es: Confirmó algo que no había pasado.
+    en: It confirmed something that had not happened.
+- texto:
+    es: En que Rubén no entendió la respuesta
+    en: In Rubén not understanding the response
+  porque:
+    es: La entendió bien.
+    en: He understood it properly.
+- texto:
+    es: 'En el contexto de uso: tenía una mano libre'
+    en: 'In the context of use: he had one hand free'
+  porque:
+    es: No influyó.
+    en: It had no effect.
+pistas:
+- es: Sigue los tres pasos de la interacción.
+  en: Follow the three steps of the interaction.
+explicacion:
+  es: La respuesta tiene que existir, entenderse y ser **verdad**. Aquí la [[interaccion|interacción]]
+    parecía buena y la [[experiencia-de-usuario|experiencia]] acabó mal.
+  en: The response has to exist, make sense and be **true**. Here the [[interaccion|interaction]] seemed
+    good and the [[experiencia-de-usuario|experience]] ended badly.

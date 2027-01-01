@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- eficacia-eficiencia-satisfaccion
+enunciado:
+  es: En una prueba, 24 personas intentan anular una cita y 18 lo consiguen. ¿Qué tanto por ciento lo
+    consigue? Escribe solo el número.
+  en: In a test, 24 people try to cancel an appointment and 18 manage it. What percentage manages it?
+    Write only the number.
+respuestas:
+  es:
+  - '75'
+  - 75%
+  - 75 %
+  en:
+  - '75'
+  - 75%
+  - 75 %
+pistas:
+- es: Divide los que lo consiguen entre todos.
+  en: Divide those who manage it by everyone.
+explicacion:
+  es: 18 / 24 = 0,75, el 75 %. Es una medida de [[eficacia-eficiencia-satisfaccion|eficacia]].
+  en: 18 / 24 = 0.75, that is, 75%. It is a measure of [[eficacia-eficiencia-satisfaccion|effectiveness]].

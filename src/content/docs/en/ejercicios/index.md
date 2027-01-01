@@ -1,0 +1,17 @@
+---
+title: Exercises
+description: Interactive exercises for Human-Computer Interaction.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Interactive exercises, each linked to the concepts it practises. Many have a drawn screen: sometimes they ask about it, and other times you
+have to point to what is wrong and say why. The question always gives the fact that decides: if you hesitate between two options, read it again.
+
+At the end of each topic there are a few to justify a design or prepare a script. They are not marked, because there can be several good answers.
+Exams include two of them, at the end, and they do not count either.
+
+## What it is
+
+1. [Interaction, usability and user experience](tema-1/) · [exam](tema-1/examen/)

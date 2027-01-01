@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- eficacia-eficiencia-satisfaccion
+enunciado:
+  es: Nieves gestiona 200 citas al día. Con un cambio en su pantalla, cada cita le lleva 9 segundos menos.
+    ¿Cuántos minutos gana al día? Escribe solo el número.
+  en: Nieves handles 200 appointments a day. With a change in her screen, each appointment takes her 9
+    seconds less. How many minutes a day does she gain? Write only the number.
+respuestas:
+  es:
+  - '30'
+  en:
+  - '30'
+pistas:
+- es: Multiplica y pasa los segundos a minutos.
+  en: Multiply and turn the seconds into minutes.
+explicacion:
+  es: 200 × 9 = 1800 segundos, que son 30 minutos. En lo que se repite mucho, la [[eficacia-eficiencia-satisfaccion|eficiencia]]
+    se nota enseguida.
+  en: 200 × 9 = 1800 seconds, which is 30 minutes. In what is repeated a lot, [[eficacia-eficiencia-satisfaccion|efficiency]]
+    shows at once.

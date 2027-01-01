@@ -1,0 +1,44 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- eficacia-eficiencia-satisfaccion
+enunciado:
+  es: Se prueban dos versiones de la pantalla para pedir cita, con 20 personas mayores en cada una. En
+    la A terminan 19, en 6 minutos de media. En la B terminan 12, en 2 minutos. ¿Cuál publicarías para
+    el centro de salud? Justifícalo.
+  en: Two versions of the booking screen are tested, with 20 older people on each. In A, 19 finish, in
+    6 minutes on average. In B, 12 finish, in 2 minutes. Which would you publish for the health centre?
+    Justify it.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 50
+  max: 110
+criterios:
+- es: Elige una y usa los datos de las dos
+  en: Chooses one and uses the data from both
+- es: Distingue eficacia de eficiencia
+  en: Tells effectiveness apart from efficiency
+- es: Tiene en cuenta quién la va a usar y para qué
+  en: Takes into account who will use it and what for
+- es: Dice qué pierde con su elección
+  en: Says what is lost with the choice
+ejemplo:
+  es: 'Publicaría la A. Con ella consigue su cita el 95 %, y con la B, solo el 60 %: ocho de cada veinte
+    se quedarían sin cita o tendrían que llamar. Para alguien que pide dos citas al año, tardar cuatro
+    minutos más importa poco; no conseguirla, mucho. Pierdo rapidez para quien sí termina la B. Por eso
+    miraría después qué hacía más rápida a la B, por si algo se puede pasar a la A sin que nadie se quede
+    atrás.'
+  en: 'I would publish A. With it, 95% get their appointment, and with B, only 60%: eight out of twenty
+    would be left without one or would have to phone. For someone who books two appointments a year, taking
+    four more minutes matters little; not getting one matters a lot. I lose speed for those who do finish
+    B. So afterwards I would look at what made B faster, in case something can be moved to A without leaving
+    anyone behind.'
+pistas:
+- es: '¿Qué es peor para estas personas: tardar más o no conseguirlo?'
+  en: 'What is worse for these people: taking longer or not managing it?'
+explicacion:
+  es: 'Con otras personas, la respuesta podría cambiar: para Nieves, que pide 200 al día, cuatro minutos
+    más serían imposibles.'
+  en: 'With other people the answer might change: for Nieves, who books 200 a day, four more minutes would
+    be impossible.'

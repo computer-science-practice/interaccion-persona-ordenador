@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- componentes-de-la-usabilidad
+enunciado:
+  es: Alguien hace la declaración de la renta una vez al año y cada vez tiene que aprender la web desde
+    cero. ¿Qué componente falla?
+  en: Someone files their tax return once a year and has to learn the website from scratch every time.
+    Which component fails?
+opciones:
+- texto:
+    es: La facilidad de aprendizaje
+    en: Learnability
+  porque:
+    es: Sería la primera vez.
+    en: That would be the first time.
+- texto:
+    es: Los errores
+    en: Errors
+  porque:
+    es: No se dice que se equivoque.
+    en: Nothing is said about making mistakes.
+- texto:
+    es: La facilidad de recuerdo
+    en: Memorability
+  correcta: true
+  porque:
+    es: Ya la había usado y no le sirve.
+    en: They had used it before and it does not help.
+- texto:
+    es: La satisfacción
+    en: Satisfaction
+  porque:
+    es: No se dice si le gusta.
+    en: Nothing is said about liking it.
+pistas:
+- es: Ya la usó el año pasado.
+  en: They already used it last year.
+explicacion:
+  es: Para lo que se usa de tarde en tarde, el recuerdo es uno de los [[componentes-de-la-usabilidad|componentes]]
+    que más pesan.
+  en: For things used once in a while, memorability is one of the [[componentes-de-la-usabilidad|components]]
+    that weigh most.

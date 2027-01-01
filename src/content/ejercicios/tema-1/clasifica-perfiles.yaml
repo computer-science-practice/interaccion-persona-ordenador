@@ -1,0 +1,74 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- perfiles-de-ux
+enunciado:
+  es: ¿Qué tipo de trabajo es cada decisión sobre la web de una biblioteca?
+  en: What kind of work is each decision about a library's website?
+grupos:
+- id: in
+  nombre:
+    es: Investigación
+    en: Research
+- id: ar
+  nombre:
+    es: Arquitectura de la información
+    en: Information architecture
+- id: di
+  nombre:
+    es: Diseño de interacción
+    en: Interaction design
+- id: vi
+  nombre:
+    es: Diseño visual
+    en: Visual design
+elementos:
+- texto:
+    es: Ver dónde se atascan al renovar un préstamo
+    en: Seeing where they get stuck when renewing a loan
+  grupo: in
+  porque:
+    es: Averigua qué les falla.
+    en: It finds out what fails them.
+- texto:
+    es: Preguntar a 12 socios cómo buscan un libro
+    en: Asking 12 members how they look for a book
+  grupo: in
+  porque:
+    es: Averigua qué necesitan.
+    en: It finds out what they need.
+- texto:
+    es: Poner los títulos en letra más gruesa
+    en: Putting the titles in bolder type
+  grupo: vi
+  porque:
+    es: Decide el aspecto.
+    en: It decides the look.
+- texto:
+    es: Llamar "Renovar" a lo que antes era "Gestión de plazos"
+    en: Calling "Renew" what used to be "Deadline management"
+  grupo: ar
+  porque:
+    es: Nombra el contenido para que se encuentre.
+    en: It names the content so it can be found.
+- texto:
+    es: Separar "Actividades" de "Préstamos"
+    en: Keeping "Activities" and "Loans" apart
+  grupo: ar
+  porque:
+    es: Organiza el contenido.
+    en: It organises the content.
+- texto:
+    es: Que al pulsar un libro se abra su ficha sin salir de la lista
+    en: Opening a book's card without leaving the list
+  grupo: di
+  porque:
+    es: Decide qué pasa al hacer algo.
+    en: It decides what happens when you do something.
+pistas:
+- es: Averiguar, ordenar y nombrar, decidir qué pasa, decidir cómo se ve.
+  en: Find out, organise and name, decide what happens, decide how it looks.
+explicacion:
+  es: Son partes del mismo trabajo, aunque a veces las haga una sola [[perfiles-de-ux|persona]].
+  en: They are parts of the same work, even if a single [[perfiles-de-ux|person]] sometimes does them
+    all.

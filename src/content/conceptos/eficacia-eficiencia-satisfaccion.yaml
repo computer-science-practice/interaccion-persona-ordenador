@@ -1,0 +1,12 @@
+nombre: { es: "Eficacia, eficiencia y satisfacción", en: "Effectiveness, efficiency and satisfaction" }
+tipo: definicion
+definicion:
+  es: "Las tres medidas de la usabilidad: si se logra el objetivo entero y bien, lo que cuesta lograrlo, y si el uso responde a lo que la persona necesitaba y esperaba."
+  en: "The three measures of usability: whether the goal is achieved completely and correctly, what it costs to achieve it, and whether the use meets what the person needed and expected."
+ejemplo:
+  es: "8 de 10 piden cita (eficacia), en 3 minutos de media (eficiencia)."
+  en: "8 out of 10 book an appointment (effectiveness), in 3 minutes on average (efficiency)."
+relacionados: [usabilidad, componentes-de-la-usabilidad]
+errores:
+  - es: "Confundir eficacia (lo consigue) con eficiencia (le cuesta poco)."
+    en: "Confusing effectiveness (they manage it) with efficiency (it costs them little)."

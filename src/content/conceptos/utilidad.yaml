@@ -1,0 +1,6 @@
+nombre: { es: "Utilidad", en: "Utility" }
+tipo: definicion
+definicion:
+  es: "Si el sistema hace lo que la persona necesita."
+  en: "Whether the system does what the person needs."
+relacionados: [usabilidad]

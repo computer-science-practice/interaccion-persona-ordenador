@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- eficacia-eficiencia-satisfaccion
+enunciado:
+  es: Todo el mundo consigue renovar su carné en una web, pero tarda 25 minutos en algo que debería llevar
+    3. ¿Qué falla?
+  en: Everyone manages to renew their card on a website, but it takes them 25 minutes instead of the 3
+    it should. What is failing?
+opciones:
+- texto:
+    es: La eficacia
+    en: Effectiveness
+  porque:
+    es: Todos lo consiguen.
+    en: Everyone succeeds.
+- texto:
+    es: El contexto de uso
+    en: The context of use
+  porque:
+    es: No se dice nada de él.
+    en: Nothing is said about it.
+- texto:
+    es: La utilidad
+    en: Utility
+  porque:
+    es: La web hace lo que necesitan.
+    en: The site does what they need.
+- texto:
+    es: La eficiencia
+    en: Efficiency
+  correcta: true
+  porque:
+    es: Lo logran, pero cuesta demasiado.
+    en: They succeed, but at too high a cost.
+pistas:
+- es: El objetivo se logra. ¿A qué precio?
+  en: The goal is achieved. At what price?
+explicacion:
+  es: El tiempo es la medida más común de la [[eficacia-eficiencia-satisfaccion|eficiencia]].
+  en: Time is the most common measure of [[eficacia-eficiencia-satisfaccion|efficiency]].

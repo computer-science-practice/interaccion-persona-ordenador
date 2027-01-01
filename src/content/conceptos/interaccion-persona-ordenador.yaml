@@ -1,0 +1,7 @@
+nombre: { es: "Interacción persona-ordenador", en: "Human-computer interaction" }
+tipo: definicion
+definicion:
+  es: "La disciplina que estudia cómo diseñar, construir y comprobar el diálogo entre las personas y los sistemas con un programa dentro."
+  en: "The discipline that studies how to design, build and check the dialogue between people and systems with a program inside."
+alias: { es: ["IPO", "HCI"], en: ["HCI"] }
+relacionados: [interaccion, usabilidad]

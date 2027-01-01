@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- interaccion
+enunciado:
+  es: Pon en orden una vuelta completa de interacción al buscar un libro en una web.
+  en: Put in order one full round of interaction when looking for a book on a website.
+pasos:
+- es: La persona quiere encontrar un libro
+  en: The person wants to find a book
+- es: Escribe el título y pulsa "Buscar"
+  en: They type the title and press "Search"
+- es: La web enseña los resultados
+  en: The website shows the results
+- es: La persona los lee y entiende que no está
+  en: The person reads them and understands it is not there
+- es: Decide buscar por el autor
+  en: They decide to search by author
+pistas:
+- es: Primero el deseo, después la acción.
+  en: First the wish, then the action.
+explicacion:
+  es: 'Acción, respuesta y comprensión: con eso se decide el paso siguiente de la [[interaccion|interacción]].'
+  en: 'Action, response and understanding: that leads to the next step of the [[interaccion|interaction]].'

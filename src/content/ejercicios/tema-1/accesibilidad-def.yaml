@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- accesibilidad
+enunciado:
+  es: ¿Qué busca la accesibilidad?
+  en: What does accessibility aim for?
+opciones:
+- texto:
+    es: Que lo pueda usar la población más amplia posible
+    en: That the widest possible population can use it
+  correcta: true
+  porque:
+    es: Con sus distintas capacidades.
+    en: With its different abilities.
+- texto:
+    es: Que sea gratis para todo el mundo
+    en: That it is free for everyone
+  porque:
+    es: El precio es otra cosa.
+    en: Price is another matter.
+- texto:
+    es: Que se pueda descargar en cualquier país
+    en: That it can be downloaded in any country
+  porque:
+    es: Eso es distribución.
+    en: That is distribution.
+- texto:
+    es: Que ocupe poco en el móvil
+    en: That it takes up little room on the phone
+  porque:
+    es: Es un asunto técnico.
+    en: That is a technical matter.
+pistas:
+- es: Piensa en Iria, que usa un lector de pantalla.
+  en: Think of Iria, who uses a screen reader.
+explicacion:
+  es: La [[accesibilidad|accesibilidad]] es usabilidad para más personas.
+  en: '[[accesibilidad|Accessibility]] is usability for more people.'

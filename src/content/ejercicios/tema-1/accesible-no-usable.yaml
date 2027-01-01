@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- accesibilidad
+- usabilidad
+enunciado:
+  es: Una web se puede recorrer entera con un lector de pantalla y todos los botones tienen nombre. Pero
+    Iria tiene que oír 70 enlaces antes de llegar al buscador. ¿Qué se puede decir?
+  en: A website can be read entirely with a screen reader and every button has a name. But Iria has to
+    hear 70 links before reaching the search box. What can be said?
+opciones:
+- texto:
+    es: No puede usarla de ninguna manera
+    en: She cannot use it at all
+  porque:
+    es: Acaba llegando.
+    en: She does get there in the end.
+- texto:
+    es: 'No tiene ningún problema: todo tiene nombre'
+    en: 'There is no problem: everything has a name'
+  porque:
+    es: 70 enlaces cada vez son un problema.
+    en: 70 links every time is a problem.
+- texto:
+    es: Puede usarla, pero le cuesta demasiado
+    en: She can use it, but at too high a cost
+  correcta: true
+  porque:
+    es: Llega, a un coste muy alto.
+    en: She gets there, at a very high cost.
+- texto:
+    es: El problema es del lector de pantalla
+    en: The problem is the screen reader's
+  porque:
+    es: Lee lo que hay, en el orden en que está.
+    en: It reads what is there, in the order it is in.
+pistas:
+- es: ¿Lo consigue? ¿Cuánto le cuesta?
+  en: Does she manage it? How much does it cost her?
+explicacion:
+  es: La usabilidad se mide para cada persona, también para quien usa un lector. Poder usarlo es el principio,
+    no el final, de la [[accesibilidad|accesibilidad]].
+  en: Usability is measured for each person, including those who use a reader. Being able to use it is
+    the start, not the end, of [[accesibilidad|accessibility]].

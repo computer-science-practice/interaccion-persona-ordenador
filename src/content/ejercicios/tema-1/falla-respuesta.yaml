@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- interaccion
+enunciado:
+  es: Una persona pulsa "Enviar" en un formulario. El programa lo envía, pero la pantalla no cambia nada.
+    La persona pulsa otras tres veces y lo envía cuatro veces. ¿Qué parte de la interacción falló?
+  en: Someone presses "Send" on a form. The program sends it, but nothing changes on the screen. They
+    press three more times and send it four times. Which part of the interaction failed?
+opciones:
+- texto:
+    es: El envío del formulario
+    en: The sending of the form
+  porque:
+    es: Se envió bien.
+    en: It was sent properly.
+- texto:
+    es: La respuesta del sistema
+    en: The system's response
+  correcta: true
+  porque:
+    es: No dijo que ya estaba enviado.
+    en: It did not say it had been sent.
+- texto:
+    es: La acción de la persona
+    en: The person's action
+  porque:
+    es: Pulsó el botón correcto.
+    en: They pressed the right button.
+- texto:
+    es: La intención de la persona
+    en: The person's intention
+  porque:
+    es: Sabía lo que quería.
+    en: They knew what they wanted.
+pistas:
+- es: ¿Qué vio la persona después de pulsar?
+  en: What did the person see after pressing?
+explicacion:
+  es: Sin respuesta no hay diálogo. Una [[interaccion|interacción]] necesita que el sistema conteste.
+  en: Without a response there is no dialogue. An [[interaccion|interaction]] needs the system to answer.

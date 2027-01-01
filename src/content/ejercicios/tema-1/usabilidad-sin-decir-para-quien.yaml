@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- usabilidad
+- contexto-de-uso
+enunciado:
+  es: 'Un informe dice: "La aplicación tiene una usabilidad del 85 %". ¿Qué le falta, según la norma ISO
+    9241-11, para que signifique algo?'
+  en: 'A report says: "The app has a usability of 85%". According to ISO 9241-11, what does it lack to
+    mean anything?'
+opciones:
+- texto:
+    es: La comparación con otras aplicaciones
+    en: The comparison with other apps
+  porque:
+    es: Ayuda a interpretar, pero antes hay que saber qué se midió.
+    en: It helps interpret, but first you need to know what was measured.
+- texto:
+    es: Para quién, para hacer qué y en qué contexto
+    en: For whom, to do what and in which context
+  correcta: true
+  porque:
+    es: La usabilidad es siempre de alguien, para algo y en un sitio.
+    en: Usability always belongs to someone, for something, somewhere.
+- texto:
+    es: El nombre de quien hizo el diseño
+    en: The name of the designer
+  porque:
+    es: No cambia el resultado.
+    en: It does not change the result.
+- texto:
+    es: El número de pantallas que se han contado
+    en: The number of screens that were counted
+  porque:
+    es: No tiene que ver con la definición.
+    en: It has nothing to do with the definition.
+pistas:
+- es: Repasa los "concretos" de la definición.
+  en: Go over the "specified" parts of the definition.
+explicacion:
+  es: Sin personas, objetivos y contexto, un número de [[usabilidad|usabilidad]] no se puede interpretar.
+  en: Without users, goals and context, a [[usabilidad|usability]] figure cannot be interpreted.

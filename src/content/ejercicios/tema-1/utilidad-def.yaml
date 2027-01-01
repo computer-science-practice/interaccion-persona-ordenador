@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- utilidad
+enunciado:
+  es: Una aplicación de recetas es muy fácil de manejar, pero no deja buscar por ingredientes, que es
+    lo único que Marta necesita. ¿Qué le falta para Marta?
+  en: A recipe app is very easy to use, but it does not let you search by ingredient, which is the only
+    thing Marta needs. What does it lack for Marta?
+opciones:
+- texto:
+    es: Una interfaz
+    en: An interface
+  porque:
+    es: La tiene.
+    en: It has one.
+- texto:
+    es: Usabilidad
+    en: Usability
+  porque:
+    es: El enunciado dice que es fácil de manejar.
+    en: The question says it is easy to use.
+- texto:
+    es: Eficiencia
+    en: Efficiency
+  porque:
+    es: 'No es que tarde: es que no puede.'
+    en: 'It is not slow: it just cannot be done.'
+- texto:
+    es: Utilidad
+    en: Utility
+  correcta: true
+  porque:
+    es: No hace lo que necesita.
+    en: It does not do what she needs.
+pistas:
+- es: ¿El problema es que cueste hacerlo o que no se pueda?
+  en: Is the problem that it is hard or that it is impossible?
+explicacion:
+  es: La [[utilidad|utilidad]] pregunta si hace lo que hace falta; la usabilidad, si es fácil hacerlo.
+  en: '[[utilidad|Utility]] asks whether it does what is needed; usability, whether doing it is easy.'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- eficacia-eficiencia-satisfaccion
+enunciado:
+  es: De 20 personas que intentan pagar en una web, 15 lo consiguen. ¿Qué se está midiendo?
+  en: Out of 20 people who try to pay on a website, 15 manage it. What is being measured?
+opciones:
+- texto:
+    es: La eficiencia
+    en: Efficiency
+  porque:
+    es: Sería cuánto les cuesta.
+    en: That would be how much it costs them.
+- texto:
+    es: La satisfacción
+    en: Satisfaction
+  porque:
+    es: Habría que preguntarles.
+    en: You would have to ask them.
+- texto:
+    es: La utilidad
+    en: Utility
+  porque:
+    es: Dice si la web hace lo que necesitan.
+    en: It tells whether the site does what they need.
+- texto:
+    es: La eficacia
+    en: Effectiveness
+  correcta: true
+  porque:
+    es: Cuántos logran el objetivo.
+    en: How many achieve the goal.
+pistas:
+- es: Se cuenta si se logra o no.
+  en: What is counted is whether they succeed.
+explicacion:
+  es: '[[eficacia-eficiencia-satisfaccion|Eficacia]]: el objetivo se logra, o no.'
+  en: '[[eficacia-eficiencia-satisfaccion|Effectiveness]]: the goal is achieved or it is not.'

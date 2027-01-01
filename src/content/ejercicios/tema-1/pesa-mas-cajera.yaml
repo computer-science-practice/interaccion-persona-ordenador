@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- componentes-de-la-usabilidad
+- contexto-de-uso
+enunciado:
+  es: En un supermercado van a cambiar el programa de las cajas. Cada persona cobra a 300 clientes al
+    día y recibe un curso de una semana. ¿Qué componente pesa más?
+  en: A supermarket is changing its till program. Each person serves 300 customers a day and gets a week's
+    training. Which component weighs most?
+opciones:
+- texto:
+    es: La primera impresión
+    en: The first impression
+  porque:
+    es: No es un componente, y se olvida pronto.
+    en: It is not a component, and it is soon forgotten.
+- texto:
+    es: La eficiencia
+    en: Efficiency
+  correcta: true
+  porque:
+    es: Cada segundo de más se repite 300 veces.
+    en: Every extra second is repeated 300 times.
+- texto:
+    es: La facilidad de aprendizaje
+    en: Learnability
+  porque:
+    es: Tienen una semana de curso.
+    en: They get a week's training.
+- texto:
+    es: La facilidad de recuerdo
+    en: Memorability
+  porque:
+    es: Lo usan todos los días.
+    en: They use it every day.
+pistas:
+- es: ¿Cuántas veces al día hacen lo mismo?
+  en: How many times a day do they do the same thing?
+explicacion:
+  es: Con mucho uso y formación manda la eficiencia. Qué [[componentes-de-la-usabilidad|componente]] pesa
+    más depende de quién lo use y cómo.
+  en: With heavy use and training, efficiency rules. Which [[componentes-de-la-usabilidad|component]]
+    weighs most depends on who uses it and how.

@@ -1,0 +1,9 @@
+nombre: { es: "Contexto de uso", en: "Context of use" }
+tipo: definicion
+definicion:
+  es: "Quién usa el sistema, para qué, con qué aparato y en qué entorno."
+  en: "Who uses the system, what for, with which device and in which environment."
+ejemplo:
+  es: "En la calle, con sol y una sola mano libre."
+  en: "In the street, in the sun and with only one hand free."
+relacionados: [usabilidad]

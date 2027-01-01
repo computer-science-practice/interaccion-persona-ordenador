@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- experiencia-de-usuario
+enunciado:
+  es: ¿Qué incluye la experiencia de usuario que la usabilidad no mide?
+  en: What does user experience include that usability does not measure?
+opciones:
+- texto:
+    es: Cuántos logran su objetivo
+    en: How many achieve their goal
+  porque:
+    es: Es eficacia.
+    en: That is effectiveness.
+- texto:
+    es: El tiempo que se tarda en acabar
+    en: The time it takes to finish
+  porque:
+    es: 'Es eficiencia: la mide la usabilidad.'
+    en: 'That is efficiency: usability measures it.'
+- texto:
+    es: Lo que se espera antes de usarlo
+    en: What people expect before using it
+  correcta: true
+  porque:
+    es: Las expectativas forman parte de la experiencia.
+    en: Expectations are part of the experience.
+- texto:
+    es: El entorno en que se usa
+    en: The environment it is used in
+  porque:
+    es: Es contexto de uso, y está en la definición de usabilidad.
+    en: That is context of use, and it is in the definition of usability.
+pistas:
+- es: Mira lo que pasa antes de abrir la aplicación.
+  en: Look at what happens before opening the app.
+explicacion:
+  es: La [[experiencia-de-usuario|experiencia]] empieza antes del uso y sigue después.
+  en: The [[experiencia-de-usuario|experience]] starts before the use and goes on afterwards.

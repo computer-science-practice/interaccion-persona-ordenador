@@ -1,0 +1,50 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- usabilidad
+- componentes-de-la-usabilidad
+enunciado:
+  es: 'En una empresa, la dirección no quiere probar el nuevo programa de almacén con quienes lo van a
+    usar: "Ya lo hemos probado nosotros y va perfecto". Lo usarán 15 personas ocho horas al día. Escribe
+    qué les dirías para convencerlos.'
+  en: 'In a company, the management does not want to test the new warehouse program with the people who
+    will use it: "We have already tried it ourselves and it is perfect". 15 people will use it eight hours
+    a day. Write what you would say to convince them.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 80
+  max: 160
+criterios:
+- es: Explica por qué no basta con que lo pruebe quien lo ha encargado o hecho
+  en: Explains why testing by those who ordered or made it is not enough
+- es: Da una razón con números o con un coste
+  en: Gives a reason with figures or a cost
+- es: Dice qué componente de la usabilidad pesa más aquí
+  en: Says which usability component weighs most here
+- es: Propone algo concreto y barato
+  en: Proposes something specific and cheap
+- es: 'Respeta a quien lee: no le echa la culpa'
+  en: 'Respects the reader: it does not blame them'
+ejemplo:
+  es: 'Que a nosotros nos funcione es buena señal, pero conocemos el programa desde hace meses y lo probamos
+    sentados. Ellos lo usarán de pie, con guantes y ocho horas seguidas. En su caso lo que más pesa es
+    la eficiencia: si cada pedido lleva 10 segundos de más y cada persona prepara 200 al día, son más
+    de 8 horas perdidas al día entre las quince. Propongo algo pequeño: dos personas del almacén, una
+    mañana, con cinco pedidos reales. Las miramos sin ayudarlas y apuntamos dónde se paran. Si todo va
+    bien, habremos gastado una mañana. Si algo falla, lo arreglaremos antes de que lo usen las quince.'
+  en: 'It is a good sign that it works for us, but we have known the program for months and we tried it
+    sitting down. They will use it standing, with gloves on and eight hours in a row. In their case, what
+    weighs most is efficiency: if each order takes 10 extra seconds and each person prepares 200 a day,
+    that is more than 8 hours lost a day among the fifteen. I suggest something small: two people from
+    the warehouse, one morning, with five real orders. We watch them without helping and write down where
+    they stop. If all goes well, we will have spent a morning. If something fails, we will fix it before
+    all fifteen use it.'
+pistas:
+- es: 'Haz una cuenta: unos segundos de más, muchas veces al día, quince personas.'
+  en: 'Do a sum: a few extra seconds, many times a day, fifteen people.'
+explicacion:
+  es: 'La cuenta del ejemplo: 15 × 200 × 10 = 30 000 segundos, unas 8,3 horas. Un coste convence más que
+    "es importante".'
+  en: 'The sum in the example: 15 × 200 × 10 = 30,000 seconds, about 8.3 hours. A cost is more convincing
+    than "it is important".'

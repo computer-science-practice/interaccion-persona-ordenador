@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- interfaz-de-usuario
+enunciado:
+  es: ¿Cuál de estas cosas forma parte de la interfaz de usuario de una aplicación?
+  en: Which of these is part of an app's user interface?
+opciones:
+- texto:
+    es: El sonido que avisa de un mensaje
+    en: The sound that announces a message
+  correcta: true
+  porque:
+    es: La persona lo oye.
+    en: The person hears it.
+- texto:
+    es: La base de datos con los mensajes
+    en: The database with the messages
+  porque:
+    es: Nadie la ve al usar la aplicación.
+    en: Nobody sees it when using the app.
+- texto:
+    es: El algoritmo que los ordena
+    en: The algorithm that sorts them
+  porque:
+    es: Se nota el resultado, no el algoritmo.
+    en: You notice the result, not the algorithm.
+- texto:
+    es: El servidor que los reparte
+    en: The server that delivers them
+  porque:
+    es: Está detrás.
+    en: It is behind the scenes.
+pistas:
+- es: ¿Con cuál trata la persona?
+  en: Which one does the person deal with?
+explicacion:
+  es: La [[interfaz-de-usuario|interfaz]] es lo que se ve, se oye y se toca.
+  en: The [[interfaz-de-usuario|interface]] is what you see, hear and touch.

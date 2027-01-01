@@ -1,0 +1,183 @@
+---
+title: 'Topic 1. Interaction, usability and user experience'
+description: 'What an interface is, what makes something easy to use, how usability is measured and how it differs from user experience.'
+sidebar:
+  label: '1. Interaction, usability and user experience'
+  order: 1
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+The Valdeloma health centre launches an app for booking appointments. It works: it has no programming errors and it stores the appointments properly. But in the first week, 60 people phone to say they do not know how to use it. Is it well made?
+
+This subject is about that question. A program that does what it should can be a bad program, if people do not manage to use it.
+
+## Interface and interaction
+
+<Explica concepto="interfaz-de-usuario">
+
+
+The **user interface** is the part of a system that the person deals with: what they see, hear and touch. On a phone, the screen, the sounds, the vibration and the buttons. The dial of a washing machine or the voice of a smart speaker is an interface too.
+
+The rest of the program, such as the database or the calculations, cannot be seen. For the person using it, **the interface is the program**.
+
+
+</Explica>
+
+<Explica concepto="interaccion">
+
+
+**Interaction** is the dialogue between the person and the system. It goes both ways:
+
+1. The person wants something and acts: they press "Book an appointment".
+2. The system responds: it shows the free days.
+3. The person understands the response and decides what to do next.
+
+If any of the three steps fails, the interaction fails. They may not know what to press, the system may say nothing or the response may not make sense.
+
+
+</Explica>
+
+<Explica concepto="interaccion-persona-ordenador">
+
+
+**Human-computer interaction** (HCI) is the discipline that studies that dialogue: how to design it, how to build it and how to check that it works. A "computer" is anything with a program inside, such as a cash machine, a car or a watch.
+
+It brings together knowledge from several disciplines:
+
+| Discipline | What it contributes |
+|---|---|
+| Computer science | What can be built and how |
+| Psychology | How we perceive, remember and make mistakes |
+| Ergonomics | How to fit things to the body: sizes, postures, effort |
+| Design | How to arrange the screen so it makes sense at a glance |
+| Linguistics | How to write clear messages |
+| Social sciences | How people work and relate to each other, and how to ask them |
+
+
+</Explica>
+
+## Usability
+
+<Explica concepto="usabilidad">
+
+
+The ISO 9241-11 standard defines **usability** as the extent to which **specified users** can use a system to achieve **specified goals** with **effectiveness, efficiency and satisfaction** in a **specified context of use**.
+
+The important word is "specified". A program is not easy to use in general: it is easy for someone, to do something, somewhere.
+
+**Example.** The screen used by Nieves, the receptionist, has 40 pieces of data at once and keyboard shortcuts. For Nieves, who handles 200 appointments a day, it is convenient. For Amparo, who books two appointments a year, it would be impossible. The same screen has good usability for one and bad usability for the other.
+
+
+</Explica>
+
+<Explica concepto="eficacia-eficiencia-satisfaccion">
+
+
+These are the three measures in the definition:
+
+- **Effectiveness**: whether the goal is achieved, completely and correctly. Out of 10 people who try to book an appointment, 8 manage it: 80%.
+- **Efficiency**: what it costs to achieve it. It is almost always time, but also steps, effort or money. The 8 who manage it take 3 minutes on average.
+- **Satisfaction**: whether the person's reactions to using it meet what they needed and expected. It is usually asked with a questionnaire.
+
+They are separate. Someone can get their appointment (effective) after 15 minutes (not very efficient). And they can leave happy even if it took long, or angry even if it was quick.
+
+
+</Explica>
+
+<Explica concepto="contexto-de-uso">
+
+
+The **context of use** is everything around the use: who uses it, for what, with which device and in which environment (light, noise, hurry, company).
+
+Rubén opens the app in the street, in the sun and with a child in his arms. He has one hand free. A small button at the top left, which bothered nobody in the office, is out of reach in that context.
+
+That is why testing a program at the desk of whoever made it is not enough.
+
+
+</Explica>
+
+<Explica concepto="componentes-de-la-usabilidad">
+
+
+Jakob Nielsen divides usability into five components, useful for pinning down what fails:
+
+| Component | Question |
+|---|---|
+| **Learnability** | Can you do something simple the first time? |
+| **Efficiency** | Once you know it, can you do it quickly? |
+| **Memorability** | After months without using it, is it hard to pick up again? |
+| **Errors** | How many are made, are they serious and can they be fixed? |
+| **Satisfaction** | Is it pleasant? |
+
+Some weigh more than others depending on who uses it. For Nieves, efficiency: she repeats the same thing 200 times a day. For Amparo, learnability and memorability: six months go by between one appointment and the next.
+
+
+</Explica>
+
+## Easy, but what for?
+
+<Explica concepto="utilidad">
+
+
+**Utility** tells whether the system does what the person needs. Usability, whether doing it is easy. Both are needed.
+
+- A lovely appointment app that does not let you **cancel** an appointment is easy and not very useful for someone who wants to cancel.
+- One that allows everything, but where nobody finds anything, is useful on paper and useless in practice.
+
+
+</Explica>
+
+<Explica concepto="experiencia-de-usuario">
+
+
+**User experience** (UX) is the person's perceptions and responses that result **from using a system or from expecting to use it**. That is how the ISO 9241-210 standard defines it.
+
+It is broader than usability. It includes what happens **before** (what they expected, what they had been told), **during** and **after** (whether they trust it, would come back or recommend it). It also includes what is not on the screen.
+
+**Example.** Amparo books her appointment without any problem. When she gets to the centre, they tell her there is no record of it. The app was easy to use; the experience was bad.
+
+Nobody can design what another person feels. What you design is the system, with an experience in mind, and then you check it.
+
+
+</Explica>
+
+<Explica concepto="accesibilidad">
+
+
+**Accessibility** is the extent to which something can be used by the widest possible population, with its different abilities and needs. Iria is blind and uses her phone with a **screen reader**, a program that says out loud what is there. If a button is a drawing without a name, all she hears is "button".
+
+It is not an extra for a few: it is usability for more people. It has its own part of the course, but it appears in every topic.
+
+
+</Explica>
+
+## Who does what
+
+<Explica concepto="perfiles-de-ux">
+
+
+In a team there are names that get mixed up. They are parts of the same work and the same person often does several:
+
+- **User research**: finds out what people need and what fails them.
+- **Information architecture**: decides how the content is organised and named, so that it can be found.
+- **Interaction design**: decides what happens when you do each thing, step by step.
+- **Visual design**: decides the look: colours, type, spacing.
+
+**Example.** In the appointment app, finding out why people phone is research. Deciding that "My appointments" and "Book an appointment" are two sections is information architecture. Showing the free times underneath when you choose a day is interaction design. Making the free times blue is visual design.
+
+
+</Explica>
+
+## Why it is worth it
+
+Fixing a problem costs more the later it is found. In a drawing on paper you rub it out. In a published program you have to code again, test, publish and explain the change.
+
+Besides, somebody pays for it. If 60 people phone every week and each call takes 5 minutes, Nieves loses 5 hours a week to a problem that is not hers.
+
+And there is the most important idea in the subject: **you are not the user**. Whoever designs a program knows its words, its screens and its tricks. It seems easy to them because they made it. The only way to know whether it is easy for others is to watch them use it.
+
+## Practice
+
+- Choose an app you use every day and another you use once a year. Which of the five components weighs more in each?
+- Think of the last time something went wrong for you with a machine. Did your action fail, did the system's response fail or did you not understand it?

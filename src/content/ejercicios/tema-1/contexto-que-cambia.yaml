@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- contexto-de-uso
+enunciado:
+  es: Una aplicación de mapas se probó en la oficina y fue bien. Conduciendo, nadie puede usarla. ¿Qué
+    se olvidó al probarla?
+  en: A map app was tested at the office and went well. While driving, nobody can use it. What was forgotten
+    when testing it?
+opciones:
+- texto:
+    es: El aspecto de la pantalla
+    en: The look of the screen
+  porque:
+    es: El problema no es que sea fea.
+    en: The problem is not that it is ugly.
+- texto:
+    es: El número de personas que la probó
+    en: The number of people who tested it
+  porque:
+    es: Con más personas en la oficina saldría lo mismo.
+    en: More people at the office would give the same result.
+- texto:
+    es: El entorno en que se usa de verdad
+    en: The environment where it is really used
+  correcta: true
+  porque:
+    es: En el coche no se puede mirar ni tocar.
+    en: In the car you cannot look or touch.
+- texto:
+    es: La utilidad de los mapas
+    en: The utility of the maps
+  porque:
+    es: Hacen falta.
+    en: They are needed.
+pistas:
+- es: ¿Qué cambia entre la oficina y el coche?
+  en: What changes between the office and the car?
+explicacion:
+  es: 'El [[contexto-de-uso|contexto de uso]] incluye el entorno: luz, ruido, prisa y manos ocupadas.'
+  en: 'The [[contexto-de-uso|context of use]] includes the environment: light, noise, hurry and busy hands.'

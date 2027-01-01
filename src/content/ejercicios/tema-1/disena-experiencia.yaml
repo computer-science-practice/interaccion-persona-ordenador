@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- experiencia-de-usuario
+enunciado:
+  es: ¿Por qué se dice que la experiencia de usuario no se puede diseñar directamente?
+  en: Why is it said that user experience cannot be designed directly?
+opciones:
+- texto:
+    es: Porque solo aparece después de terminar
+    en: Because it only appears after finishing
+  porque:
+    es: También antes y durante.
+    en: It also appears before and during.
+- texto:
+    es: Porque aún no existe una norma que la defina
+    en: Because no standard defines it yet
+  porque:
+    es: La define la ISO 9241-210.
+    en: ISO 9241-210 defines it.
+- texto:
+    es: Porque depende solo de la marca y la publicidad
+    en: Because it depends only on the brand and the advertising
+  porque:
+    es: Influyen, pero el uso también.
+    en: They have an influence, but so does use.
+- texto:
+    es: Porque está en la persona, no en el sistema
+    en: Because it is in the person, not in the system
+  correcta: true
+  porque:
+    es: Dos personas viven lo mismo de forma distinta.
+    en: Two people experience the same thing differently.
+pistas:
+- es: '¿Dónde están las percepciones: en la pantalla o en la persona?'
+  en: 'Where are the perceptions: on the screen or in the person?'
+explicacion:
+  es: Se diseña pensando en una [[experiencia-de-usuario|experiencia]] y se comprueba con personas si
+    se ha conseguido.
+  en: You design with an [[experiencia-de-usuario|experience]] in mind and check with people whether you
+    got it.

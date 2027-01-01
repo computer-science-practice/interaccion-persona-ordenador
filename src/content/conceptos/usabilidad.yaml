@@ -1,0 +1,9 @@
+nombre: { es: "Usabilidad", en: "Usability" }
+tipo: definicion
+definicion:
+  es: "El grado en que unas personas concretas logran unos objetivos concretos con un sistema, con eficacia, eficiencia y satisfacción, en un contexto de uso concreto (ISO 9241-11)."
+  en: "The extent to which specified users achieve specified goals with a system, with effectiveness, efficiency and satisfaction, in a specified context of use (ISO 9241-11)."
+relacionados: [eficacia-eficiencia-satisfaccion, contexto-de-uso, utilidad]
+errores:
+  - es: "Decir que un programa es \"fácil de usar\" sin decir para quién, para qué ni dónde."
+    en: "Saying a program is \"easy to use\" without saying for whom, for what or where."

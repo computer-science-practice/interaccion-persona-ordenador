@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- usabilidad
+enunciado:
+  es: Un botón está mal colocado. Ordena los momentos en que se puede descubrir, de más barato a más caro
+    de arreglar.
+  en: A button is in the wrong place. Put in order the moments when it can be found, from cheapest to
+    most expensive to fix.
+pasos:
+- es: En un dibujo en papel
+  en: In a drawing on paper
+- es: Con la pantalla ya programada, antes de publicarla
+  en: With the screen already programmed, before publishing it
+- es: Publicada, con miles de personas acostumbradas
+  en: Published, with thousands of people used to it
+pistas:
+- es: ¿Qué hay que rehacer en cada caso?
+  en: What has to be redone in each case?
+explicacion:
+  es: Cuanto más tarde, más trabajo hecho hay que cambiar. Por eso la [[usabilidad|usabilidad]] se comprueba
+    desde los primeros dibujos.
+  en: The later it is, the more finished work has to change. That is why [[usabilidad|usability]] is checked
+    from the first drawings on.

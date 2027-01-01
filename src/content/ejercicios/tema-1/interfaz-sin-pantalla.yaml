@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- interfaz-de-usuario
+enunciado:
+  es: ¿Verdadero o falso? Un altavoz inteligente no tiene interfaz de usuario, porque no tiene pantalla
+    y se maneja hablando.
+  en: True or false? A smart speaker has no user interface, because it has no screen and you use it by
+    talking.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Una interfaz no tiene por qué verse.
+  en: An interface does not have to be visible.
+explicacion:
+  es: 'La voz es su [[interfaz-de-usuario|interfaz]]: la persona habla y oye.'
+  en: 'The voice is its [[interfaz-de-usuario|interface]]: the person talks and listens.'

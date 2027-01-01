@@ -1,0 +1,6 @@
+nombre: { es: "Accesibilidad", en: "Accessibility" }
+tipo: definicion
+definicion:
+  es: "El grado en que puede usar algo la población más amplia posible, con sus distintas capacidades y necesidades."
+  en: "The extent to which something can be used by the widest possible population, with its different abilities and needs."
+relacionados: [usabilidad]

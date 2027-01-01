@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- usabilidad
+enunciado:
+  es: Por culpa de una pantalla confusa, un servicio recibe 90 llamadas a la semana de 4 minutos cada
+    una. ¿Cuántas horas a la semana se pierden? Escribe solo el número.
+  en: Because of a confusing screen, a service gets 90 calls a week of 4 minutes each. How many hours
+    a week are lost? Write only the number.
+respuestas:
+  es:
+  - '6'
+  en:
+  - '6'
+pistas:
+- es: Calcula los minutos y divide entre 60.
+  en: Work out the minutes and divide by 60.
+explicacion:
+  es: 90 × 4 = 360 minutos, que son 6 horas. Una mala [[usabilidad|usabilidad]] la paga alguien.
+  en: 90 × 4 = 360 minutes, which is 6 hours. Somebody pays for bad [[usabilidad|usability]].

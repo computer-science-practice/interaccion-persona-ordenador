@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- componentes-de-la-usabilidad
+- contexto-de-uso
+enunciado:
+  es: En la entrada de un museo hay una pantalla para sacar la entrada. Casi todo el mundo la usa una
+    sola vez en la vida. ¿Qué componente pesa más?
+  en: At the entrance of a museum there is a screen for getting tickets. Almost everyone uses it only
+    once in their life. Which component weighs most?
+opciones:
+- texto:
+    es: La facilidad de recuerdo
+    en: Memorability
+  porque:
+    es: No van a volver a usarla.
+    en: They will not use it again.
+- texto:
+    es: La facilidad de aprendizaje
+    en: Learnability
+  correcta: true
+  porque:
+    es: La primera vez es la única.
+    en: The first time is the only one.
+- texto:
+    es: La eficiencia de quien ya la domina
+    en: The efficiency of those who have mastered it
+  porque:
+    es: Nadie llega a dominarla.
+    en: Nobody gets to master it.
+- texto:
+    es: Los atajos de teclado
+    en: Keyboard shortcuts
+  porque:
+    es: No es un componente, y nadie los aprendería.
+    en: Not a component, and nobody would learn them.
+pistas:
+- es: ¿Cuántas oportunidades tiene esa persona?
+  en: How many chances does that person get?
+explicacion:
+  es: 'Si solo se usa una vez, tiene que entenderse a la primera: es la [[componentes-de-la-usabilidad|facilidad
+    de aprendizaje]].'
+  en: 'If it is used only once, it has to make sense at once: that is [[componentes-de-la-usabilidad|learnability]].'

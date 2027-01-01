@@ -1,0 +1,71 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- eficacia-eficiencia-satisfaccion
+enunciado:
+  es: ¿Qué mide cada dato de una prueba?
+  en: What does each piece of test data measure?
+grupos:
+- id: ca
+  nombre:
+    es: Eficacia
+    en: Effectiveness
+- id: ci
+  nombre:
+    es: Eficiencia
+    en: Efficiency
+- id: sa
+  nombre:
+    es: Satisfacción
+    en: Satisfaction
+elementos:
+- texto:
+    es: 7 dicen que se han sentido perdidos
+    en: 7 say they felt lost
+  grupo: sa
+  porque:
+    es: Cómo lo han vivido.
+    en: How they experienced it.
+- texto:
+    es: A 3 les falta un dato obligatorio al acabar
+    en: 3 finish with a required field missing
+  grupo: ca
+  porque:
+    es: No lo logran entero.
+    en: They do not achieve it completely.
+- texto:
+    es: Le ponen un 4 sobre 5 en un cuestionario
+    en: They give it 4 out of 5 in a questionnaire
+  grupo: sa
+  porque:
+    es: Es su opinión.
+    en: It is their opinion.
+- texto:
+    es: Hacen falta 14 pulsaciones
+    en: It takes 14 taps
+  grupo: ci
+  porque:
+    es: El esfuerzo también es un coste.
+    en: Effort is a cost too.
+- texto:
+    es: 9 de 10 terminan la compra
+    en: 9 out of 10 finish the purchase
+  grupo: ca
+  porque:
+    es: Si se logra el objetivo.
+    en: Whether the goal is achieved.
+- texto:
+    es: Tardan 4 minutos de media
+    en: They take 4 minutes on average
+  grupo: ci
+  porque:
+    es: Lo que cuesta.
+    en: What it costs.
+pistas:
+- es: Logro, coste u opinión.
+  en: Achievement, cost or opinion.
+explicacion:
+  es: 'Las tres medidas de la [[eficacia-eficiencia-satisfaccion|usabilidad]] se recogen de formas distintas:
+    contando, cronometrando y preguntando.'
+  en: 'The three [[eficacia-eficiencia-satisfaccion|measures]] are collected in different ways: counting,
+    timing and asking.'

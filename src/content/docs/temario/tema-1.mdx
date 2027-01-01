@@ -1,0 +1,183 @@
+---
+title: 'Tema 1. Interacción, usabilidad y experiencia de usuario'
+description: 'Qué es una interfaz, qué hace que algo sea fácil de usar, cómo se mide la usabilidad y en qué se diferencia de la experiencia de usuario.'
+sidebar:
+  label: '1. Interacción, usabilidad y experiencia de usuario'
+  order: 1
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+El centro de salud de Valdeloma estrena una aplicación para pedir cita. Funciona: no tiene errores de programación y guarda bien las citas. Pero en la primera semana, 60 personas llaman por teléfono para decir que no saben usarla. ¿Está bien hecha?
+
+Esta asignatura trata de esa pregunta. Un programa que hace lo que debe puede ser un mal programa, si las personas no consiguen usarlo.
+
+## Interfaz e interacción
+
+<Explica concepto="interfaz-de-usuario">
+
+
+La **interfaz de usuario** es la parte de un sistema con la que la persona trata: lo que ve, oye y toca. En un móvil, la pantalla, los sonidos, la vibración y los botones. También es interfaz el mando de una lavadora o la voz de un altavoz inteligente.
+
+El resto del programa, como la base de datos o los cálculos, no se ve. Para quien lo usa, **la interfaz es el programa**.
+
+
+</Explica>
+
+<Explica concepto="interaccion">
+
+
+La **interacción** es el diálogo entre la persona y el sistema. Va en los dos sentidos:
+
+1. La persona quiere algo y hace una acción: pulsa "Pedir cita".
+2. El sistema responde: enseña los días libres.
+3. La persona entiende la respuesta y decide qué hace después.
+
+Si falla cualquiera de los tres pasos, la interacción falla. Puede que no sepa qué pulsar, que el sistema no diga nada o que la respuesta no se entienda.
+
+
+</Explica>
+
+<Explica concepto="interaccion-persona-ordenador">
+
+
+La **interacción persona-ordenador** (IPO) es la disciplina que estudia ese diálogo: cómo diseñarlo, cómo construirlo y cómo comprobar que funciona. "Ordenador" es cualquier cosa con un programa dentro, como un cajero, un coche o un reloj.
+
+En inglés se llama *human-computer interaction* (HCI). Junta conocimientos de varias disciplinas:
+
+| Disciplina | Qué aporta |
+|---|---|
+| Informática | Qué se puede construir y cómo |
+| Psicología | Cómo percibimos, recordamos y nos equivocamos |
+| Ergonomía | Cómo adaptar las cosas al cuerpo: tamaños, posturas, esfuerzo |
+| Diseño | Cómo ordenar la pantalla para que se entienda de un vistazo |
+| Lingüística | Cómo escribir mensajes claros |
+| Ciencias sociales | Cómo trabajan y se relacionan las personas, y cómo preguntarles |
+
+
+</Explica>
+
+## Usabilidad
+
+<Explica concepto="usabilidad">
+
+
+La norma ISO 9241-11 define la **usabilidad** como el grado en que unas **personas concretas** pueden usar un sistema para lograr unos **objetivos concretos**, con **eficacia, eficiencia y satisfacción**, en un **contexto de uso concreto**.
+
+Lo importante es la palabra "concreto". Un programa no es fácil de usar en general: lo es para alguien, para hacer algo, en un sitio.
+
+**Ejemplo.** La pantalla de Nieves, la administrativa, tiene 40 datos a la vez y atajos de teclado. Para Nieves, que gestiona 200 citas al día, es cómoda. Para Amparo, que pide dos citas al año, sería imposible. La misma pantalla tiene buena usabilidad para una y mala para la otra.
+
+
+</Explica>
+
+<Explica concepto="eficacia-eficiencia-satisfaccion">
+
+
+Son las tres medidas de la definición:
+
+- **Eficacia**: si se logra el objetivo, y si se logra entero y bien. De 10 personas que intentan pedir cita, 8 lo consiguen: el 80 %.
+- **Eficiencia**: lo que cuesta lograrlo. Casi siempre es tiempo, pero también pasos, esfuerzo o dinero. Las 8 que lo consiguen tardan 3 minutos de media.
+- **Satisfacción**: si las reacciones de la persona al usarlo responden a lo que necesitaba y esperaba. Se suele preguntar con un cuestionario.
+
+Van por separado. Una persona puede conseguir su cita (eficaz) después de 15 minutos (poco eficiente). Y puede salir contenta aunque haya tardado, o enfadada aunque haya sido rápido.
+
+
+</Explica>
+
+<Explica concepto="contexto-de-uso">
+
+
+El **contexto de uso** es todo lo que rodea al uso: quién lo usa, para qué, con qué aparato y en qué entorno (luz, ruido, prisa, compañía).
+
+Rubén abre la aplicación en la calle, con sol y con un niño en brazos. Le queda una mano libre. Un botón pequeño arriba a la izquierda, que en la oficina no molestaba a nadie, en ese contexto no se alcanza.
+
+Por eso no basta con probar un programa en la mesa de quien lo ha hecho.
+
+
+</Explica>
+
+<Explica concepto="componentes-de-la-usabilidad">
+
+
+Jakob Nielsen reparte la usabilidad en cinco componentes, útiles para concretar qué falla:
+
+| Componente | Pregunta |
+|---|---|
+| **Facilidad de aprendizaje** | ¿Se puede hacer algo sencillo la primera vez? |
+| **Eficiencia** | Cuando ya se conoce, ¿se hace rápido? |
+| **Facilidad de recuerdo** | Después de meses sin usarlo, ¿cuesta retomarlo? |
+| **Errores** | ¿Cuántos se cometen, son graves y se pueden arreglar? |
+| **Satisfacción** | ¿Resulta agradable? |
+
+Según quién lo use pesan más unos u otros. Para Nieves, la eficiencia: repite lo mismo 200 veces al día. Para Amparo, el aprendizaje y el recuerdo: entre una cita y otra pasan seis meses.
+
+
+</Explica>
+
+## Fácil, pero ¿para qué?
+
+<Explica concepto="utilidad">
+
+
+La **utilidad** dice si el sistema hace lo que la persona necesita. La usabilidad, si es fácil hacerlo. Hacen falta las dos.
+
+- Una aplicación de citas preciosa que no deja **anular** una cita es fácil y poco útil para quien quiere anularla.
+- Una que lo permite todo, pero donde nadie encuentra nada, es útil sobre el papel y no sirve en la práctica.
+
+
+</Explica>
+
+<Explica concepto="experiencia-de-usuario">
+
+
+La **experiencia de usuario** (UX, del inglés *user experience*) son las percepciones y respuestas de la persona que resultan **de usar un sistema o de esperar usarlo**. Lo define así la norma ISO 9241-210.
+
+Es más amplia que la usabilidad. Incluye lo que pasa **antes** (qué esperaba, qué le habían contado), **durante** y **después** (si confía, si volvería, si lo recomienda). También lo que no está en la pantalla.
+
+**Ejemplo.** Amparo pide su cita sin ningún problema. Al llegar al centro, le dicen que no consta. La aplicación fue fácil de usar; la experiencia fue mala.
+
+Nadie puede diseñar lo que siente otra persona. Lo que se diseña es el sistema, con una experiencia en mente, y después se comprueba.
+
+
+</Explica>
+
+<Explica concepto="accesibilidad">
+
+
+La **accesibilidad** es el grado en que puede usar algo la población más amplia posible, con sus distintas capacidades y necesidades. Iria es ciega y maneja el móvil con un **lector de pantalla**, un programa que dice en voz alta lo que hay. Si un botón es un dibujo sin nombre, solo oye "botón".
+
+No es un extra para unos pocos: es usabilidad para más personas. Tiene su propio bloque, pero aparece en todos los temas.
+
+
+</Explica>
+
+## Quién hace qué
+
+<Explica concepto="perfiles-de-ux">
+
+
+En un equipo hay nombres que se confunden. Son partes del mismo trabajo y muchas veces las hace la misma persona:
+
+- **Investigación con usuarios**: averigua qué necesitan las personas y qué les falla.
+- **Arquitectura de la información**: decide cómo se organiza y se nombra el contenido, para que se encuentre.
+- **Diseño de interacción**: decide qué pasa al hacer cada cosa, paso a paso.
+- **Diseño visual**: decide el aspecto: colores, letra, espacios.
+
+**Ejemplo.** En la aplicación de citas, averiguar por qué la gente llama por teléfono es investigación. Decidir que "Mis citas" y "Pedir cita" sean dos apartados es arquitectura de la información. Que al elegir un día aparezcan debajo las horas libres es diseño de interacción. Que las horas libres sean azules es diseño visual.
+
+
+</Explica>
+
+## Por qué merece la pena
+
+Arreglar un problema cuesta más cuanto más tarde se descubre. En un dibujo en papel se borra. En un programa publicado hay que volver a programar, probar, publicar y explicar el cambio.
+
+Además, lo paga alguien. Si 60 personas llaman cada semana y cada llamada dura 5 minutos, Nieves pierde 5 horas a la semana con un problema que no es suyo.
+
+Y queda la idea más importante de la asignatura: **tú no eres el usuario**. Quien diseña un programa conoce sus palabras, sus pantallas y sus trucos. Le parece fácil porque lo ha hecho. La única forma de saber si lo es para los demás es mirar cómo lo usan.
+
+## Para practicar
+
+- Elige una aplicación que uses todos los días y otra que uses una vez al año. ¿Cuál de los cinco componentes pesa más en cada una?
+- Piensa en la última vez que algo te salió mal con una máquina. ¿Falló tu acción, la respuesta del sistema o que no la entendiste?

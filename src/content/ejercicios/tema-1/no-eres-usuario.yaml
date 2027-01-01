@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- usabilidad
+enunciado:
+  es: 'Quien ha programado una aplicación dice: "Es facilísima, yo lo encuentro todo". ¿Por qué no basta?'
+  en: 'Whoever programmed an app says: "It is really easy, I find everything". Why is that not enough?'
+opciones:
+- texto:
+    es: Porque una aplicación nunca es fácil
+    en: Because an app is never easy
+  porque:
+    es: Puede serlo.
+    en: It can be.
+- texto:
+    es: Porque debería decirlo el jefe del equipo
+    en: Because the team leader should say so
+  porque:
+    es: Tampoco es el usuario.
+    en: They are not the user either.
+- texto:
+    es: Porque programar y diseñar son incompatibles
+    en: Because programming and designing are incompatible
+  porque:
+    es: Mucha gente hace las dos cosas.
+    en: Many people do both.
+- texto:
+    es: Porque la conoce por dentro y los demás no
+    en: Because they know it inside out and others do not
+  correcta: true
+  porque:
+    es: Le parece fácil porque la ha hecho.
+    en: It seems easy to them because they made it.
+pistas:
+- es: ¿Para quién tiene que ser fácil?
+  en: Who does it have to be easy for?
+explicacion:
+  es: 'La [[usabilidad|usabilidad]] es para unas personas concretas: hay que mirarlas usarlo.'
+  en: '[[usabilidad|Usability]] is for specific people: you have to watch them use it.'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- accesibilidad
+- interfaz-de-usuario
+enunciado:
+  es: Iria, que es ciega, usa un lector de pantalla. Llega a un botón que es solo un dibujo, y nadie le
+    ha puesto nombre. ¿Qué oye?
+  en: Iria, who is blind, uses a screen reader. She reaches a button that is just a drawing, and nobody
+    has given it a name. What does she hear?
+opciones:
+- texto:
+    es: Solo "botón"
+    en: Just "button"
+  correcta: true
+  porque:
+    es: El programa no sabe qué hace.
+    en: The program does not know what it does.
+- texto:
+    es: La descripción exacta del dibujo
+    en: The exact description of the drawing
+  porque:
+    es: Nadie la ha escrito.
+    en: Nobody has written it.
+- texto:
+    es: Nada, porque lo salta
+    en: Nothing, because it skips it
+  porque:
+    es: Lo lee, pero sin nombre.
+    en: It reads it, but without a name.
+- texto:
+    es: El color del botón
+    en: The colour of the button
+  porque:
+    es: No le diría para qué sirve.
+    en: That would not tell her what it is for.
+pistas:
+- es: El lector solo puede decir lo que está escrito en el programa.
+  en: The reader can only say what is written in the program.
+explicacion:
+  es: La [[accesibilidad|accesibilidad]] empieza por poner nombre a las cosas.
+  en: '[[accesibilidad|Accessibility]] starts with naming things.'

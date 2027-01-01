@@ -1,0 +1,34 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- utilidad
+enunciado:
+  es: Explica a alguien que no sabe nada de esto la diferencia entre utilidad y usabilidad, con un ejemplo
+    tuyo que no sea un programa.
+  en: Explain to someone who knows nothing about this the difference between utility and usability, with
+    an example of your own that is not a program.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 25
+  max: 70
+criterios:
+- es: Distingue si sirve para algo de si es fácil usarlo
+  en: Tells whether it is good for something apart from whether it is easy to use
+- es: El ejemplo enseña las dos cosas por separado
+  en: The example shows the two things separately
+- es: Se entiende sin saber informática
+  en: It makes sense without knowing about computers
+ejemplo:
+  es: 'Un abrelatas que abre cualquier lata es útil. Si además se entiende cómo cogerlo y no hace falta
+    fuerza, es usable. Uno muy cómodo que solo abre latas redondas no me sirve para una cuadrada: es fácil,
+    pero no es útil para mí.'
+  en: 'A tin opener that opens any tin is useful. If you can also see how to hold it and it needs no strength,
+    it is usable. A very comfortable one that only opens round tins is no good to me for a square one:
+    it is easy, but not useful for me.'
+pistas:
+- es: Busca un objeto de la cocina.
+  en: Look for an object in the kitchen.
+explicacion:
+  es: 'El ejemplo separa las dos preguntas: ¿hace lo que necesito? y ¿es fácil hacerlo?'
+  en: 'The example separates the two questions: does it do what I need? and is it easy to do?'

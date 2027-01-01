@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- perfiles-de-ux
+enunciado:
+  es: 'En una tienda en línea nadie encuentra las bufandas: están dentro de "Complementos de exterior".
+    ¿Qué trabajo hay que revisar?'
+  en: 'In an online shop nobody finds the scarves: they are inside "Outdoor complements". Which work has
+    to be reviewed?'
+opciones:
+- texto:
+    es: El diseño de interacción
+    en: Interaction design
+  porque:
+    es: Al pulsar pasa lo que debe.
+    en: Pressing does what it should.
+- texto:
+    es: La arquitectura de la información
+    en: Information architecture
+  correcta: true
+  porque:
+    es: Falla cómo se agrupa y se nombra.
+    en: What fails is how things are grouped and named.
+- texto:
+    es: El diseño visual
+    en: Visual design
+  porque:
+    es: El color del apartado no lo arregla.
+    en: The section's colour would not fix it.
+- texto:
+    es: La programación de la tienda
+    en: The shop's programming
+  porque:
+    es: Funciona bien.
+    en: It works fine.
+pistas:
+- es: El problema es de organización y de nombres.
+  en: The problem is about organisation and names.
+explicacion:
+  es: Organizar y nombrar para que se encuentre es [[perfiles-de-ux|arquitectura de la información]].
+  en: Organising and naming so that things are found is [[perfiles-de-ux|information architecture]].

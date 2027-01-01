@@ -1,0 +1,6 @@
+nombre: { es: "Interacción", en: "Interaction" }
+tipo: definicion
+definicion:
+  es: "El diálogo entre la persona y el sistema: una acción, una respuesta y que la persona la entienda."
+  en: "The dialogue between the person and the system: an action, a response and the person understanding it."
+relacionados: [interfaz-de-usuario, interaccion-persona-ordenador]

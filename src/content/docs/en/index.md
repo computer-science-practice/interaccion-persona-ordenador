@@ -1,0 +1,71 @@
+---
+title: Human-Computer Interaction
+description: Study material for learning human-computer interaction (usability, screen design, research with people, accessibility and evaluation), for Computer Science degree students.
+tableOfContents: false
+---
+
+Why do some apps explain themselves while in others you cannot even find the exit button? It is hardly ever the fault of the person using them.
+That is what this subject is about: **how to design programs that make sense and that everyone can use**, and how to check it with people instead of assuming it.
+
+The common thread is an app for **booking appointments at the Valdeloma health centre**, in an invented village. It is used by Amparo, who is 78; Rubén, who
+almost always opens it with a child in his arms; Iria, who is blind and uses a screen reader, and Nieves, the receptionist, who handles 200 appointments a day.
+
+You do not need to know anything beforehand, not even programming.
+
+Depending on the university, this subject has other names, such as "Diseño de Interfaces de Usuario", "Interfaces Persona-Computador" or "Usabilidad y
+Accesibilidad" in Spanish. The content may also vary: compare it with the syllabus of your own course.
+
+## What you will find
+
+- **Lessons**: the full explanation of each topic, with drawn screens.
+- **Concepts**: one card per idea, standard or method. Linked terms in the text open a small window
+  with the definition, without leaving the page.
+- **Summary**: each topic on one page, for revision.
+
+Each topic builds on the previous ones, so it is best to follow the order.
+
+## The topics
+
+### What it is
+
+1. [Interaction, usability and user experience](temario/tema-1/) · [summary](resumen/tema-1/) · [exercises](ejercicios/tema-1/) · [exam](ejercicios/tema-1/examen/)
+2. From typed commands to voice: a little history
+3. Interaction styles and devices
+
+### People
+
+4. Perceiving and paying attention
+5. Remembering and deciding
+6. Why we make mistakes
+7. Mental models, metaphors and clues for use
+
+### Designing the interface
+
+8. Principles of good design
+9. Organising the screen
+10. Colour, type and icons
+11. Texts and forms
+12. Menus, navigation and search
+13. Designing for mobile and for any screen
+14. Honest design: deceptive patterns
+
+### Designing with people
+
+15. User-centred design
+16. Research: interviews, surveys and observation
+17. Personas, scenarios and journeys
+18. Tasks and flows
+19. Prototypes
+
+### Designing for everyone
+
+20. Diversity and universal design
+21. Accessibility standards
+22. Reviewing the accessibility of a website
+
+### Evaluating
+
+23. Evaluating with experts
+24. User testing
+25. Measuring and comparing
+

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- usabilidad
+- perfiles-de-ux
+enunciado:
+  es: Un equipo quiere saber si su aplicación para personas mayores es fácil. ¿Qué da más información
+    sobre eso?
+  en: A team wants to know whether its app for older people is easy. What gives the most information about
+    that?
+opciones:
+- texto:
+    es: Contar cuántas veces se ha descargado
+    en: Counting how many times it was downloaded
+  porque:
+    es: Descargar no es conseguir usarla.
+    en: Downloading is not managing to use it.
+- texto:
+    es: Preguntar al equipo que la ha diseñado
+    en: Asking the team that designed it
+  porque:
+    es: La conoce demasiado bien.
+    en: They know it too well.
+- texto:
+    es: Mirar a cinco personas mayores usándola
+    en: Watching five older people use it
+  correcta: true
+  porque:
+    es: Son las personas concretas de la definición.
+    en: They are the specified users of the definition.
+- texto:
+    es: Preguntar a los hijos de esas personas
+    en: Asking those people's children
+  porque:
+    es: Cuentan lo que suponen, no lo que pasa.
+    en: They tell you what they assume, not what happens.
+pistas:
+- es: ¿Quién la va a usar?
+  en: Who is going to use it?
+explicacion:
+  es: Ver usarla a quien la necesita enseña lo que ninguna opinión cuenta. Es la base de la [[perfiles-de-ux|investigación
+    con usuarios]].
+  en: Seeing it used by those who need it shows what no opinion tells. It is the basis of [[perfiles-de-ux|user
+    research]].

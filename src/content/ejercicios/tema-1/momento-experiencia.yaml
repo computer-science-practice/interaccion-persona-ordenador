@@ -1,0 +1,69 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- experiencia-de-usuario
+enunciado:
+  es: ¿En qué momento de la experiencia está cada cosa?
+  en: At which moment of the experience is each thing?
+grupos:
+- id: an
+  nombre:
+    es: Antes de usarlo
+    en: Before using it
+- id: du
+  nombre:
+    es: Durante el uso
+    en: During use
+- id: de
+  nombre:
+    es: Después
+    en: Afterwards
+elementos:
+- texto:
+    es: El paquete llega roto
+    en: The parcel arrives broken
+  grupo: de
+  porque:
+    es: No es la pantalla, pero cuenta.
+    en: It is not the screen, but it counts.
+- texto:
+    es: Le sorprende lo rápido que carga
+    en: They are surprised how fast it loads
+  grupo: du
+  porque:
+    es: Lo está usando.
+    en: They are using it.
+- texto:
+    es: La recomienda en su trabajo
+    en: They recommend it at work
+  grupo: de
+  porque:
+    es: Ya la conoce.
+    en: They already know it.
+- texto:
+    es: Lee opiniones malas en la tienda
+    en: They read bad reviews in the shop
+  grupo: an
+  porque:
+    es: Todavía no la ha usado.
+    en: They have not used it yet.
+- texto:
+    es: Una amiga le dice que esa aplicación es un lío
+    en: A friend tells her that app is a mess
+  grupo: an
+  porque:
+    es: Crea una expectativa.
+    en: It creates an expectation.
+- texto:
+    es: No encuentra el botón de pagar
+    en: They cannot find the pay button
+  grupo: du
+  porque:
+    es: Está dentro.
+    en: They are inside.
+pistas:
+- es: ¿Ha abierto ya la aplicación?
+  en: Have they opened the app yet?
+explicacion:
+  es: Las tres partes forman la [[experiencia-de-usuario|experiencia]].
+  en: The three parts make up the [[experiencia-de-usuario|experience]].

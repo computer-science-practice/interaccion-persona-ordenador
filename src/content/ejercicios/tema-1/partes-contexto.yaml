@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- contexto-de-uso
+enunciado:
+  es: '"Un repartidor consulta la dirección en el móvil, con guantes y de noche". ¿Qué parte del contexto
+    de uso es "con guantes y de noche"?'
+  en: '"A courier checks the address on a phone, with gloves on and at night". Which part of the context
+    of use is "with gloves on and at night"?'
+opciones:
+- texto:
+    es: El entorno
+    en: The environment
+  correcta: true
+  porque:
+    es: Las condiciones en que lo hace.
+    en: The conditions in which it is done.
+- texto:
+    es: El objetivo
+    en: The goal
+  porque:
+    es: Es saber la dirección.
+    en: That is finding out the address.
+- texto:
+    es: El aparato
+    en: The device
+  porque:
+    es: Es el móvil.
+    en: That is the phone.
+- texto:
+    es: La persona
+    en: The person
+  porque:
+    es: Es el repartidor.
+    en: That is the courier.
+pistas:
+- es: Quita de la frase la persona, el objetivo y el aparato.
+  en: Take the person, the goal and the device out of the sentence.
+explicacion:
+  es: '[[contexto-de-uso|Contexto]]: quién (repartidor), para qué (ver la dirección), con qué (móvil)
+    y dónde (noche y guantes).'
+  en: '[[contexto-de-uso|Context]]: who (courier), what for (seeing the address), with what (phone) and
+    where (night and gloves).'

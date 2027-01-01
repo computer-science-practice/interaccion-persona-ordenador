@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- componentes-de-la-usabilidad
+enunciado:
+  es: 'Un programa de dibujo tiene muchos asistentes paso a paso. El primer día todo el mundo dibuja un
+    plano. Un año después, quienes lo usan a diario se quejan: los asistentes no se pueden saltar y cada
+    plano lleva 15 minutos. ¿Qué pasa?'
+  en: 'A drawing program has many step-by-step assistants. On the first day everyone draws a plan. A year
+    later, daily users complain: the assistants cannot be skipped and each plan takes 15 minutes. What
+    is going on?'
+opciones:
+- texto:
+    es: Es eficiente, pero difícil de aprender
+    en: It is efficient, but hard to learn
+  porque:
+    es: El primer día ya dibujan.
+    en: They already draw on the first day.
+- texto:
+    es: Se aprende fácil, pero cuesta recordarlo
+    en: It is easy to learn, but hard to remember
+  porque:
+    es: Lo usan a diario.
+    en: They use it every day.
+- texto:
+    es: Se aprende fácil, pero la eficiencia es mala
+    en: It is easy to learn, but efficiency is poor
+  correcta: true
+  porque:
+    es: Lo que ayuda al principio frena después.
+    en: What helps at the start slows them down later.
+- texto:
+    es: Se cometen muchos errores graves
+    en: Many serious errors are made
+  porque:
+    es: No se habla de errores.
+    en: Errors are not mentioned.
+pistas:
+- es: Separa el primer día del año siguiente.
+  en: Separate the first day from the following year.
+explicacion:
+  es: 'Dos [[componentes-de-la-usabilidad|componentes]] pueden chocar. Una salida habitual: dejar saltar
+    los asistentes.'
+  en: 'Two [[componentes-de-la-usabilidad|components]] can clash. A common way out: letting people skip
+    the assistants.'

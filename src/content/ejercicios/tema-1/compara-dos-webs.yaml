@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- eficacia-eficiencia-satisfaccion
+enunciado:
+  es: Se prueban dos versiones de una web. En la A, 19 de 20 personas terminan, en 6 minutos de media.
+    En la B, 12 de 20 terminan, en 2 minutos de media. ¿Qué es cierto?
+  en: Two versions of a website are tested. In A, 19 out of 20 people finish, in 6 minutes on average.
+    In B, 12 out of 20 finish, in 2 minutes on average. What is true?
+opciones:
+- texto:
+    es: A es más eficaz, y B, más eficiente
+    en: A is more effective, and B is more efficient
+  correcta: true
+  porque:
+    es: Más gente lo logra en A; cuesta menos en B.
+    en: More people succeed in A; it costs less in B.
+- texto:
+    es: B es mejor en todo, porque es más rápida
+    en: B is better at everything, because it is faster
+  porque:
+    es: 8 personas no terminan.
+    en: 8 people do not finish.
+- texto:
+    es: B es más eficaz, y A, más eficiente
+    en: B is more effective, and A is more efficient
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: A es más eficaz y también más eficiente
+    en: A is more effective and also more efficient
+  porque:
+    es: Tarda el triple.
+    en: It takes three times as long.
+pistas:
+- es: Mira primero cuántos terminan; después, cuánto tardan.
+  en: First look at how many finish; then at how long they take.
+explicacion:
+  es: '[[eficacia-eficiencia-satisfaccion|Eficacia]], 95 % frente a 60 %; eficiencia, 6 minutos frente
+    a 2.'
+  en: '[[eficacia-eficiencia-satisfaccion|Effectiveness]], 95% against 60%; efficiency, 6 minutes against
+    2.'

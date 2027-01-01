@@ -1,0 +1,34 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- usabilidad
+enunciado:
+  es: 'Alguien dice: "Esta aplicación de transporte es muy fácil de usar". Reescribe la frase para que
+    signifique algo según la definición de usabilidad: para quién, para hacer qué y dónde.'
+  en: 'Someone says: "This transport app is very easy to use". Rewrite the sentence so that it means something
+    according to the definition of usability: for whom, to do what and where.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 15
+  max: 50
+criterios:
+- es: Dice para qué personas concretas
+  en: Says for which specified users
+- es: Dice qué objetivo concreto logran
+  en: Says which specified goal they achieve
+- es: 'Dice el contexto: dónde o con qué aparato'
+  en: 'Says the context: where or with which device'
+ejemplo:
+  es: Una persona que no conoce la ciudad puede saber qué autobús la lleva al hospital, desde el móvil
+    y de pie en la parada, en menos de un minuto y sin preguntar a nadie.
+  en: Someone who does not know the city can find out which bus takes them to the hospital, on their phone
+    and standing at the stop, in under a minute and without asking anyone.
+pistas:
+- es: Inventa una persona y una situación.
+  en: Make up a person and a situation.
+explicacion:
+  es: 'La frase ya se puede comprobar: se busca a alguien así, se le da ese objetivo y se mira si lo logra
+    y cuánto tarda.'
+  en: 'The sentence can now be checked: you find someone like that, give them that goal and see whether
+    they achieve it and how long they take.'

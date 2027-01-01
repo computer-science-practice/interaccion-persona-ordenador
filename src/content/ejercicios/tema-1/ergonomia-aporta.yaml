@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- interaccion-persona-ordenador
+enunciado:
+  es: ¿Qué disciplina estudia el tamaño que necesita un botón para pulsarlo con el pulgar sin forzar la
+    mano?
+  en: Which discipline studies the size a button needs to be pressed with the thumb without straining
+    the hand?
+opciones:
+- texto:
+    es: La lingüística
+    en: Linguistics
+  porque:
+    es: Estudia el lenguaje.
+    en: It studies language.
+- texto:
+    es: La informática
+    en: Computer science
+  porque:
+    es: Dice qué se puede construir.
+    en: It says what can be built.
+- texto:
+    es: La ergonomía
+    en: Ergonomics
+  correcta: true
+  porque:
+    es: Adapta las cosas al cuerpo.
+    en: It fits things to the body.
+- texto:
+    es: La sociología
+    en: Sociology
+  porque:
+    es: Estudia los grupos.
+    en: It studies groups.
+pistas:
+- es: Tamaños, posturas, esfuerzo.
+  en: Sizes, postures, effort.
+explicacion:
+  es: La [[interaccion-persona-ordenador|IPO]] reúne varias disciplinas; la del cuerpo es la ergonomía.
+  en: '[[interaccion-persona-ordenador|HCI]] brings several disciplines together; the one about the body
+    is ergonomics.'

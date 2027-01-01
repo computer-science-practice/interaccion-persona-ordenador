@@ -1,0 +1,6 @@
+nombre: { es: "Perfiles de diseño", en: "Design roles" }
+tipo: definicion
+definicion:
+  es: "Investigación con usuarios, arquitectura de la información, diseño de interacción y diseño visual."
+  en: "User research, information architecture, interaction design and visual design."
+relacionados: [experiencia-de-usuario]

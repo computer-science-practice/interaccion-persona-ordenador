@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contexto-de-uso
+enunciado:
+  es: ¿Qué describe el contexto de uso?
+  en: What does the context of use describe?
+opciones:
+- texto:
+    es: Cuánto cuesta y quién lo vende
+    en: What it costs and who sells it
+  porque:
+    es: Son datos comerciales.
+    en: Those are commercial facts.
+- texto:
+    es: Cuántas pantallas tiene el programa
+    en: How many screens the program has
+  porque:
+    es: Eso es del programa, no del uso.
+    en: That is about the program, not its use.
+- texto:
+    es: En qué lenguaje está programado
+    en: Which language it is programmed in
+  porque:
+    es: No lo nota quien lo usa.
+    en: The person using it does not notice.
+- texto:
+    es: Quién lo usa, para qué, con qué y dónde
+    en: Who uses it, for what, with what and where
+  correcta: true
+  porque:
+    es: Son sus cuatro partes.
+    en: Those are its four parts.
+pistas:
+- es: Es todo lo que rodea al uso.
+  en: It is everything around the use.
+explicacion:
+  es: El mismo programa puede ir bien en un [[contexto-de-uso|contexto]] y mal en otro.
+  en: The same program can work well in one [[contexto-de-uso|context]] and badly in another.

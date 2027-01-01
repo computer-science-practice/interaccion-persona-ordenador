@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- eficacia-eficiencia-satisfaccion
+- componentes-de-la-usabilidad
+enunciado:
+  es: ¿Qué dos medidas están tanto en la definición de la ISO 9241-11 como entre los cinco componentes
+    de Nielsen?
+  en: Which two measures are both in the ISO 9241-11 definition and among Nielsen's five components?
+opciones:
+- texto:
+    es: Eficacia y eficiencia
+    en: Effectiveness and efficiency
+  porque:
+    es: La eficacia no está entre los cinco.
+    en: Effectiveness is not among the five.
+- texto:
+    es: Eficiencia y satisfacción
+    en: Efficiency and satisfaction
+  correcta: true
+  porque:
+    es: Están en las dos.
+    en: They are in both.
+- texto:
+    es: Aprendizaje y satisfacción
+    en: Learnability and satisfaction
+  porque:
+    es: El aprendizaje no está en las tres de la ISO.
+    en: Learnability is not among the ISO's three.
+- texto:
+    es: Errores y recuerdo
+    en: Errors and memorability
+  porque:
+    es: No están en las tres de la ISO.
+    en: They are not among the ISO's three.
+pistas:
+- es: 'ISO: tres medidas. Nielsen: cinco. Busca las repetidas.'
+  en: 'ISO: three measures. Nielsen: five. Look for the repeated ones.'
+explicacion:
+  es: La ISO añade la [[eficacia-eficiencia-satisfaccion|eficacia]]; Nielsen, el aprendizaje, el recuerdo
+    y los [[componentes-de-la-usabilidad|errores]].
+  en: ISO adds [[eficacia-eficiencia-satisfaccion|effectiveness]]; Nielsen, learnability, memorability
+    and [[componentes-de-la-usabilidad|errors]].

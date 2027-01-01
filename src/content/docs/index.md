@@ -1,0 +1,71 @@
+---
+title: Interacción Persona-Ordenador
+description: Material de refuerzo para aprender interacción persona-ordenador (usabilidad, diseño de pantallas, investigación con personas, accesibilidad y evaluación), para el Grado en Ingeniería Informática.
+tableOfContents: false
+---
+
+¿Por qué hay aplicaciones que se entienden solas y otras en las que no encuentras ni el botón de salir? Casi nunca es culpa de quien las usa.
+Esta asignatura trata de eso: **cómo diseñar programas que se entiendan y que pueda usar todo el mundo**, y cómo comprobarlo con personas en vez de suponerlo.
+
+El hilo es una aplicación para **pedir cita en el centro de salud de Valdeloma**, un pueblo inventado. La usan Amparo, que tiene 78 años; Rubén, que casi
+siempre la abre con un niño en brazos; Iria, que es ciega y usa un lector de pantalla, y Nieves, la administrativa, que gestiona 200 citas al día.
+
+No hace falta saber nada antes, tampoco programar.
+
+Según la universidad, esta materia tiene otros nombres, como "Diseño de Interfaces de Usuario", "Interfaces Persona-Computador" o "Usabilidad y
+Accesibilidad". El contenido también puede variar: compáralo con la guía docente de tu asignatura.
+
+## Qué vas a encontrar
+
+- **Temario**: la explicación completa de cada tema, con pantallas dibujadas.
+- **Conceptos**: una ficha por idea, norma o método. Los términos enlazados del texto abren
+  una ventanita con la definición, sin salir de la página.
+- **Resumen**: cada tema en una página, para repasar.
+
+Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
+
+## Los temas
+
+### Qué es
+
+1. [Interacción, usabilidad y experiencia de usuario](temario/tema-1/) · [resumen](resumen/tema-1/) · [ejercicios](ejercicios/tema-1/) · [examen](ejercicios/tema-1/examen/)
+2. De las órdenes escritas a la voz: un poco de historia
+3. Estilos de interacción y dispositivos
+
+### Las personas
+
+4. Percibir y prestar atención
+5. Recordar y decidir
+6. Por qué nos equivocamos
+7. Modelos mentales, metáforas y pistas de uso
+
+### Diseñar la interfaz
+
+8. Principios de un buen diseño
+9. Organizar la pantalla
+10. Color, letra e iconos
+11. Textos y formularios
+12. Menús, navegación y búsqueda
+13. Diseñar para móvil y para cualquier pantalla
+14. Diseño honesto: los patrones engañosos
+
+### Diseñar con las personas
+
+15. El diseño centrado en el usuario
+16. Investigar: entrevistas, encuestas y observación
+17. Personas, escenarios y recorridos
+18. Tareas y flujos
+19. Prototipos
+
+### Diseñar para todos
+
+20. Diversidad y diseño universal
+21. Las normas de accesibilidad
+22. Revisar la accesibilidad de una web
+
+### Evaluar
+
+23. Evaluar con expertos
+24. Pruebas con usuarios
+25. Medir y comparar
+

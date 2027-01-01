@@ -1,0 +1,67 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- utilidad
+- usabilidad
+enunciado:
+  es: ¿Qué le falla a cada aplicación a quien la usa?
+  en: What fails in each app for the person using it?
+grupos:
+- id: ut
+  nombre:
+    es: No hace lo que necesita
+    en: It does not do what they need
+- id: us
+  nombre:
+    es: Lo hace, pero cuesta
+    en: It does it, but it is hard
+elementos:
+- texto:
+    es: Un calendario precioso que no avisa, y quería avisos
+    en: A lovely calendar with no reminders, and they wanted reminders
+  grupo: ut
+  porque:
+    es: Le falta utilidad.
+    en: It lacks utility.
+- texto:
+    es: Traduce bien, pero el botón de traducir está escondido
+    en: It translates well, but the translate button is hidden
+  grupo: us
+  porque:
+    es: Está, pero no se encuentra.
+    en: It is there, but cannot be found.
+- texto:
+    es: Avisa, pero activar un aviso lleva once pasos
+    en: It gives reminders, but turning one on takes eleven steps
+  grupo: us
+  porque:
+    es: Es mala usabilidad.
+    en: That is bad usability.
+- texto:
+    es: Exporta los datos, pero nadie entiende las opciones
+    en: It exports the data, but nobody understands the options
+  grupo: us
+  porque:
+    es: Lo hace; cuesta entenderlo.
+    en: It does it; it is hard to understand.
+- texto:
+    es: Traduce a 20 idiomas, pero no al que habla su abuela
+    en: It translates into 20 languages, but not the one their grandmother speaks
+  grupo: ut
+  porque:
+    es: No sirve para lo que quería.
+    en: It is no use for what they wanted.
+- texto:
+    es: Hace gráficas, pero no deja sacarlas del programa
+    en: It makes charts, but you cannot take them out of the program
+  grupo: ut
+  porque:
+    es: Y las quería en un informe.
+    en: And they wanted them in a report.
+pistas:
+- es: 'Pregunta primero: ¿se puede hacer?'
+  en: 'First ask: can it be done?'
+explicacion:
+  es: Si no se puede hacer, falta [[utilidad|utilidad]]; si se puede y cuesta, falta [[usabilidad|usabilidad]].
+  en: If it cannot be done, [[utilidad|utility]] is missing; if it can but it is hard, [[usabilidad|usability]]
+    is missing.

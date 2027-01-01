@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- usabilidad
+- contexto-de-uso
+enunciado:
+  es: Una pantalla de reservas tiene 30 datos, abreviaturas y atajos de teclado. En el hotel, el personal
+    hace una reserva en 20 segundos. La misma pantalla se pone en la web para los clientes y casi nadie
+    termina. ¿Qué conclusión es correcta?
+  en: A booking screen has 30 pieces of data, abbreviations and keyboard shortcuts. At the hotel, staff
+    make a booking in 20 seconds. The same screen is put on the website for customers and almost nobody
+    finishes. Which conclusion is right?
+opciones:
+- texto:
+    es: 'Es usable: los clientes deberían leer la ayuda'
+    en: 'It is usable: customers should read the help'
+  porque:
+    es: No se puede pedir eso a quien reserva una vez.
+    en: You cannot ask that of someone booking once.
+- texto:
+    es: 'Nunca fue usable: el personal se había resignado'
+    en: 'It was never usable: staff had just put up with it'
+  porque:
+    es: Hacen una reserva en 20 segundos.
+    en: They make a booking in 20 seconds.
+- texto:
+    es: La usabilidad no depende de quién la use
+    en: Usability does not depend on who uses it
+  porque:
+    es: Es justo lo contrario.
+    en: It is exactly the opposite.
+- texto:
+    es: Era usable para el personal y no lo es para los clientes
+    en: It was usable for staff and is not for customers
+  correcta: true
+  porque:
+    es: Cambian las personas y el contexto.
+    en: The users and the context change.
+pistas:
+- es: La pantalla es la misma. ¿Qué ha cambiado?
+  en: The screen is the same. What has changed?
+explicacion:
+  es: No hay pantallas [[usabilidad|usables]] en general, sino para unas personas en un [[contexto-de-uso|contexto]].
+  en: There are no screens that are [[usabilidad|usable]] in general, only for certain people in a [[contexto-de-uso|context]].

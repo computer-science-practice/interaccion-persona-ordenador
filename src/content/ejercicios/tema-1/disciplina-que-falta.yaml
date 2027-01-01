@@ -1,0 +1,63 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- interaccion-persona-ordenador
+enunciado:
+  es: ¿Qué disciplina ayuda más con cada problema?
+  en: Which discipline helps most with each problem?
+grupos:
+- id: ps
+  nombre:
+    es: Psicología
+    en: Psychology
+- id: er
+  nombre:
+    es: Ergonomía
+    en: Ergonomics
+- id: li
+  nombre:
+    es: Lingüística
+    en: Linguistics
+elementos:
+- texto:
+    es: Con diez avisos a la vez, no ven ninguno
+    en: With ten alerts at once, they see none
+  grupo: ps
+  porque:
+    es: Es atención.
+    en: That is attention.
+- texto:
+    es: A las dos horas duele la muñeca
+    en: After two hours the wrist hurts
+  grupo: er
+  porque:
+    es: Es postura y esfuerzo.
+    en: That is posture and effort.
+- texto:
+    es: Nadie entiende el mensaje "Trámite no consignado"
+    en: Nobody understands the message "Procedure not recorded"
+  grupo: li
+  porque:
+    es: Es lenguaje.
+    en: That is language.
+- texto:
+    es: El pulgar no llega a la esquina de arriba
+    en: The thumb does not reach the top corner
+  grupo: er
+  porque:
+    es: Es el alcance de la mano.
+    en: That is the hand's reach.
+- texto:
+    es: La gente olvida el código al cambiar de pantalla
+    en: People forget the code when the screen changes
+  grupo: ps
+  porque:
+    es: Es memoria.
+    en: That is memory.
+pistas:
+- es: Mente, cuerpo o palabras.
+  en: Mind, body or words.
+explicacion:
+  es: 'La [[interaccion-persona-ordenador|IPO]] necesita varias miradas: el problema dice cuál.'
+  en: '[[interaccion-persona-ordenador|HCI]] needs several points of view: the problem tells you which
+    one.'

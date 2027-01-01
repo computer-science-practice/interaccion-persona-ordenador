@@ -1,0 +1,10 @@
+nombre: { es: "Interfaz de usuario", en: "User interface" }
+tipo: definicion
+definicion:
+  es: "La parte de un sistema con la que la persona trata: lo que ve, oye y toca."
+  en: "The part of a system that the person deals with: what they see, hear and touch."
+ejemplo:
+  es: "El mando de una lavadora."
+  en: "The dial of a washing machine."
+alias: { es: ["UI", "interfaz"], en: ["UI", "interface"] }
+relacionados: [interaccion]

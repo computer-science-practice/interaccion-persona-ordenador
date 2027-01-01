@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- experiencia-de-usuario
+- usabilidad
+enunciado:
+  es: Comprar un billete en una web es rápido y sencillo. El tren sale con dos horas de retraso y nadie
+    avisa. ¿Qué se puede decir?
+  en: Buying a ticket on a website is quick and simple. The train leaves two hours late and nobody gives
+    notice. What can be said?
+opciones:
+- texto:
+    es: Mala usabilidad de la web y mala experiencia
+    en: Bad usability of the site and a bad experience
+  porque:
+    es: Comprar fue sencillo.
+    en: Buying was simple.
+- texto:
+    es: Buena usabilidad y buena experiencia
+    en: Good usability and a good experience
+  porque:
+    es: Dos horas de espera sin aviso cuentan.
+    en: Two hours' wait without notice count.
+- texto:
+    es: Buena usabilidad de la web y mala experiencia
+    en: Good usability of the site and a bad experience
+  correcta: true
+  porque:
+    es: La experiencia incluye lo que pasa después.
+    en: The experience includes what happens afterwards.
+- texto:
+    es: Mala usabilidad de la web y buena experiencia
+    en: Bad usability of the site and a good experience
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+pistas:
+- es: Separa comprar el billete de todo lo demás.
+  en: Separate buying the ticket from everything else.
+explicacion:
+  es: La [[experiencia-de-usuario|experiencia]] no se acaba en la pantalla.
+  en: The [[experiencia-de-usuario|experience]] does not end at the screen.

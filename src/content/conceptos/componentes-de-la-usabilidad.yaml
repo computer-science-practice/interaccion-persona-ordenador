@@ -1,0 +1,9 @@
+nombre: { es: "Componentes de la usabilidad", en: "Usability components" }
+tipo: definicion
+definicion:
+  es: "Los cinco de Nielsen: facilidad de aprendizaje, eficiencia, facilidad de recuerdo, errores y satisfacción."
+  en: "Nielsen's five: learnability, efficiency, memorability, errors and satisfaction."
+relacionados: [usabilidad, eficacia-eficiencia-satisfaccion]
+errores:
+  - es: "Confundir aprendizaje (la primera vez) con recuerdo (al volver después de un tiempo)."
+    en: "Confusing learnability (the first time) with memorability (coming back after a while)."

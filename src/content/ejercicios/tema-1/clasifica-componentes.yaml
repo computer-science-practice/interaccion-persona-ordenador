@@ -1,0 +1,76 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- componentes-de-la-usabilidad
+enunciado:
+  es: Cada frase la dice alguien distinto sobre el mismo programa. ¿De qué componente habla?
+  en: Each sentence is said by someone different about the same program. Which component are they talking
+    about?
+grupos:
+- id: ap
+  nombre:
+    es: Aprendizaje
+    en: Learnability
+- id: re
+  nombre:
+    es: Recuerdo
+    en: Memorability
+- id: ef
+  nombre:
+    es: Eficiencia
+    en: Efficiency
+- id: er
+  nombre:
+    es: Errores
+    en: Errors
+elementos:
+- texto:
+    es: '"Borré un pedido sin querer y no pude recuperarlo"'
+    en: '"I deleted an order by accident and could not get it back"'
+  grupo: er
+  porque:
+    es: Un fallo grave y sin arreglo.
+    en: A serious slip with no way back.
+- texto:
+    es: '"Era mi primer día y ya supe enviar un pedido"'
+    en: '"It was my first day and I already managed to send an order"'
+  grupo: ap
+  porque:
+    es: Habla de la primera vez.
+    en: It is about the first time.
+- texto:
+    es: '"El primer día tuve que pedir ayuda para todo"'
+    en: '"On the first day I had to ask for help with everything"'
+  grupo: ap
+  porque:
+    es: Mal aprendizaje.
+    en: Poor learnability.
+- texto:
+    es: '"Aunque me lo sé de memoria, son doce pantallas por pedido"'
+    en: '"I know it by heart, but it is twelve screens per order"'
+  grupo: ef
+  porque:
+    es: Lo conoce y aun así cuesta.
+    en: They know it and it still costs.
+- texto:
+    es: '"Volví del permiso, a los cinco meses, y me acordaba de todo"'
+    en: '"I came back from leave after five months and remembered everything"'
+  grupo: re
+  porque:
+    es: Vuelve después de un tiempo.
+    en: They come back after a while.
+- texto:
+    es: '"Llevo años con él y hago un pedido en diez segundos"'
+    en: '"I have used it for years and I place an order in ten seconds"'
+  grupo: ef
+  porque:
+    es: Ya lo conoce y va rápido.
+    en: They know it and are quick.
+pistas:
+- es: Fíjate en cuánto hace que lo usa cada persona.
+  en: Notice how long each person has been using it.
+explicacion:
+  es: La primera vez, aprendizaje; al volver, recuerdo; cuando ya se domina, eficiencia. Son tres de los
+    [[componentes-de-la-usabilidad|cinco componentes]].
+  en: The first time, learnability; on coming back, memorability; once mastered, efficiency. They are
+    three of the [[componentes-de-la-usabilidad|five components]].

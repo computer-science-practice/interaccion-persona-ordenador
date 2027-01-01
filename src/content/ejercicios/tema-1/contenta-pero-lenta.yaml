@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- eficacia-eficiencia-satisfaccion
+enunciado:
+  es: 'Una persona tarda 20 minutos en rellenar un formulario que otras hacen en 4. Al acabar dice: "Me
+    ha encantado, es precioso". ¿Qué muestra este caso?'
+  en: 'Someone takes 20 minutes to fill in a form that others do in 4. At the end they say: "I loved it,
+    it is beautiful". What does this case show?'
+opciones:
+- texto:
+    es: Que no ha logrado su objetivo
+    en: That they did not achieve their goal
+  porque:
+    es: Lo ha rellenado.
+    en: They filled it in.
+- texto:
+    es: Que gusta, pero cuesta
+    en: That it pleases, but it costs
+  correcta: true
+  porque:
+    es: Son medidas distintas.
+    en: They are different measures.
+- texto:
+    es: Que su opinión no vale
+    en: That their opinion is worthless
+  porque:
+    es: Vale, y mide la satisfacción.
+    en: It counts, and it measures satisfaction.
+- texto:
+    es: Que el formulario es eficiente
+    en: That the form is efficient
+  porque:
+    es: Le ha costado cinco veces más.
+    en: It took five times as long.
+pistas:
+- es: ¿Qué dos medidas salen en el caso?
+  en: Which two measures appear in the case?
+explicacion:
+  es: 'Por eso se miden las tres: preguntar si gusta no dice si [[eficacia-eficiencia-satisfaccion|cuesta]].'
+  en: 'That is why all three are measured: asking whether they like it does not say what it [[eficacia-eficiencia-satisfaccion|costs]].'
