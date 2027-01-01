@@ -1,0 +1,164 @@
+---
+title: 'Topic 18. Tasks and flows'
+description: 'Breaking down what people do into steps, seeing where decisions are made and where things go wrong, and removing what is unnecessary before drawing a screen.'
+sidebar:
+  label: '18. Tasks and flows'
+  order: 18
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+"Cancelling an appointment" looks like a button. When Nieves does it, she looks at who is ringing, finds the person, checks which of their two appointments it is, deletes it, offers another and tells the next person on the waiting list. That is six things. If the app only has the button, five stay in her head.
+
+## The task
+
+<Explica concepto="objetivo-tarea-accion">
+
+
+Three levels that are often confused:
+
+| Level | What it is | Example |
+|---|---|---|
+| **Goal** | What you want to achieve | Leo being seen today |
+| **Task** | What you do to achieve it | Booking an appointment |
+| **Action** | Each gesture | Touching "9:30" |
+
+The goal **hardly changes** over the years; tasks do; actions change with every redesign. Thirty years ago Rubén would have wanted the same and would have rung. That is why you design from the goal.
+
+
+</Explica>
+
+<Explica concepto="analisis-de-tareas">
+
+
+**Task analysis** studies how something is done **now**, step by step: what is needed beforehand, what is decided, what is remembered, where people wait and what goes wrong. It is done by watching and asking, not by reading the manual: the manual tells how it should be done.
+
+
+</Explica>
+
+<Explica concepto="descomponer">
+
+
+One way of writing it down is **hierarchical task analysis**: the task is split into subtasks, and each of those into others, as far as needed.
+
+<Diagrama nombre="tema-18/hta" />
+
+A **plan** is added, giving the order: "Do 1, 2, 3 and 4. Repeat 3.1 and 3.2 until it suits the person". You stop splitting when more detail no longer helps the design.
+
+
+</Explica>
+
+<Explica concepto="frecuente-o-critica">
+
+
+Not all tasks weigh the same. Two questions: **how often** is it done? and **what happens if it goes wrong?**
+
+| | Done often | Hardly ever |
+|---|---|---|
+| **Serious if it fails** | First of all: easy and protected | With guidance and no rush |
+| **Minor if it fails** | Fast, with few touches | It can be hidden |
+
+Designing for the rare spoils the everyday: a menu full of things nobody uses.
+
+
+</Explica>
+
+## The flow
+
+<Explica concepto="flujo">
+
+
+A **user flow** draws the way through the system: steps, **decisions** and endings. Actions go in boxes and decisions in diamonds.
+
+<Diagrama nombre="tema-18/pedir" />
+
+It is not the same as the navigation map in [[arquitectura-de-la-informacion|topic 12]]: the map says which screens there are; the flow, what **a person with a goal** does.
+
+
+</Explica>
+
+<Explica concepto="camino-feliz">
+
+
+The **happy path** is the one where everything goes well from start to finish. You draw it first, and then ask at **each step**: what if there are none?, what if they make a mistake?, what if they change their mind?, what if they leave and come back tomorrow? The detours are half the design. A flow with a single ending is half done.
+
+
+</Explica>
+
+<Explica concepto="callejones">
+
+
+A **dead end** is a step from which you cannot go on: "No free slots", and nothing else. Each ending has to be one of these two: **they have achieved it**, or **they know what to do now**.
+
+
+</Explica>
+
+<Explica concepto="puntos-de-decision">
+
+
+At each diamond the person needs to **know something** in order to choose. It has to be shown **there**: the price when choosing, not when paying. If the system already knows the answer, the diamond is **unnecessary**: if Rubén has only one child, you do not ask who the appointment is for.
+
+
+</Explica>
+
+## Improving
+
+<Explica concepto="quitar-pasos">
+
+
+To shorten a task, in this order:
+
+1. **Remove**: what is this step for?
+2. **Let the system do it**: fill in, calculate, remember.
+3. **Join** two steps into one.
+4. **Change the order**: what can rule things out goes first. Ask whether there are free slots before asking for ten pieces of data.
+
+Less is not always better: sometimes an extra step gives security.
+
+
+</Explica>
+
+<Explica concepto="modelo-de-pulsaciones">
+
+
+To compare two designs used daily by an expert, like Nieves, you can **calculate** the time without testing them. The **keystroke-level model** (KLM, by Card, Moran and Newell) adds up average times:
+
+| Operator | What it is | Seconds |
+|---|---|---|
+| **K** | Pressing a key (average typist) | 0.2 |
+| **P** | Moving the mouse to a place | 1.1 |
+| **B** | Pressing or releasing the mouse button | 0.1 |
+| **H** | Moving the hand from keyboard to mouse or back | 0.4 |
+| **M** | Thinking before acting | 1.35 |
+
+A click is two Bs: press and release, 0.2 s.
+
+
+</Explica>
+
+<Explica concepto="calcular-un-flujo">
+
+
+**Example.** Nieves marks "arrived" next to an appointment she already has in view.
+
+- **With the menu**: think, go to the appointment, click, think, go to "Arrived", click: M + P + 2B + M + P + 2B = 1.35 + 1.1 + 0.2 + 1.35 + 1.1 + 0.2 = **5.3 s**.
+- **With a button next to it**: think, go, click: M + P + 2B = **2.65 s**.
+
+With 200 appointments that is almost 9 minutes a day. The model says nothing about beginners, or errors, or whether it is liked. For that you test with people.
+
+
+</Explica>
+
+<Explica concepto="interrupciones-en-la-tarea">
+
+
+Nieves is interrupted all the time. A task copes well with interruptions if you can see **where you were**, it can be left **half done** and the last step is the one that achieves the goal. A cash machine that gives the money before the card makes people forget the card.
+
+
+</Explica>
+
+## Practice
+
+- Break down "making a coffee" into subtasks. Ask someone to do it following only your list.
+- Draw the flow of returning an online purchase. Count the endings.

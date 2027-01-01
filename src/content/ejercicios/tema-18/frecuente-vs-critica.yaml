@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- frecuente-o-critica
+- prevenir-errores
+enunciado:
+  es: En la aplicación de un ascensor, "abrir puertas" se pulsa mil veces al día y "alarma", una al año.
+    ¿Cómo se ordenan?
+  en: In a lift, "open doors" is pressed a thousand times a day and "alarm" once a year. How should they
+    be arranged?
+opciones:
+- texto:
+    es: Las dos iguales y juntas
+    en: Both equal and together
+  porque:
+    es: Se confundirían.
+    en: They would be confused.
+- texto:
+    es: La alarma, a la vista y distinta, pero difícil de pulsar por error
+    en: The alarm, in view and different, but hard to press by mistake
+  correcta: true
+  porque:
+    es: Rara y grave.
+    en: Rare and serious.
+- texto:
+    es: La alarma, más grande y en el sitio más cómodo de todos
+    en: The alarm larger and in the handiest place of all
+  porque:
+    es: Se pulsaría a diario sin querer.
+    en: It would be pressed daily by accident.
+- texto:
+    es: La alarma, escondida, porque casi no se usa
+    en: The alarm hidden, because it is hardly used
+  porque:
+    es: Cuando hace falta, no hay tiempo de buscarla.
+    en: When it is needed, there is no time to look for it.
+pistas:
+- es: Encontrarla deprisa no es lo mismo que pulsarla deprisa.
+  en: Finding it fast is not the same as pressing it fast.
+explicacion:
+  es: Lo [[frecuente-o-critica|raro y grave]] se ve siempre y se protege.
+  en: What is [[frecuente-o-critica|rare and serious]] is always visible and protected.

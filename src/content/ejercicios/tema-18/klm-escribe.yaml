@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- modelo-de-pulsaciones
+- calcular-un-flujo
+enunciado:
+  es: ¿Qué secuencia corresponde a "con las manos en el teclado, pensar, coger el ratón, ir a la casilla
+    y hacer clic"?
+  en: Which sequence matches "with hands on the keyboard, think, reach for the mouse, go to the box and
+    click"?
+opciones:
+- texto:
+    es: M + H + P + 2K
+    en: M + H + P + 2K
+  porque:
+    es: El clic es del ratón, no del teclado.
+    en: The click is on the mouse, not the keyboard.
+- texto:
+    es: M + P + 2B
+    en: M + P + 2B
+  porque:
+    es: Falta pasar la mano al ratón.
+    en: Moving the hand to the mouse is missing.
+- texto:
+    es: M + H + P + 2B
+    en: M + H + P + 2B
+  correcta: true
+  porque:
+    es: Pensar, mano, apuntar, clic.
+    en: Think, hand, point, click.
+- texto:
+    es: H + P + 2B
+    en: H + P + 2B
+  porque:
+    es: Falta pensar.
+    en: Thinking is missing.
+pistas:
+- es: Una letra por cada cosa que hace.
+  en: One letter for each thing done.
+explicacion:
+  es: 1,35 + 0,4 + 1,1 + 0,2 = 3,05 segundos, según el [[modelo-de-pulsaciones|modelo]].
+  en: 1.35 + 0.4 + 1.1 + 0.2 = 3.05 seconds, according to the [[modelo-de-pulsaciones|model]].

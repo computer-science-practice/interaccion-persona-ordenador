@@ -1,0 +1,26 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- calcular-un-flujo
+enunciado:
+  es: 'Para poner una hora: (A) pensar y teclear 4 cifras, M + 4K; (B) con el ratón, H + M + P + 2B +
+    M + P + 2B. ¿Cuántos segundos más cuesta B? Escribe el número con dos decimales.'
+  en: 'To set a time: (A) think and type 4 digits, M + 4K; (B) with the mouse, H + M + P + 2B + M + P
+    + 2B. How many more seconds does B take? Write the number with two decimals.'
+respuestas:
+  es:
+  - 3,55
+  - '3.55'
+  - 3,55 s
+  en:
+  - '3.55'
+  - 3,55
+  - 3.55 s
+pistas:
+- es: A = 1,35 + 0,8. B = 0,4 + 2 × (1,35 + 1,1 + 0,2).
+  en: A = 1.35 + 0.8. B = 0.4 + 2 × (1.35 + 1.1 + 0.2).
+explicacion:
+  es: 'A = 2,15 y B = 5,7: 3,55 segundos más. Para quien pone una hora al año da igual; para [[calcular-un-flujo|Nieves]],
+    no.'
+  en: 'A = 2.15 and B = 5.7: 3.55 seconds more. For someone who sets one time a year it does not matter;
+    for [[calcular-un-flujo|Nieves]], it does.'

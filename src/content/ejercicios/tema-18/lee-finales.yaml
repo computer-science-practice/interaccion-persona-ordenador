@@ -1,0 +1,87 @@
+tipo: test
+dificultad: alta
+conceptos:
+- callejones
+- flujo
+enunciado:
+  es: Este flujo es para recuperar una contraseña. ¿Dónde está el callejón?
+  en: This flow is for recovering a password. Where is the dead end?
+figura:
+  diagrama:
+    tipo: actividades
+    nodos:
+      ini:
+        tipo: inicio
+        en:
+        - 0
+        - 0
+      cor:
+        texto: Escribir el correo|Type the email
+        en:
+        - 0
+        - 1
+      lle:
+        tipo: decision
+        en:
+        - 0
+        - 2
+      cam:
+        texto: Cambiar la contraseña|Change the password
+        en:
+        - 0
+        - 3
+      esp:
+        texto: Esperar|Wait
+        en:
+        - 1
+        - 2
+      fin:
+        tipo: fin
+        en:
+        - 0
+        - 4
+    flujos:
+    - - ini
+      - cor
+    - - cor
+      - lle
+    - de: lle
+      a: cam
+      guarda: llega el mensaje|message arrives
+    - de: lle
+      a: esp
+      guarda: no llega|does not arrive
+    - - cam
+      - fin
+opciones:
+- texto:
+    es: En "Escribir el correo"
+    en: At "Type the email"
+  porque:
+    es: De ahí se sigue.
+    en: You go on from there.
+- texto:
+    es: En "Cambiar la contraseña"
+    en: At "Change the password"
+  porque:
+    es: Lleva al final.
+    en: It leads to the end.
+- texto:
+    es: No hay ninguno, porque hay un final y se puede llegar a él
+    en: There is none, because there is an ending and it can be reached
+  porque:
+    es: Por un camino sí; por el otro, no.
+    en: By one path yes; by the other, no.
+- texto:
+    es: 'En "Esperar": no sale ninguna flecha'
+    en: 'At "Wait": no arrow leaves it'
+  correcta: true
+  porque:
+    es: No se sabe hasta cuándo ni qué hacer.
+    en: Nobody knows how long or what to do.
+pistas:
+- es: Busca una caja sin salida.
+  en: Look for a box with no way out.
+explicacion:
+  es: '"¿No llega? Envíalo otra vez o llámanos" lo [[callejones|abriría]].'
+  en: '"Not arrived? Send it again or call us" would [[callejones|open it up]].'

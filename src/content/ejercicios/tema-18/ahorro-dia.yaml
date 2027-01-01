@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- calcular-un-flujo
+enunciado:
+  es: Un cambio ahorra 4 segundos en una tarea que alguien hace 90 veces al día. ¿Cuántos minutos ahorra
+    al día? Escribe solo el número.
+  en: A change saves 4 seconds in a task someone does 90 times a day. How many minutes does it save per
+    day? Write only the number.
+respuestas:
+  es:
+  - '6'
+  - 6 minutos
+  en:
+  - '6'
+  - 6 minutes
+pistas:
+- es: 90 × 4 segundos.
+  en: 90 × 4 seconds.
+explicacion:
+  es: '360 segundos son 6 minutos: unas 22 horas en 220 días de trabajo. En lo [[frecuente-o-critica|frecuente]],
+    cada segundo cuenta.'
+  en: '360 seconds are 6 minutes: about 22 hours over 220 working days. In what is [[frecuente-o-critica|frequent]],
+    every second counts.'

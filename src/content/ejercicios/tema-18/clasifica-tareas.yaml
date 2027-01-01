@@ -1,0 +1,66 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- frecuente-o-critica
+enunciado:
+  es: En el programa de una farmacia, ¿cómo es cada tarea?
+  en: In a chemist's program, what is each task like?
+grupos:
+- id: fg
+  nombre:
+    es: Frecuente y grave
+    en: Frequent and serious
+- id: fl
+  nombre:
+    es: Frecuente y leve
+    en: Frequent and minor
+- id: rg
+  nombre:
+    es: Rara y grave
+    en: Rare and serious
+- id: rl
+  nombre:
+    es: Rara y leve
+    en: Rare and minor
+elementos:
+- texto:
+    es: Retirar un lote defectuoso
+    en: Withdrawing a faulty batch
+  grupo: rg
+  porque:
+    es: Muy de vez en cuando, y no se puede fallar.
+    en: Very occasionally, and there is no room for error.
+- texto:
+    es: Imprimir el recibo
+    en: Printing the receipt
+  grupo: fl
+  porque:
+    es: Cada venta; se repite y ya está.
+    en: Every sale; just repeat it.
+- texto:
+    es: Comprobar la dosis que se entrega
+    en: Checking the dose handed over
+  grupo: fg
+  porque:
+    es: Cada venta, y un error hace daño.
+    en: Every sale, and an error does harm.
+- texto:
+    es: Cambiar el logotipo del recibo
+    en: Changing the logo on the receipt
+  grupo: rl
+  porque:
+    es: Casi nunca y da igual.
+    en: Hardly ever, and it does not matter.
+- texto:
+    es: Buscar el precio de unas tiritas
+    en: Looking up the price of plasters
+  grupo: fl
+  porque:
+    es: Muchas veces; se vuelve a buscar.
+    en: Many times; just search again.
+pistas:
+- es: Cada cuánto y qué pasa si sale mal.
+  en: How often and what happens if it goes wrong.
+explicacion:
+  es: Cada casilla pide un [[frecuente-o-critica|diseño distinto]].
+  en: Each box calls for a [[frecuente-o-critica|different design]].

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- descomponer
+enunciado:
+  es: Al descomponer "pedir cita", alguien llega a "levantar el dedo índice" y "bajarlo sobre la A". ¿Qué
+    le dirías?
+  en: On breaking down "booking an appointment", someone gets to "raise the index finger" and "lower it
+    onto the A". What would you say?
+opciones:
+- texto:
+    es: Que toda tarea se parte siempre en tres niveles exactos
+    en: Every task always splits into exactly three levels
+  porque:
+    es: No hay un número fijo.
+    en: There is no fixed number.
+- texto:
+    es: Que siga hasta los músculos
+    en: Carry on down to the muscles
+  porque:
+    es: No hace falta.
+    en: There is no need.
+- texto:
+    es: 'Que pare antes: ese detalle no ayuda a diseñar'
+    en: 'Stop earlier: that detail does not help the design'
+  correcta: true
+  porque:
+    es: Se para cuando ya no cambia nada.
+    en: You stop when nothing changes any more.
+- texto:
+    es: Que empiece por el dedo
+    en: Start from the finger
+  porque:
+    es: Se empieza por la tarea.
+    en: You start from the task.
+pistas:
+- es: ¿Cambiaría alguna pantalla por saber eso?
+  en: Would any screen change for knowing that?
+explicacion:
+  es: Se [[descomponer|parte]] hasta donde sirve.
+  en: You [[descomponer|split]] as far as it is useful.

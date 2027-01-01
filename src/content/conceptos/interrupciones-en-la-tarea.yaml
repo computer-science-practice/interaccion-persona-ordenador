@@ -1,0 +1,6 @@
+nombre: { es: "Tareas que aguantan interrupciones", en: "Tasks that cope with interruptions" }
+tipo: regla
+definicion:
+  es: "Se ve por dónde iba, se puede dejar a medias y el objetivo se consigue en el último paso."
+  en: "You can see where you were, it can be left half done and the goal is achieved in the last step."
+relacionados: [cambio-de-tarea, lapsus]

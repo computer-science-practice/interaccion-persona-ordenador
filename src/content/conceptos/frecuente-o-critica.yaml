@@ -1,0 +1,6 @@
+nombre: { es: "Tarea frecuente o crítica", en: "Frequent or critical task" }
+tipo: regla
+definicion:
+  es: "Se decide el sitio y la protección de cada tarea según cada cuánto se hace y qué pasa si falla."
+  en: "The place and protection of each task depend on how often it is done and what happens if it fails."
+relacionados: [simplicidad, accion-principal]

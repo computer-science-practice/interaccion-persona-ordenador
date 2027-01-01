@@ -1,0 +1,22 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- quitar-pasos
+enunciado:
+  es: Ordena las maneras de acortar una tarea, de la que se prueba primero a la última.
+  en: Put the ways of shortening a task in order, from the first to try to the last.
+pasos:
+- es: Quitar el paso
+  en: Remove the step
+- es: Que lo haga el sistema
+  en: Let the system do it
+- es: Juntarlo con otro
+  en: Join it with another
+- es: Cambiar el orden
+  en: Change the order
+pistas:
+- es: De más a menos trabajo ahorrado.
+  en: From most to least work saved.
+explicacion:
+  es: Lo mejor es el paso que [[quitar-pasos|no existe]].
+  en: The best step is the one that [[quitar-pasos|does not exist]].

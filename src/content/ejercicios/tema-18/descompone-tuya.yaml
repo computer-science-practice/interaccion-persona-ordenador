@@ -1,0 +1,59 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- descomponer
+- analisis-de-tareas
+enunciado:
+  es: Descompón "preparar la mochila del colegio" en subtareas de dos niveles y escribe el plan. Di qué
+    se suele olvidar y por qué.
+  en: Break down "packing the school bag" into two levels of subtasks and write the plan. Say what is
+    usually forgotten and why.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 50
+  max: 130
+criterios:
+- es: Tiene dos niveles numerados
+  en: It has two numbered levels
+- es: El plan dice el orden y alguna condición
+  en: The plan gives the order and some condition
+- es: Señala un olvido con su causa
+  en: Points out something forgotten, with its cause
+ejemplo:
+  es: '0. Preparar la mochila.
+
+    1. Saber qué toca: 1.1 mirar el horario; 1.2 mirar los avisos.
+
+    2. Meter las cosas: 2.1 libros; 2.2 estuche; 2.3 ropa de deporte.
+
+    3. Comida: 3.1 rellenar el agua; 3.2 meter el almuerzo.
+
+    4. Dejarla en la puerta.
+
+    Plan: haz 1 la noche anterior; después 2, con 2.3 solo si hay deporte. Haz 3 por la mañana y 4 al
+    acabar.
+
+    Se olvida el almuerzo: está en la nevera, no en la mochila, y la mochila ya parece terminada desde
+    la noche. Una nota en la puerta ayudaría más que otra en la nevera.'
+  en: '0. Pack the bag.
+
+    1. Know what is on: 1.1 look at the timetable; 1.2 look at the notices.
+
+    2. Put things in: 2.1 books; 2.2 pencil case; 2.3 sports clothes.
+
+    3. Food: 3.1 fill the water bottle; 3.2 put in lunch.
+
+    4. Leave it by the door.
+
+    Plan: do 1 the night before; then 2, with 2.3 only if there is sport. Do 3 in the morning and 4 on
+    finishing.
+
+    Lunch gets forgotten: it is in the fridge, not in the bag, and the bag already looks finished since
+    the night before. A note on the door would help more than one on the fridge.'
+pistas:
+- es: ¿Qué parte se hace a otra hora?
+  en: Which part is done at another time?
+explicacion:
+  es: Usa el análisis para encontrar la causa del olvido, no solo para hacer una lista.
+  en: It uses the analysis to find the cause of the oversight, not just to make a list.

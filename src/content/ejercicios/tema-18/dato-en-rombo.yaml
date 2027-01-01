@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- puntos-de-decision
+enunciado:
+  es: Al elegir entre "Recoger en tienda" y "Enviar a casa", la gente va y vuelve tres veces a la página
+    de ayuda. ¿Qué le falta a la pantalla?
+  en: When choosing between "Collect in shop" and "Home delivery", people go back and forth to the help
+    page three times. What is missing from the screen?
+opciones:
+- texto:
+    es: Un dibujo de una furgoneta
+    en: A drawing of a van
+  porque:
+    es: No dice cuánto cuesta.
+    en: It does not say how much it costs.
+- texto:
+    es: El precio y el plazo de cada una
+    en: The price and time for each
+  correcta: true
+  porque:
+    es: Es lo que necesitan para decidir.
+    en: That is what they need to decide.
+- texto:
+    es: Un enlace a la ayuda más grande y con un icono
+    en: A larger help link with an icon
+  porque:
+    es: Seguirían yendo y viniendo.
+    en: They would still go back and forth.
+- texto:
+    es: Una tercera opción
+    en: A third option
+  porque:
+    es: Más que decidir.
+    en: More to decide.
+pistas:
+- es: ¿Qué van a mirar a la ayuda?
+  en: What do they go to the help page for?
+explicacion:
+  es: El dato va [[puntos-de-decision|donde se decide]].
+  en: The information goes [[puntos-de-decision|where the decision is made]].

@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modelo-de-pulsaciones
+enunciado:
+  es: ¿Verdadero o falso? El modelo de pulsaciones sirve para saber cuánto tardará una persona que usa
+    la aplicación por primera vez.
+  en: True or false? The keystroke-level model tells how long someone using the app for the first time
+    will take.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Cuenta las dudas y los errores?
+  en: Does it count hesitation and errors?
+explicacion:
+  es: Es para gente [[modelo-de-pulsaciones|experta que no se equivoca]].
+  en: It is for [[modelo-de-pulsaciones|experts who make no mistakes]].

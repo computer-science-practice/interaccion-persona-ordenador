@@ -1,0 +1,28 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- analisis-de-tareas
+- descomponer
+- flujo
+enunciado:
+  es: Ordena el trabajo para rediseñar cómo se prestan los portátiles en un instituto.
+  en: Put the work of redesigning how laptops are lent at a school in order.
+pasos:
+- es: Mirar cómo se prestan ahora
+  en: Watch how they are lent now
+- es: Descomponerlo en subtareas
+  en: Break it down into subtasks
+- es: Quitar lo que sobra
+  en: Remove what is unnecessary
+- es: Dibujar el camino feliz
+  en: Draw the happy path
+- es: Añadir los desvíos
+  en: Add the detours
+- es: Dibujar las pantallas
+  en: Draw the screens
+pistas:
+- es: Las pantallas, lo último.
+  en: The screens come last.
+explicacion:
+  es: Un [[flujo|flujo]] limpio ahorra rehacer pantallas.
+  en: A clean [[flujo|flow]] saves redoing screens.

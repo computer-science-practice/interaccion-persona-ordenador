@@ -1,0 +1,68 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- calcular-un-flujo
+- frecuente-o-critica
+- modelo-de-pulsaciones
+enunciado:
+  es: 'Te piden elegir entre dos pantallas para que Nieves dé una cita. A: todo con el ratón, unos 24
+    segundos según el modelo. B: con teclado y atajos, unos 15. El primer día, las personas nuevas tardan
+    40 con A y 90 con B. Recomienda una y explica qué más tendrías en cuenta.'
+  en: 'You are asked to choose between two screens for Nieves to give appointments. A: all with the mouse,
+    about 24 seconds according to the model. B: with keyboard and shortcuts, about 15. On the first day,
+    new people take 40 with A and 90 with B. Recommend one and explain what else you would take into account.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 110
+  max: 260
+criterios:
+- es: Hace alguna cuenta con los datos
+  en: Does some sums with the data
+- es: Distingue a la experta de la nueva
+  en: Distinguishes expert from newcomer
+- es: Dice qué no mide el modelo
+  en: Says what the model does not measure
+- es: Recomienda con claridad
+  en: Recommends clearly
+- es: Propone cómo comprobarlo
+  en: Suggests how to check it
+ejemplo:
+  es: 'Recomiendo B, con una condición.
+
+    Las cuentas: son 9 segundos por cita. Con 200 citas, 30 minutos al día. El primer día, B cuesta 50
+    segundos más por cita, así que hará falta ayuda o un día tranquilo; pero ese coste se paga una vez,
+    y el ahorro, cada día. Si en dos semanas se aprende, en un mes está recuperado.
+
+    La condición es que B también se pueda usar con el ratón. Así, quien sustituye a Nieves en agosto
+    no tiene que aprender atajos para una semana: va más despacio, pero va. Y cada botón enseña su tecla
+    al lado, para aprenderla sin querer.
+
+    Lo que el modelo no dice: cuántos errores se cometen. Ir deprisa y dar mal una cita cuesta mucho más
+    que 9 segundos. Tampoco cuenta que Nieves habla por teléfono mientras escribe: con una mano, algunos
+    atajos no se pueden hacer.
+
+    Antes de decidir, probaría B una mañana con ella y con una persona nueva, contando segundos y errores,
+    y con un teléfono en la oreja. Si se equivoca más que ahora, primero se arregla eso.'
+  en: 'I recommend B, on one condition.
+
+    The sums: it is 9 seconds per appointment. With 200 appointments, 30 minutes a day. On the first day,
+    B takes 50 seconds more per appointment, so help or a quiet day will be needed; but that cost is paid
+    once, and the saving comes every day. If it takes two weeks to learn, it is recovered in a month.
+
+    The condition is that B can also be used with the mouse. That way, whoever replaces Nieves in August
+    does not have to learn shortcuts for a week: they go slower, but they manage. And each button shows
+    its key next to it, so that it is learnt without trying.
+
+    What the model does not say: how many errors are made. Going fast and getting an appointment wrong
+    costs far more than 9 seconds. Nor does it count that Nieves talks on the phone while typing: with
+    one hand, some shortcuts cannot be done.
+
+    Before deciding, I would test B for a morning with her and with a new person, counting seconds and
+    errors, with a phone at their ear. If there are more mistakes than now, that gets fixed first.'
+pistas:
+- es: Multiplica la diferencia por las citas de un día.
+  en: Multiply the difference by a day's appointments.
+explicacion:
+  es: La cuenta da una razón, y la condición se acuerda de quien viene en agosto.
+  en: The sum gives a reason, and the condition remembers whoever comes in August.

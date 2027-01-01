@@ -1,0 +1,23 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- modelo-de-pulsaciones
+enunciado:
+  es: Con 0,2 s por tecla, ¿cuántos segundos cuesta escribir un código postal de 5 cifras? Escribe solo
+    el número.
+  en: At 0.2 s per key, how many seconds does typing a 5-digit postcode take? Write only the number.
+respuestas:
+  es:
+  - '1'
+  - 1 s
+  - 1 segundo
+  en:
+  - '1'
+  - 1 s
+  - 1 second
+pistas:
+- es: 5 × 0,2.
+  en: 5 × 0.2.
+explicacion:
+  es: 5K = 1 segundo. Un [[modelo-de-pulsaciones|desplegable]] con miles de códigos sería mucho peor.
+  en: 5K = 1 second. A [[modelo-de-pulsaciones|drop-down]] with thousands of codes would be far worse.

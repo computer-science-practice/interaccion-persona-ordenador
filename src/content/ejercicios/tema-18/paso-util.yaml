@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- quitar-pasos
+- deshacer-o-confirmar
+enunciado:
+  es: ¿Qué paso de estos no quitarías, aunque alargue la tarea?
+  en: Which of these steps would you not remove, even though it lengthens the task?
+opciones:
+- texto:
+    es: Revisar la cantidad antes de enviar 3000 €
+    en: Checking the amount before sending €3,000
+  correcta: true
+  porque:
+    es: Da seguridad en algo grave.
+    en: It gives security in something serious.
+- texto:
+    es: Escribir el correo dos veces
+    en: Typing the email twice
+  porque:
+    es: Se puede enseñar para revisarlo.
+    en: It can be shown for checking.
+- texto:
+    es: Elegir el país cuando la tienda solo vende en uno
+    en: Choosing the country when the shop sells in only one
+  porque:
+    es: El sistema lo sabe.
+    en: The system knows it.
+- texto:
+    es: Ver un vídeo de bienvenida que no se puede saltar cada vez que se entra
+    en: Watching an unskippable welcome video each time
+  porque:
+    es: No ayuda a nada.
+    en: It is no help.
+pistas:
+- es: ¿Cuál protege de algo?
+  en: Which one protects from something?
+explicacion:
+  es: Menos pasos no es siempre [[quitar-pasos|mejor]].
+  en: Fewer steps is not always [[quitar-pasos|better]].

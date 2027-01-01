@@ -1,0 +1,27 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- calcular-un-flujo
+- modelo-de-pulsaciones
+enunciado:
+  es: Nieves escribe con las dos manos en el teclado. Guardar con el ratón le cuesta H + P + 2B + H (ida
+    y vuelta). Con una tecla, K. Lo hace 6 veces por cita, 50 citas por la mañana. ¿Cuántos minutos ahorra
+    la tecla? Escribe el número con una cifra decimal.
+  en: Nieves types with both hands on the keyboard. Saving with the mouse takes her H + P + 2B + H (there
+    and back). With a key, K. She does it 6 times per appointment, 50 appointments in the morning. How
+    many minutes does the key save? Write the number with one decimal.
+respuestas:
+  es:
+  - 9,5
+  - '9.5'
+  - 9,5 minutos
+  en:
+  - '9.5'
+  - 9,5
+  - 9.5 minutes
+pistas:
+- es: 'Ratón: 2,1 s. Tecla: 0,2 s. Son 300 veces.'
+  en: 'Mouse: 2.1 s. Key: 0.2 s. That is 300 times.'
+explicacion:
+  es: 1,9 × 300 = 570 segundos = 9,5 minutos cada mañana.
+  en: 1.9 × 300 = 570 seconds = 9.5 minutes every morning, thanks to a [[calcular-un-flujo|shortcut]].

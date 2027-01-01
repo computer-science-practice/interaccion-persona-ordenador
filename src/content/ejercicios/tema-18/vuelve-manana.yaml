@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- camino-feliz
+- interrupciones-en-la-tarea
+enunciado:
+  es: Alguien rellena media solicitud de beca y se da cuenta de que le falta un papel. Vuelve dos días
+    después. ¿Qué tiene que haber previsto el flujo?
+  en: Someone fills in half a grant application and realises a document is missing. They return two days
+    later. What must the flow have foreseen?
+opciones:
+- texto:
+    es: Que no se pueda empezar sin tener todos los papeles ya en la mano
+    en: Not being able to start without having all the documents to hand
+  porque:
+    es: Mejor decir antes cuáles hacen falta, sin impedir empezar.
+    en: Better to say beforehand which are needed, without preventing a start.
+- texto:
+    es: Que empiece otra vez, por seguridad
+    en: Starting again, for security
+  porque:
+    es: Muchos no volverían.
+    en: Many would not come back.
+- texto:
+    es: Que se envíe incompleta
+    en: Sending it incomplete
+  porque:
+    es: Se la denegarían.
+    en: It would be refused.
+- texto:
+    es: Que siga donde lo dejó, sabiendo qué le falta
+    en: Carrying on where they left off, knowing what is missing
+  correcta: true
+  porque:
+    es: Es un desvío muy común.
+    en: It is a very common detour.
+pistas:
+- es: ¿Y si se va y vuelve mañana?
+  en: What if they leave and come back tomorrow?
+explicacion:
+  es: Un flujo largo tiene [[interrupciones-en-la-tarea|pausas]].
+  en: A long flow has [[interrupciones-en-la-tarea|breaks]].

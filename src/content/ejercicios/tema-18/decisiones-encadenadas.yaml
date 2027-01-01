@@ -1,0 +1,23 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- puntos-de-decision
+- camino-feliz
+enunciado:
+  es: En un flujo hay dos decisiones seguidas. El 90% sigue en la primera y el 80% de esas, en la segunda.
+    De 100 personas, ¿cuántas llegan al final? Escribe solo el número.
+  en: In a flow there are two decisions in a row. 90% go on at the first and 80% of those at the second.
+    Out of 100 people, how many reach the end? Write only the number.
+respuestas:
+  es:
+  - '72'
+  - 72 personas
+  en:
+  - '72'
+  - 72 people
+pistas:
+- es: El 80% de 90.
+  en: 80% of 90.
+explicacion:
+  es: 72. Si se quita la segunda [[puntos-de-decision|decisión]], llegan 90.
+  en: 72. If the second [[puntos-de-decision|decision]] is removed, 90 get there.

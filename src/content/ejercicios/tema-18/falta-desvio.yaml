@@ -1,0 +1,78 @@
+tipo: test
+dificultad: media
+conceptos:
+- camino-feliz
+- callejones
+enunciado:
+  es: Este flujo es para recoger un paquete con un código. ¿Qué desvío importante falta?
+  en: This flow is for picking up a parcel with a code. Which important detour is missing?
+figura:
+  diagrama:
+    tipo: actividades
+    nodos:
+      ini:
+        tipo: inicio
+        en:
+        - 0
+        - 0
+      cod:
+        texto: Poner el código|Enter the code
+        en:
+        - 0
+        - 1
+      abre:
+        texto: Se abre la puerta|The door opens
+        en:
+        - 0
+        - 2
+      coge:
+        texto: Coger el paquete|Take the parcel
+        en:
+        - 0
+        - 3
+      fin:
+        tipo: fin
+        en:
+        - 0
+        - 4
+    flujos:
+    - - ini
+      - cod
+    - - cod
+      - abre
+    - - abre
+      - coge
+    - - coge
+      - fin
+opciones:
+- texto:
+    es: Qué pasa si el código no funciona
+    en: What happens if the code does not work
+  correcta: true
+  porque:
+    es: Es el fallo más probable.
+    en: It is the most likely failure.
+- texto:
+    es: De qué color es la puerta
+    en: What colour the door is
+  porque:
+    es: No cambia el camino.
+    en: It does not change the path.
+- texto:
+    es: Quién ha enviado el paquete
+    en: Who sent the parcel
+  porque:
+    es: Tampoco.
+    en: Nor does that.
+- texto:
+    es: Cómo se vuelve a casa después con el paquete en la mano
+    en: How to get home afterwards with the parcel
+  porque:
+    es: Ya se ha conseguido el objetivo.
+    en: The goal has been achieved.
+pistas:
+- es: 'En cada paso: ¿y si no?'
+  en: 'At each step: what if not?'
+explicacion:
+  es: 'Solo está el [[camino-feliz|camino feliz]]: es la mitad del trabajo.'
+  en: 'Only the [[camino-feliz|happy path]] is there: half the job.'

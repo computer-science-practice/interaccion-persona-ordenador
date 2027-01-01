@@ -1,0 +1,70 @@
+tipo: encontrar-fallos
+dificultad: media
+conceptos:
+- callejones
+- frecuente-o-critica
+- puntos-de-decision
+enunciado:
+  es: Pantalla de una lavandería que se usa muchas veces al día para cobrar. Señala los dos elementos
+    con un fallo.
+  en: A launderette screen used many times a day for charging. Mark the two elements with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: ordenador
+  nombre: Cobrar|Charge
+  fallos: true
+  partes:
+  - tipo: boton
+    id: cob
+    texto: Cobrar 6 €|Charge €6
+  - tipo: boton
+    id: fie
+    texto: Restaurar los ajustes de fábrica|Restore factory settings
+  - tipo: texto
+    id: tot
+    texto: 2 lavados a 3 €|2 washes at €3
+  - tipo: mensaje
+    id: imp
+    texto: No se puede imprimir el recibo.|The receipt cannot be printed.
+    estilo: aviso
+  - tipo: enlace
+    id: otr
+    texto: Añadir otro lavado|Add another wash
+problemas:
+- id: raro
+  texto:
+    es: Algo raro y grave está junto a lo que se usa a diario
+    en: Something rare and serious is next to what is used every day
+- id: callejon
+  texto:
+    es: Da una mala noticia sin decir qué hacer
+    en: It gives bad news without saying what to do
+elementos:
+- id: fie
+  problema: raro
+  porque:
+    es: Iría en Ajustes y con una confirmación.
+    en: It would go in Settings, with a confirmation.
+- id: imp
+  problema: callejon
+  porque:
+    es: '"Pon papel o envíalo por correo".'
+    en: '"Add paper or send it by email".'
+- id: cob
+  porque:
+    es: Lo frecuente, a la vista.
+    en: What is frequent, in view.
+- id: tot
+  porque:
+    es: Explica los 6 €.
+    en: It explains the €6.
+- id: otr
+  porque:
+    es: También es frecuente.
+    en: Also frequent.
+pistas:
+- es: ¿Qué pasaría si se pulsa por error?, ¿dónde te quedas parado?
+  en: What if it is pressed by mistake? Where are you stuck?
+explicacion:
+  es: Cada tarea, en el sitio que le toca por [[frecuente-o-critica|frecuencia y gravedad]].
+  en: Each task in the place that [[frecuente-o-critica|frequency and seriousness]] give it.

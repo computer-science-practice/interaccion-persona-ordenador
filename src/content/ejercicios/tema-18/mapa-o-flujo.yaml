@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- flujo
+- arquitectura-de-la-informacion
+enunciado:
+  es: ¿Qué pregunta contesta un flujo y no un mapa de navegación?
+  en: Which question does a flow answer and a navigation map does not?
+opciones:
+- texto:
+    es: ¿Cómo se llama cada apartado del menú principal de la web?
+    en: What is each section of the website's main menu called?
+  porque:
+    es: El mapa.
+    en: The map.
+- texto:
+    es: ¿Desde qué pantalla se llega a Horarios?
+    en: From which screen do you reach Opening hours?
+  porque:
+    es: También el mapa.
+    en: The map too.
+- texto:
+    es: ¿Cuántas pantallas hay?
+    en: How many screens are there?
+  porque:
+    es: Eso lo dice el mapa.
+    en: The map tells that.
+- texto:
+    es: ¿Qué hace Amparo si se equivoca de día?
+    en: What does Amparo do if she gets the day wrong?
+  correcta: true
+  porque:
+    es: Una persona, un objetivo y un desvío.
+    en: A person, a goal and a detour.
+pistas:
+- es: El mapa es del sitio; el flujo, de alguien que va a algún lado.
+  en: The map is of the place; the flow is of someone going somewhere.
+explicacion:
+  es: Como un plano de la ciudad y [[flujo|una ruta]].
+  en: Like a city map and [[flujo|a route]].

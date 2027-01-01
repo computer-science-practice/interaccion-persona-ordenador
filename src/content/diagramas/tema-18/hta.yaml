@@ -1,0 +1,60 @@
+tipo: arquitectura
+piezas:
+  cero:
+    tipo: modulo
+    nombre: 0. Cambiar una cita|0. Change an appointment
+    en:
+    - 1.5
+    - 0.0
+  uno:
+    tipo: modulo
+    nombre: 1. Saber quién es|1. Know who it is
+    en:
+    - 0.0
+    - 1.0
+  dos:
+    tipo: modulo
+    nombre: 2. Encontrar su cita|2. Find the appointment
+    en:
+    - 1.0
+    - 1.0
+  tres:
+    tipo: modulo
+    nombre: 3. Elegir otra hora|3. Choose another time
+    en:
+    - 2.0
+    - 1.0
+  cuatro:
+    tipo: modulo
+    nombre: 4. Confirmar|4. Confirm
+    en:
+    - 3.0
+    - 1.0
+  tresa:
+    tipo: modulo
+    nombre: 3.1 Ver huecos|3.1 See free slots
+    en:
+    - 1.5
+    - 2.0
+  tresb:
+    tipo: modulo
+    nombre: 3.2 Acordar uno|3.2 Agree on one
+    en:
+    - 2.5
+    - 2.0
+llamadas:
+- de: cero
+  a: uno
+- de: cero
+  a: dos
+- de: cero
+  a: tres
+- de: cero
+  a: cuatro
+- de: tres
+  a: tresa
+- de: tres
+  a: tresb
+descripcion: La tarea 0 se divide en cuatro, y la 3, en dos|Task 0 is divided into four, and task 3 into
+  two
+leyenda: false

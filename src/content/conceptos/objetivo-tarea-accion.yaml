@@ -1,0 +1,6 @@
+nombre: { es: "Objetivo, tarea y acción", en: "Goal, task and action" }
+tipo: definicion
+definicion:
+  es: "Lo que se quiere conseguir, lo que se hace para ello y cada gesto."
+  en: "What you want to achieve, what you do for it and each gesture."
+relacionados: [analisis-de-tareas]

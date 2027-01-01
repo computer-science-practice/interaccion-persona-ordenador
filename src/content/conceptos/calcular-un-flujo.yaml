@@ -1,0 +1,6 @@
+nombre: { es: "Calcular un flujo", en: "Calculating a flow" }
+tipo: metodo
+definicion:
+  es: "Escribir los operadores de cada diseño, sumar y comparar."
+  en: "Writing down each design's operators, adding and comparing."
+relacionados: [modelo-de-pulsaciones]

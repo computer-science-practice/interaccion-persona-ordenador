@@ -1,0 +1,6 @@
+nombre: { es: "Callejón", en: "Dead end" }
+tipo: definicion
+definicion:
+  es: "Un paso del que no se puede seguir ni se sabe qué hacer."
+  en: "A step from which you cannot go on or know what to do."
+relacionados: [sin-resultados, mensajes-de-error]

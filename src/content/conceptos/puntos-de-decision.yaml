@@ -1,0 +1,6 @@
+nombre: { es: "Puntos de decisión", en: "Decision points" }
+tipo: regla
+definicion:
+  es: "En cada uno se enseña el dato que hace falta; si el sistema ya lo sabe, se quita."
+  en: "At each, the information needed is shown; if the system already knows it, it is removed."
+relacionados: [flujo, carga-cognitiva]

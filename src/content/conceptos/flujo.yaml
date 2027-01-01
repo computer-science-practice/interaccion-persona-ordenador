@@ -1,0 +1,7 @@
+nombre: { es: "Flujo", en: "User flow" }
+tipo: definicion
+definicion:
+  es: "Dibujo de los pasos, decisiones y finales de una persona con un objetivo."
+  en: "A drawing of the steps, decisions and endings of a person with a goal."
+alias: { es: ["flujo de usuario"], en: ["user flow"] }
+relacionados: [camino-feliz, arquitectura-de-la-informacion]

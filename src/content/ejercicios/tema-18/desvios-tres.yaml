@@ -1,0 +1,33 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- camino-feliz
+enunciado:
+  es: 'Camino feliz de pagar en una máquina de aparcamiento: meter el tique, pagar, recoger el tique.
+    Escribe tres desvíos.'
+  en: 'Happy path for paying at a car park machine: insert the ticket, pay, collect the ticket. Write
+    three detours.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 15
+  max: 60
+criterios:
+- es: Son tres desvíos distintos
+  en: They are three different detours
+- es: Cada uno parte de un paso concreto
+  en: Each starts from a specific step
+- es: Son probables
+  en: They are likely
+ejemplo:
+  es: 'Meter el tique: lo ha perdido. Pagar: la máquina no lee la tarjeta y no lleva monedas. Recoger
+    el tique: paga, se entretiene veinte minutos y la barrera ya no se abre.'
+  en: 'Inserting the ticket: they have lost it. Paying: the machine does not read the card and they have
+    no coins. Collecting the ticket: they pay, get held up for twenty minutes and the barrier no longer
+    opens.'
+pistas:
+- es: 'En cada paso: ¿y si no?'
+  en: 'At each step: what if not?'
+explicacion:
+  es: El tercero ocurre después del "final" del camino feliz.
+  en: The third happens after the "end" of the happy path.

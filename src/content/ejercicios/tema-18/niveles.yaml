@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- objetivo-tarea-accion
+enunciado:
+  es: ¿Qué nivel es cada uno?
+  en: Which level is each one?
+grupos:
+- id: ob
+  nombre:
+    es: Objetivo
+    en: Goal
+- id: ta
+  nombre:
+    es: Tarea
+    en: Task
+- id: ac
+  nombre:
+    es: Acción
+    en: Action
+elementos:
+- texto:
+    es: Escribir "abuela" en el buscador
+    en: Typing "grandma" in the search field
+  grupo: ac
+  porque:
+    es: Otro gesto.
+    en: Another gesture.
+- texto:
+    es: Llegar a casa sin mojarme
+    en: Getting home without getting wet
+  grupo: ob
+  porque:
+    es: No dice cómo.
+    en: It does not say how.
+- texto:
+    es: Enviar las fotos
+    en: Sending the photos
+  grupo: ta
+  porque:
+    es: Lo que se hace para eso.
+    en: What you do for that.
+- texto:
+    es: Que mi abuela vea las fotos de la boda
+    en: Having my grandmother see the wedding photos
+  grupo: ob
+  porque:
+    es: Lo que se quiere conseguir.
+    en: What you want to achieve.
+- texto:
+    es: Mantener pulsada la primera foto
+    en: Holding down the first photo
+  grupo: ac
+  porque:
+    es: Un gesto.
+    en: A gesture.
+pistas:
+- es: ¿Para qué, qué se hace o qué se toca?
+  en: What for, what is done or what is touched?
+explicacion:
+  es: El [[objetivo-tarea-accion|objetivo]] es el único que aguanta un rediseño.
+  en: The [[objetivo-tarea-accion|goal]] is the only one that survives a redesign.

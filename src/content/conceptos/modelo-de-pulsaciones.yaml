@@ -1,0 +1,7 @@
+nombre: { es: "Modelo de pulsaciones", en: "Keystroke-level model" }
+tipo: metodo
+definicion:
+  es: "Suma tiempos medios (K, P, B, H y M) para estimar lo que tarda una persona experta que no se equivoca."
+  en: "Adds average times (K, P, B, H and M) to estimate how long an expert who makes no mistakes takes."
+alias: { es: ["KLM"], en: ["KLM"] }
+relacionados: [ley-de-fitts, ley-de-hick]

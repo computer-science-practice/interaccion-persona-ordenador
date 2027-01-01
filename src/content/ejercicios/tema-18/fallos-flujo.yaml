@@ -1,0 +1,85 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- callejones
+- puntos-de-decision
+- quitar-pasos
+enunciado:
+  es: Última pantalla al reservar un tren. La web ya sabe que solo viaja una persona. Señala los tres
+    elementos con un fallo.
+  en: Last screen when booking a train. The website already knows only one person is travelling. Mark
+    the three elements with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Tu tren|Your train
+  atras: true
+  fallos: true
+  partes:
+  - tipo: texto
+    id: via
+    texto: Valdeloma, 9:10 a 11:40|Valdeloma, 9:10 to 11:40
+  - tipo: campo
+    id: num
+    etiqueta: ¿Cuántas personas viajan?|How many people are travelling?
+  - tipo: opcion
+    id: fle
+    texto: Billete flexible|Flexible ticket
+  - tipo: opcion
+    id: nor
+    texto: Billete normal, 22 €, sin cambios|Standard ticket, €22, no changes
+  - tipo: mensaje
+    id: err
+    texto: No quedan asientos de ventanilla.|No window seats left.
+    estilo: aviso
+  - tipo: boton
+    id: ok
+    texto: Pagar|Pay
+    ancho: 268.0
+problemas:
+- id: sabido
+  texto:
+    es: Pregunta algo que el sistema ya sabe
+    en: It asks something the system already knows
+- id: dato
+  texto:
+    es: Falta el dato que hace falta para decidir
+    en: The information needed to decide is missing
+- id: callejon
+  texto:
+    es: Da una mala noticia sin decir qué hacer
+    en: It gives bad news without saying what to do
+elementos:
+- id: num
+  problema: sabido
+  porque:
+    es: Ya se sabe que es una.
+    en: It already knows it is one.
+- id: fle
+  problema: dato
+  porque:
+    es: Ni el precio ni qué permite.
+    en: Neither the price nor what it allows.
+- id: err
+  problema: callejon
+  porque:
+    es: '"Te damos pasillo. ¿Quieres ver el de las 10:10?"'
+    en: '"You have an aisle seat. Would you like to see the 10:10?"'
+- id: via
+  porque:
+    es: Qué tren es.
+    en: Which train it is.
+- id: nor
+  porque:
+    es: Precio y condiciones.
+    en: Price and conditions.
+- id: ok
+  porque:
+    es: Verbo claro. Mejor aún con la cantidad.
+    en: A clear verb. Even better with the amount.
+pistas:
+- es: Uno sobra, a otro le falta algo y otro te deja parado.
+  en: One is unnecessary, one lacks something and one leaves you stuck.
+explicacion:
+  es: Tres fallos de [[flujo|flujo]] en una sola pantalla.
+  en: Three [[flujo|flow]] faults on a single screen.

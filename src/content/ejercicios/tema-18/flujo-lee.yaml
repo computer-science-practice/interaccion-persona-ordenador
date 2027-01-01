@@ -1,0 +1,82 @@
+tipo: test
+dificultad: baja
+conceptos:
+- flujo
+- camino-feliz
+enunciado:
+  es: En este flujo, ¿qué pasa si el código no vale?
+  en: In this flow, what happens if the code is not valid?
+figura:
+  diagrama:
+    tipo: actividades
+    nodos:
+      ini:
+        tipo: inicio
+        en:
+        - 0
+        - 0
+      esc:
+        texto: Escribir el código|Type the code
+        en:
+        - 0
+        - 1
+      val:
+        tipo: decision
+        en:
+        - 0
+        - 2
+      des:
+        texto: Ver el descuento|See the discount
+        en:
+        - 0
+        - 3
+      fin:
+        tipo: fin
+        en:
+        - 0
+        - 4
+    flujos:
+    - - ini
+      - esc
+    - - esc
+      - val
+    - de: val
+      a: des
+      guarda: vale|valid
+    - de: val
+      a: esc
+      guarda: no vale|not valid
+    - - des
+      - fin
+opciones:
+- texto:
+    es: Se acaba
+    en: It ends
+  porque:
+    es: No llega al final.
+    en: It does not reach the end.
+- texto:
+    es: 'Nada: el flujo no lo dice'
+    en: 'Nothing: the flow does not say'
+  porque:
+    es: 'Sí: hay una flecha.'
+    en: 'It does: there is an arrow.'
+- texto:
+    es: Se vuelve a escribir
+    en: It is typed again
+  correcta: true
+  porque:
+    es: La flecha sube.
+    en: The arrow goes up.
+- texto:
+    es: Se ve el descuento
+    en: The discount is shown
+  porque:
+    es: Solo si vale.
+    en: Only if it is valid.
+pistas:
+- es: Sigue la flecha "no vale".
+  en: Follow the "not valid" arrow.
+explicacion:
+  es: Un buen [[flujo|flujo]] cuenta también lo que sale mal.
+  en: A good [[flujo|flow]] also tells what goes wrong.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- flujo
+enunciado:
+  es: En el dibujo de un flujo, ¿qué es un rombo?
+  en: In the drawing of a flow, what is a diamond?
+opciones:
+- texto:
+    es: El final
+    en: The ending
+  porque:
+    es: Se marca de otra forma.
+    en: That is marked differently.
+- texto:
+    es: Un error
+    en: An error
+  porque:
+    es: Puede llevar a uno, pero no lo es.
+    en: It may lead to one, but is not one.
+- texto:
+    es: Una pantalla que se puede saltar si se tiene prisa
+    en: A screen you can skip if in a hurry
+  porque:
+    es: No.
+    en: No.
+- texto:
+    es: Una decisión
+    en: A decision
+  correcta: true
+  porque:
+    es: De él salen varios caminos.
+    en: Several paths leave it.
+pistas:
+- es: ¿Cuántas flechas salen de él?
+  en: How many arrows leave it?
+explicacion:
+  es: En el [[flujo|flujo]], cajas para hacer y rombos para decidir.
+  en: In a [[flujo|flow]], boxes are for doing and diamonds for deciding.

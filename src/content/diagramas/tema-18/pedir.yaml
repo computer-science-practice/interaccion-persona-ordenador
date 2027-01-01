@@ -1,0 +1,59 @@
+tipo: actividades
+nodos:
+  ini:
+    tipo: inicio
+    en:
+    - 0
+    - 0
+  dia:
+    texto: Elegir día|Choose a day
+    en:
+    - 0
+    - 1
+  hay:
+    tipo: decision
+    en:
+    - 0
+    - 2
+  hora:
+    texto: Elegir hora|Choose a time
+    en:
+    - 0
+    - 3
+  avisa:
+    texto: Avisar si queda libre|Notify if one comes free
+    en:
+    - 1
+    - 2
+  conf:
+    texto: Confirmar|Confirm
+    en:
+    - 0
+    - 4
+  fin:
+    tipo: fin
+    en:
+    - 0
+    - 5
+  fin2:
+    tipo: fin
+    en:
+    - 1
+    - 3
+flujos:
+- - ini
+  - dia
+- - dia
+  - hay
+- de: hay
+  a: hora
+  guarda: hay hueco|free slot
+- de: hay
+  a: avisa
+  guarda: no hay|none
+- - hora
+  - conf
+- - conf
+  - fin
+- - avisa
+  - fin2

@@ -1,0 +1,164 @@
+---
+title: 'Tema 18. Tareas y flujos'
+description: 'Descomponer lo que hace la gente en pasos, ver dónde se decide y dónde se tuerce, y quitar lo que sobra antes de dibujar una pantalla.'
+sidebar:
+  label: '18. Tareas y flujos'
+  order: 18
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+"Anular una cita" parece un botón. Cuando Nieves lo hace, mira quién llama, busca a la persona, comprueba cuál de sus dos citas es, la borra, ofrece otra y avisa a la siguiente de la lista de espera. Son seis cosas. Si la aplicación solo tiene el botón, cinco se quedan en su cabeza.
+
+## La tarea
+
+<Explica concepto="objetivo-tarea-accion">
+
+
+Tres niveles que se confunden mucho:
+
+| Nivel | Qué es | Ejemplo |
+|---|---|---|
+| **Objetivo** | Lo que se quiere conseguir | Que vean hoy a Leo |
+| **Tarea** | Lo que se hace para conseguirlo | Pedir una cita |
+| **Acción** | Cada gesto | Tocar "9:30" |
+
+El objetivo **casi no cambia** con los años; las tareas, sí; las acciones, con cada rediseño. Hace treinta años Rubén quería lo mismo y llamaba por teléfono. Por eso se diseña desde el objetivo.
+
+
+</Explica>
+
+<Explica concepto="analisis-de-tareas">
+
+
+El **análisis de tareas** estudia cómo se hace algo **ahora**, paso a paso: qué se necesita antes, qué se decide, qué se recuerda, dónde se espera y qué sale mal. Se hace mirando y preguntando, no leyendo el manual: el manual cuenta cómo debería hacerse.
+
+
+</Explica>
+
+<Explica concepto="descomponer">
+
+
+Una manera de escribirlo es el **análisis jerárquico de tareas**: la tarea se parte en subtareas, y cada una, en otras, hasta donde haga falta.
+
+<Diagrama nombre="tema-18/hta" />
+
+Se añade un **plan**, que dice el orden: "Haz 1, 2, 3 y 4. Repite 3.1 y 3.2 hasta que a la persona le venga bien". Se para de partir cuando más detalle ya no ayuda a diseñar.
+
+
+</Explica>
+
+<Explica concepto="frecuente-o-critica">
+
+
+No todas las tareas pesan igual. Dos preguntas: **¿cada cuánto** se hace? y **¿qué pasa si sale mal?**
+
+| | Se hace a menudo | Casi nunca |
+|---|---|---|
+| **Grave si falla** | Lo primero: fácil y protegida | Con guía y con calma |
+| **Leve si falla** | Rápida, con pocos toques | Puede estar escondida |
+
+Diseñar para lo raro estropea lo de cada día: un menú lleno de cosas que nadie usa.
+
+
+</Explica>
+
+## El flujo
+
+<Explica concepto="flujo">
+
+
+Un **flujo** ("user flow") dibuja el camino por el sistema: pasos, **decisiones** y finales. Las acciones van en cajas y las decisiones, en rombos.
+
+<Diagrama nombre="tema-18/pedir" />
+
+No se confunde con el mapa de navegación del [[arquitectura-de-la-informacion|tema 12]]: el mapa dice qué pantallas hay; el flujo, qué hace **una persona con un objetivo**.
+
+
+</Explica>
+
+<Explica concepto="camino-feliz">
+
+
+El **camino feliz** es el que va bien de principio a fin. Se dibuja primero, y después se pregunta en **cada paso**: ¿y si no hay?, ¿y si se equivoca?, ¿y si se arrepiente?, ¿y si se va y vuelve mañana? Los desvíos son la mitad del diseño. Un flujo con un solo final está a medias.
+
+
+</Explica>
+
+<Explica concepto="callejones">
+
+
+Un **callejón** es un paso del que no se puede seguir: "No hay huecos", y nada más. Cada final tiene que ser uno de estos dos: **lo ha conseguido**, o **sabe qué hacer ahora**.
+
+
+</Explica>
+
+<Explica concepto="puntos-de-decision">
+
+
+En cada rombo la persona necesita **saber algo** para elegir. Hay que enseñárselo **ahí**: el precio al elegir, no al pagar. Si el sistema ya sabe la respuesta, el rombo **sobra**: si Rubén solo tiene un hijo, no se pregunta para quién es la cita.
+
+
+</Explica>
+
+## Mejorar
+
+<Explica concepto="quitar-pasos">
+
+
+Para acortar una tarea, en este orden:
+
+1. **Quitar**: ¿para qué sirve este paso?
+2. **Que lo haga el sistema**: rellenar, calcular, recordar.
+3. **Juntar** dos pasos en uno.
+4. **Cambiar el orden**: lo que puede descartar, primero. Preguntar si hay huecos antes de pedir diez datos.
+
+No siempre menos es mejor: a veces un paso de más da seguridad.
+
+
+</Explica>
+
+<Explica concepto="modelo-de-pulsaciones">
+
+
+Para comparar dos diseños que usa a diario alguien experto, como Nieves, se puede **calcular** el tiempo sin probarlos. El **modelo de pulsaciones** (KLM, de Card, Moran y Newell) suma tiempos medios:
+
+| Operador | Qué es | Segundos |
+|---|---|---|
+| **K** | Pulsar una tecla (mecanografía media) | 0,2 |
+| **P** | Llevar el ratón a un sitio | 1,1 |
+| **B** | Apretar o soltar el botón del ratón | 0,1 |
+| **H** | Pasar la mano del teclado al ratón o al revés | 0,4 |
+| **M** | Pensar antes de actuar | 1,35 |
+
+Un clic son dos B: apretar y soltar, 0,2 s.
+
+
+</Explica>
+
+<Explica concepto="calcular-un-flujo">
+
+
+**Ejemplo.** Nieves pone "llegó" junto a una cita que ya tiene a la vista.
+
+- **Con el menú**: pensar, ir a la cita, clic, pensar, ir a "Llegó", clic: M + P + 2B + M + P + 2B = 1,35 + 1,1 + 0,2 + 1,35 + 1,1 + 0,2 = **5,3 s**.
+- **Con un botón al lado**: pensar, ir, clic: M + P + 2B = **2,65 s**.
+
+Con 200 citas son casi 9 minutos al día. El modelo no dice nada de quien empieza, ni de errores, ni de si gusta. Para eso se prueba con personas.
+
+
+</Explica>
+
+<Explica concepto="interrupciones-en-la-tarea">
+
+
+A Nieves la interrumpen cada poco. Una tarea aguanta bien las interrupciones si se ve **por dónde iba**, se puede dejar **a medias** y el último paso es el que consigue el objetivo. El cajero que da el dinero antes que la tarjeta hace olvidar la tarjeta.
+
+
+</Explica>
+
+## Para practicar
+
+- Descompón "hacer un café" en subtareas. Pide a alguien que lo haga siguiendo solo tu lista.
+- Dibuja el flujo de devolver una compra por internet. Cuenta los finales.

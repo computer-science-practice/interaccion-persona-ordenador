@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- analisis-de-tareas
+- camino-feliz
+- frecuente-o-critica
+enunciado:
+  es: ¿Qué error se cometió al estudiar cada tarea?
+  en: Which mistake was made in studying each task?
+grupos:
+- id: ma
+  nombre:
+    es: Se creyó al manual
+    en: They believed the manual
+- id: fe
+  nombre:
+    es: Solo se vio el camino feliz
+    en: They saw only the happy path
+- id: ra
+  nombre:
+    es: Se diseñó para lo raro
+    en: They designed for the rare case
+elementos:
+- texto:
+    es: La pantalla principal tiene tres botones para devoluciones internacionales, y hay una al año
+    en: The main screen has three buttons for international returns, and there is one a year
+  grupo: ra
+  porque:
+    es: Estorba a diario.
+    en: It is in the way every day.
+- texto:
+    es: Se dibujaron ocho pasos que nadie hace
+    en: Eight steps nobody does were drawn
+  grupo: ma
+  porque:
+    es: Venían en el papel.
+    en: They were on paper.
+- texto:
+    es: Si se corta la luz a la mitad, nadie sabe si se cobró
+    en: If the power goes halfway, nobody knows whether the charge went through
+  grupo: fe
+  porque:
+    es: Otro desvío.
+    en: Another detour.
+- texto:
+    es: Nadie preguntó qué pasa si el cliente no lleva la tarjeta
+    en: Nobody asked what happens if the customer does not have their card
+  grupo: fe
+  porque:
+    es: Un desvío olvidado.
+    en: A forgotten detour.
+- texto:
+    es: Según el papel, firma el encargado; en realidad, firma cualquiera
+    en: According to the paper, the manager signs; in fact, anyone does
+  grupo: ma
+  porque:
+    es: No se miró.
+    en: Nobody looked.
+pistas:
+- es: ¿Faltó mirar, preguntar "¿y si…?" o contar?
+  en: Was it looking, asking "what if…?" or counting that was missing?
+explicacion:
+  es: Tres descuidos muy comunes del [[analisis-de-tareas|análisis]].
+  en: Three very common oversights in [[analisis-de-tareas|analysis]].

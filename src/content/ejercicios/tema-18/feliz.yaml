@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- camino-feliz
+enunciado:
+  es: ¿Cómo se llama el camino en el que todo va bien de principio a fin?
+  en: What is the path where everything goes well from start to finish called?
+respuestas:
+  es:
+  - camino feliz
+  - el camino feliz
+  en:
+  - happy path
+  - the happy path
+pistas:
+- es: Está contento.
+  en: It is cheerful.
+explicacion:
+  es: El [[camino-feliz|camino feliz]] se dibuja primero, pero no basta.
+  en: The [[camino-feliz|happy path]] is drawn first, but is not enough.

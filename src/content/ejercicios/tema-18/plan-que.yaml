@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- descomponer
+enunciado:
+  es: En un análisis jerárquico de tareas, ¿qué dice el plan?
+  en: In a hierarchical task analysis, what does the plan say?
+opciones:
+- texto:
+    es: Quién programará cada parte
+    en: Who will program each part
+  porque:
+    es: No.
+    en: No.
+- texto:
+    es: El color y la letra de cada una de las pantallas
+    en: The colour and type of each screen
+  porque:
+    es: Aún no hay pantallas.
+    en: There are no screens yet.
+- texto:
+    es: En qué orden se hacen las subtareas
+    en: In what order the subtasks are done
+  correcta: true
+  porque:
+    es: Y cuáles se repiten.
+    en: And which are repeated.
+- texto:
+    es: Cuánto cuesta el proyecto
+    en: How much the project costs
+  porque:
+    es: Eso es un presupuesto.
+    en: That is a budget.
+pistas:
+- es: '"Haz 1 y 2. Repite 3 hasta acabar."'
+  en: '"Do 1 and 2. Repeat 3 until finished."'
+explicacion:
+  es: Sin [[descomponer|plan]], solo hay una lista de piezas.
+  en: Without a [[descomponer|plan]], there is only a list of parts.

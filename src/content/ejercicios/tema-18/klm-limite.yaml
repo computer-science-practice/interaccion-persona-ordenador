@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- modelo-de-pulsaciones
+- calcular-un-flujo
+enunciado:
+  es: El modelo dice que el diseño A tarda 4,1 s y el B, 4,4 s. B enseña el nombre completo antes de borrar.
+    ¿Cuál eliges para borrar pacientes?
+  en: The model says design A takes 4.1 s and B, 4.4 s. B shows the full name before deleting. Which do
+    you choose for deleting patients?
+opciones:
+- texto:
+    es: 'B: 0,3 s no compensan borrar a quien no es'
+    en: 'B: 0.3 s is not worth deleting the wrong person'
+  correcta: true
+  porque:
+    es: El modelo no cuenta los errores.
+    en: The model does not count errors.
+- texto:
+    es: 'Da igual: la diferencia es pequeña'
+    en: 'It does not matter: the difference is small'
+  porque:
+    es: En tiempo sí; en riesgo, no.
+    en: In time yes; in risk, no.
+- texto:
+    es: A, porque es más rápido
+    en: A, because it is faster
+  porque:
+    es: En algo grave y raro, la velocidad pesa poco.
+    en: In something serious and rare, speed weighs little.
+- texto:
+    es: 'Ninguno: hay que calcularlo otra vez con más decimales'
+    en: 'Neither: it has to be calculated again with more decimals'
+  porque:
+    es: No cambiaría la decisión.
+    en: It would not change the decision.
+pistas:
+- es: ¿Qué no sabe el modelo?
+  en: What does the model not know?
+explicacion:
+  es: El [[modelo-de-pulsaciones|modelo]] compara tiempos, no consecuencias.
+  en: The [[modelo-de-pulsaciones|model]] compares times, not consequences.

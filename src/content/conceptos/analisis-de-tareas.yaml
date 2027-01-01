@@ -1,0 +1,6 @@
+nombre: { es: "Análisis de tareas", en: "Task analysis" }
+tipo: metodo
+definicion:
+  es: "Estudiar cómo se hace algo ahora, paso a paso, mirando y preguntando."
+  en: "Studying how something is done now, step by step, by watching and asking."
+relacionados: [observar, descomponer]

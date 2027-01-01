@@ -1,0 +1,58 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- quitar-pasos
+- puntos-de-decision
+enunciado:
+  es: 'Para renovar el carné de una biblioteca hay que: entrar en la web, buscar "Trámites", bajar un
+    impreso, rellenarlo, imprimirlo, firmarlo, llevarlo, esperar a que lo sellen y volver a por el carné.
+    Acórtalo y di qué has hecho con cada paso.'
+  en: 'To renew a library card you have to: go to the website, find "Procedures", download a form, fill
+    it in, print it, sign it, take it in, wait for it to be stamped and come back for the card. Shorten
+    it and say what you did with each step.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 150
+criterios:
+- es: Quita pasos con motivo
+  en: Removes steps with a reason
+- es: Pasa trabajo al sistema
+  en: Moves work to the system
+- es: Piensa en quien no usa la web
+  en: Considers those who do not use the website
+- es: Dice cómo queda
+  en: Says what is left
+ejemplo:
+  es: 'Queda en un paso: un mensaje un mes antes, "Tu carné caduca el 3 de marzo. ¿Lo renovamos?", y un
+    botón "Sí".
+
+    Quito el impreso entero: pide el nombre, el DNI y la dirección, que ya están en la ficha. Sin impreso
+    no hay que imprimir, llevar ni sellar. La firma se ponía para demostrar que eres tú, y eso ya lo hace
+    haber entrado con tu número. Volver a por el carné también sobra: el plástico es el mismo, solo cambia
+    una fecha en el ordenador.
+
+    Dejo una pregunta, "¿Sigues viviendo en la calle Real, 4?", porque eso la biblioteca no puede saberlo.
+
+    Quien no usa la web renueva al sacar un libro: a quien atiende le sale el aviso y pregunta. El mismo
+    paso, en persona.'
+  en: 'It is left with one step: a message a month before, "Your card expires on 3 March. Shall we renew
+    it?", and a "Yes" button.
+
+    I remove the whole form: it asks for the name, ID number and address, which are already on file. Without
+    a form there is nothing to print, take in or stamp. The signature was there to prove it is you, and
+    having signed in with your number already does that. Coming back for the card is unnecessary too:
+    the plastic is the same, only a date changes on the computer.
+
+    I keep one question, "Do you still live at 4 King Street?", because that is something the library
+    cannot know.
+
+    Those who do not use the website renew when borrowing a book: the staff see the notice and ask. The
+    same step, in person.'
+pistas:
+- es: 'Por cada paso: ¿quién sabe ya esto?'
+  en: 'For each step: who already knows this?'
+explicacion:
+  es: De nueve pasos a uno, y sin dejar fuera a quien no usa la web.
+  en: From nine steps to one, without leaving out those who do not use the website.

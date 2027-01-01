@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- interrupciones-en-la-tarea
+enunciado:
+  es: ¿Por qué muchos cajeros devuelven la tarjeta antes de dar el dinero?
+  en: Why do many cash machines return the card before giving the money?
+opciones:
+- texto:
+    es: Para tener más tiempo de contar los billetes que va a dar
+    en: To have more time to count the notes it will give
+  porque:
+    es: Lo hace aparte.
+    en: That is done separately.
+- texto:
+    es: Porque la tarjeta pesa menos
+    en: Because the card is lighter
+  porque:
+    es: No.
+    en: No.
+- texto:
+    es: Para que no se olvide la tarjeta
+    en: So that the card is not forgotten
+  correcta: true
+  porque:
+    es: El dinero es el objetivo, y va el último.
+    en: The money is the goal, and comes last.
+- texto:
+    es: Por costumbre
+    en: Out of habit
+  porque:
+    es: Hay un motivo.
+    en: There is a reason.
+pistas:
+- es: ¿Qué haces cuando ya tienes lo que querías?
+  en: What do you do once you have what you wanted?
+explicacion:
+  es: Con el [[interrupciones-en-la-tarea|objetivo al final]], nada se queda atrás.
+  en: With the [[interrupciones-en-la-tarea|goal last]], nothing is left behind.

@@ -1,0 +1,32 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- objetivo-tarea-accion
+enunciado:
+  es: '"Quiero un botón para mandar la ubicación." Escribe el objetivo que puede haber detrás y otra manera
+    de conseguirlo.'
+  en: '"I want a button to send my location." Write the goal there may be behind it and another way of
+    achieving it.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 15
+  max: 50
+criterios:
+- es: Encuentra un objetivo, no otra tarea
+  en: Finds a goal, not another task
+- es: Propone otra manera
+  en: Suggests another way
+- es: La otra manera cumple el objetivo
+  en: The other way meets the goal
+ejemplo:
+  es: 'Objetivo: que mi pareja no se preocupe cuando vuelvo tarde. Otra manera: un aviso automático cuando
+    llego a casa, sin que yo tenga que mandar nada.'
+  en: 'Goal: that my partner does not worry when I come back late. Another way: an automatic notice when
+    I get home, without my having to send anything.'
+pistas:
+- es: Pregunta "¿para qué?" dos veces.
+  en: Ask "what for?" twice.
+explicacion:
+  es: Con el objetivo claro, el botón ya no hace falta.
+  en: With the goal clear, the button is no longer needed.

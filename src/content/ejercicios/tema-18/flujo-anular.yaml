@@ -1,0 +1,84 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- flujo
+- camino-feliz
+- callejones
+- puntos-de-decision
+enunciado:
+  es: 'Describe con palabras el flujo completo para que Rubén anule la cita de Leo: camino feliz, al menos
+    cuatro desvíos y todos los finales.'
+  en: 'Describe in words the full flow for Rubén to cancel Leo''s appointment: happy path, at least four
+    detours and all the endings.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 110
+  max: 260
+criterios:
+- es: El camino feliz es corto
+  en: The happy path is short
+- es: Hay al menos cuatro desvíos
+  en: There are at least four detours
+- es: Ningún final es un callejón
+  en: No ending is a dead end
+- es: Quita las decisiones que el sistema ya sabe
+  en: Removes decisions the system already knows
+- es: Piensa también en el centro
+  en: Considers the centre too
+ejemplo:
+  es: 'Camino feliz: abre la aplicación, ve "Leo, martes, 9:30", toca "Anular", lee "¿Anulamos la cita
+    del martes a las 9:30?" y toca "Sí, anular". Ve "Anulada" y "Pedir otra". Final 1: conseguido. El
+    centro recupera el hueco en ese momento.
+
+    No se pregunta para quién es ni cuál, porque solo hay una.
+
+    Desvíos:
+
+    1. Hay dos citas: antes de "Anular" se ven las dos y cada una lleva su botón.
+
+    2. En realidad quería cambiarla: en la misma pregunta hay un tercer botón, "Mejor cambiar de hora",
+    que lleva a los huecos y no suelta la antigua hasta tener la nueva. Final 2.
+
+    3. Se arrepiente: "Deshacer" durante un minuto, mientras el hueco no se ofrece a nadie. Final 3: la
+    cita sigue.
+
+    4. Se corta la conexión: "No hemos podido anularla. Sigue siendo el martes a las 9:30. Lo intentamos
+    cuando vuelva la conexión o llama al 900 000 000". Final 4: sabe qué hacer.
+
+    5. Faltan diez minutos para la cita: se puede anular igual, pero dice "Avisamos ya a la consulta".
+    Reñirle solo conseguiría que la próxima vez no avisara.
+
+    6. Entra desde un mensaje viejo de una cita que ya pasó: "Esa cita fue el martes 4. No tienes otra".
+    Y "Pedir cita".'
+  en: 'Happy path: he opens the app, sees "Leo, Tuesday, 9:30", touches "Cancel appointment", reads "Cancel
+    Tuesday''s 9:30 appointment?" and touches "Yes, cancel it". He sees "Cancelled" and "Book another".
+    Ending 1: achieved. The centre gets the slot back at that moment.
+
+    It does not ask who it is for or which one, because there is only one.
+
+    Detours:
+
+    1. There are two appointments: before "Cancel appointment" both are shown and each has its own button.
+
+    2. He actually wanted to change it: the same question has a third button, "I''d rather change the
+    time", which leads to the free slots and does not release the old one until there is a new one. Ending
+    2.
+
+    3. He changes his mind: "Undo" for a minute, during which the slot is not offered to anyone. Ending
+    3: the appointment stands.
+
+    4. The connection drops: "We could not cancel it. It is still on Tuesday at 9:30. We will try when
+    the connection is back, or ring 900 000 000". Ending 4: he knows what to do.
+
+    5. The appointment is in ten minutes: he can still cancel, but it says "We are telling the nurse now".
+    Telling him off would only mean that next time he would not let them know.
+
+    6. He comes from an old message about an appointment that has passed: "That appointment was on Tuesday
+    the 4th. You have no other". And "Book an appointment".'
+pistas:
+- es: 'En cada paso: ¿y si hay dos?, ¿y si se arrepiente?, ¿y si falla la red?'
+  en: 'At each step: what if there are two?, what if he changes his mind?, what if the network fails?'
+explicacion:
+  es: El segundo desvío es casi otro objetivo, y se atiende sin empezar de cero.
+  en: The second detour is almost another goal, and is dealt with without starting again.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- puntos-de-decision
+enunciado:
+  es: Una web pregunta "¿Eres socio?" a alguien que acaba de entrar con su número de socio. ¿Qué se hace
+    con la pregunta?
+  en: A website asks "Are you a member?" of someone who has just signed in with their member number. What
+    should be done with the question?
+opciones:
+- texto:
+    es: Hacerla al final
+    en: Ask it at the end
+  porque:
+    es: Sigue sobrando.
+    en: Still unnecessary.
+- texto:
+    es: Añadir "No lo sé", por si la persona no está segura del todo
+    en: Add "I don't know", in case the person is not quite sure
+  porque:
+    es: Ya ha dado el número.
+    en: They have already given the number.
+- texto:
+    es: 'Quitarla: el sistema ya lo sabe'
+    en: 'Remove it: the system already knows'
+  correcta: true
+  porque:
+    es: El rombo sobra.
+    en: The diamond is unnecessary.
+- texto:
+    es: Ponerla más grande
+    en: Make it bigger
+  porque:
+    es: Sobraría más.
+    en: Even more unnecessary.
+pistas:
+- es: ¿Quién tiene la respuesta?
+  en: Who has the answer?
+explicacion:
+  es: Antes de dibujar una [[puntos-de-decision|decisión]], mira si hace falta.
+  en: Before drawing a [[puntos-de-decision|decision]], see whether it is needed.

@@ -1,0 +1,6 @@
+nombre: { es: "Quitar pasos", en: "Removing steps" }
+tipo: metodo
+definicion:
+  es: "Quitar, que lo haga el sistema, juntar y cambiar el orden."
+  en: "Remove, let the system do it, join and change the order."
+relacionados: [maneras-de-simplificar, pedir-lo-justo]

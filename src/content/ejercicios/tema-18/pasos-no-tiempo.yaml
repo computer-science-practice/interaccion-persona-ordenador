@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- calcular-un-flujo
+- puntos-de-decision
+enunciado:
+  es: 'Diseño A: 3 pasos con una decisión difícil en cada uno. Diseño B: 5 pasos evidentes. La gente nueva
+    tarda menos en B. ¿Por qué?'
+  en: 'Design A: 3 steps with a hard decision in each. Design B: 5 obvious steps. New users are faster
+    with B. Why?'
+opciones:
+- texto:
+    es: Porque cinco es un número más fácil de recordar que tres
+    en: Because five is easier to remember than three
+  porque:
+    es: No.
+    en: No.
+- texto:
+    es: Porque B tiene más botones
+    en: Because B has more buttons
+  porque:
+    es: No es por eso.
+    en: That is not why.
+- texto:
+    es: Lo que más tiempo cuesta es decidir, no pulsar
+    en: Deciding takes the most time, not pressing
+  correcta: true
+  porque:
+    es: Un paso evidente casi no cuesta.
+    en: An obvious step costs hardly anything.
+- texto:
+    es: Porque A está mal programado
+    en: Because A is badly programmed
+  porque:
+    es: No se dice.
+    en: That is not stated.
+pistas:
+- es: ¿Cuál es el operador más caro del modelo?
+  en: Which is the model's most expensive operator?
+explicacion:
+  es: Contar [[puntos-de-decision|decisiones]] dice más que contar pasos.
+  en: Counting [[puntos-de-decision|decisions]] says more than counting steps.

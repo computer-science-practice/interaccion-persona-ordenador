@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- interrupciones-en-la-tarea
+enunciado:
+  es: Una enfermera rellena un informe y la llaman cada tres minutos. ¿Qué diseño aguanta mejor?
+  en: A nurse fills in a report and is called away every three minutes. Which design copes best?
+opciones:
+- texto:
+    es: Apartados cortos que se guardan solos, con lo hecho marcado
+    en: Short sections that save themselves, with what is done marked
+  correcta: true
+  porque:
+    es: Se ve por dónde iba.
+    en: She can see where she was.
+- texto:
+    es: Un asistente de quince pasos que vuelve al primero si se deja quieto
+    en: A fifteen-step wizard that goes back to the first if left idle
+  porque:
+    es: Empezaría siempre de cero.
+    en: She would always start from scratch.
+- texto:
+    es: Una página larga con "Guardar" al final
+    en: One long page with "Save" at the end
+  porque:
+    es: Lo pierde todo a la primera llamada.
+    en: She loses everything at the first call.
+- texto:
+    es: Un aviso de que queda poco tiempo
+    en: A warning that time is running out
+  porque:
+    es: Añade prisa.
+    en: It adds pressure.
+pistas:
+- es: ¿Qué ve al volver?
+  en: What does she see on returning?
+explicacion:
+  es: La memoria la pone [[interrupciones-en-la-tarea|la pantalla]], no ella.
+  en: The memory is provided by [[interrupciones-en-la-tarea|the screen]], not by her.

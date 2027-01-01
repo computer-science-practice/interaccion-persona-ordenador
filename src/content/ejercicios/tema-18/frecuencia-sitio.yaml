@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- frecuente-o-critica
+enunciado:
+  es: En la aplicación de una panadería, "cobrar" se hace 300 veces al día y "cambiar el idioma", una
+    en la vida. ¿Dónde va "cambiar el idioma"?
+  en: In a bakery's app, "charge" is done 300 times a day and "change language" once in a lifetime. Where
+    does "change language" go?
+opciones:
+- texto:
+    es: En una pregunta cada vez que se abre
+    en: In a question each time it is opened
+  porque:
+    es: Molestaría a diario.
+    en: It would be a daily nuisance.
+- texto:
+    es: Junto a "Cobrar", igual de grande
+    en: Next to "Charge", the same size
+  porque:
+    es: Estorbaría 300 veces al día.
+    en: It would be in the way 300 times a day.
+- texto:
+    es: En ninguna parte, porque casi nadie la va a usar nunca
+    en: Nowhere, because hardly anyone will ever use it
+  porque:
+    es: Alguna vez hace falta.
+    en: It is needed once.
+- texto:
+    es: Dentro de Ajustes
+    en: Inside Settings
+  correcta: true
+  porque:
+    es: Raro y leve.
+    en: Rare and minor.
+pistas:
+- es: Cada cuánto y qué pasa si falla.
+  en: How often and what happens if it fails.
+explicacion:
+  es: Lo [[frecuente-o-critica|raro y leve]] puede estar escondido.
+  en: What is [[frecuente-o-critica|rare and minor]] can be hidden.

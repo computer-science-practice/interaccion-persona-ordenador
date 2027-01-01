@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- analisis-de-tareas
+enunciado:
+  es: El manual dice que para abrir la caja hay que hacer 7 pasos. Mirando, se ve que todos hacen 4 y
+    dejan una llave puesta. ¿Cuál se analiza?
+  en: The manual says opening the till takes 7 steps. Watching, you see that everyone does 4 and leaves
+    a key in. Which do you analyse?
+opciones:
+- texto:
+    es: 'La media: 5 o 6'
+    en: 'The average: 5 or 6'
+  porque:
+    es: Nadie hace eso.
+    en: Nobody does that.
+- texto:
+    es: Ninguno, hasta que la gente aprenda a hacerlo bien
+    en: Neither, until people learn to do it properly
+  porque:
+    es: Lo hacen así por algo.
+    en: They do it that way for a reason.
+- texto:
+    es: Los 4, y por qué se saltan los otros 3
+    en: The 4, and why they skip the other 3
+  correcta: true
+  porque:
+    es: Ahí está lo que hay que diseñar.
+    en: That is where the design work lies.
+- texto:
+    es: Los 7, que son los correctos
+    en: The 7, which are the right ones
+  porque:
+    es: Nadie los hace.
+    en: Nobody does them.
+pistas:
+- es: ¿Qué problema han resuelto dejando la llave?
+  en: What problem did they solve by leaving the key in?
+explicacion:
+  es: El [[analisis-de-tareas|análisis]] cuenta lo que pasa, y los atajos dicen qué falla.
+  en: The [[analisis-de-tareas|analysis]] tells what happens, and shortcuts tell what is wrong.

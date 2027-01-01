@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- quitar-pasos
+- puntos-de-decision
+enunciado:
+  es: Para alquilar una bici, la web pide nombre, DNI, tarjeta y dirección. Después dice "No quedan bicis".
+    ¿Qué cambio es mejor?
+  en: To hire a bike, the website asks for name, ID, card and address. Then it says "No bikes left". Which
+    change is best?
+opciones:
+- texto:
+    es: Pedir los datos en dos pantallas
+    en: Ask for the details on two screens
+  porque:
+    es: Se sigue trabajando para nada.
+    en: People still work for nothing.
+- texto:
+    es: Decir si hay bicis antes de pedir nada
+    en: Say whether there are bikes before asking for anything
+  correcta: true
+  porque:
+    es: Lo que descarta va primero.
+    en: What rules things out goes first.
+- texto:
+    es: Pedir perdón de una manera más amable al final del formulario
+    en: Apologise more kindly at the end of the form
+  porque:
+    es: No devuelve el tiempo.
+    en: It does not give the time back.
+- texto:
+    es: Quitar el mensaje
+    en: Remove the message
+  porque:
+    es: Peor.
+    en: Worse.
+pistas:
+- es: ¿Qué dato cambia todo lo demás?
+  en: Which piece of information changes everything else?
+explicacion:
+  es: A veces basta con [[quitar-pasos|cambiar el orden]].
+  en: Sometimes [[quitar-pasos|changing the order]] is enough.

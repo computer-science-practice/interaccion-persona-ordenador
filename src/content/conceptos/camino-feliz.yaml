@@ -1,0 +1,9 @@
+nombre: { es: "Camino feliz", en: "Happy path" }
+tipo: definicion
+definicion:
+  es: "El camino en el que todo va bien. Se dibuja primero y luego se buscan los desvíos."
+  en: "The path where everything goes well. You draw it first and then look for the detours."
+relacionados: [flujo, callejones]
+errores:
+  - es: "Dar por terminado el diseño con él."
+    en: "Considering the design finished with it."

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- objetivo-tarea-accion
+enunciado:
+  es: 'Un equipo mejora la pantalla de "imprimir la entrada": menos pasos, mejor letra. ¿Qué pregunta
+    podría ahorrarles todo el trabajo?'
+  en: 'A team improves the "print ticket" screen: fewer steps, better type. Which question could save
+    them all the work?'
+opciones:
+- texto:
+    es: '"¿Qué impresora tienen?"'
+    en: '"Which printer do they have?"'
+  porque:
+    es: Da por hecho que hay que imprimir.
+    en: It assumes printing is needed.
+- texto:
+    es: '"¿Para qué la imprimen?"'
+    en: '"What do they print it for?"'
+  correcta: true
+  porque:
+    es: Para entrar. Enseñarla en el móvil bastaría.
+    en: To get in. Showing it on the phone would do.
+- texto:
+    es: '"¿En qué color prefieren el botón de imprimir la entrada?"'
+    en: '"What colour do they prefer for the print button?"'
+  porque:
+    es: Es una acción.
+    en: That is an action.
+- texto:
+    es: '"¿Cuántas imprimen al mes?"'
+    en: '"How many do they print a month?"'
+  porque:
+    es: Útil, pero no cambia la idea.
+    en: Useful, but does not change the idea.
+pistas:
+- es: Sube un nivel.
+  en: Go up a level.
+explicacion:
+  es: 'De la tarea al [[objetivo-tarea-accion|objetivo]]: a veces la tarea desaparece.'
+  en: 'From the task to the [[objetivo-tarea-accion|goal]]: sometimes the task disappears.'

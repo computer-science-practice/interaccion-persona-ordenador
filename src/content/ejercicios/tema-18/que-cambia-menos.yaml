@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- objetivo-tarea-accion
+enunciado:
+  es: ¿Qué cambia menos con los años?
+  en: What changes least over the years?
+opciones:
+- texto:
+    es: El aparato con el que se hace y el sitio desde el que se hace
+    en: The device it is done with and the place it is done from
+  porque:
+    es: Cambia mucho.
+    en: That changes a lot.
+- texto:
+    es: El objetivo
+    en: The goal
+  correcta: true
+  porque:
+    es: Se quiere lo mismo de siempre.
+    en: People want the same as ever.
+- texto:
+    es: Las acciones
+    en: The actions
+  porque:
+    es: Cambian con cada pantalla.
+    en: They change with each screen.
+- texto:
+    es: La tarea
+    en: The task
+  porque:
+    es: Antes se llamaba; ahora se toca.
+    en: People used to ring; now they touch.
+pistas:
+- es: ¿Para qué se iba al banco hace cien años?
+  en: What did people go to the bank for a hundred years ago?
+explicacion:
+  es: Por eso se diseña desde el [[objetivo-tarea-accion|objetivo]].
+  en: That is why you design from the [[objetivo-tarea-accion|goal]].

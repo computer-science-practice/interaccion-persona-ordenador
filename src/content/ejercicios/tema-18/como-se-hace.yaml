@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- analisis-de-tareas
+enunciado:
+  es: ¿Cómo se averigua cómo se hace de verdad una tarea?
+  en: How do you find out how a task is really done?
+opciones:
+- texto:
+    es: Leyendo el manual
+    en: Reading the manual
+  porque:
+    es: Cuenta cómo debería hacerse.
+    en: It tells how it should be done.
+- texto:
+    es: Mirando a quien la hace y preguntando
+    en: Watching those who do it and asking
+  correcta: true
+  porque:
+    es: Se ven los atajos.
+    en: You see the shortcuts.
+- texto:
+    es: Preguntando a quien hizo el programa
+    en: Asking whoever made the program
+  porque:
+    es: Sabe cómo lo imaginó.
+    en: They know how they imagined it.
+- texto:
+    es: Haciéndola uno mismo una vez, con calma y sin que nadie moleste
+    en: Doing it once yourself, calmly and with nobody bothering you
+  porque:
+    es: No es la situación real.
+    en: That is not the real situation.
+pistas:
+- es: Acuérdate del tema 16.
+  en: Remember topic 16.
+explicacion:
+  es: El [[analisis-de-tareas|análisis de tareas]] se hace donde se trabaja.
+  en: '[[analisis-de-tareas|Task analysis]] is done where people work.'

@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- modelo-de-pulsaciones
+enunciado:
+  es: ¿Qué operador del modelo de pulsaciones es cada cosa?
+  en: Which keystroke-level operator is each thing?
+grupos:
+- id: k
+  nombre:
+    es: K
+    en: K
+- id: p
+  nombre:
+    es: P
+    en: P
+- id: h
+  nombre:
+    es: H
+    en: H
+- id: m
+  nombre:
+    es: M
+    en: M
+elementos:
+- texto:
+    es: Pensar qué fila es
+    en: Thinking which row it is
+  grupo: m
+  porque:
+    es: Es el más caro.
+    en: It is the most expensive.
+- texto:
+    es: Pulsar Intro
+    en: Pressing Enter
+  grupo: k
+  porque:
+    es: Una tecla.
+    en: A key.
+- texto:
+    es: Llevar el ratón hasta "Guardar"
+    en: Moving the mouse to "Save"
+  grupo: p
+  porque:
+    es: Apuntar.
+    en: Pointing.
+- texto:
+    es: Soltar el ratón y volver al teclado
+    en: Letting go of the mouse and returning to the keyboard
+  grupo: h
+  porque:
+    es: Cambiar de sitio la mano.
+    en: Moving the hand.
+pistas:
+- es: K tecla, P apuntar, H mano, M mente.
+  en: K key, P pointing, H hand, M mind.
+explicacion:
+  es: Con B, el botón del ratón, son los cinco del [[modelo-de-pulsaciones|modelo]].
+  en: With B, the mouse button, those are the five in the [[modelo-de-pulsaciones|model]].

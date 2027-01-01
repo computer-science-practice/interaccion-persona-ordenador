@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- descomponer
+enunciado:
+  es: 'Ordena las subtareas de "enviar un paquete" según este plan: "Haz 1. Si pesa más de 2 kilos, haz
+    2. Después, 3 y 4". El paquete pesa 3 kilos.'
+  en: 'Order the subtasks of "sending a parcel" according to this plan: "Do 1. If it weighs over 2 kilos,
+    do 2. Then, 3 and 4". The parcel weighs 3 kilos.'
+pasos:
+- es: 1. Pesarlo
+  en: 1. Weigh it
+- es: 2. Pedir ayuda para cargarlo
+  en: 2. Ask for help to load it
+- es: 3. Pegar la etiqueta
+  en: 3. Stick on the label
+- es: 4. Entregarlo
+  en: 4. Hand it over
+pistas:
+- es: ¿Se cumple la condición?
+  en: Is the condition met?
+explicacion:
+  es: El [[descomponer|plan]] puede llevar condiciones y repeticiones.
+  en: A [[descomponer|plan]] can include conditions and repetitions.

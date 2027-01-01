@@ -1,0 +1,7 @@
+nombre: { es: "Análisis jerárquico de tareas", en: "Hierarchical task analysis" }
+tipo: metodo
+definicion:
+  es: "Partir una tarea en subtareas, con un plan que dice en qué orden se hacen."
+  en: "Splitting a task into subtasks, with a plan saying in what order they are done."
+alias: { es: ["HTA"], en: ["HTA"] }
+relacionados: [analisis-de-tareas]

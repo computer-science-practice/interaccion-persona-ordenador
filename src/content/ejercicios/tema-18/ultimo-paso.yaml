@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- interrupciones-en-la-tarea
+- lapsus
+enunciado:
+  es: En una fotocopiadora la gente se deja el original dentro. ¿Qué cambio de orden lo evita mejor?
+  en: At a photocopier people leave the original inside. Which change of order best prevents it?
+opciones:
+- texto:
+    es: Un cartel que lo recuerde
+    en: A sign as a reminder
+  porque:
+    es: A la semana nadie lo ve.
+    en: After a week nobody sees it.
+- texto:
+    es: Que las copias salgan más deprisa, para que no se distraigan
+    en: Faster copies, so that they do not get distracted
+  porque:
+    es: Se irían antes.
+    en: They would leave sooner.
+- texto:
+    es: Un pitido una hora después
+    en: A beep an hour later
+  porque:
+    es: Ya se han ido.
+    en: They have gone by then.
+- texto:
+    es: Que no dé la última copia hasta sacar el original
+    en: Not giving the last copy until the original is taken out
+  correcta: true
+  porque:
+    es: El objetivo, al final.
+    en: The goal comes last.
+pistas:
+- es: Como el cajero y la tarjeta.
+  en: Like the cash machine and the card.
+explicacion:
+  es: Con las copias en la mano, la cabeza [[interrupciones-en-la-tarea|ya ha terminado]].
+  en: With the copies in hand, the mind [[interrupciones-en-la-tarea|has already finished]].

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- objetivo-tarea-accion
+- diseno-centrado-en-el-usuario
+enunciado:
+  es: Una lavandería quiere una aplicación para "consultar cuántos minutos quedan de lavado". El objetivo
+    de la gente es no volver antes de tiempo ni tarde. ¿Qué diseño lo cumple con menos tareas?
+  en: A launderette wants an app for "checking how many minutes of washing are left". People's goal is
+    not to return too early or too late. Which design meets it with fewest tasks?
+opciones:
+- texto:
+    es: Un aviso cuando falten cinco minutos
+    en: A notice when five minutes are left
+  correcta: true
+  porque:
+    es: No hay que consultar nada.
+    en: Nothing to check.
+- texto:
+    es: Una pantalla con los minutos en números enormes
+    en: A screen with the minutes in huge figures
+  porque:
+    es: Hay que acordarse de mirarla.
+    en: You have to remember to look.
+- texto:
+    es: Un resumen por correo al final del mes
+    en: An email summary at the end of the month
+  porque:
+    es: No sirve para hoy.
+    en: No use today.
+- texto:
+    es: Una cámara en directo de la lavadora, para poder verla desde casa
+    en: A live camera on the washing machine, to watch it from home
+  porque:
+    es: Mucho trabajo para saber la hora.
+    en: A lot of work to know the time.
+pistas:
+- es: ¿Quién trabaja, la persona o el sistema?
+  en: Who does the work, the person or the system?
+explicacion:
+  es: Desde el [[objetivo-tarea-accion|objetivo]], "consultar" desaparece.
+  en: From the [[objetivo-tarea-accion|goal]], "checking" disappears.

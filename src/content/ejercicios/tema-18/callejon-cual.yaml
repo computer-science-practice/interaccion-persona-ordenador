@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- callejones
+enunciado:
+  es: ¿Qué pantalla es un callejón?
+  en: Which screen is a dead end?
+opciones:
+- texto:
+    es: '"Pago hecho. Ver el recibo"'
+    en: '"Payment made. See the receipt"'
+  porque:
+    es: Lo ha conseguido.
+    en: They have achieved it.
+- texto:
+    es: '"Estamos comprobando el pago; te escribiremos en diez minutos"'
+    en: '"We are checking the payment; we will write to you in ten minutes"'
+  porque:
+    es: Se sabe qué va a pasar.
+    en: You know what will happen.
+- texto:
+    es: '"No se ha podido pagar. Prueba otra tarjeta"'
+    en: '"Payment failed. Try another card"'
+  porque:
+    es: Da una salida.
+    en: It gives a way out.
+- texto:
+    es: '"No se ha podido pagar" y ningún botón'
+    en: '"Payment failed" and no button'
+  correcta: true
+  porque:
+    es: No se sabe qué hacer.
+    en: There is no telling what to do.
+pistas:
+- es: ¿Dónde te quedarías parado?
+  en: Where would you be stuck?
+explicacion:
+  es: 'Cada final: o conseguido, o [[callejones|sabe qué hacer]].'
+  en: 'Each ending: either achieved, or [[callejones|knows what to do]].'

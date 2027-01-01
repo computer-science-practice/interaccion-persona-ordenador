@@ -1,0 +1,63 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- quitar-pasos
+- puntos-de-decision
+enunciado:
+  es: ¿Qué se hace con cada paso de "pedir un taxi"?
+  en: What should be done with each step of "ordering a taxi"?
+grupos:
+- id: qu
+  nombre:
+    es: Quitarlo
+    en: Remove it
+- id: si
+  nombre:
+    es: Que lo haga el sistema
+    en: Let the system do it
+- id: de
+  nombre:
+    es: Dejarlo
+    en: Keep it
+elementos:
+- texto:
+    es: Decir a dónde voy
+    en: Saying where I am going
+  grupo: de
+  porque:
+    es: Solo lo sabe la persona.
+    en: Only the person knows.
+- texto:
+    es: Aceptar el precio
+    en: Accepting the price
+  grupo: de
+  porque:
+    es: 'Es su dinero: lo decide ella.'
+    en: 'It is their money: they decide.'
+- texto:
+    es: Escribir la calle donde estoy
+    en: Typing the street I am in
+  grupo: si
+  porque:
+    es: El móvil lo sabe; basta confirmarlo.
+    en: The phone knows; confirming is enough.
+- texto:
+    es: Calcular cuánto costará
+    en: Working out how much it will cost
+  grupo: si
+  porque:
+    es: Sale de la ruta.
+    en: It comes from the route.
+- texto:
+    es: Elegir el color del coche
+    en: Choosing the colour of the car
+  grupo: qu
+  porque:
+    es: No sirve para nada.
+    en: It is of no use.
+pistas:
+- es: ¿Sirve? ¿Quién lo sabe? ¿Quién lo decide?
+  en: Is it useful? Who knows it? Who decides it?
+explicacion:
+  es: Tres preguntas para [[quitar-pasos|cada paso]].
+  en: Three questions for [[quitar-pasos|each step]].

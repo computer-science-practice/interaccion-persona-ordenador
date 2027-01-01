@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- descomponer
+- objetivo-tarea-accion
+enunciado:
+  es: '"0. Organizar un cumpleaños: 1. Invitar. 2. Comprar. 3. Pulsar Enviar. 4. Preparar la casa." ¿Qué
+    falla?'
+  en: '"0. Organise a birthday: 1. Invite. 2. Shop. 3. Press Send. 4. Prepare the house." What is wrong?'
+opciones:
+- texto:
+    es: 'Faltan subtareas: tienen que ser cinco'
+    en: 'Subtasks are missing: there must be five'
+  porque:
+    es: No hay un número fijo.
+    en: There is no fixed number.
+- texto:
+    es: La 3 es una acción entre tareas
+    en: Number 3 is an action among tasks
+  correcta: true
+  porque:
+    es: Iría dentro de "Invitar".
+    en: It would go inside "Invite".
+- texto:
+    es: No se pueden numerar
+    en: They cannot be numbered
+  porque:
+    es: Se puede.
+    en: They can.
+- texto:
+    es: La 4 tendría que ser la primera de todas las subtareas
+    en: Number 4 should be the first of all the subtasks
+  porque:
+    es: El orden lo dice el plan.
+    en: The plan gives the order.
+pistas:
+- es: Tres son del mismo tamaño y una no.
+  en: Three are the same size and one is not.
+explicacion:
+  es: Las [[descomponer|subtareas]] de un nivel tienen un tamaño parecido.
+  en: '[[descomponer|Subtasks]] on one level are of similar size.'

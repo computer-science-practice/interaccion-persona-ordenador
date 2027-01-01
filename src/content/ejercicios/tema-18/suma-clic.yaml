@@ -1,0 +1,27 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- calcular-un-flujo
+- modelo-de-pulsaciones
+enunciado:
+  es: 'Con las manos en el teclado, hay que pulsar un botón con el ratón: H + P + 2B, sin pensar. ¿Cuántos
+    segundos? Escribe el número con una cifra decimal.'
+  en: 'With hands on the keyboard, a button has to be pressed with the mouse: H + P + 2B, without thinking.
+    How many seconds? Write the number with one decimal.'
+respuestas:
+  es:
+  - 1,7
+  - '1.7'
+  - 1,7 s
+  - 1,70
+  en:
+  - '1.7'
+  - 1,7
+  - 1.7 s
+  - '1.70'
+pistas:
+- es: 0,4 + 1,1 + 0,2.
+  en: 0.4 + 1.1 + 0.2.
+explicacion:
+  es: '1,7 segundos. Una tecla, como Intro, costaría 0,2: por eso quien lo usa a diario quiere [[flexibilidad|atajos]].'
+  en: '1.7 seconds. A key, such as Enter, would take 0.2: that is why daily users want [[flexibilidad|shortcuts]].'
