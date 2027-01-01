@@ -1,0 +1,191 @@
+---
+title: Tools
+description: Contrast between two colours, the score of the SUS questionnaire and a checklist for reviewing the accessibility of a website.
+---
+import Contrast from '@computer-science-practice/toolkit/hci/components/Contrast.astro';
+import Review from '@computer-science-practice/toolkit/hci/components/Review.astro';
+import Sus from '@computer-science-practice/toolkit/hci/components/Sus.astro';
+
+export const puntos = [
+	{
+		"grupo": "With a program",
+		"texto": "Text has a contrast of 4.5:1, or 3:1 if it is large",
+		"criterio": "1.4.3, AA"
+	},
+	{
+		"grupo": "With a program",
+		"texto": "Field borders and necessary icons reach 3:1",
+		"criterio": "1.4.11, AA"
+	},
+	{
+		"grupo": "With a program",
+		"texto": "Every image has an alt, even if it is empty",
+		"criterio": "1.1.1, A"
+	},
+	{
+		"grupo": "With a program",
+		"texto": "Every field has its label, always in view",
+		"criterio": "3.3.2, A"
+	},
+	{
+		"grupo": "With a program",
+		"texto": "The page says which language it is in",
+		"criterio": "3.1.1, A"
+	},
+	{
+		"grupo": "With the keyboard",
+		"texto": "Everything can be reached and used",
+		"criterio": "2.1.1, A"
+	},
+	{
+		"grupo": "With the keyboard",
+		"texto": "You can get out of everywhere",
+		"criterio": "2.1.2, A"
+	},
+	{
+		"grupo": "With the keyboard",
+		"texto": "The order makes sense",
+		"criterio": "2.4.3, A"
+	},
+	{
+		"grupo": "With the keyboard",
+		"texto": "You can always see where the focus is",
+		"criterio": "2.4.7, AA"
+	},
+	{
+		"grupo": "With the keyboard",
+		"texto": "No fixed bar completely covers what has the focus",
+		"criterio": "2.4.11, AA"
+	},
+	{
+		"grupo": "With the keyboard",
+		"texto": "Whatever is dragged can be done without dragging",
+		"criterio": "2.5.7, AA"
+	},
+	{
+		"grupo": "Zooming in",
+		"texto": "Nothing is lost with text at 200%",
+		"criterio": "1.4.4, AA"
+	},
+	{
+		"grupo": "Zooming in",
+		"texto": "At 320 px wide you do not have to scroll sideways to read",
+		"criterio": "1.4.10, AA"
+	},
+	{
+		"grupo": "Zooming in",
+		"texto": "Whatever is touched measures 24 × 24 px or is set apart",
+		"criterio": "2.5.8, AA"
+	},
+	{
+		"grupo": "With a screen reader",
+		"texto": "Headings, lists and tables are so on the inside",
+		"criterio": "1.3.1, A"
+	},
+	{
+		"grupo": "With a screen reader",
+		"texto": "Every button and icon says its name and state",
+		"criterio": "4.1.2, A"
+	},
+	{
+		"grupo": "With a screen reader",
+		"texto": "The internal name contains the visible text",
+		"criterio": "2.5.3, A"
+	},
+	{
+		"grupo": "With a screen reader",
+		"texto": "Notices such as \"Saved\" are heard without moving the focus",
+		"criterio": "4.1.3, AA"
+	},
+	{
+		"grupo": "With a screen reader",
+		"texto": "The tab title says which page it is",
+		"criterio": "2.4.2, A"
+	},
+	{
+		"grupo": "Reading",
+		"texto": "The alternative text says what the image adds",
+		"criterio": "1.1.1, A"
+	},
+	{
+		"grupo": "Reading",
+		"texto": "You can tell where each link goes",
+		"criterio": "2.4.4, A"
+	},
+	{
+		"grupo": "Reading",
+		"texto": "No information is lost in grey",
+		"criterio": "1.4.1, A"
+	},
+	{
+		"grupo": "Reading",
+		"texto": "Errors say which field it is and what is wrong",
+		"criterio": "3.3.1, A"
+	},
+	{
+		"grupo": "Reading",
+		"texto": "And how to fix it",
+		"criterio": "3.3.3, AA"
+	},
+	{
+		"grupo": "Reading",
+		"texto": "Choosing an option does not change the page without warning",
+		"criterio": "3.2.2, A"
+	},
+	{
+		"grupo": "Reading",
+		"texto": "Videos have captions",
+		"criterio": "1.2.2, A"
+	},
+	{
+		"grupo": "Reading",
+		"texto": "A time limit can be removed, adjusted or extended",
+		"criterio": "2.2.1, A"
+	},
+	{
+		"grupo": "Reading",
+		"texto": "You can log in without a memory test",
+		"criterio": "3.3.8, AA"
+	},
+	{
+		"grupo": "Reading",
+		"texto": "The same thing is not asked for twice",
+		"criterio": "3.3.7, A"
+	}
+];
+
+## Contrast between two colours
+
+*Topics [10](../temario/tema-10/) and [21](../temario/tema-21/)*
+
+<Contrast />
+
+Large text is 24 px or more, or 18.7 px or more in bold.
+
+## SUS score
+
+*Topic [25](../temario/tema-25/)*
+
+<Sus />
+
+The ten statements of the questionnaire are in [its author's article](https://uxpajournal.org/sus-a-retrospective/). This is what each one looks at:
+
+| In favour (odd) | Against (even) |
+|---|---|
+| 1. Whether they would like to use it often | 2. Whether it is more complicated than it needs to be |
+| 3. Whether it is easy | 4. Whether someone would have to help |
+| 5. Whether the parts fit together | 6. Whether each part does things its own way |
+| 7. Whether most people would learn quickly | 8. Whether it feels awkward to use |
+| 9. Whether they felt confident | 10. Whether they had to learn a lot first |
+
+The average of many studies is 68. It is not a percentage.
+
+## Checklist for reviewing accessibility
+
+*Topics [21](../temario/tema-21/) and [22](../temario/tema-22/)*
+
+The five passes of topic 22, with the most common criteria. It does not have all 55 of level AA: going through the whole list does not mean that the website complies. When you finish you can copy the result.
+
+<Review puntos={puntos} />
+
+There is a [template](../plantillas/) for writing the report.

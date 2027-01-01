@@ -1,0 +1,191 @@
+---
+title: Herramientas
+description: Contraste entre dos colores, puntuación del cuestionario SUS y una lista para revisar la accesibilidad de una web.
+---
+import Contrast from '@computer-science-practice/toolkit/hci/components/Contrast.astro';
+import Review from '@computer-science-practice/toolkit/hci/components/Review.astro';
+import Sus from '@computer-science-practice/toolkit/hci/components/Sus.astro';
+
+export const puntos = [
+	{
+		"grupo": "Con un programa",
+		"texto": "El texto tiene un contraste de 4,5:1, o de 3:1 si es grande",
+		"criterio": "1.4.3, AA"
+	},
+	{
+		"grupo": "Con un programa",
+		"texto": "Los bordes de los campos y los iconos necesarios llegan a 3:1",
+		"criterio": "1.4.11, AA"
+	},
+	{
+		"grupo": "Con un programa",
+		"texto": "Todas las imágenes tienen alt, aunque sea vacío",
+		"criterio": "1.1.1, A"
+	},
+	{
+		"grupo": "Con un programa",
+		"texto": "Cada campo tiene su etiqueta, siempre a la vista",
+		"criterio": "3.3.2, A"
+	},
+	{
+		"grupo": "Con un programa",
+		"texto": "La página dice en qué idioma está",
+		"criterio": "3.1.1, A"
+	},
+	{
+		"grupo": "Con el teclado",
+		"texto": "Se llega a todo y todo se puede usar",
+		"criterio": "2.1.1, A"
+	},
+	{
+		"grupo": "Con el teclado",
+		"texto": "Se puede salir de todas partes",
+		"criterio": "2.1.2, A"
+	},
+	{
+		"grupo": "Con el teclado",
+		"texto": "El orden tiene sentido",
+		"criterio": "2.4.3, A"
+	},
+	{
+		"grupo": "Con el teclado",
+		"texto": "Siempre se ve dónde está el foco",
+		"criterio": "2.4.7, AA"
+	},
+	{
+		"grupo": "Con el teclado",
+		"texto": "Ninguna barra fija tapa del todo lo que tiene el foco",
+		"criterio": "2.4.11, AA"
+	},
+	{
+		"grupo": "Con el teclado",
+		"texto": "Lo que se arrastra se puede hacer sin arrastrar",
+		"criterio": "2.5.7, AA"
+	},
+	{
+		"grupo": "Ampliando",
+		"texto": "Con la letra al 200% no se pierde nada",
+		"criterio": "1.4.4, AA"
+	},
+	{
+		"grupo": "Ampliando",
+		"texto": "Con 320 px de ancho no hay que moverse de lado para leer",
+		"criterio": "1.4.10, AA"
+	},
+	{
+		"grupo": "Ampliando",
+		"texto": "Lo que se toca mide 24 × 24 px o está separado",
+		"criterio": "2.5.8, AA"
+	},
+	{
+		"grupo": "Con un lector de pantalla",
+		"texto": "Los títulos, las listas y las tablas lo son por dentro",
+		"criterio": "1.3.1, A"
+	},
+	{
+		"grupo": "Con un lector de pantalla",
+		"texto": "Cada botón y cada icono dice su nombre y su estado",
+		"criterio": "4.1.2, A"
+	},
+	{
+		"grupo": "Con un lector de pantalla",
+		"texto": "El nombre por dentro contiene el texto que se ve",
+		"criterio": "2.5.3, A"
+	},
+	{
+		"grupo": "Con un lector de pantalla",
+		"texto": "Avisos como \"Guardado\" se oyen sin mover el foco",
+		"criterio": "4.1.3, AA"
+	},
+	{
+		"grupo": "Con un lector de pantalla",
+		"texto": "El título de la pestaña dice qué página es",
+		"criterio": "2.4.2, A"
+	},
+	{
+		"grupo": "Leyendo",
+		"texto": "El texto alternativo dice lo que aporta la imagen",
+		"criterio": "1.1.1, A"
+	},
+	{
+		"grupo": "Leyendo",
+		"texto": "Se sabe a dónde lleva cada enlace",
+		"criterio": "2.4.4, A"
+	},
+	{
+		"grupo": "Leyendo",
+		"texto": "En gris no se pierde ninguna información",
+		"criterio": "1.4.1, A"
+	},
+	{
+		"grupo": "Leyendo",
+		"texto": "Los errores dicen qué campo es y qué pasa",
+		"criterio": "3.3.1, A"
+	},
+	{
+		"grupo": "Leyendo",
+		"texto": "Y cómo se arregla",
+		"criterio": "3.3.3, AA"
+	},
+	{
+		"grupo": "Leyendo",
+		"texto": "Elegir una opción no cambia de página sin avisar",
+		"criterio": "3.2.2, A"
+	},
+	{
+		"grupo": "Leyendo",
+		"texto": "Los vídeos tienen subtítulos",
+		"criterio": "1.2.2, A"
+	},
+	{
+		"grupo": "Leyendo",
+		"texto": "Un límite de tiempo se puede quitar, ajustar o alargar",
+		"criterio": "2.2.1, A"
+	},
+	{
+		"grupo": "Leyendo",
+		"texto": "Se puede entrar sin un examen de memoria",
+		"criterio": "3.3.8, AA"
+	},
+	{
+		"grupo": "Leyendo",
+		"texto": "No se pide dos veces lo mismo",
+		"criterio": "3.3.7, A"
+	}
+];
+
+## Contraste entre dos colores
+
+*Temas [10](../temario/tema-10/) y [21](../temario/tema-21/)*
+
+<Contrast />
+
+Texto grande es el que mide 24 px o más, o 18,7 px o más en negrita.
+
+## Puntuación del SUS
+
+*Tema [25](../temario/tema-25/)*
+
+<Sus />
+
+Las diez frases del cuestionario están en [el artículo de su autor](https://uxpajournal.org/sus-a-retrospective/), en inglés. Esto es lo que mira cada una:
+
+| A favor (impares) | En contra (pares) |
+|---|---|
+| 1. Si querría usarlo a menudo | 2. Si es más complicado de lo que hace falta |
+| 3. Si es fácil | 4. Si haría falta que alguien ayudara |
+| 5. Si las partes encajan entre sí | 6. Si cada parte va a su manera |
+| 7. Si la mayoría aprendería pronto | 8. Si resulta pesado de usar |
+| 9. Si se ha sentido con seguridad | 10. Si ha tenido que aprender mucho antes |
+
+La media de muchos estudios está en 68. No es un porcentaje.
+
+## Lista para revisar la accesibilidad
+
+*Temas [21](../temario/tema-21/) y [22](../temario/tema-22/)*
+
+Las cinco pasadas del tema 22, con los criterios más comunes. No están los 55 del nivel AA: pasar la lista entera no quiere decir que la web cumpla. Al acabar puedes copiar el resultado.
+
+<Review puntos={puntos} />
+
+Para escribir el informe hay una [plantilla](../plantillas/).
