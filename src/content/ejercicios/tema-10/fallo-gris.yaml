@@ -3,8 +3,9 @@ dificultad: baja
 conceptos:
 - contraste
 enunciado:
-  es: Señala el texto que no llega al contraste mínimo de 4,5:1. El número está al lado de cada uno.
-  en: Mark the text that does not reach the minimum contrast of 4.5:1. The number is next to each one.
+  es: Señala el texto que no llega al contraste mínimo de 4,5:1. El de cada texto está escrito en la lista.
+  en: Mark the text that does not reach the minimum contrast of 4.5:1. Each text's contrast is given in
+    the list.
 pantalla:
   tipo: pantalla
   aparato: movil

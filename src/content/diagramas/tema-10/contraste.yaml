@@ -4,14 +4,14 @@ nombre: Contraste|Contrast
 contraste: true
 partes:
 - tipo: texto
-  texto: Gris oscuro|Dark grey
+  texto: Gris oscuro, 7:1|Dark grey, 7:1
   color: '#595959'
 - tipo: texto
-  texto: Gris en el límite|Grey at the limit
+  texto: Gris en el límite, 4,54:1|Grey at the limit, 4.54:1
   color: '#767676'
 - tipo: texto
-  texto: Gris claro|Light grey
+  texto: Gris claro, 2,85:1|Light grey, 2.85:1
   color: '#999999'
 - tipo: texto
-  texto: Naranja|Orange
+  texto: Naranja, 2,39:1|Orange, 2.39:1
   color: '#ff8800'

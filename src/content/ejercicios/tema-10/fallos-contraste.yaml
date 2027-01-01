@@ -3,10 +3,10 @@ dificultad: media
 conceptos:
 - contraste
 enunciado:
-  es: Todos los textos son de tamaño normal. Señala los que no llegan al mínimo. El número está al lado
-    de cada uno, con un decimal.
-  en: All the texts are of normal size. Mark those that do not reach the minimum. The number is next to
-    each, with one decimal.
+  es: Todos los textos son de tamaño normal. Señala los que no llegan al mínimo. El contraste de cada
+    uno está escrito en la lista.
+  en: All the texts are of normal size. Mark those that do not reach the minimum. Each one's contrast
+    is given in the list.
 pantalla:
   tipo: pantalla
   aparato: movil
