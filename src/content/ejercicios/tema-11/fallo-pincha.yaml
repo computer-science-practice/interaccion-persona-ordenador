@@ -1,0 +1,60 @@
+tipo: encontrar-fallos
+dificultad: baja
+conceptos:
+- textos-de-la-interfaz
+enunciado:
+  es: Señala el elemento con un texto que no dice nada fuera de su sitio.
+  en: Mark the element with a text that says nothing out of context.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Piscina|Swimming pool
+  atras: true
+  fallos: true
+  partes:
+  - tipo: titulo
+    id: tit
+    texto: Cursos de verano|Summer courses
+  - tipo: texto
+    id: txt
+    texto: Empiezan el 1 de julio.|They start on 1 July.
+  - tipo: enlace
+    id: aqui
+    texto: Pincha aquí|Click here
+  - tipo: boton
+    id: ok
+    texto: Apuntarme a un curso|Join a course
+    ancho: 268.0
+problemas:
+- id: vago
+  texto:
+    es: No dice a dónde lleva
+    en: It does not say where it leads
+- id: largo
+  texto:
+    es: Es demasiado largo
+    en: It is too long
+elementos:
+- id: aqui
+  problema: vago
+  porque:
+    es: 'Mejor: "Ver horarios y precios".'
+    en: 'Better: "See times and prices".'
+- id: tit
+  porque:
+    es: Dice lo que hay debajo.
+    en: It says what is below.
+- id: txt
+  porque:
+    es: Corto y con la fecha.
+    en: Short and with the date.
+- id: ok
+  porque:
+    es: Verbo y qué.
+    en: Verb and what.
+pistas:
+- es: Lee cada texto solo.
+  en: Read each text by itself.
+explicacion:
+  es: El texto de un [[textos-de-la-interfaz|enlace]] se entiende aunque se lea suelto.
+  en: A [[textos-de-la-interfaz|link]]'s text makes sense even when read alone.

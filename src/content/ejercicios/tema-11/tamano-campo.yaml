@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- campos-que-ayudan
+enunciado:
+  es: Un campo para un código de 4 cifras ocupa todo el ancho de la pantalla. ¿Qué le dice a la gente?
+  en: A field for a 4-digit code takes up the full width of the screen. What does it tell people?
+opciones:
+- texto:
+    es: Que el código es muy importante
+    en: That the code is very important
+  porque:
+    es: El ancho no dice eso.
+    en: Width does not say that.
+- texto:
+    es: 'Nada: el ancho no comunica'
+    en: 'Nothing: width does not communicate'
+  porque:
+    es: 'Sí: se espera lo que cabe.'
+    en: 'It does: people expect what fits.'
+- texto:
+    es: Que se espera algo largo
+    en: That something long is expected
+  correcta: true
+  porque:
+    es: El tamaño es una pista.
+    en: Size is a clue.
+- texto:
+    es: Que se puede dejar vacío
+    en: That it can be left empty
+  porque:
+    es: Eso se dice con "(opcional)".
+    en: That is said with "(optional)".
+pistas:
+- es: ¿Cuántas cifras cabrían?
+  en: How many digits would fit?
+explicacion:
+  es: El tamaño del [[campos-que-ayudan|campo]] enseña cuánto hay que escribir.
+  en: The size of the [[campos-que-ayudan|field]] shows how much to type.

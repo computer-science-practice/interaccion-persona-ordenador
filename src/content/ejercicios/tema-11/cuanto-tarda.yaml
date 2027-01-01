@@ -1,0 +1,25 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- pedir-lo-justo
+enunciado:
+  es: Un formulario tiene 12 campos y cada uno cuesta unos 8 segundos. Se quitan los 5 que no se usan.
+    Lo rellenan 900 personas al mes. ¿Cuántas horas de la gente se ahorran al mes? Escribe solo el número.
+  en: A form has 12 fields and each takes about 8 seconds. The 5 that are not used are removed. 900 people
+    fill it in each month. How many hours of people's time are saved per month? Write only the number.
+respuestas:
+  es:
+  - '10'
+  - 10 h
+  - 10 horas
+  en:
+  - '10'
+  - 10 h
+  - 10 hours
+pistas:
+- es: 5 × 8 × 900 segundos, y una hora son 3600.
+  en: 5 × 8 × 900 seconds, and an hour is 3600.
+explicacion:
+  es: '36 000 / 3600 = 10 horas. Cada campo de más lo pagan todos: [[pedir-lo-justo|pide lo justo]].'
+  en: '36,000 / 3600 = 10 hours. Everyone pays for each extra field: [[pedir-lo-justo|ask only for what
+    is needed]].'

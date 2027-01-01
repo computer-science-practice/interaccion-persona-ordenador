@@ -1,0 +1,170 @@
+---
+title: 'Tema 11. Textos y formularios'
+description: 'Escribir para que se entienda a la primera y pedir datos sin cansar: palabras claras, botones que dicen lo que hacen y formularios cortos.'
+sidebar:
+  label: '11. Textos y formularios'
+  order: 11
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+"Cumplimente los campos preceptivos para la tramitación de su solicitud." Amparo lee la frase tres veces y llama a su hija. Lo que quería decir era: "Rellena lo que lleva asterisco". Las palabras son parte de la interfaz. A menudo son **toda** la interfaz.
+
+## Escribir claro
+
+<Explica concepto="lenguaje-claro">
+
+
+Un texto está en **lenguaje claro** cuando quien lo lee encuentra lo que necesita, lo entiende y puede usarlo, a la primera.
+
+Cómo se consigue:
+
+- **Palabras corrientes**: "rellenar", no "cumplimentar"; "antes de", no "con anterioridad a".
+- **Frases cortas**, con una idea cada una. Más de 25 palabras suelen ser demasiadas.
+- **Decir quién hace qué**: "Te llamaremos", no "Se procederá a contactar".
+- **En positivo**: "Trae la tarjeta", no "No olvides no dejarte la tarjeta".
+
+Escribir claro no es escribir para quien sabe poco. Quien sabe mucho también lo lee más deprisa.
+
+
+</Explica>
+
+<Explica concepto="lo-importante-primero">
+
+
+**Lo importante, primero.** Empieza por la conclusión y deja los detalles después. Quien solo lea la primera línea tiene que llevarse lo esencial.
+
+| Al revés | Lo importante, primero |
+|---|---|
+| "Debido a unas obras en la planta baja, y con el fin de evitar molestias, las consultas del jueves se trasladan" | "El jueves, tu consulta es en el edificio B. Hay obras en la planta baja" |
+
+
+</Explica>
+
+<Explica concepto="textos-de-la-interfaz">
+
+
+Los textos más cortos son los que más trabajan:
+
+- **Botones**: verbo y qué. "Pedir cita", no "Aceptar" ni "Enviar formulario".
+- **Enlaces**: dicen a dónde llevan, aunque se lean solos. "Ver el horario de verano", no "Pincha aquí". Con un lector de pantalla se puede saltar de enlace en enlace, y una lista de "aquí" no dice nada.
+- **Títulos**: dicen lo que hay debajo.
+- **La misma palabra** para la misma cosa, siempre. Aquí no se buscan sinónimos.
+
+
+</Explica>
+
+<Explica concepto="pantallas-vacias">
+
+
+Una **pantalla vacía** también se escribe. "No hay datos" deja a la persona parada. Una buena dice **por qué** está vacía y **qué se puede hacer**: "Aún no tienes citas. Pide la primera".
+
+
+</Explica>
+
+<Explica concepto="tono">
+
+
+El **tono** cambia con el momento, aunque la voz sea la misma. Una broma cae bien al terminar y mal cuando alguien acaba de perder dinero. Cuanto peor es la noticia, más simple y más seria la frase.
+
+
+</Explica>
+
+## Pedir datos
+
+<Explica concepto="pedir-lo-justo">
+
+
+Cada campo cuesta: hay que leerlo, pensarlo, escribirlo y corregirlo. Ante cada uno, tres preguntas:
+
+1. ¿Para qué se va a usar?
+2. ¿Se puede **saber** de otra forma?
+3. ¿Se puede pedir **más tarde**, cuando haga falta?
+
+Además es una obligación: en Europa, las normas de protección de datos piden recoger **solo los datos necesarios**.
+
+
+</Explica>
+
+<Explica concepto="etiquetas">
+
+
+Cada campo lleva una **etiqueta** que dice qué se pide. Va **siempre a la vista**, encima del campo y cerca de él.
+
+<Diagrama nombre="tema-11/etiquetas" />
+
+El texto de ejemplo en gris **no es una etiqueta**: desaparece al escribir. A la izquierda, con los campos ya llenos, ¿esa fecha es la de nacimiento o la de la cita?
+
+
+</Explica>
+
+<Explica concepto="elegir-el-control">
+
+
+Cada tipo de dato tiene su control:
+
+| Qué se pide | Control |
+|---|---|
+| Una opción entre 2 y 5 | **Botones de opción**: se ven todas |
+| Una entre muchas conocidas | **Desplegable** o campo que propone al escribir |
+| Varias a la vez | **Casillas** |
+| Encender o apagar algo **al momento** | **Interruptor** |
+| Un texto o número que la persona ya sabe | **Campo de texto** |
+
+Dos errores comunes: un desplegable para elegir entre "Sí" y "No", y un desplegable con 100 años para la fecha de nacimiento, que se escribe antes.
+
+
+</Explica>
+
+<Explica concepto="campos-que-ayudan">
+
+
+Un buen campo:
+
+- **Mide** lo que se espera: uno corto para el código postal, uno largo para la calle.
+- **Acepta** varias formas: con espacios, sin ellos, en mayúsculas.
+- **Enseña el teclado** que toca en el móvil: el de números para un teléfono.
+- **Se rellena solo** si el navegador o el sistema ya lo sabe.
+- **Dice el formato antes**, no después de fallar.
+
+
+</Explica>
+
+<Explica concepto="obligatorios-y-opcionales">
+
+
+Hay que decir qué es **obligatorio** y qué es **opcional**, con palabras y no solo con un color. Si casi todo es obligatorio, se marca lo opcional: "Teléfono (opcional)". Si hay muchos opcionales, quizá sobran.
+
+
+</Explica>
+
+<Explica concepto="orden-del-formulario">
+
+
+- **Una sola columna**: con dos, hay quien baja por la izquierda y se deja la derecha.
+- **De lo fácil a lo difícil**, y en el orden en que lo diría una persona.
+- **En grupos** con título. Si es largo, en pasos, diciendo cuántos son y guardando lo escrito.
+- Al final, **revisar** antes de enviar si hay algo que no se puede cambiar después.
+
+
+</Explica>
+
+<Explica concepto="validar">
+
+
+**Validar** es comprobar que lo escrito vale. Cuándo:
+
+- Al **salir** del campo, si tiene un formato. Antes, molesta.
+- Al **enviar**, todo lo demás. Se lleva a la persona al primer error, y cada error se explica junto a su campo.
+- **Nunca se borra** lo que estaba bien.
+
+El mensaje sigue las reglas de un [[mensajes-de-error|mensaje de error]]: qué pasa y cómo se arregla.
+
+
+</Explica>
+
+## Para practicar
+
+- Busca una carta de un banco o de la administración y reescribe su primera frase.
+- Cuenta los campos de un formulario de alta. ¿Cuántos quitarías?

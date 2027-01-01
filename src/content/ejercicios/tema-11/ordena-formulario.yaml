@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- orden-del-formulario
+enunciado:
+  es: Ordena los grupos de un formulario para pedir una beca.
+  en: Put the groups of a grant application form in order.
+pasos:
+- es: Nombre y forma de contacto
+  en: Name and contact details
+- es: Qué estudias y dónde
+  en: What you study and where
+- es: Ingresos de la familia, con documentos
+  en: Family income, with documents
+- es: Revisar todo lo escrito
+  en: Check everything typed
+- es: Enviar
+  en: Send
+pistas:
+- es: De fácil a difícil, y se revisa antes de lo que no tiene vuelta atrás.
+  en: From easy to hard, and check before what cannot be undone.
+explicacion:
+  es: 'Empezar por lo fácil anima a seguir: es parte del [[orden-del-formulario|orden]].'
+  en: 'Starting with what is easy encourages people to go on: it is part of the [[orden-del-formulario|order]].'

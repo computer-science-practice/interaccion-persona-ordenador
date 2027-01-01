@@ -1,0 +1,67 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- validar
+- campos-que-ayudan
+enunciado:
+  es: Una web recibe estos datos. ¿Qué debería hacer con cada uno?
+  en: A website receives this data. What should it do with each?
+grupos:
+- id: ac
+  nombre:
+    es: Aceptarlo y arreglarlo por dentro
+    en: Accept it and fix it internally
+- id: pr
+  nombre:
+    es: Preguntar o avisar
+    en: Ask or warn
+elementos:
+- texto:
+    es: 'Teléfono: "600-123-456"'
+    en: 'Phone: "600-123-456"'
+  grupo: ac
+  porque:
+    es: Basta con quitar los guiones.
+    en: Just remove the hyphens.
+- texto:
+    es: 'Correo: "ana@gmial.com"'
+    en: 'Email: "ana@gmial.com"'
+  grupo: pr
+  porque:
+    es: ¿Querías decir gmail.com? Puede que no.
+    en: Did you mean gmail.com? Perhaps not.
+- texto:
+    es: 'DNI: "12345678 z"'
+    en: 'ID: "12345678 z"'
+  grupo: ac
+  porque:
+    es: Mayúscula y sin espacio.
+    en: Capital and no space.
+- texto:
+    es: 'Fecha de la cita: 30 de febrero'
+    en: 'Date of the appointment: 30 February'
+  grupo: pr
+  porque:
+    es: 'No existe: solo la persona sabe qué quería.'
+    en: 'It does not exist: only the person knows what they meant.'
+- texto:
+    es: Nombre con un espacio al final
+    en: A name with a space at the end
+  grupo: ac
+  porque:
+    es: Se quita.
+    en: Remove it.
+- texto:
+    es: Una cena para 250 personas
+    en: A dinner for 250 people
+  grupo: pr
+  porque:
+    es: Puede ser 25 o puede ser una boda.
+    en: It may be 25 or it may be a wedding.
+pistas:
+- es: ¿Hay una sola lectura posible?
+  en: Is there only one possible reading?
+explicacion:
+  es: 'Si solo puede querer decir una cosa, no es un error de la persona: no hay nada que [[validar|avisar]].'
+  en: 'If it can only mean one thing, it is not the person''s error: there is nothing to [[validar|warn]]
+    about.'

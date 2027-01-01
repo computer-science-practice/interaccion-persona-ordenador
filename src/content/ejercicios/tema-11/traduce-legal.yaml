@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- lenguaje-claro
+enunciado:
+  es: '"El incumplimiento del plazo conllevará el decaimiento en su derecho al trámite." ¿Qué versión
+    es clara y dice lo mismo?'
+  en: '"Failure to meet the deadline shall entail forfeiture of the right to the procedure." Which version
+    is plain and says the same?'
+opciones:
+- texto:
+    es: '"Si no lo haces a tiempo, ya no podrás pedirlo"'
+    en: '"If you do not do it in time, you will no longer be able to apply"'
+  correcta: true
+  porque:
+    es: Conserva la consecuencia.
+    en: It keeps the consequence.
+- texto:
+    es: '"Intenta hacerlo a tiempo, por favor"'
+    en: '"Please try to do it in time"'
+  porque:
+    es: Se pierde la consecuencia.
+    en: The consequence is lost.
+- texto:
+    es: '"El plazo es importante para nosotros y también para ti, así que tenlo en cuenta"'
+    en: '"The deadline matters to us and to you, so bear it in mind"'
+  porque:
+    es: No dice qué pasa.
+    en: It does not say what happens.
+- texto:
+    es: '"Si no cumples, perderás todos tus derechos"'
+    en: '"If you do not comply, you will lose all your rights"'
+  porque:
+    es: 'Exagera: solo pierde este trámite.'
+    en: 'It exaggerates: only this procedure is lost.'
+pistas:
+- es: ¿Qué pierde exactamente la persona?
+  en: What exactly does the person lose?
+explicacion:
+  es: '[[lenguaje-claro|Simplificar]] no es quitar ni exagerar.'
+  en: '[[lenguaje-claro|Simplifying]] is neither removing nor exaggerating.'

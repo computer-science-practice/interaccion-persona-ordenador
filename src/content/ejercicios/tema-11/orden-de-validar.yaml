@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- validar
+enunciado:
+  es: Ordena lo que debería pasar cuando se envía un formulario con dos errores.
+  en: Put what should happen when a form with two errors is sent in order.
+pasos:
+- es: Se pulsa "Enviar"
+  en: '"Send" is pressed'
+- es: El sistema comprueba los campos sin borrar nada
+  en: The system checks the fields without deleting anything
+- es: Lleva a la persona al primer error
+  en: It takes the person to the first error
+- es: La persona lee junto al campo qué pasa y lo corrige
+  en: The person reads next to the field what is wrong and corrects it
+- es: Corrige el segundo y envía otra vez
+  en: They correct the second and send again
+pistas:
+- es: ¿Dónde tiene que acabar la mirada?
+  en: Where should their eyes end up?
+explicacion:
+  es: '[[validar|Validar]] bien es llevar de la mano hasta el arreglo.'
+  en: '[[validar|Validating]] well means leading people to the fix.'

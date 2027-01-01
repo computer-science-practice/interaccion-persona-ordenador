@@ -1,0 +1,6 @@
+nombre: { es: "Pedir lo justo", en: "Ask only for what is needed" }
+tipo: regla
+definicion:
+  es: "Cada campo cuesta: se pide solo si se va a usar, no se sabe ya y no puede esperar."
+  en: "Each field has a cost: ask only if it will be used, is not already known and cannot wait."
+relacionados: [simplicidad, carga-cognitiva]

@@ -1,0 +1,6 @@
+nombre: { es: "Elegir el control", en: "Choosing the control" }
+tipo: metodo
+definicion:
+  es: "Opciones si son de 2 a 5, desplegable si son muchas, casillas si se marcan varias, interruptor si actúa al momento, campo si ya se sabe."
+  en: "Radio buttons for 2 to 5, drop-down for many, checkboxes for several, switch if it acts at once, field if already known."
+relacionados: [wimp, reconocer-antes-que-recordar]

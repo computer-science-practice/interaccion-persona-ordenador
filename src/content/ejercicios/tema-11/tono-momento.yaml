@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tono
+enunciado:
+  es: Una tarjeta se ha rechazado al pagar en una farmacia. ¿Qué texto tiene el tono adecuado?
+  en: A card has been declined when paying at a chemist's. Which text has the right tone?
+opciones:
+- texto:
+    es: '"¡Ups! Tu tarjeta está de siesta"'
+    en: '"Oops! Your card is having a nap"'
+  porque:
+    es: No es momento de bromas.
+    en: It is no time for jokes.
+- texto:
+    es: '"El pago no se ha hecho. Prueba con otra tarjeta o paga en efectivo"'
+    en: '"The payment was not made. Try another card or pay in cash"'
+  correcta: true
+  porque:
+    es: Serio, simple y con salida.
+    en: Serious, simple and with a way out.
+- texto:
+    es: '"Lamentamos profundamente comunicarle que, por causas ajenas a nuestra voluntad…"'
+    en: '"We deeply regret to inform you that, for reasons beyond our control…"'
+  porque:
+    es: Demasiadas palabras.
+    en: Too many words.
+- texto:
+    es: '"ERROR GRAVE: SALDO INSUFICIENTE"'
+    en: '"SERIOUS ERROR: INSUFFICIENT FUNDS"'
+  porque:
+    es: Asusta y avergüenza.
+    en: It frightens and embarrasses.
+pistas:
+- es: ¿Cómo lo diría con respeto quien está al otro lado del mostrador?
+  en: How would the person behind the counter say it respectfully?
+explicacion:
+  es: El [[tono|tono]] se ajusta a lo que siente la persona en ese momento.
+  en: The [[tono|tone]] adapts to what the person feels at that moment.

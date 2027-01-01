@@ -26,7 +26,7 @@ Explicación completa de cada tema de la asignatura.
 8. [Principios de un buen diseño](tema-8/)
 9. [Organizar la pantalla](tema-9/)
 10. [Color, letra e iconos](tema-10/)
-11. Textos y formularios
+11. [Textos y formularios](tema-11/)
 12. Menús, navegación y búsqueda
 13. Diseñar para móvil y para cualquier pantalla
 14. Diseño honesto: los patrones engañosos

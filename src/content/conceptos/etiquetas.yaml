@@ -1,0 +1,9 @@
+nombre: { es: "Etiqueta", en: "Label" }
+tipo: definicion
+definicion:
+  es: "El texto que dice qué se pide en un campo. Va siempre a la vista, encima y cerca."
+  en: "The text saying what a field asks for. It is always in view, above and close."
+relacionados: [proximidad, rellenar-formularios]
+errores:
+  - es: "Usar el ejemplo en gris como etiqueta: desaparece al escribir."
+    en: "Using grey example text as a label: it disappears on typing."

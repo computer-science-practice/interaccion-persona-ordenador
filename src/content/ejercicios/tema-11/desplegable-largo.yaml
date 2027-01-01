@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- elegir-el-control
+- campos-que-ayudan
+enunciado:
+  es: Para elegir el municipio hay un desplegable con 8000 nombres. ¿Qué es mejor?
+  en: To choose the town there is a drop-down with 8,000 names. What is better?
+opciones:
+- texto:
+    es: Un campo libre, sin proponer ni comprobar nada
+    en: A free field, without suggesting or checking anything
+  porque:
+    es: Llegarían mal escritos.
+    en: They would arrive misspelt.
+- texto:
+    es: El mismo desplegable, ordenado por número de habitantes
+    en: The same drop-down, sorted by number of inhabitants
+  porque:
+    es: Casi nadie sabe ese orden.
+    en: Hardly anyone knows that order.
+- texto:
+    es: Un campo que propone municipios al escribir
+    en: A field that suggests towns as you type
+  correcta: true
+  porque:
+    es: Con tres letras quedan pocos.
+    en: Three letters leave only a few.
+- texto:
+    es: 8000 botones de opción, para verlos todos a la vez
+    en: 8,000 radio buttons, so that all are visible at once
+  porque:
+    es: Nadie puede mirarlos.
+    en: Nobody can look through them.
+pistas:
+- es: La persona sabe el nombre, pero el sistema necesita uno de la lista.
+  en: The person knows the name, but the system needs one from the list.
+explicacion:
+  es: 'Se escribe lo que se sabe y se reconoce en una lista corta: lo mejor de los dos [[elegir-el-control|controles]].'
+  en: 'You type what you know and recognise it in a short list: the best of both [[elegir-el-control|controls]].'

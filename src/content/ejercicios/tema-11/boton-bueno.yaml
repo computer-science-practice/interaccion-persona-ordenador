@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- textos-de-la-interfaz
+enunciado:
+  es: Un botón manda una queja al ayuntamiento. ¿Qué debería decir?
+  en: A button sends a complaint to the council. What should it say?
+opciones:
+- texto:
+    es: '"Formulario 14-B"'
+    en: '"Form 14-B"'
+  porque:
+    es: No es una acción.
+    en: It is not an action.
+- texto:
+    es: '"Aceptar"'
+    en: '"OK"'
+  porque:
+    es: ¿Aceptar qué?
+    en: OK to what?
+- texto:
+    es: '"Enviar queja"'
+    en: '"Send complaint"'
+  correcta: true
+  porque:
+    es: Verbo y qué.
+    en: Verb and what.
+- texto:
+    es: '"Haga clic aquí para continuar"'
+    en: '"Click here to continue"'
+  porque:
+    es: No dice qué pasará.
+    en: It does not say what will happen.
+pistas:
+- es: Léelo sin el resto de la pantalla.
+  en: Read it without the rest of the screen.
+explicacion:
+  es: Un [[textos-de-la-interfaz|botón]] dice lo que hace.
+  en: A [[textos-de-la-interfaz|button]] says what it does.

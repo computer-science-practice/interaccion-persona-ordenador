@@ -1,0 +1,25 @@
+tipo: pantallas
+pantallas:
+- rotulo: Dentro del campo|Inside the field
+  aparato: movil
+  nombre: Tus datos|Your details
+  partes:
+  - tipo: campo
+    ejemplo: Nombre|Name
+  - tipo: campo
+    valor: 12/03/1949
+  - tipo: campo
+    valor: '600123456'
+- rotulo: Encima del campo|Above the field
+  aparato: movil
+  nombre: Tus datos|Your details
+  partes:
+  - tipo: campo
+    etiqueta: Nombre|Name
+  - tipo: campo
+    etiqueta: Fecha de nacimiento|Date of birth
+    valor: 12/03/1949
+    ayuda: Día, mes y año|Day, month and year
+  - tipo: campo
+    etiqueta: Teléfono móvil|Mobile phone
+    valor: '600123456'

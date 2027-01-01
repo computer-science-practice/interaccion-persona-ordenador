@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- validar
+enunciado:
+  es: ¿Cómo se llama comprobar que lo que se ha escrito en un campo es aceptable?
+  en: What is checking that what was typed in a field is acceptable called?
+respuestas:
+  es:
+  - validar
+  - validación
+  - la validación
+  en:
+  - validating
+  - validate
+  - validation
+pistas:
+- es: Hacer "válido".
+  en: Making "valid".
+explicacion:
+  es: Se [[validar|valida]] al salir del campo o al enviar.
+  en: You [[validar|validate]] on leaving the field or on sending.

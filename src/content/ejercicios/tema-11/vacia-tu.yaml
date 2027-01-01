@@ -1,0 +1,30 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- pantallas-vacias
+enunciado:
+  es: Escribe el texto de la pantalla "Mis libros guardados" de una biblioteca cuando todavía no hay ninguno.
+  en: Write the text for a library's "My saved books" screen when there are none yet.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 8
+  max: 35
+criterios:
+- es: Dice por qué está vacía
+  en: Says why it is empty
+- es: Dice qué hacer
+  en: Says what to do
+- es: Incluye el texto de un botón
+  en: Includes a button's text
+ejemplo:
+  es: Aún no has guardado ningún libro. Cuando veas uno que te guste, toca el marcador y lo tendrás aquí.
+    [Buscar libros]
+  en: You have not saved any books yet. When you see one you like, touch the bookmark and you will find
+    it here. [Search books]
+pistas:
+- es: Por qué, qué hacer y un botón.
+  en: Why, what to do and a button.
+explicacion:
+  es: En una línea enseña para qué sirve la pantalla.
+  en: In one line it teaches what the screen is for.

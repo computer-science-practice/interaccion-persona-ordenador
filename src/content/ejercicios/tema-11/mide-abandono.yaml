@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- pedir-lo-justo
+- obligatorios-y-opcionales
+enunciado:
+  es: De 1000 personas que empiezan un formulario, 200 se van al llegar a "Ingresos anuales", que es obligatorio
+    y solo se usa para estadísticas. ¿Qué es lo más razonable?
+  en: Of 1,000 people who start a form, 200 leave on reaching "Annual income", which is required and only
+    used for statistics. What is the most reasonable thing to do?
+opciones:
+- texto:
+    es: Quitarlo y estimarlo con una encuesta aparte
+    en: Remove it and estimate it with a separate survey
+  correcta: true
+  porque:
+    es: Cuesta 200 personas y no hace falta para el trámite.
+    en: It costs 200 people and is not needed for the procedure.
+- texto:
+    es: Aceptar cualquier número sin decirlo
+    en: Accept any number without saying so
+  porque:
+    es: Da datos falsos.
+    en: It gives false data.
+- texto:
+    es: Dejarlo y explicar con detalle, en una página aparte, la ley que lo permite
+    en: Keep it and explain in detail, on a separate page, the law that allows it
+  porque:
+    es: Seguirán yéndose.
+    en: They will still leave.
+- texto:
+    es: Ponerlo el primero, para que se vayan antes
+    en: Put it first, so that they leave sooner
+  porque:
+    es: Se pierde a la misma gente.
+    en: The same people are lost.
+pistas:
+- es: ¿Para qué se usa el dato?
+  en: What is the data used for?
+explicacion:
+  es: Un campo que no sirve al trámite no puede ser [[obligatorios-y-opcionales|obligatorio]]; y quizá
+    no deba estar.
+  en: A field that does not serve the procedure cannot be [[obligatorios-y-opcionales|required]]; and
+    perhaps it should not be there.

@@ -1,0 +1,22 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- lo-importante-primero
+enunciado:
+  es: Ordena este aviso para que lo importante vaya primero.
+  en: Order this notice so that what matters comes first.
+pasos:
+- es: Mañana no hay agua de 9 a 13
+  en: There is no water tomorrow from 9 to 13
+- es: Llena hoy un cubo por si lo necesitas
+  en: Fill a bucket today in case you need it
+- es: Es por una avería en la calle Nueva
+  en: It is because of a fault in New Street
+- es: Si tienes dudas, llama al 900 000 000
+  en: If you have questions, ring 900 000 000
+pistas:
+- es: ¿Qué tiene que saber quien solo lea una línea?
+  en: What does someone who reads only one line need to know?
+explicacion:
+  es: '[[lo-importante-primero|Primero]] el hecho, luego qué hacer, luego el motivo.'
+  en: '[[lo-importante-primero|First]] the fact, then what to do, then the reason.'

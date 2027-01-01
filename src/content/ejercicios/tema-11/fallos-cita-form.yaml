@@ -1,0 +1,81 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- etiquetas
+- campos-que-ayudan
+- validar
+- textos-de-la-interfaz
+enunciado:
+  es: Alguien ha rellenado esto y ha pulsado el botón. El teléfono correcto tiene 9 cifras. Señala los
+    tres elementos con un fallo.
+  en: Someone filled this in and pressed the button. A correct phone number has 9 digits. Mark the three
+    elements with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Pedir cita|Book
+  atras: true
+  fallos: true
+  partes:
+  - tipo: campo
+    id: nom
+    etiqueta: Nombre|Name
+    valor: Rosa Gil
+  - tipo: campo
+    id: tel
+    etiqueta: Teléfono|Phone
+    valor: 600 123 45
+    error: Error en los datos|Data error
+  - tipo: campo
+    id: fec
+    valor: 03/04/27
+  - tipo: campo
+    id: mail
+    etiqueta: Correo (opcional)|Email (optional)
+  - tipo: boton
+    id: ok
+    texto: Procesar|Process
+    ancho: 268.0
+problemas:
+- id: mensaje
+  texto:
+    es: El mensaje no dice qué falla
+    en: The message does not say what is wrong
+- id: etiqueta
+  texto:
+    es: No se sabe qué se pide
+    en: You cannot tell what is being asked for
+- id: boton
+  texto:
+    es: El botón no dice lo que hace
+    en: The button does not say what it does
+elementos:
+- id: tel
+  problema: mensaje
+  porque:
+    es: Falta una cifra, y no lo dice.
+    en: A digit is missing, and it does not say so.
+- id: fec
+  problema: etiqueta
+  porque:
+    es: ¿Fecha de la cita o de nacimiento? Y 03/04 puede ser abril o marzo.
+    en: Date of the appointment or of birth? And 03/04 may be April or March.
+- id: ok
+  problema: boton
+  porque:
+    es: '"Pedir cita" lo diría.'
+    en: '"Book appointment" would say it.'
+- id: nom
+  porque:
+    es: Con su etiqueta y su dato guardado.
+    en: With its label and its data kept.
+- id: mail
+  porque:
+    es: Dice con palabras que es opcional.
+    en: It says in words that it is optional.
+pistas:
+- es: 'Mensaje, etiqueta y botón: uno de cada.'
+  en: 'Message, label and button: one of each.'
+explicacion:
+  es: En un [[validar|formulario]] casi todos los fallos son de palabras.
+  en: In a [[validar|form]], almost all faults are about words.

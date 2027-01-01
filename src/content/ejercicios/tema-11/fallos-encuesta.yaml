@@ -1,0 +1,77 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- elegir-el-control
+- obligatorios-y-opcionales
+- etiquetas
+enunciado:
+  es: Un museo pregunta al salir. Contestar es un favor. Cada persona puede haber visto varias salas.
+    Señala los tres elementos con un fallo.
+  en: A museum asks questions on the way out. Answering is a favour. Each person may have seen several
+    rooms. Mark the three elements with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Tu visita|Your visit
+  fallos: true
+  partes:
+  - tipo: opcion
+    id: sala
+    texto: 'Sala que viste: pintura|Room you saw: painting'
+  - tipo: opcion
+    id: sala2
+    texto: 'Sala que viste: mapas|Room you saw: maps'
+  - tipo: campo
+    id: opi
+    etiqueta: ¿Qué mejorarías?|What would you improve?
+    ayuda: Opcional|Optional
+  - tipo: campo
+    id: tel
+    etiqueta: Teléfono (obligatorio)|Phone (required)
+  - tipo: boton
+    id: ok
+    texto: Enviar opinión|Send opinion
+    ancho: 268.0
+problemas:
+- id: una
+  texto:
+    es: Solo deja marcar una cuando pueden ser varias
+    en: It only allows one when there may be several
+- id: exige
+  texto:
+    es: Exige un dato que no hace falta
+    en: It requires data that is not needed
+- id: vacia
+  texto:
+    es: No tiene etiqueta
+    en: It has no label
+elementos:
+- id: sala
+  problema: una
+  porque:
+    es: 'Los botones de opción se excluyen: aquí van casillas.'
+    en: 'Radio buttons exclude each other: checkboxes are needed.'
+- id: sala2
+  problema: una
+  porque:
+    es: 'Lo mismo: quien vio las dos no puede decirlo.'
+    en: 'The same: anyone who saw both cannot say so.'
+- id: tel
+  problema: exige
+  porque:
+    es: Nadie da su teléfono para opinar.
+    en: Nobody gives their phone number to give an opinion.
+- id: opi
+  porque:
+    es: Dice que es opcional y qué pide.
+    en: It says it is optional and what it asks.
+- id: ok
+  porque:
+    es: Verbo y qué.
+    en: Verb and what.
+pistas:
+- es: ¿Qué pasa con quien vio pintura y mapas?
+  en: What about someone who saw painting and maps?
+explicacion:
+  es: El [[elegir-el-control|control]] decide qué respuestas son posibles.
+  en: The [[elegir-el-control|control]] decides which answers are possible.

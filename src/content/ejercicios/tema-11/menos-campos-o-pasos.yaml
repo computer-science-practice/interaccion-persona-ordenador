@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- orden-del-formulario
+- pedir-lo-justo
+enunciado:
+  es: Un alta tiene 24 campos en una pantalla y la deja a medias el 60%. El equipo duda entre repartirla
+    en 4 pasos o quitar 10 campos que nadie usa. ¿Qué va primero?
+  en: A sign-up has 24 fields on one screen and 60% leave it halfway. The team hesitates between splitting
+    it into 4 steps and removing 10 fields nobody uses. What comes first?
+opciones:
+- texto:
+    es: Hacer los campos más pequeños para que quepan
+    en: Making the fields smaller so that they fit
+  porque:
+    es: Cuesta más rellenarlos.
+    en: They are harder to fill in.
+- texto:
+    es: Poner todos los campos opcionales
+    en: Making all the fields optional
+  porque:
+    es: Algunos hacen falta.
+    en: Some are needed.
+- texto:
+    es: Repartirla en 4 pasos, porque así parecerá más corta sin perder ningún dato
+    en: Splitting it into 4 steps, because it will look shorter without losing any data
+  porque:
+    es: Seguirían siendo 24.
+    en: There would still be 24.
+- texto:
+    es: Quitar los 10, y luego ver si aún hacen falta pasos
+    en: Removing the 10, then seeing if steps are still needed
+  correcta: true
+  porque:
+    es: Primero se quita, después se organiza.
+    en: Remove first, then organise.
+pistas:
+- es: Acuérdate de las cuatro maneras de simplificar.
+  en: Remember the four ways of simplifying.
+explicacion:
+  es: El mejor [[orden-del-formulario|orden]] no arregla lo que sobra.
+  en: The best [[orden-del-formulario|order]] does not fix what is unnecessary.

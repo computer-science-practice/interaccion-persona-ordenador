@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- lo-importante-primero
+- lenguaje-claro
+enunciado:
+  es: Una carta a los vecinos empieza contando la historia del edificio y en el tercer párrafo dice que
+    hay que votar antes del viernes. Muchos no votan. ¿Qué cambio ayuda más?
+  en: A letter to neighbours starts with the building's history and in the third paragraph says that they
+    must vote before Friday. Many do not vote. Which change helps most?
+opciones:
+- texto:
+    es: Escribir la carta en mayúsculas
+    en: Writing the letter in capitals
+  porque:
+    es: Cuesta más leerla.
+    en: It is harder to read.
+- texto:
+    es: Poner la historia en letra más pequeña
+    en: Putting the history in smaller type
+  porque:
+    es: Sigue delante.
+    en: It still comes first.
+- texto:
+    es: Empezar por "Vota antes del viernes"
+    en: Starting with "Vote before Friday"
+  correcta: true
+  porque:
+    es: Lo ve quien solo lee una línea.
+    en: Those who read one line see it.
+- texto:
+    es: Repetir la fecha del viernes también en el cuarto y en el quinto párrafo
+    en: Repeating Friday's date in the fourth and fifth paragraphs as well
+  porque:
+    es: No llegan ni al tercero.
+    en: They do not even reach the third.
+pistas:
+- es: ¿Hasta dónde lee la mayoría?
+  en: How far do most people read?
+explicacion:
+  es: '[[lo-importante-primero|Lo importante, primero]]; la historia, si cabe, al final.'
+  en: '[[lo-importante-primero|What matters, first]]; the history, if it fits, at the end.'

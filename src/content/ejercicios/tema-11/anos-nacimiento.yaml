@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- elegir-el-control
+enunciado:
+  es: Se pide el año de nacimiento con un desplegable de 110 años. ¿Por qué es mejor un campo de 4 cifras?
+  en: The year of birth is asked for with a drop-down of 110 years. Why is a 4-digit field better?
+opciones:
+- texto:
+    es: Ya se sabe de memoria y se escribe antes que se busca
+    en: It is known by heart, and quicker to type than to find
+  correcta: true
+  porque:
+    es: Nadie tiene que elegirlo.
+    en: Nobody has to choose it.
+- texto:
+    es: Porque en un campo de texto nadie se equivoca nunca al escribir
+    en: Because nobody ever makes a mistake typing in a text field
+  porque:
+    es: Se puede fallar, y se valida.
+    en: They can, and it is validated.
+- texto:
+    es: Porque ocupa menos sitio en la pantalla
+    en: Because it takes up less space on the screen
+  porque:
+    es: Ocupan casi lo mismo.
+    en: They take up about the same.
+- texto:
+    es: Porque en un desplegable no caben 110 opciones
+    en: Because a drop-down cannot hold 110 options
+  porque:
+    es: Caben, pero cansan.
+    en: It can, but it is tiring.
+pistas:
+- es: ¿Hay que reconocerlo o ya lo sabes?
+  en: Do you need to recognise it or do you already know it?
+explicacion:
+  es: El [[elegir-el-control|desplegable]] es para lo que hay que reconocer entre muchas opciones.
+  en: The [[elegir-el-control|drop-down]] is for what has to be recognised among many options.

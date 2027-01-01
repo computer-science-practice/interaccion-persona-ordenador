@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- obligatorios-y-opcionales
+enunciado:
+  es: Un formulario tiene 9 campos obligatorios y 1 opcional. ¿Qué es más claro?
+  en: A form has 9 required fields and 1 optional. What is clearest?
+opciones:
+- texto:
+    es: Escribir "(opcional)" junto a ese
+    en: Writing "(optional)" next to that one
+  correcta: true
+  porque:
+    es: Una sola marca y con palabras.
+    en: A single mark, in words.
+- texto:
+    es: Poner los 9 con el borde rojo
+    en: Giving the 9 a red border
+  porque:
+    es: Parecen errores.
+    en: They look like errors.
+- texto:
+    es: No decir nada y avisar al enviar
+    en: Saying nothing and warning on sending
+  porque:
+    es: Tarde.
+    en: Too late.
+- texto:
+    es: Poner el opcional en gris claro
+    en: Making the optional one light grey
+  porque:
+    es: Solo color, y parece apagado.
+    en: Colour only, and it looks switched off.
+pistas:
+- es: ¿Cuántas marcas hacen falta?
+  en: How many marks are needed?
+explicacion:
+  es: Se marca lo que es la [[obligatorios-y-opcionales|excepción]], con palabras.
+  en: Mark what is the [[obligatorios-y-opcionales|exception]], in words.

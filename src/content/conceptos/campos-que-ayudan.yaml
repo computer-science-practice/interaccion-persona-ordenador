@@ -1,0 +1,6 @@
+nombre: { es: "Campos que ayudan", en: "Fields that help" }
+tipo: regla
+definicion:
+  es: "Del tamaño que toca, aceptan varias formas, enseñan el teclado bueno, se rellenan solos si se puede y dicen el formato antes."
+  en: "The right size, accept several forms, show the right keyboard, fill themselves in if possible and give the format beforehand."
+relacionados: [prevenir-errores, etiquetas]

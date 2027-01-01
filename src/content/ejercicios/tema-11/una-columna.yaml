@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- orden-del-formulario
+enunciado:
+  es: En un formulario se ponen los campos en dos columnas "para que quepa más". ¿Qué puede pasar?
+  en: A form puts its fields in two columns "to fit more". What may happen?
+opciones:
+- texto:
+    es: Que alguien se deje la columna de la derecha
+    en: Someone may miss the right-hand column
+  correcta: true
+  porque:
+    es: Hay quien baja por la izquierda.
+    en: Some people go down the left.
+- texto:
+    es: Que los campos no se puedan rellenar
+    en: The fields cannot be filled in
+  porque:
+    es: Se pueden.
+    en: They can.
+- texto:
+    es: Que las etiquetas desaparezcan al escribir
+    en: The labels disappear on typing
+  porque:
+    es: Eso es otro problema.
+    en: That is another problem.
+- texto:
+    es: 'Nada: dos columnas son más rápidas'
+    en: 'Nothing: two columns are faster'
+  porque:
+    es: Suelen ser más lentas y con más fallos.
+    en: They are usually slower and cause more mistakes.
+pistas:
+- es: '¿Por dónde sigue el ojo: hacia abajo o hacia la derecha?'
+  en: 'Where does the eye go next: down or right?'
+explicacion:
+  es: 'Una sola columna: es la regla más fácil del [[orden-del-formulario|orden]].'
+  en: 'A single column: it is the easiest rule of [[orden-del-formulario|order]].'

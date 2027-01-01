@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- validar
+enunciado:
+  es: Alguien rellena 15 campos, se equivoca en uno y al enviar la página vuelve vacía. ¿Qué regla se
+    incumple?
+  en: Someone fills in 15 fields, gets one wrong and on sending the page comes back empty. Which rule
+    is broken?
+opciones:
+- texto:
+    es: Marcar lo opcional
+    en: Marking what is optional
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: Usar una sola columna
+    en: Using a single column
+  porque:
+    es: No se dice.
+    en: Nothing is said about it.
+- texto:
+    es: No borrar lo que estaba bien
+    en: Not deleting what was right
+  correcta: true
+  porque:
+    es: Catorce campos perdidos por uno.
+    en: Fourteen fields lost for one.
+- texto:
+    es: Validar al salir de cada campo
+    en: Validating on leaving each field
+  porque:
+    es: Ayudaría, pero perderlo todo es otro fallo.
+    en: It would help, but losing everything is another fault.
+pistas:
+- es: ¿Qué sientes al ver la página vacía?
+  en: How do you feel on seeing the empty page?
+explicacion:
+  es: 'Es el fallo que más gente hace abandonar: [[validar|validar]] no es castigar.'
+  en: 'It is the fault that makes most people give up: [[validar|validating]] is not punishing.'

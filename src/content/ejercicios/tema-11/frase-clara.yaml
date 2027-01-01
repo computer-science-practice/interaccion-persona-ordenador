@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lenguaje-claro
+enunciado:
+  es: ¿Qué frase está en lenguaje claro?
+  en: Which sentence is in plain language?
+opciones:
+- texto:
+    es: '"Es preceptiva la presentación del documento identificativo el día de la prueba"'
+    en: '"The presentation of an identity document is mandatory on the day of the test"'
+  porque:
+    es: Palabras raras y nadie que haga nada.
+    en: Odd words and nobody doing anything.
+- texto:
+    es: '"DNI: sí"'
+    en: '"ID: yes"'
+  porque:
+    es: Corta, pero no dice qué hacer.
+    en: Short, but it does not say what to do.
+- texto:
+    es: '"No se admitirá a quien no acuda sin olvidar el DNI"'
+    en: '"Nobody failing not to forget their ID will be admitted"'
+  porque:
+    es: Tres negaciones.
+    en: Three negatives.
+- texto:
+    es: '"Trae el DNI el día del examen"'
+    en: '"Bring your ID on the day of the exam"'
+  correcta: true
+  porque:
+    es: Dice quién, qué y cuándo.
+    en: It says who, what and when.
+pistas:
+- es: ¿Cuál le dirías a alguien en persona?
+  en: Which would you say to someone in person?
+explicacion:
+  es: '[[lenguaje-claro|Claro]] es que se entienda a la primera, no solo que sea corto.'
+  en: '[[lenguaje-claro|Plain]] means understood first time, not just short.'

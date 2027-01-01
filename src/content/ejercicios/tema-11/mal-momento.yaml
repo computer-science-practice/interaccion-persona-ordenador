@@ -1,0 +1,63 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- tono
+- pantallas-vacias
+enunciado:
+  es: ¿En qué momento encaja cada texto?
+  en: At which moment does each text fit?
+grupos:
+- id: va
+  nombre:
+    es: Pantalla vacía
+    en: Empty screen
+- id: bi
+  nombre:
+    es: Algo ha salido bien
+    en: Something went well
+- id: ma
+  nombre:
+    es: Algo ha salido mal
+    en: Something went wrong
+elementos:
+- texto:
+    es: '"No hemos podido guardar la foto. Sigue en tu móvil"'
+    en: '"We could not save the photo. It is still on your phone"'
+  grupo: ma
+  porque:
+    es: Serio, y dice que no se ha perdido.
+    en: Serious, and says it is not lost.
+- texto:
+    es: '"Todavía no sigues a nadie. Busca a tus amistades"'
+    en: '"You are not following anyone yet. Find your friends"'
+  grupo: va
+  porque:
+    es: Por qué está vacía y qué hacer.
+    en: Why it is empty and what to do.
+- texto:
+    es: '"Se ha cortado la conexión. Lo intentamos otra vez"'
+    en: '"The connection was lost. We are trying again"'
+  grupo: ma
+  porque:
+    es: Dice qué pasa y qué se hace.
+    en: It says what is happening and what is being done.
+- texto:
+    es: '"Aquí verás tus mensajes cuando te escriban"'
+    en: '"You will see your messages here when people write to you"'
+  grupo: va
+  porque:
+    es: Explica qué habrá.
+    en: It explains what will be there.
+- texto:
+    es: '"¡Hecho! Nos vemos el martes"'
+    en: '"Done! See you on Tuesday"'
+  grupo: bi
+  porque:
+    es: Se puede estar contento.
+    en: You can be cheerful.
+pistas:
+- es: ¿Qué acaba de pasar?
+  en: What has just happened?
+explicacion:
+  es: Mismo producto y misma voz, distinto [[tono|tono]].
+  en: Same product and same voice, different [[tono|tone]].

@@ -1,0 +1,6 @@
+nombre: { es: "Tono", en: "Tone" }
+tipo: definicion
+definicion:
+  es: "La manera de decir algo según el momento. Cuanto peor es la noticia, más simple y seria la frase."
+  en: "The way of saying something depending on the moment. The worse the news, the simpler and more serious the sentence."
+relacionados: [mensajes-de-error]

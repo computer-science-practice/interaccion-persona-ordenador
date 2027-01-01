@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- elegir-el-control
+enunciado:
+  es: En una pantalla con un botón "Guardar cambios" al final, "Recibir avisos" es un interruptor. ¿Qué
+    confunde?
+  en: On a screen with a "Save changes" button at the end, "Receive notices" is a switch. What is confusing?
+opciones:
+- texto:
+    es: El interruptor promete actuar al momento, y aquí hay que guardar
+    en: The switch promises to act at once, and here you have to save
+  correcta: true
+  porque:
+    es: Mejor una casilla.
+    en: A checkbox is better.
+- texto:
+    es: 'Nada: una casilla y un interruptor son lo mismo'
+    en: 'Nothing: a checkbox and a switch are the same'
+  porque:
+    es: Prometen cosas distintas.
+    en: They promise different things.
+- texto:
+    es: Los interruptores solo sirven para la luz
+    en: Switches are only for lights
+  porque:
+    es: Valen para lo que actúa al momento.
+    en: They work for anything that acts at once.
+- texto:
+    es: Debería ser un desplegable con "Sí", "No" y "A veces"
+    en: It should be a drop-down with "Yes", "No" and "Sometimes"
+  porque:
+    es: Son dos estados.
+    en: There are two states.
+pistas:
+- es: ¿Cuándo crees que se ha encendido?
+  en: When do you think it was turned on?
+explicacion:
+  es: El [[elegir-el-control|interruptor]] es para lo que ocurre sin "Guardar".
+  en: The [[elegir-el-control|switch]] is for what happens without "Save".

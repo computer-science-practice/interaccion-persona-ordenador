@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- obligatorios-y-opcionales
+enunciado:
+  es: Un formulario marca los obligatorios con la etiqueta en rojo y no lo explica. ¿Qué dos cosas fallan?
+  en: A form marks required fields with a red label and does not explain it. Which two things are wrong?
+opciones:
+- texto:
+    es: Es solo color y no se dice qué significa
+    en: It is colour only and its meaning is not stated
+  correcta: true
+  porque:
+    es: Hace falta una palabra.
+    en: A word is needed.
+- texto:
+    es: Hay demasiados campos y pocas columnas
+    en: There are too many fields and too few columns
+  porque:
+    es: No se dice.
+    en: That is not stated.
+- texto:
+    es: Las etiquetas están encima y deberían ir dentro
+    en: The labels are above and should be inside
+  porque:
+    es: Encima es lo correcto.
+    en: Above is right.
+- texto:
+    es: El rojo no se puede leer y es demasiado grande
+    en: Red cannot be read and is too big
+  porque:
+    es: Se lee.
+    en: It can be read.
+pistas:
+- es: ¿Qué verá quien no distingue el rojo?
+  en: What will someone who cannot tell red see?
+explicacion:
+  es: '"(obligatorio)" se entiende siempre: [[obligatorios-y-opcionales|con palabras]].'
+  en: '"(required)" is always understood: [[obligatorios-y-opcionales|in words]].'

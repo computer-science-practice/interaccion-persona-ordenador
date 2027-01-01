@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- campos-que-ayudan
+- prevenir-errores
+enunciado:
+  es: Una contraseña tiene que tener 12 letras o más. ¿Cuándo hay que decirlo?
+  en: A password must have 12 characters or more. When should people be told?
+opciones:
+- texto:
+    es: Después de enviar, si no las tiene
+    en: After sending, if it does not
+  porque:
+    es: Se hace fallar a propósito.
+    en: That sets them up to fail.
+- texto:
+    es: Antes de escribirla, debajo de la etiqueta
+    en: Before typing it, below the label
+  correcta: true
+  porque:
+    es: Se acierta a la primera.
+    en: They get it right first time.
+- texto:
+    es: Nunca, para que sea más segura
+    en: Never, to make it more secure
+  porque:
+    es: No la hace más segura.
+    en: That does not make it more secure.
+- texto:
+    es: En la página de ayuda, en el apartado de seguridad
+    en: On the help page, in the security section
+  porque:
+    es: Nadie irá.
+    en: Nobody will go there.
+pistas:
+- es: Mejor avisar que corregir.
+  en: Better to tell than to correct.
+explicacion:
+  es: El formato se dice [[campos-que-ayudan|antes]].
+  en: The format is given [[campos-que-ayudan|beforehand]].

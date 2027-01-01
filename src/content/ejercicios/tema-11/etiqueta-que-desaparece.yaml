@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- etiquetas
+enunciado:
+  es: Un campo tiene "Código postal" en gris por dentro y nada encima. ¿Qué problema tiene?
+  en: A field has "Postcode" in grey inside it and nothing above. What is the problem?
+opciones:
+- texto:
+    es: Al escribir, desaparece y ya no se sabe qué se pedía
+    en: On typing it disappears and you no longer know what was asked
+  correcta: true
+  porque:
+    es: Ese texto no es una etiqueta.
+    en: That text is not a label.
+- texto:
+    es: Que el código postal no se debe pedir
+    en: The postcode should not be asked for
+  porque:
+    es: A veces hace falta.
+    en: Sometimes it is needed.
+- texto:
+    es: 'Ninguno: así es más limpio'
+    en: 'None: it is cleaner that way'
+  porque:
+    es: Más limpio y más difícil.
+    en: Cleaner and harder.
+- texto:
+    es: Que el gris ocupa sitio y no deja escribir nada dentro del campo
+    en: The grey takes up space and lets nothing be typed inside the field
+  porque:
+    es: Deja escribir.
+    en: It lets you type.
+pistas:
+- es: ¿Qué ves cuando el campo está lleno?
+  en: What do you see when the field is full?
+explicacion:
+  es: La [[etiquetas|etiqueta]] va encima y siempre a la vista.
+  en: The [[etiquetas|label]] goes above and always in view.

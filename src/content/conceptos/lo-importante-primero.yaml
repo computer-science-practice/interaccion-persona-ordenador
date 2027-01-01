@@ -1,0 +1,6 @@
+nombre: { es: "Lo importante, primero", en: "What matters, first" }
+tipo: regla
+definicion:
+  es: "Empezar por la conclusión y dejar los detalles para después."
+  en: "Start with the conclusion and leave details for later."
+relacionados: [lenguaje-claro, como-se-recorre]

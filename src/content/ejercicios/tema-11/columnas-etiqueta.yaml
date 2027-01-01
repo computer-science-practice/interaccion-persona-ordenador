@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- etiquetas
+- orden-del-formulario
+enunciado:
+  es: 'Un equipo pone las etiquetas a la izquierda de los campos, alineadas a la izquierda. En un móvil,
+    con letra grande, se cortan: "Fecha de naci…". ¿Qué cambio resuelve los dos problemas, el corte y
+    la distancia?'
+  en: 'A team puts the labels to the left of the fields, aligned left. On a phone with large type they
+    are cut off: "Date of bir…". Which change solves both problems, the cutting and the distance?'
+opciones:
+- texto:
+    es: Poner cada etiqueta encima de su campo
+    en: Putting each label above its field
+  correcta: true
+  porque:
+    es: Cabe entera y queda cerca.
+    en: It fits whole and stays close.
+- texto:
+    es: Alinear las etiquetas a la derecha
+    en: Aligning the labels to the right
+  porque:
+    es: Arregla la distancia, no el corte.
+    en: That fixes the distance, not the cutting.
+- texto:
+    es: Acortar las etiquetas a tres letras
+    en: Shortening the labels to three letters
+  porque:
+    es: No se entienden.
+    en: They cannot be understood.
+- texto:
+    es: Pedir que no se use letra grande
+    en: Asking people not to use large type
+  porque:
+    es: Hay quien la necesita.
+    en: Some people need it.
+pistas:
+- es: ¿Dónde sobra ancho?
+  en: Where is there width to spare?
+explicacion:
+  es: '[[etiquetas|Encima]] hay todo el ancho de la pantalla.'
+  en: '[[etiquetas|Above]], there is the full width of the screen.'

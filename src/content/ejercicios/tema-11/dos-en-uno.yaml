@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- campos-que-ayudan
+- elegir-el-control
+enunciado:
+  es: Un campo pide "Nombre y apellidos" en uno solo; otro formulario lo parte en "Nombre", "Primer apellido"
+    y "Segundo apellido", todos obligatorios. ¿Cuál falla con alguien de fuera que tiene un solo apellido?
+  en: One field asks for "Full name"; another form splits it into "First name", "First surname" and "Second
+    surname", all required. Which fails with a foreigner who has a single surname?
+opciones:
+- texto:
+    es: 'El partido: el segundo es obligatorio y no lo tiene'
+    en: 'The split one: the second is required and they do not have one'
+  correcta: true
+  porque:
+    es: Supone que todo el mundo es igual.
+    en: It assumes everyone is the same.
+- texto:
+    es: Los dos
+    en: Both
+  porque:
+    es: El primero lo acepta.
+    en: The first accepts it.
+- texto:
+    es: Ninguno
+    en: Neither
+  porque:
+    es: El segundo no le deja seguir.
+    en: The second does not let them continue.
+- texto:
+    es: El de uno solo, porque no se sabe dónde acaba el nombre
+    en: The single one, because you cannot tell where the first name ends
+  porque:
+    es: La persona puede escribirlo entero sin problema.
+    en: The person can type it all without trouble.
+pistas:
+- es: Rellénalo como si te llamaras Ana Silva.
+  en: Fill it in as if your name were Ana Silva.
+explicacion:
+  es: Un [[campos-que-ayudan|campo]] tiene que aceptar las respuestas de verdad, no las que imaginamos.
+  en: A [[campos-que-ayudan|field]] has to accept real answers, not the ones we imagine.

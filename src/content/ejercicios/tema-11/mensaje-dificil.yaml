@@ -1,0 +1,37 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- tono
+- lo-importante-primero
+enunciado:
+  es: Escribe el mensaje que recibe Rubén cuando el centro cancela la cita de su hijo una hora antes,
+    porque la enfermera está enferma.
+  en: Write the message Rubén receives when the centre cancels his son's appointment an hour before, because
+    the nurse is ill.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 30
+  max: 90
+criterios:
+- es: Lo importante va en la primera frase
+  en: What matters is in the first sentence
+- es: Ofrece una salida concreta
+  en: Offers a specific way out
+- es: Pide perdón sin exagerar
+  en: Apologises without overdoing it
+- es: El tono es el adecuado
+  en: The tone is right
+ejemplo:
+  es: 'Rubén: hoy no podemos atender a Leo a las 9:30. La enfermera se ha puesto enferma. Sentimos avisarte
+    tan tarde. Te hemos guardado mañana a las 9:30. ¿Te va bien? Contesta "sí" o elige otro día aquí:
+    [Ver huecos]. Si Leo tiene fiebre o te preocupa, ven igualmente y lo verá otra persona.'
+  en: 'Rubén: we cannot see Leo today at 9:30. The nurse is ill. We are sorry to tell you so late. We
+    have kept tomorrow at 9:30 for you. Is that all right? Reply "yes" or choose another day here: [See
+    free slots]. If Leo has a fever or you are worried, come anyway and someone else will see him.'
+pistas:
+- es: Puede que solo lea la primera línea, ya en la calle.
+  en: He may read only the first line, already in the street.
+explicacion:
+  es: Noticia, motivo, disculpa corta y una salida hecha.
+  en: News, reason, short apology and a ready-made way out.

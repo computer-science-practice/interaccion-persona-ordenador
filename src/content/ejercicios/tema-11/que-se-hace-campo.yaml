@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- pedir-lo-justo
+enunciado:
+  es: En el alta de un gimnasio, ¿qué se hace con cada dato?
+  en: When joining a gym, what should be done with each piece of data?
+grupos:
+- id: pe
+  nombre:
+    es: Pedirlo ahora
+    en: Ask now
+- id: de
+  nombre:
+    es: Pedirlo más tarde
+    en: Ask later
+- id: 'no'
+  nombre:
+    es: No pedirlo
+    en: Do not ask
+elementos:
+- texto:
+    es: El nombre
+    en: The name
+  grupo: pe
+  porque:
+    es: Hace falta para el carné.
+    en: It is needed for the card.
+- texto:
+    es: La talla de la camiseta, si algún día gana una
+    en: T-shirt size, in case they win one some day
+  grupo: de
+  porque:
+    es: Solo entonces.
+    en: Only then.
+- texto:
+    es: La profesión
+    en: Their job
+  grupo: 'no'
+  porque:
+    es: No se usa para nada.
+    en: It is not used for anything.
+- texto:
+    es: La provincia, si ya ha dado el código postal
+    en: The province, if they have already given the postcode
+  grupo: 'no'
+  porque:
+    es: Se sabe sola.
+    en: It follows from it.
+- texto:
+    es: Cómo va a pagar
+    en: How they will pay
+  grupo: pe
+  porque:
+    es: Sin eso no hay alta.
+    en: Without that they cannot join.
+pistas:
+- es: ¿Se usa? ¿Se sabe ya? ¿Puede esperar?
+  en: Is it used? Is it already known? Can it wait?
+explicacion:
+  es: 'Tres preguntas ante cada campo: así se [[pedir-lo-justo|pide lo justo]].'
+  en: 'Three questions for each field: that is how you [[pedir-lo-justo|ask only for what is needed]].'

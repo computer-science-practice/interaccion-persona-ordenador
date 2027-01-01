@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- campos-que-ayudan
+enunciado:
+  es: ¿Qué ayuda más a quien escribe su dirección con una mano en el móvil?
+  en: What helps most when someone types their address with one hand on a phone?
+opciones:
+- texto:
+    es: Un teclado más grande que tape la mitad de la pantalla y deje ver un solo campo
+    en: A bigger keyboard covering half the screen and showing a single field
+  porque:
+    es: Sigue habiendo que escribir.
+    en: They still have to type.
+- texto:
+    es: Separar calle, tipo de calle y número en cinco campos
+    en: Splitting street, street type and number into five fields
+  porque:
+    es: Más toques.
+    en: More touches.
+- texto:
+    es: Pedirla en mayúsculas
+    en: Asking for it in capitals
+  porque:
+    es: Más trabajo.
+    en: More work.
+- texto:
+    es: Que el navegador la rellene y solo haya que comprobarla
+    en: Having the browser fill it in, so they only check it
+  correcta: true
+  porque:
+    es: Cero letras.
+    en: No typing.
+pistas:
+- es: Lo mejor es no tener que escribir.
+  en: Best of all is not having to type.
+explicacion:
+  es: Un [[campos-que-ayudan|campo]] que se rellena solo es el que menos errores tiene.
+  en: A [[campos-que-ayudan|field]] that fills itself in is the one with fewest errors.

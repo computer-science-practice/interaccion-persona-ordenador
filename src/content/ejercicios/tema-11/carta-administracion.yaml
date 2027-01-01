@@ -1,0 +1,72 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- lenguaje-claro
+- lo-importante-primero
+- tono
+enunciado:
+  es: 'Reescribe esta carta: "En relación con su solicitud de referencia 2231, y una vez analizada la
+    documentación obrante en el expediente, se le requiere para que, en el plazo improrrogable de diez
+    días hábiles, subsane la falta de acreditación de su domicilio, con advertencia de que, de no hacerlo,
+    se le tendrá por desistido". Añade después qué has cambiado.'
+  en: 'Rewrite this letter: "With reference to your application no. 2231, and having analysed the documentation
+    on file, you are hereby required, within a non-extendable period of ten working days, to remedy the
+    lack of accreditation of your domicile, with the warning that failure to do so shall be deemed a withdrawal".
+    Then say what you changed.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 80
+  max: 170
+criterios:
+- es: Empieza por lo que hay que hacer
+  en: Starts with what has to be done
+- es: Conserva el plazo y la consecuencia
+  en: Keeps the deadline and the consequence
+- es: Dice cómo hacerlo, con ejemplos
+  en: Says how to do it, with examples
+- es: No asusta ni quita importancia
+  en: Neither frightens nor plays down
+- es: Explica al menos dos cambios
+  en: Explains at least two changes
+ejemplo:
+  es: 'Nos falta un papel para seguir con tu solicitud: uno que demuestre dónde vives.
+
+    Vale cualquiera de estos: un certificado de empadronamiento, un recibo de luz o de agua con tu nombre,
+    o el contrato de alquiler.
+
+    Tienes hasta el viernes 29 de enero. Después no podremos alargar el plazo y cerraremos la solicitud,
+    aunque podrás empezar otra.
+
+    Puedes mandarnos una foto desde aquí [Enviar papel] o traerlo a la calle Mayor, 12. Si no tienes ninguno,
+    llámanos al 900 000 000 y vemos qué hacer.
+
+    Referencia, por si te la piden: 2231.
+
+
+    Qué he cambiado: lo que hay que hacer va en la primera línea y la referencia, al final, porque solo
+    sirve para llamar. He puesto la fecha exacta en lugar de "diez días hábiles", que nadie sabe contar,
+    y ejemplos de papeles que valen. La consecuencia sigue, pero en palabras corrientes.'
+  en: 'We need one document to go on with your application: one that shows where you live.
+
+    Any of these will do: a certificate from the local register, an electricity or water bill in your
+    name, or your rental contract.
+
+    You have until Friday 29 January. After that we cannot extend the deadline and will close the application,
+    although you can start another.
+
+    You can send us a photo from here [Send document] or bring it to 12 High Street. If you have none
+    of them, ring 900 000 000 and we will see what to do.
+
+    Reference, in case you are asked: 2231.
+
+
+    What I changed: what has to be done is in the first line and the reference at the end, because it
+    is only useful for ringing. I gave the exact date instead of "ten working days", which nobody can
+    count, and examples of documents that will do. The consequence is still there, but in ordinary words.'
+pistas:
+- es: Separa qué, cuándo, cómo y qué pasa si no.
+  en: Separate what, when, how and what if not.
+explicacion:
+  es: 'Conserva todo lo que obliga y añade lo que faltaba: cómo se hace.'
+  en: 'It keeps everything binding and adds what was missing: how to do it.'

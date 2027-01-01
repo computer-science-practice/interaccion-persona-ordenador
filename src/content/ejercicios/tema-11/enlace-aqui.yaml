@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- textos-de-la-interfaz
+enunciado:
+  es: 'Iria salta de enlace en enlace y oye: "aquí, aquí, más información, aquí". ¿Qué hay que cambiar?'
+  en: 'Iria jumps from link to link and hears: "here, here, more information, here". What has to change?'
+opciones:
+- texto:
+    es: El texto de cada enlace, para que diga a dónde lleva
+    en: Each link's text, so that it says where it leads
+  correcta: true
+  porque:
+    es: Se entiende fuera de su frase.
+    en: It makes sense outside its sentence.
+- texto:
+    es: El lector de pantalla de Iria
+    en: Iria's screen reader
+  porque:
+    es: Lee lo que hay.
+    en: It reads what is there.
+- texto:
+    es: El color de los enlaces, para que se distingan mejor del texto que los rodea
+    en: The links' colour, so that they stand out more from the text around them
+  porque:
+    es: Ella los oye.
+    en: She hears them.
+- texto:
+    es: El orden de los enlaces
+    en: The order of the links
+  porque:
+    es: Seguirían diciendo "aquí".
+    en: They would still say "here".
+pistas:
+- es: '"Ver el horario" frente a "aquí".'
+  en: '"See the timetable" against "here".'
+explicacion:
+  es: Un [[textos-de-la-interfaz|enlace]] tiene que entenderse solo.
+  en: A [[textos-de-la-interfaz|link]] has to make sense by itself.

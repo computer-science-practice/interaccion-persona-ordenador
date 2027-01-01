@@ -1,0 +1,6 @@
+nombre: { es: "Obligatorios y opcionales", en: "Required and optional" }
+tipo: regla
+definicion:
+  es: "Se dice con palabras cuáles son. Si casi todo es obligatorio, se marca lo opcional."
+  en: "Say in words which are which. If almost everything is required, mark what is optional."
+relacionados: [color-nunca-solo]

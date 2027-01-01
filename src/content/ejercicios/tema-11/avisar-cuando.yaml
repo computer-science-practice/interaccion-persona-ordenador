@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- validar
+enunciado:
+  es: Un campo pide un código de 8 letras. ¿Cuándo conviene decir que faltan letras?
+  en: A field asks for an 8-letter code. When is it best to say that letters are missing?
+opciones:
+- texto:
+    es: Un minuto después
+    en: A minute later
+  porque:
+    es: Ya estará en otra cosa.
+    en: They will be doing something else.
+- texto:
+    es: Al salir del campo
+    en: On leaving the field
+  correcta: true
+  porque:
+    es: Ya ha terminado de escribir.
+    en: They have finished typing.
+- texto:
+    es: 'Nunca: que lo descubra'
+    en: 'Never: let them find out'
+  porque:
+    es: No podrá seguir.
+    en: They will not be able to go on.
+- texto:
+    es: Al escribir la primera
+    en: On typing the first
+  porque:
+    es: 'Claro que faltan: está empezando.'
+    en: 'Of course they are missing: they are just starting.'
+pistas:
+- es: Ni antes de tiempo ni demasiado tarde.
+  en: Neither too early nor too late.
+explicacion:
+  es: '[[validar|Validar]] al salir del campo ayuda sin molestar.'
+  en: '[[validar|Validating]] on leaving the field helps without bothering.'

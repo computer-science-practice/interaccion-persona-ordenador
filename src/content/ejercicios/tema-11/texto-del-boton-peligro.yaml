@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- textos-de-la-interfaz
+- deshacer-o-confirmar
+enunciado:
+  es: En la pantalla para borrar una cuenta hay un botón "Continuar". En las pruebas, tres de diez creen
+    que lleva a otro paso. ¿Qué texto evita mejor el error?
+  en: On the screen for deleting an account there is a "Continue" button. In tests, three in ten think
+    it leads to another step. Which text best prevents the error?
+opciones:
+- texto:
+    es: '"Continuar con el proceso de baja del servicio de acuerdo con las condiciones"'
+    en: '"Continue with the service cancellation process in accordance with the terms"'
+  porque:
+    es: Largo y sigue siendo "continuar".
+    en: Long and still "continue".
+- texto:
+    es: '"Borrar mi cuenta para siempre"'
+    en: '"Delete my account forever"'
+  correcta: true
+  porque:
+    es: Dice qué pasa y que no hay vuelta atrás.
+    en: It says what happens and that there is no way back.
+- texto:
+    es: '"¡Cuidado!"'
+    en: '"Careful!"'
+  porque:
+    es: No es una acción.
+    en: It is not an action.
+- texto:
+    es: '"Sí, continuar"'
+    en: '"Yes, continue"'
+  porque:
+    es: Sigue sin decir qué.
+    en: It still does not say what.
+pistas:
+- es: ¿Qué se lleva quien solo lee el botón?
+  en: What does someone who reads only the button learn?
+explicacion:
+  es: Cuanto más grave es la acción, más exacto el [[textos-de-la-interfaz|botón]].
+  en: The more serious the action, the more exact the [[textos-de-la-interfaz|button]].

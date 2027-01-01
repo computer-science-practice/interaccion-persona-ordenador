@@ -1,0 +1,30 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- lenguaje-claro
+enunciado:
+  es: 'Reescribe en lenguaje claro: "Se comunica a los señores usuarios que queda terminantemente prohibida
+    la ingesta de alimentos en las instalaciones".'
+  en: 'Rewrite in plain language: "Users are hereby informed that the ingestion of foodstuffs on the premises
+    is strictly prohibited".'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 3
+  max: 25
+criterios:
+- es: Dice lo mismo
+  en: Says the same
+- es: Usa palabras corrientes
+  en: Uses ordinary words
+- es: Es una frase corta
+  en: It is a short sentence
+ejemplo:
+  es: No se puede comer aquí. Tienes mesas en el patio.
+  en: Please do not eat here. There are tables in the courtyard.
+pistas:
+- es: ¿Cómo se lo dirías a alguien que entra con un bocadillo?
+  en: How would you tell someone walking in with a sandwich?
+explicacion:
+  es: Dice lo que hay que hacer y, mejor aún, dónde sí se puede.
+  en: It says what to do and, better still, where you can.

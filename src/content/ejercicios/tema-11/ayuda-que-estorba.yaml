@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- campos-que-ayudan
+- repartir-la-carga
+enunciado:
+  es: 'Cada campo de un formulario lleva debajo tres líneas de explicación. Nadie las lee y siguen fallando
+    en uno: el IBAN. ¿Qué es mejor?'
+  en: 'Every field in a form has three lines of explanation below it. Nobody reads them and people still
+    go wrong in one: the IBAN. What is better?'
+opciones:
+- texto:
+    es: 'Ayuda corta solo en el IBAN: "24 caracteres, empieza por ES"'
+    en: 'Short help only for the IBAN: "24 characters, starting with ES"'
+  correcta: true
+  porque:
+    es: La ayuda donde se falla.
+    en: Help where people fail.
+- texto:
+    es: Quitar todas las ayudas, también la del IBAN
+    en: Removing all the help, including the IBAN's
+  porque:
+    es: Ahí hace falta.
+    en: It is needed there.
+- texto:
+    es: Las mismas explicaciones, pero en negrita y con un icono de atención
+    en: The same explanations, but in bold and with a warning icon
+  porque:
+    es: Más ruido.
+    en: More noise.
+- texto:
+    es: Un vídeo de cuatro minutos al principio
+    en: A four-minute video at the start
+  porque:
+    es: Lejos y largo.
+    en: Far away and long.
+pistas:
+- es: ¿En cuántos campos hace falta ayuda?
+  en: In how many fields is help needed?
+explicacion:
+  es: 'La ayuda en todas partes es como no tenerla: va en el [[campos-que-ayudan|campo]] que la pide.'
+  en: 'Help everywhere is like having none: put it in the [[campos-que-ayudan|field]] that calls for it.'

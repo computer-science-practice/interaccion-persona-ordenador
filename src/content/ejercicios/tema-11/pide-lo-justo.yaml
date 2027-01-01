@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- pedir-lo-justo
+enunciado:
+  es: Para mandar un boletín por correo electrónico, ¿qué datos hacen falta?
+  en: To send a newsletter by email, which data is needed?
+opciones:
+- texto:
+    es: Correo, teléfono y fecha de nacimiento
+    en: Email, phone and date of birth
+  porque:
+    es: No se van a usar.
+    en: They will not be used.
+- texto:
+    es: El correo
+    en: The email address
+  correcta: true
+  porque:
+    es: Con eso basta.
+    en: That is enough.
+- texto:
+    es: Todo lo que quieran dar
+    en: Anything they want to give
+  porque:
+    es: Cada campo cuesta.
+    en: Each field has a cost.
+- texto:
+    es: Correo, dirección postal y DNI
+    en: Email, postal address and ID number
+  porque:
+    es: Un DNI para un boletín es demasiado.
+    en: An ID number for a newsletter is far too much.
+pistas:
+- es: ¿Para qué se usaría cada dato?
+  en: What would each piece of data be used for?
+explicacion:
+  es: '[[pedir-lo-justo|Pedir lo justo]] respeta a la persona y cumple la ley.'
+  en: '[[pedir-lo-justo|Asking only for what is needed]] respects the person and complies with the law.'

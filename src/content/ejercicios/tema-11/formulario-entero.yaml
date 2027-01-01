@@ -1,0 +1,73 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- orden-del-formulario
+- elegir-el-control
+- validar
+- campos-que-ayudan
+enunciado:
+  es: Diseña con palabras el formulario para que Rubén avise, desde el móvil y con una mano, de que su
+    hijo falta hoy al colegio. Di qué campos tiene, en qué orden, con qué control, qué sale ya puesto
+    y qué pasa si algo falla.
+  en: Design in words the form for Rubén to report, on his phone and with one hand, that his son is missing
+    school today. Say which fields it has, in what order, with which control, what is already filled in
+    and what happens if something goes wrong.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 110
+  max: 220
+criterios:
+- es: Pide muy pocos datos
+  en: Asks for very little data
+- es: Casi todo se toca en vez de escribirse
+  en: Almost everything is touched rather than typed
+- es: Aprovecha lo que ya se sabe
+  en: Uses what is already known
+- es: Explica un error y cómo se arregla
+  en: Explains an error and how it is fixed
+- es: Dice qué ve al terminar
+  en: Says what he sees at the end
+ejemplo:
+  es: 'Arriba, lo que ya se sabe, para comprobarlo de un vistazo: "Leo, 2.º B". Si tuviera dos hijos,
+    dos opciones grandes con sus nombres.
+
+    Primero, "¿Qué día falta?", con tres botones: "Hoy", "Mañana" y "Otros días". "Hoy" viene elegido,
+    porque casi siempre es hoy. Solo "Otros días" abre un calendario.
+
+    Después, "¿Por qué?", con cuatro opciones a la vista: "Está enfermo", "Tiene médico", "Motivo familiar"
+    y "Prefiero no decirlo". La última está porque el colegio necesita saber que no viene, no qué le pasa.
+    Debajo, "¿Algo más? (opcional)", con dictado, por si lleva al niño en brazos.
+
+    Al final, un botón a todo lo ancho, abajo, donde llega el pulgar: "Avisar de que Leo falta hoy". El
+    botón repite lo elegido, así que hace de resumen.
+
+    Si no hay conexión, no se pierde nada: "Sin conexión. Lo enviaremos en cuanto vuelva y te avisaremos".
+    Si ya se había avisado, lo dice y deja cambiarlo.
+
+    Al acabar: "Avisado a las 8:12. Lo verá su profesora antes de pasar lista", con "Cambiar" al lado.
+    En total, dos toques en el caso normal y ninguna letra.'
+  en: 'At the top, what is already known, to check at a glance: "Leo, class 2B". If he had two children,
+    two big options with their names.
+
+    First, "Which day is he missing?", with three buttons: "Today", "Tomorrow" and "Other days". "Today"
+    is preselected, because it is almost always today. Only "Other days" opens a calendar.
+
+    Then, "Why?", with four options in view: "He is ill", "He has a doctor''s appointment", "Family reasons"
+    and "I would rather not say". The last is there because the school needs to know that he is not coming,
+    not what is wrong. Below, "Anything else? (optional)", with dictation, in case he is holding the child.
+
+    At the end, a full-width button at the bottom, where the thumb reaches: "Report that Leo is missing
+    today". The button repeats the choice, so it works as a summary.
+
+    If there is no connection, nothing is lost: "No connection. We will send it as soon as it is back
+    and let you know". If it had already been reported, it says so and lets him change it.
+
+    At the end: "Reported at 8:12. His teacher will see it before taking the register", with "Change"
+    next to it. In all, two touches in the normal case and no typing.'
+pistas:
+- es: Cuenta los toques del caso normal.
+  en: Count the touches in the normal case.
+explicacion:
+  es: El caso de cada día cuesta dos toques y los demás no estorban.
+  en: The everyday case takes two touches and the rest do not get in the way.

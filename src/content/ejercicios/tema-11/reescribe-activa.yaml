@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- lenguaje-claro
+enunciado:
+  es: '"Se procederá a la devolución del importe en un plazo no superior a 14 días." ¿Cuál es la mejor
+    versión?'
+  en: '"Reimbursement of the amount shall be effected within a period not exceeding 14 days." Which is
+    the best version?'
+opciones:
+- texto:
+    es: '"Te devolveremos el dinero en 14 días como mucho"'
+    en: '"We will give you your money back within 14 days"'
+  correcta: true
+  porque:
+    es: Quién hace qué, y cuándo.
+    en: Who does what, and when.
+- texto:
+    es: '"No tardaremos más de 14 días en no quedarnos tu dinero, salvo causa que lo impida"'
+    en: '"We will take no more than 14 days not to keep your money, unless prevented"'
+  porque:
+    es: Dos negaciones.
+    en: Two negatives.
+- texto:
+    es: '"Dinero devuelto en breve"'
+    en: '"Money back soon"'
+  porque:
+    es: Se pierde el plazo.
+    en: The deadline is lost.
+- texto:
+    es: '"El importe será objeto de devolución en 14 días"'
+    en: '"The amount shall be subject to reimbursement in 14 days"'
+  porque:
+    es: Sigue sin decir quién.
+    en: It still does not say who.
+pistas:
+- es: Conserva todos los datos y di quién lo hace.
+  en: Keep all the facts and say who does it.
+explicacion:
+  es: '[[lenguaje-claro|Claro]] no quiere decir con menos información.'
+  en: '[[lenguaje-claro|Plain]] does not mean with less information.'

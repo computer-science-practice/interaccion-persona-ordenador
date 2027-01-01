@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- pantallas-vacias
+enunciado:
+  es: Alguien abre "Mis recetas" en una aplicación nueva. ¿Qué texto ayuda más?
+  en: Someone opens "My recipes" in a new app. Which text helps most?
+opciones:
+- texto:
+    es: '"¡Vaya! Por aquí no hay nada de nada, qué pena tan grande, ¿verdad que sí?"'
+    en: '"Oh dear! There is nothing at all around here, what a great shame, isn''t it?"'
+  porque:
+    es: Simpático y no ayuda.
+    en: Friendly and no help.
+- texto:
+    es: '"0 resultados"'
+    en: '"0 results"'
+  porque:
+    es: No dice qué hacer.
+    en: It does not say what to do.
+- texto:
+    es: '"Aún no has guardado ninguna. Busca una y pulsa el corazón"'
+    en: '"You have not saved any yet. Find one and press the heart"'
+  correcta: true
+  porque:
+    es: Por qué está vacía y qué hacer.
+    en: Why it is empty and what to do.
+- texto:
+    es: Nada, la pantalla en blanco
+    en: Nothing, a blank screen
+  porque:
+    es: Parece un fallo.
+    en: It looks like a fault.
+pistas:
+- es: 'Dos cosas: por qué y qué hacer.'
+  en: 'Two things: why and what to do.'
+explicacion:
+  es: Una [[pantallas-vacias|pantalla vacía]] es una buena ocasión para enseñar.
+  en: An [[pantallas-vacias|empty screen]] is a good chance to teach.

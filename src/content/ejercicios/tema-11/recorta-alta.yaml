@@ -1,0 +1,51 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- pedir-lo-justo
+- elegir-el-control
+enunciado:
+  es: 'Un centro cultural pide para apuntarse a un taller: nombre, dos apellidos, DNI, sexo, fecha de
+    nacimiento, dirección, teléfono fijo, móvil, correo, estudios y "¿cómo nos conociste?". Di qué dejas,
+    qué quitas y qué control usas en cada uno que se queda.'
+  en: 'To join a workshop, an arts centre asks for: first name, two surnames, ID number, sex, date of
+    birth, address, landline, mobile, email, studies and "how did you hear about us?". Say what you keep,
+    what you remove and which control you use for each one you keep.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 60
+  max: 140
+criterios:
+- es: Deja solo lo que se va a usar y dice para qué
+  en: Keeps only what will be used and says what for
+- es: Da un motivo para lo que quita
+  en: Gives a reason for what goes
+- es: Elige el control de los que se quedan
+  en: Chooses the control for those that stay
+- es: Distingue obligatorio y opcional
+  en: Distinguishes required from optional
+ejemplo:
+  es: 'Dejaría tres. "Nombre y apellidos", en un solo campo de texto, para la lista. "Cómo te avisamos
+    si se cancela", con dos opciones a la vista, "Correo" y "Mensaje al móvil", y el campo que corresponda
+    debajo. Y, solo si el taller es para menores o para mayores de 65, la fecha de nacimiento, escrita
+    en un campo con su formato al lado.
+
+    Quito el DNI, la dirección, el fijo y los estudios: no cambian nada de lo que haremos el día del taller.
+    El sexo tampoco. "¿Cómo nos conociste?" interesa al centro, no a la persona, así que lo preguntaría
+    al final del taller, en voz alta. El resto queda como obligatorio, y lo diría en la primera línea:
+    "Son tres datos y hacen falta todos".'
+  en: 'I would keep three. "Full name", in a single text field, for the list. "How shall we tell you if
+    it is cancelled?", with two options in view, "Email" and "Text message", and the matching field below.
+    And, only if the workshop is for children or for over-65s, the date of birth, typed in a field with
+    its format next to it.
+
+    I remove the ID number, the address, the landline and the studies: they change nothing we will do
+    on the day. Nor does sex. "How did you hear about us?" interests the centre, not the person, so I
+    would ask it at the end of the workshop, out loud. Everything else is required, and I would say so
+    in the first line: "Three things, all of them needed".'
+pistas:
+- es: 'Ante cada campo: ¿qué haremos distinto si lo sabemos?'
+  en: 'For each field: what will we do differently if we know it?'
+explicacion:
+  es: Cada dato que se queda tiene un uso con nombre.
+  en: Every piece of data that stays has a named use.

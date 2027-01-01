@@ -1,0 +1,7 @@
+nombre: { es: "Pantalla vacía", en: "Empty screen" }
+tipo: definicion
+definicion:
+  es: "La que no tiene datos todavía. Dice por qué y qué se puede hacer."
+  en: "One that has no data yet. It says why and what can be done."
+alias: { es: ["estado vacío"], en: ["empty state"] }
+relacionados: [textos-de-la-interfaz]

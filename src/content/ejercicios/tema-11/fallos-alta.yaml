@@ -1,0 +1,79 @@
+tipo: encontrar-fallos
+dificultad: media
+conceptos:
+- etiquetas
+- elegir-el-control
+- pedir-lo-justo
+enunciado:
+  es: Este formulario es para reservar una mesa. Señala los tres elementos con un fallo.
+  en: This form is for booking a table. Mark the three elements with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Reservar mesa|Book a table
+  atras: true
+  fallos: true
+  partes:
+  - tipo: campo
+    id: dia
+    etiqueta: Día|Day
+    valor: 14/03/2027
+  - tipo: campo
+    id: sin
+    valor: '2'
+  - tipo: desplegable
+    id: terr
+    etiqueta: ¿En la terraza?|On the terrace?
+    valor: Elige…|Choose…
+  - tipo: campo
+    id: dni
+    etiqueta: DNI|ID number
+  - tipo: boton
+    id: ok
+    texto: Reservar mesa|Book table
+    ancho: 268.0
+problemas:
+- id: etiqueta
+  texto:
+    es: No tiene etiqueta
+    en: It has no label
+- id: control
+  texto:
+    es: El control no es el adecuado para ese dato
+    en: The control is not right for that data
+- id: sobra
+  texto:
+    es: Pide un dato que no hace falta
+    en: It asks for data that is not needed
+elementos:
+- id: sin
+  problema: etiqueta
+  porque:
+    es: ¿Dos personas, dos mesas, las dos?
+    en: Two people, two tables, two o'clock?
+- id: terr
+  problema: control
+  porque:
+    es: Para "Sí" o "No" bastan dos opciones a la vista.
+    en: For "Yes" or "No", two options in view are enough.
+- id: dni
+  problema: sobra
+  porque:
+    es: Para una mesa basta un nombre y un teléfono.
+    en: For a table, a name and a phone number are enough.
+- id: dia
+  porque:
+    es: Tiene etiqueta y se entiende.
+    en: It has a label and is clear.
+- id: ok
+  porque:
+    es: Verbo y qué.
+    en: Verb and what.
+pistas:
+- es: Uno por falta, otro por forma y otro por exceso.
+  en: One is missing something, one has the wrong form and one is too much.
+explicacion:
+  es: 'Tres revisiones de cualquier campo: [[etiquetas|etiqueta]], [[elegir-el-control|control]] y [[pedir-lo-justo|para
+    qué]].'
+  en: 'Three checks for any field: [[etiquetas|label]], [[elegir-el-control|control]] and [[pedir-lo-justo|what
+    for]].'

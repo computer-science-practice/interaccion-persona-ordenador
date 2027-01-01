@@ -1,0 +1,66 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- elegir-el-control
+enunciado:
+  es: ¿Qué control conviene a cada dato?
+  en: Which control suits each piece of data?
+grupos:
+- id: op
+  nombre:
+    es: Botones de opción
+    en: Radio buttons
+- id: ca
+  nombre:
+    es: Casillas
+    en: Checkboxes
+- id: te
+  nombre:
+    es: Campo de texto
+    en: Text field
+- id: in
+  nombre:
+    es: Interruptor
+    en: Switch
+elementos:
+- texto:
+    es: Poner el wifi
+    en: Turning on Wi-Fi
+  grupo: in
+  porque:
+    es: Actúa al momento.
+    en: It acts at once.
+- texto:
+    es: 'Cómo pagas: tarjeta o efectivo'
+    en: 'How you pay: card or cash'
+  grupo: op
+  porque:
+    es: Una entre dos.
+    en: One out of two.
+- texto:
+    es: Ingredientes de una pizza
+    en: Pizza toppings
+  grupo: ca
+  porque:
+    es: Se pueden marcar varios.
+    en: Several can be ticked.
+- texto:
+    es: 'Talla: S, M o L'
+    en: 'Size: S, M or L'
+  grupo: op
+  porque:
+    es: Una entre tres.
+    en: One out of three.
+- texto:
+    es: Tu nombre
+    en: Your name
+  grupo: te
+  porque:
+    es: Ya lo sabes y es único.
+    en: You already know it and it is yours.
+pistas:
+- es: ¿Una, varias, algo que escribes o algo que se enciende?
+  en: One, several, something you type or something you turn on?
+explicacion:
+  es: '[[elegir-el-control|Elegir el control]] evita errores antes de que ocurran.'
+  en: '[[elegir-el-control|Choosing the control]] prevents errors before they happen.'

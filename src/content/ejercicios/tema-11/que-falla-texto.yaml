@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- lenguaje-claro
+- lo-importante-primero
+- textos-de-la-interfaz
+enunciado:
+  es: ¿Qué le falla sobre todo a cada texto?
+  en: What is mainly wrong with each text?
+grupos:
+- id: pa
+  nombre:
+    es: Palabras raras
+    en: Odd words
+- id: or
+  nombre:
+    es: Lo importante está al final
+    en: What matters is at the end
+- id: qu
+  nombre:
+    es: No dice quién hace qué
+    en: It does not say who does what
+elementos:
+- texto:
+    es: '"Se ha detectado que no consta el pago"'
+    en: '"It has been detected that payment is not on record"'
+  grupo: qu
+  porque:
+    es: '"No hemos recibido tu pago".'
+    en: '"We have not received your payment".'
+- texto:
+    es: '"Tras estudiar 214 solicitudes y reunirnos tres veces, te hemos dado la plaza"'
+    en: '"After studying 214 applications and meeting three times, we have given you the place"'
+  grupo: or
+  porque:
+    es: La plaza va primero.
+    en: The place comes first.
+- texto:
+    es: '"Por motivos de limpieza, y como cada año en estas fechas, mañana cerramos"'
+    en: '"For cleaning reasons, and as every year at this time, we are closed tomorrow"'
+  grupo: or
+  porque:
+    es: Cerrar es la noticia.
+    en: Being closed is the news.
+- texto:
+    es: '"Adjunta el documento acreditativo del abono de la tasa"'
+    en: '"Enclose the voucher attesting disbursement of the fee"'
+  grupo: pa
+  porque:
+    es: '"El recibo del pago" bastaba.'
+    en: '"The payment receipt" was enough.'
+- texto:
+    es: '"Será revisado y se avisará si procede"'
+    en: '"It will be reviewed and notice given if appropriate"'
+  grupo: qu
+  porque:
+    es: ¿Quién revisa? ¿Quién avisa a quién?
+    en: Who reviews it? Who tells whom?
+pistas:
+- es: Busca la noticia, el verbo y quién lo hace.
+  en: Find the news, the verb and who does it.
+explicacion:
+  es: Cada fallo del [[lenguaje-claro|lenguaje]] tiene su arreglo.
+  en: Each fault in [[lenguaje-claro|language]] has its fix.

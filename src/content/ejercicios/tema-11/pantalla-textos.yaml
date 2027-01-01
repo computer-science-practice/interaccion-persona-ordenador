@@ -1,0 +1,59 @@
+tipo: test
+dificultad: media
+conceptos:
+- textos-de-la-interfaz
+- lenguaje-claro
+enunciado:
+  es: ¿Qué texto cambiarías primero en esta pantalla, porque impide saber qué va a pasar?
+  en: Which text would you change first on this screen, because it keeps people from knowing what will
+    happen?
+figura:
+  diagrama:
+    tipo: pantalla
+    aparato: movil
+    nombre: Suscripción|Subscription
+    atras: true
+    partes:
+    - tipo: titulo
+      texto: Tu revista|Your magazine
+    - tipo: texto
+      texto: Se renueva el 1 de mayo por 24 €.|It renews on 1 May for €24.
+    - tipo: boton
+      texto: Proceder|Proceed
+      ancho: 268.0
+    - tipo: boton
+      texto: Ahora no|Not now
+      ancho: 268.0
+      estilo: secundario
+opciones:
+- texto:
+    es: '"Ahora no"'
+    en: '"Not now"'
+  porque:
+    es: Se entiende que no pasa nada.
+    en: It is understood that nothing happens.
+- texto:
+    es: '"Se renueva el 1 de mayo por 24 €."'
+    en: '"It renews on 1 May for €24."'
+  porque:
+    es: Dice cuándo y cuánto.
+    en: It says when and how much.
+- texto:
+    es: '"Proceder"'
+    en: '"Proceed"'
+  correcta: true
+  porque:
+    es: ¿Renueva, paga o anula?
+    en: Does it renew, pay or cancel?
+- texto:
+    es: '"Tu revista"'
+    en: '"Your magazine"'
+  porque:
+    es: Dice de qué va.
+    en: It says what it is about.
+pistas:
+- es: Busca el que no se entiende solo.
+  en: Find the one that makes no sense by itself.
+explicacion:
+  es: 'Un [[textos-de-la-interfaz|botón]] nombra su consecuencia: "Renovar por 24 €".'
+  en: 'A [[textos-de-la-interfaz|button]] names its consequence: "Renew for €24".'

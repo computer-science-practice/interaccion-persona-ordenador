@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- etiquetas
+enunciado:
+  es: 'Alguien defiende el texto gris dentro del campo: "Ahorra sitio y la gente lo lee antes de escribir".
+    ¿Qué caso es el mejor contraejemplo?'
+  en: 'Someone defends grey text inside the field: "It saves space and people read it before typing".
+    Which case is the best counterexample?'
+opciones:
+- texto:
+    es: Quien escribe muy deprisa
+    en: Someone who types very fast
+  porque:
+    es: También lo habría leído.
+    en: They would have read it too.
+- texto:
+    es: Quien usa una pantalla enorme, en la que sobra sitio para todo
+    en: Someone using a huge screen with room for everything
+  porque:
+    es: El sitio no es el problema.
+    en: Space is not the problem.
+- texto:
+    es: Quien ya conoce el formulario de memoria
+    en: Someone who knows the form by heart
+  porque:
+    es: Es quien menos lo necesita.
+    en: They need it least.
+- texto:
+    es: Quien vuelve a revisar el formulario lleno
+    en: Someone going back over the filled-in form
+  correcta: true
+  porque:
+    es: Ya no queda ninguna pista.
+    en: There is no clue left.
+pistas:
+- es: ¿Cuándo no está el texto gris?
+  en: When is the grey text not there?
+explicacion:
+  es: Además, el gris suele fallar en contraste, y hay quien cree que el campo ya está relleno. Una [[etiquetas|etiqueta]]
+    no da esos problemas.
+  en: Also, the grey usually fails on contrast, and some people think the field is already filled in.
+    A [[etiquetas|label]] has none of these problems.

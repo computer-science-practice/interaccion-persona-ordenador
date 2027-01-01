@@ -1,0 +1,10 @@
+nombre: { es: "Textos de la interfaz", en: "Interface text" }
+tipo: regla
+definicion:
+  es: "Botones con verbo y qué, enlaces que dicen a dónde llevan, títulos que dicen lo que hay y la misma palabra para la misma cosa."
+  en: "Buttons with verb and what, links that say where they lead, headings that say what is there and the same word for the same thing."
+alias: { es: ["microtextos"], en: ["microcopy"] }
+relacionados: [consistencia, accesibilidad]
+errores:
+  - es: "\"Pincha aquí\": fuera de su frase no dice nada."
+    en: "\"Click here\": outside its sentence it says nothing."

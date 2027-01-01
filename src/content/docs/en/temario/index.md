@@ -26,7 +26,7 @@ A full explanation of each topic in the subject.
 8. [Principles of good design](tema-8/)
 9. [Organising the screen](tema-9/)
 10. [Colour, type and icons](tema-10/)
-11. Texts and forms
+11. [Texts and forms](tema-11/)
 12. Menus, navigation and search
 13. Designing for mobile and for any screen
 14. Honest design: deceptive patterns

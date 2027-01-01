@@ -1,0 +1,6 @@
+nombre: { es: "Lenguaje claro", en: "Plain language" }
+tipo: definicion
+definicion:
+  es: "El de un texto que se encuentra, se entiende y se puede usar a la primera."
+  en: "That of a text which is found, understood and usable first time."
+relacionados: [lo-importante-primero, letra-que-se-distingue]

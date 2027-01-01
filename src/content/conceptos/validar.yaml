@@ -1,0 +1,6 @@
+nombre: { es: "Validar", en: "Validating" }
+tipo: metodo
+definicion:
+  es: "Comprobar que lo escrito vale, al salir del campo o al enviar, sin borrar lo que estaba bien."
+  en: "Checking that what was typed is acceptable, on leaving the field or on sending, without deleting what was right."
+relacionados: [mensajes-de-error, prevenir-errores]

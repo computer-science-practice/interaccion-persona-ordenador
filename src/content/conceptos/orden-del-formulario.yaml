@@ -1,0 +1,6 @@
+nombre: { es: "Orden del formulario", en: "Form order" }
+tipo: regla
+definicion:
+  es: "Una columna, de fácil a difícil, en grupos o pasos, y revisar al final si algo no se puede cambiar."
+  en: "One column, easy to hard, in groups or steps, and a check at the end if something cannot be changed."
+relacionados: [orden-de-lectura, repartir-la-carga]

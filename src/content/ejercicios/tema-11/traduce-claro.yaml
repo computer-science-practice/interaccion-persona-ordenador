@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- lenguaje-claro
+- tono
+enunciado:
+  es: 'Una carta del hospital dice: "Los resultados no son concluyentes y se requiere repetir la prueba".
+    Varias personas creen que tienen algo grave. ¿Qué versión informa mejor?'
+  en: 'A letter from the hospital says: "The results are inconclusive and the test must be repeated".
+    Several people think they have something serious. Which version informs best?'
+opciones:
+- texto:
+    es: '"La prueba no ha salido bien y hay que repetirla. Pasa a menudo y no quiere decir que tengas
+      nada"'
+    en: '"The test did not work and has to be repeated. This happens often and does not mean you have
+      anything"'
+  correcta: true
+  porque:
+    es: Dice qué pasa y contesta a la duda.
+    en: It says what is happening and answers the question.
+- texto:
+    es: '"¡No te preocupes por nada! Todo va genial, pero vuelve a venir el lunes a primera hora, por
+      favor"'
+    en: '"Don''t worry about a thing! Everything is great, but please come back first thing on Monday"'
+  porque:
+    es: Promete algo que no se sabe.
+    en: It promises something unknown.
+- texto:
+    es: '"Resultados: NC. Repetir"'
+    en: '"Results: INC. Repeat"'
+  porque:
+    es: Más frío y menos claro.
+    en: Colder and less clear.
+- texto:
+    es: '"Acuda urgentemente para repetir la prueba"'
+    en: '"Come urgently to repeat the test"'
+  porque:
+    es: Asusta.
+    en: It frightens.
+pistas:
+- es: ¿Qué pregunta se hace quien la abre?
+  en: What does the person opening it ask themselves?
+explicacion:
+  es: El [[tono|tono]] tranquiliza con información, no con ánimos.
+  en: '[[tono|Tone]] reassures with information, not with cheer.'

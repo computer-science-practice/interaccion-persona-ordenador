@@ -1,0 +1,170 @@
+---
+title: 'Topic 11. Texts and forms'
+description: 'Writing to be understood first time and asking for data without tiring people: clear words, buttons that say what they do and short forms.'
+sidebar:
+  label: '11. Texts and forms'
+  order: 11
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+"Complete the mandatory fields in order to process your application." Amparo reads the sentence three times and rings her daughter. What it meant was: "Fill in what has an asterisk". Words are part of the interface. Often they are the **whole** interface.
+
+## Writing clearly
+
+<Explica concepto="lenguaje-claro">
+
+
+A text is in **plain language** when its readers find what they need, understand it and can use it, first time.
+
+How to do it:
+
+- **Ordinary words**: "fill in", not "complete"; "before", not "prior to".
+- **Short sentences**, with one idea each. Over 25 words is usually too many.
+- **Say who does what**: "We will call you", not "Contact will be made".
+- **Positively**: "Bring your card", not "Do not forget not to leave your card".
+
+Writing clearly is not writing for people who know little. Those who know a lot also read it faster.
+
+
+</Explica>
+
+<Explica concepto="lo-importante-primero">
+
+
+**What matters, first.** Start with the conclusion and leave the details for later. Anyone who reads only the first line should take away the essentials.
+
+| The wrong way round | What matters, first |
+|---|---|
+| "Owing to building work on the ground floor, and in order to avoid inconvenience, Thursday's appointments are being moved" | "On Thursday, your appointment is in building B. There is building work on the ground floor" |
+
+
+</Explica>
+
+<Explica concepto="textos-de-la-interfaz">
+
+
+The shortest texts are the ones that work hardest:
+
+- **Buttons**: verb and what. "Book an appointment", not "OK" or "Submit form".
+- **Links**: they say where they lead, even read on their own. "See the summer timetable", not "Click here". With a screen reader you can jump from link to link, and a list of "here" says nothing.
+- **Headings**: they say what is below.
+- **The same word** for the same thing, always. This is no place for synonyms.
+
+
+</Explica>
+
+<Explica concepto="pantallas-vacias">
+
+
+An **empty screen** has to be written too. "No data" leaves people stuck. A good one says **why** it is empty and **what can be done**: "You have no appointments yet. Book the first one".
+
+
+</Explica>
+
+<Explica concepto="tono">
+
+
+The **tone** changes with the moment, even if the voice is the same. A joke goes down well at the end and badly when someone has just lost money. The worse the news, the simpler and more serious the sentence.
+
+
+</Explica>
+
+## Asking for data
+
+<Explica concepto="pedir-lo-justo">
+
+
+Each field has a cost: it has to be read, thought about, typed and corrected. For each one, three questions:
+
+1. What will it be used for?
+2. Can it be **known** some other way?
+3. Can it be asked for **later**, when it is needed?
+
+It is also an obligation: in Europe, data protection rules require collecting **only the data that is needed**.
+
+
+</Explica>
+
+<Explica concepto="etiquetas">
+
+
+Each field has a **label** saying what is being asked for. It is **always in view**, above the field and close to it.
+
+<Diagrama nombre="tema-11/etiquetas" />
+
+Grey example text **is not a label**: it disappears on typing. On the left, with the fields already filled in, is that date the date of birth or that of the appointment?
+
+
+</Explica>
+
+<Explica concepto="elegir-el-control">
+
+
+Each type of data has its control:
+
+| What is asked | Control |
+|---|---|
+| One option out of 2 to 5 | **Radio buttons**: all are visible |
+| One out of many known ones | **Drop-down** or a field that suggests as you type |
+| Several at once | **Checkboxes** |
+| Turning something on or off **at once** | **Switch** |
+| A text or number the person already knows | **Text field** |
+
+Two common errors: a drop-down for choosing between "Yes" and "No", and a drop-down with 100 years for the date of birth, which is quicker to type.
+
+
+</Explica>
+
+<Explica concepto="campos-que-ayudan">
+
+
+A good field:
+
+- Is **as long** as what is expected: short for the postcode, long for the street.
+- **Accepts** several forms: with spaces, without them, in capitals.
+- **Shows the right keyboard** on a phone: numbers for a phone number.
+- **Fills itself in** if the browser or the system already knows.
+- **Gives the format beforehand**, not after a mistake.
+
+
+</Explica>
+
+<Explica concepto="obligatorios-y-opcionales">
+
+
+You have to say what is **required** and what is **optional**, in words and not just with a colour. If almost everything is required, mark what is optional: "Phone (optional)". If there are many optional ones, perhaps they are not needed.
+
+
+</Explica>
+
+<Explica concepto="orden-del-formulario">
+
+
+- **A single column**: with two, some people go down the left and miss the right.
+- **From easy to hard**, and in the order a person would say it.
+- **In groups** with a heading. If it is long, in steps, saying how many there are and saving what was typed.
+- At the end, a **check** before sending if something cannot be changed later.
+
+
+</Explica>
+
+<Explica concepto="validar">
+
+
+**Validating** is checking that what was typed is acceptable. When:
+
+- On **leaving** the field, if it has a format. Before that, it is a nuisance.
+- On **sending**, everything else. Take the person to the first error, and explain each error next to its field.
+- **Never delete** what was right.
+
+The message follows the rules of an [[mensajes-de-error|error message]]: what is wrong and how to fix it.
+
+
+</Explica>
+
+## Practice
+
+- Find a letter from a bank or public office and rewrite its first sentence.
+- Count the fields in a sign-up form. How many would you remove?
