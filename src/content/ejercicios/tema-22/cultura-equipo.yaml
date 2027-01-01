@@ -1,0 +1,67 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- que-no-vuelva
+- sistema-de-diseno
+enunciado:
+  es: 'La web de un periódico se arregla cada año y cada año vuelve a fallar. Propón cómo evitarlo pensando
+    en las cuatro personas que intervienen: quien escribe, quien diseña, quien programa y quien dirige.'
+  en: 'A newspaper''s website is fixed every year and every year fails again. Suggest how to prevent it,
+    thinking of the four people involved: whoever writes, designs, programs and manages.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 250
+criterios:
+- es: Da una tarea concreta a cada una
+  en: Gives each a specific task
+- es: La comprobación es automática donde se puede
+  en: Checking is automatic where possible
+- es: No depende solo de la buena voluntad
+  en: Does not rely only on goodwill
+- es: Cuenta con personas con discapacidad
+  en: Involves people with disabilities
+ejemplo:
+  es: 'Cada año se arregla el resultado y no la causa. Repartiría así.
+
+    Quien escribe: al subir una foto, el programa pide "¿Qué aporta esta foto?" y no publica sin respuesta;
+    hay una casilla "Es un adorno". Con tres ejemplos buenos al lado, se aprende en un día.
+
+    Quien diseña: los colores y los botones salen de una lista ya comprobada. Si quiere un color nuevo,
+    mide el contraste antes de enseñarlo, y cada diseño lleva dibujado el foco.
+
+    Quien programa: un revisor automático corre en cada cambio y, si sube el número de errores, el cambio
+    no entra. Los componentes comunes (menú, vídeo, ventana) se prueban una vez con teclado y lector,
+    y nadie hace los suyos.
+
+    Quien dirige: pone la accesibilidad en la lista de lo que hace falta para publicar, como revisar las
+    faltas de ortografía, y guarda medio día al mes.
+
+    Dos veces al año, tres lectoras y lectores que usan productos de apoyo buscan y comentan una noticia,
+    cobrando, con todo el equipo mirando. Un minuto de ver a alguien encerrado en un vídeo enseña más
+    que mi informe.'
+  en: 'Every year the result is fixed and not the cause. I would share it out like this.
+
+    Whoever writes: when uploading a photo, the program asks "What does this photo contribute?" and does
+    not publish without an answer; there is an "It''s an ornament" checkbox. With three good examples
+    alongside, it is learnt in a day.
+
+    Whoever designs: colours and buttons come from a list that has already been checked. If they want
+    a new colour, they measure the contrast before showing it, and every design has the focus drawn.
+
+    Whoever programs: an automatic checker runs on each change and, if the number of errors goes up, the
+    change does not go in. Shared components (menu, video, window) are tested once with keyboard and reader,
+    and nobody makes their own.
+
+    Whoever manages: puts accessibility on the list of what is needed to publish, like checking spelling,
+    and sets aside half a day a month.
+
+    Twice a year, three readers who use assistive products look for and comment on a news story, paid,
+    with the whole team watching. A minute of seeing someone trapped in a video teaches more than my report.'
+pistas:
+- es: ¿En qué momento nace cada fallo?
+  en: When is each fault born?
+explicacion:
+  es: Cada persona evita el fallo donde nace, en lugar de arreglarlo después.
+  en: Each person prevents the fault where it is born, instead of fixing it later.

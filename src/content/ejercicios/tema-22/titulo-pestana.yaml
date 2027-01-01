@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- idioma-y-titulo
+enunciado:
+  es: Con veinte pestañas abiertas, ¿qué título es mejor?
+  en: With twenty tabs open, which title is best?
+opciones:
+- texto:
+    es: '"Luz Norte - Área de clientes - Facturas - Marzo"'
+    en: '"North Power - Customer area - Bills - March"'
+  porque:
+    es: En la pestaña solo se ve el principio.
+    en: Only the beginning shows on the tab.
+- texto:
+    es: '"Luz Norte"'
+    en: '"North Power"'
+  porque:
+    es: Todas las páginas se llamarían igual.
+    en: All the pages would have the same name.
+- texto:
+    es: '"Factura de marzo - Luz Norte"'
+    en: '"March bill - North Power"'
+  correcta: true
+  porque:
+    es: Lo propio de la página va delante.
+    en: What is particular to the page goes first.
+- texto:
+    es: '"Página sin título"'
+    en: '"Untitled page"'
+  porque:
+    es: No dice nada.
+    en: It says nothing.
+pistas:
+- es: En una pestaña caben unas pocas letras.
+  en: Only a few letters fit on a tab.
+explicacion:
+  es: Es también lo primero que [[idioma-y-titulo|se oye]].
+  en: It is also the first thing [[idioma-y-titulo|that is heard]].

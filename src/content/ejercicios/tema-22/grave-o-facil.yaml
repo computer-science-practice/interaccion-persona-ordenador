@@ -1,0 +1,63 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- que-primero
+- frecuente-o-critica
+enunciado:
+  es: ¿Qué gravedad tiene cada fallo?
+  en: How serious is each fault?
+grupos:
+- id: im
+  nombre:
+    es: Impide
+    en: Prevents
+- id: di
+  nombre:
+    es: Dificulta
+    en: Makes it hard
+- id: mo
+  nombre:
+    es: Molesta
+    en: Annoys
+elementos:
+- texto:
+    es: El calendario para elegir día no responde al teclado y no hay otra manera
+    en: The calendar for choosing a day does not respond to the keyboard and there is no other way
+  grupo: im
+  porque:
+    es: Sin día no hay cita.
+    en: No day, no appointment.
+- texto:
+    es: El orden de Tab va de la fecha al pie y vuelve al nombre
+    en: Tab order goes from the date to the footer and back to the name
+  grupo: di
+  porque:
+    es: Se pierde tiempo y orientación.
+    en: Time and bearings are lost.
+- texto:
+    es: Las ayudas del formulario tienen un contraste de 3,8:1
+    en: The form's help text has a contrast of 3.8:1
+  grupo: di
+  porque:
+    es: Cuesta leerlas; se puede acabar.
+    en: Hard to read; it can be finished.
+- texto:
+    es: El texto alternativo empieza por "Imagen de"
+    en: The alternative text starts with "Image of"
+  grupo: mo
+  porque:
+    es: Sobran dos palabras.
+    en: Two unnecessary words.
+- texto:
+    es: La prueba para entrar es "escribe las letras de la foto" y no hay otra
+    en: The test to get in is "type the letters in the photo" and there is no other
+  grupo: im
+  porque:
+    es: Quien no la ve no entra.
+    en: Those who cannot see it do not get in.
+pistas:
+- es: ¿Se puede acabar la tarea?
+  en: Can the task be finished?
+explicacion:
+  es: '[[que-primero|La gravedad]] la da la tarea, no el criterio.'
+  en: '[[que-primero|Seriousness]] comes from the task, not the criterion.'

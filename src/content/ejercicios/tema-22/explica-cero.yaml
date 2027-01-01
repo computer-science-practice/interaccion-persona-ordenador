@@ -1,0 +1,43 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- pasada-automatica
+- norma-no-basta
+enunciado:
+  es: 'Tu jefe enseña en una reunión: "Accesibilidad: 100 sobre 100". Es la nota de un programa. Explícale
+    con respeto qué significa y qué propones.'
+  en: 'Your boss shows in a meeting: "Accessibility: 100 out of 100". It is a program''s score. Explain
+    respectfully what it means and what you suggest.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 60
+  max: 150
+criterios:
+- es: Reconoce lo bueno
+  en: Acknowledges the good part
+- es: Explica qué no mira el programa
+  en: Explains what the program does not look at
+- es: Da un ejemplo de la propia web
+  en: Gives an example from the website itself
+- es: Propone un paso concreto
+  en: Suggests a specific step
+ejemplo:
+  es: 'Es una buena noticia: quiere decir que los colores, las etiquetas y el idioma están bien, y eso
+    ya es más de lo que tiene la mayoría. Lo que esa nota no mira es si se puede usar. Ayer intenté reservar
+    solo con el teclado y me quedé encerrada en el calendario; el programa no lo ve, porque el calendario
+    tiene su etiqueta. Yo no pondría "100 sobre 100" en la web, sino "sin errores automáticos". ¿Me das
+    una mañana para hacer la reserva entera con teclado y con lector? Te traigo una lista corta, por orden
+    de gravedad.'
+  en: 'It''s good news: it means the colours, the labels and the language are fine, and that is already
+    more than most have. What that score doesn''t look at is whether it can be used. Yesterday I tried
+    to make a booking with the keyboard alone and got trapped in the calendar; the program doesn''t see
+    it, because the calendar has its label. I wouldn''t put "100 out of 100" on the website, but "no automatic
+    errors". Would you give me a morning to go through the whole booking with a keyboard and a reader?
+    I''ll bring you a short list, in order of seriousness.'
+pistas:
+- es: ¿Qué has visto tú que el programa no ve?
+  en: What have you seen that the program does not?
+explicacion:
+  es: 'No quita mérito a la nota: la pone en su sitio.'
+  en: 'It does not belittle the score: it puts it in its place.'

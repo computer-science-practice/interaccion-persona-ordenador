@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- etiqueta-correcta
+- aria-con-cuidado
+enunciado:
+  es: ¿Qué tendría que programar alguien para que un `div` se comporte igual que `<button>`?
+  en: What would someone have to program for a `div` to behave just like `<button>`?
+opciones:
+- texto:
+    es: Que coja el foco, responda a Intro y a Espacio, y se anuncie como botón
+    en: Taking focus, responding to Enter and Space, and being announced as a button
+  correcta: true
+  porque:
+    es: Tres cosas que `button` ya trae.
+    en: Three things `button` already has.
+- texto:
+    es: Solo `role="button"`
+    en: Just `role="button"`
+  porque:
+    es: Anuncia, pero no responde.
+    en: It announces, but does not respond.
+- texto:
+    es: 'Nada: no se puede'
+    en: 'Nothing: it cannot be done'
+  porque:
+    es: Se puede, pero es trabajo de más.
+    en: It can, but it is extra work.
+- texto:
+    es: Solo el color y el borde, que es lo que hace que parezca un botón
+    en: Just the colour and border, which make it look like a button
+  porque:
+    es: Eso es el aspecto.
+    en: That is the look.
+pistas:
+- es: Tab, Intro, lector.
+  en: Tab, Enter, reader.
+explicacion:
+  es: 'O cambiar [[etiqueta-correcta|una palabra]]: `div` por `button`.'
+  en: 'Or change [[etiqueta-correcta|one word]]: `div` to `button`.'

@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- que-se-revisa
+enunciado:
+  es: Ordena una revisión de accesibilidad.
+  en: Put an accessibility review in order.
+pasos:
+- es: Decidir qué se revisa y con qué nivel
+  en: Decide what is reviewed and at what level
+- es: Mirar qué tipos de página hay
+  en: Look at what kinds of page there are
+- es: Elegir una muestra
+  en: Choose a sample
+- es: Revisar la muestra
+  en: Review the sample
+- es: Escribir el informe
+  en: Write the report
+pistas:
+- es: No se elige sin conocer la web.
+  en: You do not choose without knowing the website.
+explicacion:
+  es: Es el orden de [[que-se-revisa|WCAG-EM]].
+  en: It is the order in [[que-se-revisa|WCAG-EM]].

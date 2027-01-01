@@ -1,0 +1,69 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- pasada-teclado
+- pasada-ampliar
+- pasada-lector
+- pasada-automatica
+enunciado:
+  es: ¿Qué pasada descubre cada fallo?
+  en: Which pass uncovers each fault?
+grupos:
+- id: au
+  nombre:
+    es: Programa
+    en: Program
+- id: te
+  nombre:
+    es: Teclado
+    en: Keyboard
+- id: am
+  nombre:
+    es: Ampliar
+    en: Magnify
+- id: le
+  nombre:
+    es: Lector o lectura
+    en: Reader or reading
+elementos:
+- texto:
+    es: El texto alternativo de la factura pone "gráfico"
+    en: The bill's alternative text says "chart"
+  grupo: le
+  porque:
+    es: Existe, pero no dice nada.
+    en: It exists, but says nothing.
+- texto:
+    es: La ventana de aviso se abre y el foco sigue detrás
+    en: The notice window opens and the focus stays behind it
+  grupo: te
+  porque:
+    es: Tab recorre lo de atrás.
+    en: Tab goes through what is behind.
+- texto:
+    es: 31 textos por debajo de 4,5:1
+    en: 31 texts below 4.5:1
+  grupo: au
+  porque:
+    es: Nadie los mediría a mano.
+    en: Nobody would measure them by hand.
+- texto:
+    es: El foco desaparece detrás de una barra
+    en: The focus disappears behind a bar
+  grupo: te
+  porque:
+    es: Se ve al ir con Tab.
+    en: You see it when using Tab.
+- texto:
+    es: Al 400%, el botón "Enviar" queda fuera y no se llega
+    en: At 400%, the "Send" button is out of reach
+  grupo: am
+  porque:
+    es: Solo pasa al ampliar.
+    en: It only happens when magnified.
+pistas:
+- es: ¿Medir, recorrer, agrandar o entender?
+  en: Measure, go through, enlarge or understand?
+explicacion:
+  es: Cada [[que-se-revisa|pasada]] ve lo que las otras no.
+  en: Each [[que-se-revisa|pass]] sees what the others do not.

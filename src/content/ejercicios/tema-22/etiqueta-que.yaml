@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- html-por-dentro
+enunciado:
+  es: ¿Qué es cada etiqueta de HTML?
+  en: What is each HTML tag?
+grupos:
+- id: ti
+  nombre:
+    es: Título
+    en: Heading
+- id: pa
+  nombre:
+    es: Párrafo
+    en: Paragraph
+- id: en
+  nombre:
+    es: Enlace
+    en: Link
+- id: bo
+  nombre:
+    es: Botón
+    en: Button
+elementos:
+- texto:
+    es: '`<h1>`'
+    en: '`<h1>`'
+  grupo: ti
+  porque:
+    es: El título de la página.
+    en: The page's heading.
+- texto:
+    es: '`<a href="/mapa">`'
+    en: '`<a href="/map">`'
+  grupo: en
+  porque:
+    es: Lleva a la dirección de `href`.
+    en: It leads to the address in `href`.
+- texto:
+    es: '`<button>`'
+    en: '`<button>`'
+  grupo: bo
+  porque:
+    es: Hace algo en la página.
+    en: It does something on the page.
+- texto:
+    es: '`<p>`'
+    en: '`<p>`'
+  grupo: pa
+  porque:
+    es: Un párrafo.
+    en: A paragraph.
+pistas:
+- es: '`p` de párrafo; `h` de "heading", título en inglés.'
+  en: '`p` for paragraph; `h` for heading.'
+explicacion:
+  es: El lector de pantalla trabaja con [[html-por-dentro|estas palabras]].
+  en: The screen reader works with [[html-por-dentro|these words]].

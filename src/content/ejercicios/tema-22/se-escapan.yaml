@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- pasada-automatica
+enunciado:
+  es: De 143 barreras puestas a propósito, 42 no las vio ninguno de los diez programas. ¿Cuántas vio al
+    menos uno? Escribe solo el número.
+  en: Of 143 deliberate barriers, 42 were missed by all ten programs. How many were seen by at least one?
+    Write only the number.
+respuestas:
+  es:
+  - '101'
+  en:
+  - '101'
+pistas:
+- es: 143 − 42.
+  en: 143 − 42.
+explicacion:
+  es: '101, pero con los diez a la vez. El mejor solo llegó al 41%: unas 59. El resto lo encuentra [[pasada-contenido|una
+    persona]].'
+  en: '101, but with all ten together. The best reached only 41%: about 59. The rest is found by [[pasada-contenido|a
+    person]].'

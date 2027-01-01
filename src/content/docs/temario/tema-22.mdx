@@ -1,0 +1,211 @@
+---
+title: 'Tema 22. Revisar la accesibilidad de una web'
+description: 'Revisar una web paso a paso: lo que ve un programa, lo que solo se ve con el teclado, ampliando o escuchando, el HTML justo para entenderlo y cómo contar los fallos.'
+sidebar:
+  label: '22. Revisar la accesibilidad de una web'
+  order: 22
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Cada año se pasa un programa por el millón de portadas más visitadas del mundo. En 2026, **el 95,9%** tenía fallos de accesibilidad que una máquina encuentra sola. El más común, el texto con poco contraste. No son fallos raros: son siempre los mismos seis.
+
+## Cómo es una página por dentro
+
+<Explica concepto="html-por-dentro">
+
+
+Una página es un texto con **etiquetas** que dicen qué es cada cosa. Casi todas van en pareja: una abre y otra, con una barra, cierra. Dentro de la que abre puede haber **atributos**, con más datos.
+
+```html
+<h1>Tu cita</h1>
+<p>Martes 4, a las 9:30.</p>
+<a href="/mapa">Cómo llegar</a>
+<button>Anular la cita</button>
+```
+
+Un título (`h1`), un párrafo (`p`), un enlace (`a`, con su dirección en `href`) y un botón (`button`). Quien ve la página no nota las etiquetas. El lector de pantalla **solo** tiene las etiquetas.
+
+Para verlas: botón derecho sobre algo y "Inspeccionar".
+
+
+</Explica>
+
+<Explica concepto="etiqueta-correcta">
+
+
+`div` y `span` son cajas **sin significado**. Con colores, un `div` puede parecer un botón:
+
+```html
+<div class="boton">Anular</div>
+
+<button>Anular</button>
+```
+
+En la pantalla son iguales. Pero al primero no se llega con Tab, no responde a Intro y el lector no dice "botón". El segundo lo trae todo **gratis**. Lo mismo con los títulos: `h1` es el de la página y `h2`, `h3`… los de dentro, **sin saltarse niveles** por el tamaño de la letra.
+
+
+</Explica>
+
+<Explica concepto="nombre-en-html">
+
+
+De dónde sale el nombre que oye Iria:
+
+```html
+<img src="puerta.jpg" alt="Entrada con rampa a la izquierda">
+<img src="adorno.svg" alt="">
+
+<label for="tel">Teléfono</label>
+<input id="tel" type="tel">
+
+<button aria-label="Borrar la cita del martes">
+  <svg>…</svg>
+</button>
+```
+
+- **Imagen**: en `alt`. Si es un adorno, `alt=""`, vacío: el lector se la salta. Sin `alt`, puede leer el nombre del archivo.
+- **Campo**: en su `label`, unida por el mismo nombre en `for` y en `id`. Además, al tocar la etiqueta se entra en el campo.
+- **Botón con icono**: en `aria-label`.
+
+
+</Explica>
+
+<Explica concepto="aria-con-cuidado">
+
+
+Los atributos que empiezan por `aria-` solo hablan con los productos de apoyo: **cambian lo que se dice, no lo que pasa**. Un `div` con `role="button"` se anuncia como botón y sigue sin funcionar con el teclado. La regla: si hay una etiqueta de HTML que lo hace, **se usa esa**.
+
+
+</Explica>
+
+<Explica concepto="idioma-y-titulo">
+
+
+Dos líneas que casi nadie mira:
+
+```html
+<html lang="es">
+<title>Pedir cita - Centro de salud de Valdeloma</title>
+```
+
+`lang` decide con qué voz se lee. `title` es lo primero que oye Iria y lo que distingue veinte pestañas abiertas: primero lo de **esta** página y después el sitio.
+
+
+</Explica>
+
+## Las cinco pasadas
+
+<Explica concepto="que-se-revisa">
+
+
+Revisar todo es imposible si hay mil páginas. Se sigue un orden, que el W3C llama WCAG-EM:
+
+1. **Qué** se revisa y con qué nivel: la web entera, AA.
+2. **Explorar**: qué tipos de página hay y qué se viene a hacer.
+3. **Elegir una muestra**: portada, acceso, un formulario, una lista, la ayuda, y **los procesos enteros**. Más alguna página al azar.
+4. **Revisar** la muestra.
+5. **Informar**.
+
+
+</Explica>
+
+<Explica concepto="pasada-automatica">
+
+
+**1. Con un programa.** Axe, WAVE o Lighthouse miran una página en segundos. Encuentran muy bien lo que se puede medir: contraste, imágenes sin `alt`, campos sin etiqueta, falta de idioma.
+
+Pero ven **que hay** un texto, no **si sirve**. En 2017, un equipo del gobierno británico hizo una página con 143 barreras a propósito y la pasó por diez programas: el mejor señaló el 41% y 42 se les escaparon a **todos**. Cero errores no quiere decir accesible.
+
+
+</Explica>
+
+<Explica concepto="pasada-teclado">
+
+
+**2. Con el teclado.** Se aparta el ratón:
+
+| Tecla | Qué hace |
+|---|---|
+| Tab / Mayús + Tab | Siguiente / anterior |
+| Intro | Abre enlaces y pulsa botones |
+| Espacio | Pulsa botones y marca casillas |
+| Flechas | Dentro de un grupo de opciones, menú o lista |
+| Escape | Cierra lo que se ha abierto |
+
+Cuatro preguntas: ¿llego a todo?, ¿veo dónde estoy?, ¿el orden tiene sentido?, ¿puedo salir?
+
+
+</Explica>
+
+<Explica concepto="pasada-ampliar">
+
+
+**3. Ampliando.** Con Ctrl (o Cmd) y +, al 200% y al 400%. En una ventana de 1280 px, al 400% quedan 320 px: la página tiene que recolocarse como en un móvil. ¿Se corta algo?, ¿se tapa algo?, ¿hay que moverse a los lados?
+
+
+</Explica>
+
+<Explica concepto="pasada-lector">
+
+
+**4. Con un lector.** VoiceOver viene en Mac y iPhone; TalkBack, en Android; NVDA es gratis para Windows. Se hace la tarea **con la pantalla apagada o sin mirar**: lista de títulos, lista de enlaces, formulario entero y un error a propósito.
+
+Una primera pasada la puede hacer cualquiera, y encuentra mucho. No sustituye a quien lo usa cada día.
+
+
+</Explica>
+
+<Explica concepto="pasada-contenido">
+
+
+**5. Leyendo.** Lo que ningún programa juzga:
+
+- ¿El texto alternativo dice lo que **aporta** la imagen?
+- ¿Se entiende cada enlace **fuera de su sitio**?
+- ¿Los errores dicen cómo arreglarlo?
+- En gris, ¿se pierde algo?
+- ¿El vídeo cuenta con palabras lo que enseña?
+
+
+</Explica>
+
+## Contarlo
+
+<Explica concepto="contar-un-fallo">
+
+
+Un fallo bien contado se puede arreglar sin preguntar nada:
+
+| Dato | Ejemplo |
+|---|---|
+| **Qué pasa** | El botón de borrar se lee solo "botón" |
+| **Dónde** | "Mis citas", en cada cita |
+| **A quién afecta** | A quien usa lector o control por voz |
+| **Criterio** | 4.1.2, nivel A |
+| **Cómo arreglarlo** | Poner `aria-label="Borrar la cita del martes 4"` |
+| **Gravedad** | Impide la tarea |
+
+
+</Explica>
+
+<Explica concepto="que-primero">
+
+
+Se ordena por **a quién deja fuera y de qué**, no por lo fácil que es. Primero lo que **impide** una tarea importante; después lo que la **dificulta**; al final lo que **molesta**. Un fallo del menú o del botón común se repite en todas las páginas: se arregla una vez y desaparece mil.
+
+
+</Explica>
+
+<Explica concepto="que-no-vuelva">
+
+
+Una web revisada y abandonada vuelve a fallar en meses: cada noticia trae fotos sin `alt`. Para que no pase: el programa se pasa **solo** en cada cambio, los componentes comunes salen ya bien hechos, y quien escribe los textos sabe poner un `alt`.
+
+
+</Explica>
+
+## Para practicar
+
+- Haz la pasada del teclado en la web de tu banco o de tu instituto. Apunta dónde pierdes el foco.
+- Inspecciona un botón con icono. ¿Es un `button`? ¿De dónde sale su nombre?

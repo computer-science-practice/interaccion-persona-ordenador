@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- que-no-vuelva
+- pasada-contenido
+enunciado:
+  es: Para no olvidar los `alt`, el sistema pone solo el nombre del archivo. El programa de revisión ya
+    no da errores. ¿Ha mejorado la web?
+  en: So as not to forget the `alt`, the system fills in the file name by itself. The review program no
+    longer shows errors. Has the website improved?
+opciones:
+- texto:
+    es: 'No: ahora el fallo está escondido'
+    en: 'No: now the fault is hidden'
+  correcta: true
+  porque:
+    es: '"IMG_2231.jpg" no ayuda a nadie, y el programa ya no avisa.'
+    en: '"IMG_2231.jpg" helps nobody, and the program no longer warns.'
+- texto:
+    es: 'Sí: cero errores'
+    en: 'Yes: zero errors'
+  porque:
+    es: Ha mejorado el número.
+    en: The number has improved.
+- texto:
+    es: No, porque el atributo `alt` solo lo puede escribir una persona ciega
+    en: No, because only a blind person can write the `alt` attribute
+  porque:
+    es: Lo escribe quien pone la foto.
+    en: Whoever adds the photo writes it.
+- texto:
+    es: Sí, porque cualquier texto es mejor que ninguno
+    en: Yes, because any text is better than none
+  porque:
+    es: Un nombre de archivo es ruido.
+    en: A file name is noise.
+pistas:
+- es: ¿Qué oye Iria ahora?
+  en: What does Iria hear now?
+explicacion:
+  es: Se arregla [[que-no-vuelva|para la gente]], no para el contador.
+  en: You fix things [[que-no-vuelva|for people]], not for the counter.

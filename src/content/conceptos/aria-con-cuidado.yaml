@@ -1,0 +1,6 @@
+nombre: { es: "ARIA con cuidado", en: "ARIA with care" }
+tipo: regla
+definicion:
+  es: "Cambia lo que se anuncia, no lo que hace. Si hay una etiqueta de HTML, se usa esa."
+  en: "It changes what is announced, not what it does. If there is an HTML tag, use that one."
+relacionados: [etiqueta-correcta]

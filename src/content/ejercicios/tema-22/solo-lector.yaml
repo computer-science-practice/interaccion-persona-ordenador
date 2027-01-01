@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- pasada-lector
+- nada-sin-nosotras
+enunciado:
+  es: Has revisado una web con VoiceOver durante una hora, la primera de tu vida, y no has conseguido
+    comprar. ¿Qué puedes afirmar?
+  en: You have reviewed a website with VoiceOver for an hour, the first in your life, and have not managed
+    to buy. What can you claim?
+opciones:
+- texto:
+    es: Que la web es inaccesible
+    en: That the website is inaccessible
+  porque:
+    es: Aún no se sabe.
+    en: That is not known yet.
+- texto:
+    es: Que VoiceOver funciona mal
+    en: That VoiceOver works badly
+  porque:
+    es: Nada lo dice.
+    en: Nothing says so.
+- texto:
+    es: Que ninguna persona ciega puede comprar nunca en esa web
+    en: That no blind person can ever buy on that website
+  porque:
+    es: Ellas tienen práctica.
+    en: They have practice.
+- texto:
+    es: Que a ti te pasó y dónde, pero no de quién es la culpa
+    en: That it happened to you and where, but not whose fault it is
+  correcta: true
+  porque:
+    es: Honrado y útil.
+    en: Honest and useful.
+pistas:
+- es: ¿Qué sabría hacer quien lo usa cada día?
+  en: What could someone who uses it daily do?
+explicacion:
+  es: Si el botón se anuncia [[pasada-lector|sin nombre]], eso sí es de la web.
+  en: If the button is announced [[pasada-lector|without a name]], that is the website's fault.

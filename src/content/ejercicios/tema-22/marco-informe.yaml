@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- que-se-revisa
+- conformidad
+enunciado:
+  es: Se ha revisado una muestra de 12 páginas de una web de 900, sin fallos. ¿Qué frase es correcta en
+    el informe?
+  en: A sample of 12 pages from a 900-page website has been reviewed, with no faults. Which sentence is
+    right in the report?
+opciones:
+- texto:
+    es: '"No hace falta volver a revisarla"'
+    en: '"It does not need reviewing again"'
+  porque:
+    es: Cambia cada día.
+    en: It changes every day.
+- texto:
+    es: '"La web es 100% accesible"'
+    en: '"The website is 100% accessible"'
+  porque:
+    es: Quedan 888 sin mirar.
+    en: 888 were not looked at.
+- texto:
+    es: '"La web es accesible en un 1,3%, que son las páginas que hemos revisado"'
+    en: '"The website is 1.3% accessible, which are the pages we reviewed"'
+  porque:
+    es: No se mide así.
+    en: It is not measured like that.
+- texto:
+    es: '"No hemos encontrado fallos AA en estas 12 páginas, que son las siguientes"'
+    en: '"We found no AA faults on these 12 pages, which are as follows"'
+  correcta: true
+  porque:
+    es: Dice lo que se hizo.
+    en: It says what was done.
+pistas:
+- es: ¿Qué has visto de verdad?
+  en: What have you really seen?
+explicacion:
+  es: La [[que-se-revisa|muestra]] va siempre escrita en el informe.
+  en: The [[que-se-revisa|sample]] is always written in the report.

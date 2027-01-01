@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- pasada-automatica
+enunciado:
+  es: ¿Cuál es el fallo automático más común en las portadas del mundo?
+  en: What is the commonest automatically detected fault on the world's home pages?
+opciones:
+- texto:
+    es: Demasiados enlaces
+    en: Too many links
+  porque:
+    es: Tampoco.
+    en: Nor is that.
+- texto:
+    es: Páginas que parpadean más de tres veces por segundo
+    en: Pages flashing more than three times a second
+  porque:
+    es: Es grave, pero raro.
+    en: Serious, but rare.
+- texto:
+    es: Vídeos demasiado largos
+    en: Videos that are too long
+  porque:
+    es: No es un criterio.
+    en: That is not a criterion.
+- texto:
+    es: Texto con poco contraste
+    en: Low-contrast text
+  correcta: true
+  porque:
+    es: En más de ocho de cada diez.
+    en: On more than eight out of ten.
+pistas:
+- es: Se arregla cambiando un color.
+  en: It is fixed by changing a colour.
+explicacion:
+  es: El más común es también de los más [[que-primero|fáciles de arreglar]].
+  en: The commonest is also among the [[que-primero|easiest to fix]].

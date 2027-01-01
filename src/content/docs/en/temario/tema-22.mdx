@@ -1,0 +1,211 @@
+---
+title: 'Topic 22. Reviewing the accessibility of a website'
+description: 'Reviewing a website step by step: what a program sees, what only shows with the keyboard, by magnifying or by listening, just enough HTML to understand it and how to report faults.'
+sidebar:
+  label: '22. Reviewing the accessibility of a website'
+  order: 22
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Every year a program goes through the million most visited home pages in the world. In 2026, **95.9%** had accessibility faults that a machine finds on its own. The commonest, low-contrast text. They are not rare faults: it is always the same six.
+
+## What a page is like inside
+
+<Explica concepto="html-por-dentro">
+
+
+A page is a text with **tags** that say what each thing is. Almost all come in pairs: one opens and the other, with a slash, closes. Inside the opening one there may be **attributes**, with more information.
+
+```html
+<h1>Your appointment</h1>
+<p>Tuesday 4, at 9:30.</p>
+<a href="/map">How to get there</a>
+<button>Cancel the appointment</button>
+```
+
+A heading (`h1`), a paragraph (`p`), a link (`a`, with its address in `href`) and a button (`button`). Those who see the page do not notice the tags. The screen reader has **only** the tags.
+
+To see them: right-click on something and "Inspect".
+
+
+</Explica>
+
+<Explica concepto="etiqueta-correcta">
+
+
+`div` and `span` are boxes **with no meaning**. With colours, a `div` can look like a button:
+
+```html
+<div class="button">Cancel</div>
+
+<button>Cancel</button>
+```
+
+On screen they are the same. But you cannot reach the first with Tab, it does not respond to Enter and the reader does not say "button". The second brings it all **for free**. The same goes for headings: `h1` is the page's and `h2`, `h3`… the ones inside, **without skipping levels** because of text size.
+
+
+</Explica>
+
+<Explica concepto="nombre-en-html">
+
+
+Where the name Iria hears comes from:
+
+```html
+<img src="door.jpg" alt="Entrance with a ramp on the left">
+<img src="ornament.svg" alt="">
+
+<label for="phone">Phone</label>
+<input id="phone" type="tel">
+
+<button aria-label="Delete Tuesday's appointment">
+  <svg>…</svg>
+</button>
+```
+
+- **Image**: from `alt`. If it is an ornament, `alt=""`, empty: the reader skips it. Without `alt`, it may read the file name.
+- **Field**: from its `label`, joined by the same name in `for` and in `id`. Also, touching the label takes you into the field.
+- **Icon button**: from `aria-label`.
+
+
+</Explica>
+
+<Explica concepto="aria-con-cuidado">
+
+
+Attributes that start with `aria-` speak only to assistive products: they **change what is said, not what happens**. A `div` with `role="button"` is announced as a button and still does not work with the keyboard. The rule: if there is an HTML tag that does it, **use that one**.
+
+
+</Explica>
+
+<Explica concepto="idioma-y-titulo">
+
+
+Two lines hardly anyone looks at:
+
+```html
+<html lang="en">
+<title>Book an appointment - Valdeloma Health Centre</title>
+```
+
+`lang` decides which voice reads it. `title` is the first thing Iria hears and what tells twenty open tabs apart: first what is particular to **this** page and then the site.
+
+
+</Explica>
+
+## The five passes
+
+<Explica concepto="que-se-revisa">
+
+
+Reviewing everything is impossible if there are a thousand pages. You follow an order, which the W3C calls WCAG-EM:
+
+1. **What** is reviewed and at what level: the whole website, AA.
+2. **Explore**: what kinds of page there are and what people come to do.
+3. **Choose a sample**: front page, sign-in, a form, a list, the help, and **whole processes**. Plus some page at random.
+4. **Review** the sample.
+5. **Report**.
+
+
+</Explica>
+
+<Explica concepto="pasada-automatica">
+
+
+**1. With a program.** Axe, WAVE or Lighthouse look at a page in seconds. They are very good at finding what can be measured: contrast, images without `alt`, fields without a label, missing language.
+
+But they see **that there is** a text, not **whether it is useful**. In 2017, a British government team made a page with 143 deliberate barriers and ran ten programs on it: the best flagged 41% and 42 escaped **all** of them. Zero errors does not mean accessible.
+
+
+</Explica>
+
+<Explica concepto="pasada-teclado">
+
+
+**2. With the keyboard.** Put the mouse aside:
+
+| Key | What it does |
+|---|---|
+| Tab / Shift + Tab | Next / previous |
+| Enter | Opens links and presses buttons |
+| Space | Presses buttons and ticks checkboxes |
+| Arrows | Inside a group of options, a menu or a list |
+| Escape | Closes whatever has opened |
+
+Four questions: can I reach everything?, can I see where I am?, does the order make sense?, can I get out?
+
+
+</Explica>
+
+<Explica concepto="pasada-ampliar">
+
+
+**3. By magnifying.** With Ctrl (or Cmd) and +, to 200% and 400%. In a 1280 px window, 400% leaves 320 px: the page has to rearrange itself as on a phone. Is anything cut off?, is anything covered?, do you have to scroll sideways?
+
+
+</Explica>
+
+<Explica concepto="pasada-lector">
+
+
+**4. With a reader.** VoiceOver comes with Mac and iPhone; TalkBack, with Android; NVDA is free for Windows. You do the task **with the screen off or without looking**: list of headings, list of links, a whole form and a deliberate error.
+
+Anyone can do a first pass, and it finds a lot. It does not replace someone who uses it every day.
+
+
+</Explica>
+
+<Explica concepto="pasada-contenido">
+
+
+**5. By reading.** What no program judges:
+
+- Does the alternative text say what the image **contributes**?
+- Is each link understood **out of context**?
+- Do errors say how to fix them?
+- In grey, is anything lost?
+- Does the video tell in words what it shows?
+
+
+</Explica>
+
+## Reporting it
+
+<Explica concepto="contar-un-fallo">
+
+
+A well-reported fault can be fixed without asking anything:
+
+| Item | Example |
+|---|---|
+| **What happens** | The delete button is read only as "button" |
+| **Where** | "My appointments", on each appointment |
+| **Who it affects** | Those who use a reader or voice control |
+| **Criterion** | 4.1.2, level A |
+| **How to fix it** | Add `aria-label="Delete the appointment on Tuesday 4"` |
+| **Seriousness** | Prevents the task |
+
+
+</Explica>
+
+<Explica concepto="que-primero">
+
+
+You sort by **who it leaves out and of what**, not by how easy it is. First whatever **prevents** an important task; then whatever **makes it hard**; finally whatever **annoys**. A fault in the menu or in the shared button is repeated on every page: fix it once and a thousand disappear.
+
+
+</Explica>
+
+<Explica concepto="que-no-vuelva">
+
+
+A website reviewed and then abandoned fails again within months: every news item brings photos without `alt`. To prevent that: the program runs **by itself** on each change, shared components come out right from the start, and whoever writes the content knows how to add an `alt`.
+
+
+</Explica>
+
+## Practice
+
+- Do the keyboard pass on your bank's or school's website. Note where you lose the focus.
+- Inspect an icon button. Is it a `button`? Where does its name come from?

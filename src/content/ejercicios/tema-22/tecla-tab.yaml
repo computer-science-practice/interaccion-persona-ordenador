@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- pasada-teclado
+enunciado:
+  es: ¿Con qué tecla se pasa al siguiente enlace o botón?
+  en: Which key moves to the next link or button?
+opciones:
+- texto:
+    es: Escape
+    en: Escape
+  porque:
+    es: Cierra lo abierto.
+    en: It closes what is open.
+- texto:
+    es: Tab
+    en: Tab
+  correcta: true
+  porque:
+    es: Con Mayús, al anterior.
+    en: With Shift, to the previous one.
+- texto:
+    es: Intro
+    en: Enter
+  porque:
+    es: Activa lo que tiene el foco.
+    en: It activates whatever has the focus.
+- texto:
+    es: Espacio, pulsada dos veces muy seguidas
+    en: Space, pressed twice in quick succession
+  porque:
+    es: Marca casillas y pulsa botones.
+    en: It ticks checkboxes and presses buttons.
+pistas:
+- es: Está a la izquierda, sobre el bloqueo de mayúsculas.
+  en: It is on the left, above caps lock.
+explicacion:
+  es: Es la base de la [[pasada-teclado|pasada con teclado]].
+  en: It is the basis of the [[pasada-teclado|keyboard pass]].

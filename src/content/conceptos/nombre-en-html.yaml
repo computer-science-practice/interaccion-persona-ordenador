@@ -1,0 +1,7 @@
+nombre: { es: "De dónde sale el nombre", en: "Where the name comes from" }
+tipo: regla
+definicion:
+  es: "De `alt` en las imágenes, de `label` en los campos y del texto o de `aria-label` en los botones."
+  en: "From `alt` in images, from `label` in fields and from the text or `aria-label` in buttons."
+alias: { es: ["texto alternativo", "alt"], en: ["alternative text", "alt"] }
+relacionados: [como-lee-un-lector, etiquetas]

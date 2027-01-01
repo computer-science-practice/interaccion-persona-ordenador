@@ -1,0 +1,7 @@
+nombre: { es: "Pasada automática", en: "Automated pass" }
+tipo: metodo
+definicion:
+  es: "Un programa busca lo que se puede medir. Encuentra una parte; cero errores no es accesible."
+  en: "A program looks for what can be measured. It finds a part; zero errors does not mean accessible."
+alias: { es: ["axe", "WAVE", "Lighthouse"], en: ["axe", "WAVE", "Lighthouse"] }
+relacionados: [percibir, pasada-contenido]

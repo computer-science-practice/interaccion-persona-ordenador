@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- nombre-en-html
+enunciado:
+  es: ¿Por qué el lector no dice "Edad" al entrar en el campo?
+  en: Why does the reader not say "Age" on entering the field?
+figura:
+  codigo:
+    es: '<label for="edad">Edad</label>
+
+      <input id="Edad1" type="text">'
+    en: '<label for="age">Age</label>
+
+      <input id="Age1" type="text">'
+opciones:
+- texto:
+    es: '`label` no se usa con campos de texto'
+    en: '`label` is not used with text fields'
+  porque:
+    es: Sí se usa.
+    en: It is.
+- texto:
+    es: Falta un `alt`
+    en: An `alt` is missing
+  porque:
+    es: Es para imágenes.
+    en: That is for images.
+- texto:
+    es: '`for` e `id` no son iguales'
+    en: '`for` and `id` are not the same'
+  correcta: true
+  porque:
+    es: La etiqueta no está unida a nada.
+    en: The label is joined to nothing.
+- texto:
+    es: La palabra es demasiado corta para que el lector la diga
+    en: The word is too short for the reader to say
+  porque:
+    es: No importa.
+    en: It does not matter.
+pistas:
+- es: Compara letra a letra.
+  en: Compare letter by letter.
+explicacion:
+  es: 'Se ve bien y [[nombre-en-html|no funciona]]: solo lo descubre el programa o el lector.'
+  en: 'It looks fine and [[nombre-en-html|does not work]]: only the program or the reader uncovers it.'

@@ -43,7 +43,7 @@ A condensed version of each topic, for revision.
 
 20. [Diversity and universal design](tema-20/)
 21. [Accessibility standards](tema-21/)
-22. Reviewing the accessibility of a website
+22. [Reviewing the accessibility of a website](tema-22/)
 
 ## Evaluating
 

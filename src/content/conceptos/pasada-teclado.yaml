@@ -1,0 +1,6 @@
+nombre: { es: "Pasada con teclado", en: "Keyboard pass" }
+tipo: metodo
+definicion:
+  es: "Recorrer la página con Tab, Intro, Espacio, flechas y Escape: llegar, ver, orden y salir."
+  en: "Going through the page with Tab, Enter, Space, arrows and Escape: reaching, seeing, order and leaving."
+relacionados: [operar]

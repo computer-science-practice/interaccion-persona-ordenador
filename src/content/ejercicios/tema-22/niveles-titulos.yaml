@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- etiqueta-correcta
+enunciado:
+  es: Una página tiene `h1`, después `h4` porque "la letra de h2 era muy grande", y después `h2`. ¿Qué
+    se hace?
+  en: A page has `h1`, then `h4` because "the h2 text was too big", and then `h2`. What should be done?
+opciones:
+- texto:
+    es: 'Dejarlo: se ve bien'
+    en: 'Leave it: it looks fine'
+  porque:
+    es: Iria oye que faltan apartados.
+    en: Iria hears that sections are missing.
+- texto:
+    es: Poner `h2` y cambiar el tamaño con el estilo
+    en: Use `h2` and change the size with the style
+  correcta: true
+  porque:
+    es: El nivel dice la estructura, no el tamaño.
+    en: The level tells the structure, not the size.
+- texto:
+    es: Poner todos `h1`
+    en: Make them all `h1`
+  porque:
+    es: Ya no habría niveles.
+    en: There would be no levels.
+- texto:
+    es: Quitar los títulos y poner esas líneas en negrita
+    en: Remove the headings and put those lines in bold
+  porque:
+    es: Se perdería la estructura.
+    en: The structure would be lost.
+pistas:
+- es: ¿Qué falta en un índice que va del 1 al 4?
+  en: What is missing in a contents list that goes from 1 to 4?
+explicacion:
+  es: Con [[etiqueta-correcta|los títulos]], el lector hace un índice.
+  en: With [[etiqueta-correcta|the headings]], the reader makes a contents list.

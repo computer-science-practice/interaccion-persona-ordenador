@@ -1,0 +1,9 @@
+nombre: { es: "La etiqueta correcta", en: "The right tag" }
+tipo: regla
+definicion:
+  es: "Usar la que significa lo que es: un `button` ya funciona con teclado y se anuncia solo."
+  en: "Use the one that means what it is: a `button` already works with the keyboard and announces itself."
+relacionados: [html-por-dentro, robusto]
+errores:
+  - es: "Un `div` que parece un botón."
+    en: "A `div` that looks like a button."

@@ -1,0 +1,6 @@
+nombre: { es: "Idioma y título de la página", en: "Page language and title" }
+tipo: regla
+definicion:
+  es: "`lang` decide la voz del lector; `title`, el nombre de la pestaña, con lo propio de la página delante."
+  en: "`lang` decides the reader's voice; `title`, the tab's name, with what is particular to the page first."
+relacionados: [entender]

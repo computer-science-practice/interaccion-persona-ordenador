@@ -1,0 +1,65 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- que-se-revisa
+- pasada-teclado
+- pasada-lector
+enunciado:
+  es: 'Tienes un día para revisar la web de una biblioteca: portada, buscador, ficha de libro, reservar,
+    horarios y noticias. Escribe tu plan.'
+  en: 'You have one day to review a library''s website: front page, search, book page, reserving, opening
+    hours and news. Write your plan.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 80
+  max: 170
+criterios:
+- es: Elige una muestra con motivo
+  en: Chooses a sample with a reason
+- es: Incluye un proceso entero
+  en: Includes a whole process
+- es: Reparte las pasadas
+  en: Shares out the passes
+- es: Deja tiempo para el informe
+  en: Leaves time for the report
+ejemplo:
+  es: 'Muestra: portada, un resultado de búsqueda, una ficha, reservar de principio a fin y una noticia.
+    Los horarios los miro dentro de la portada.
+
+    Primera hora: un programa en las cinco páginas. Me da el contraste y las etiquetas, y no vuelvo a
+    mirarlo a mano.
+
+    De 10 a 12: la reserva entera solo con teclado, y otra vez al 400%. Es lo que la gente viene a hacer,
+    así que es lo que más tiempo se lleva.
+
+    De 12 a 14: la misma reserva con VoiceOver, sin mirar, y con un error a propósito: un carné que no
+    existe.
+
+    Por la tarde: leo los textos alternativos y los enlaces de la noticia. De 17 a 19 escribo el informe,
+    con cada fallo, su criterio y lo que impide.
+
+    Lo que no da tiempo, lo digo: no he probado el móvil ni a nadie que use lector cada día.'
+  en: 'Sample: front page, a search result, a book page, reserving from start to finish and a news item.
+    I look at opening hours within the front page.
+
+    First hour: a program on the five pages. It gives me contrast and labels, and I do not check those
+    again by hand.
+
+    From 10 to 12: the whole reservation with the keyboard only, and again at 400%. It is what people
+    come to do, so it takes the most time.
+
+    From 12 to 2: the same reservation with VoiceOver, without looking, and with a deliberate error: a
+    card that does not exist.
+
+    In the afternoon: I read the alternative texts and links in the news item. From 5 to 7 I write the
+    report, with each fault, its criterion and what it prevents.
+
+    What there is no time for, I say so: I have not tested on a phone or with anyone who uses a reader
+    every day.'
+pistas:
+- es: ¿Qué vienen a hacer? Por ahí, lo primero.
+  en: What do people come to do? Start there.
+explicacion:
+  es: 'Dice lo que no ha probado: eso también es parte del informe.'
+  en: 'It says what was not tested: that is part of the report too.'

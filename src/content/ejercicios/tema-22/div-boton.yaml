@@ -1,0 +1,47 @@
+tipo: test
+dificultad: baja
+conceptos:
+- etiqueta-correcta
+enunciado:
+  es: Estos dos se ven iguales en la pantalla. ¿Cuál funciona con teclado sin hacer nada más?
+  en: These two look the same on screen. Which works with the keyboard without doing anything else?
+figura:
+  codigo:
+    es: '1. <div class="boton">Enviar</div>
+
+      2. <button>Enviar</button>'
+    en: '1. <div class="button">Send</div>
+
+      2. <button>Send</button>'
+opciones:
+- texto:
+    es: El 2
+    en: Number 2
+  correcta: true
+  porque:
+    es: Es un botón de verdad.
+    en: It is a real button.
+- texto:
+    es: Ninguno
+    en: Neither
+  porque:
+    es: El `button` sí.
+    en: The `button` does.
+- texto:
+    es: Los dos
+    en: Both
+  porque:
+    es: Al `div` no se llega con Tab.
+    en: The `div` cannot be reached with Tab.
+- texto:
+    es: El 1
+    en: Number 1
+  porque:
+    es: Es una caja sin significado.
+    en: It is a box with no meaning.
+pistas:
+- es: ¿Cuál dice lo que es?
+  en: Which one says what it is?
+explicacion:
+  es: '[[etiqueta-correcta|La etiqueta correcta]] trae el teclado gratis.'
+  en: '[[etiqueta-correcta|The right tag]] brings the keyboard for free.'

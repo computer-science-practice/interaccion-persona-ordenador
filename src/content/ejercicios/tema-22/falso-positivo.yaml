@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- pasada-automatica
+enunciado:
+  es: 'Un programa marca un error de contraste en un texto sobre una foto. Lo miras y la zona de la foto
+    es muy oscura: se lee de sobra. ¿Qué se hace?'
+  en: 'A program flags a contrast error in text over a photo. You look, and that area of the photo is
+    very dark: it reads easily. What do you do?'
+opciones:
+- texto:
+    es: Comprobarlo a mano en varios anchos y apuntar el motivo
+    en: Check it by hand at several widths and note the reason
+  correcta: true
+  porque:
+    es: El programa no siempre sabe qué hay detrás.
+    en: The program does not always know what is behind.
+- texto:
+    es: Borrar el aviso sin más
+    en: Just delete the warning
+  porque:
+    es: En otro ancho puede caer en zona clara.
+    en: At another width it may fall on a light area.
+- texto:
+    es: Dejar de usar el programa
+    en: Stop using the program
+  porque:
+    es: Encuentra mucho más de lo que se equivoca.
+    en: It finds far more than it gets wrong.
+- texto:
+    es: Hacer caso siempre al programa, porque las máquinas miden mejor
+    en: Always obey the program, because machines measure better
+  porque:
+    es: Puede no haber medido la foto.
+    en: It may not have measured the photo.
+pistas:
+- es: ¿Dónde cae el texto en un móvil?
+  en: Where does the text fall on a phone?
+explicacion:
+  es: El programa [[pasada-automatica|propone]]; decide una persona.
+  en: The program [[pasada-automatica|suggests]]; a person decides.

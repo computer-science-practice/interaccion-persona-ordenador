@@ -1,0 +1,26 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- nombre-en-html
+enunciado:
+  es: ¿Qué palabra va en el hueco para unir la etiqueta con el campo?
+  en: Which word goes in the gap to join the label to the field?
+figura:
+  codigo:
+    es: '<label for="____">Correo</label>
+
+      <input id="correo" type="email">'
+    en: '<label for="____">Email</label>
+
+      <input id="email" type="email">'
+respuestas:
+  es:
+  - correo
+  en:
+  - email
+pistas:
+- es: La misma que en `id`.
+  en: The same as in `id`.
+explicacion:
+  es: Así el lector dice "Correo" y, al tocar la palabra, [[nombre-en-html|se entra en el campo]].
+  en: That way the reader says "Email" and touching the word [[nombre-en-html|takes you into the field]].

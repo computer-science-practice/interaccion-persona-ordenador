@@ -1,0 +1,33 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- nombre-en-html
+- pasada-contenido
+enunciado:
+  es: 'Escribe el `alt` de tres imágenes de una web de recetas: la foto del plato (tarta de limón), un
+    adorno de hojas y el logotipo que lleva a la portada ("Cocina Fácil").'
+  en: 'Write the `alt` for three images on a recipe website: the photo of the dish (lemon tart), an ornament
+    of leaves and the logo leading to the front page ("Easy Cooking").'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 8
+  max: 45
+criterios:
+- es: El de la foto dice lo que se ve
+  en: The photo's says what is seen
+- es: El del adorno está vacío
+  en: The ornament's is empty
+- es: El del logotipo dice a dónde lleva
+  en: The logo's says where it leads
+ejemplo:
+  es: 'Foto: "Tarta de limón con merengue tostado por encima". Adorno: vacío, `alt=""`. Logotipo: "Cocina
+    Fácil, ir al inicio".'
+  en: 'Photo: "Lemon tart with toasted meringue on top". Ornament: empty, `alt=""`. Logo: "Easy Cooking,
+    go to home".'
+pistas:
+- es: ¿Para qué está cada una?
+  en: What is each one for?
+explicacion:
+  es: Tres imágenes, tres trabajos distintos.
+  en: Three images, three different jobs.

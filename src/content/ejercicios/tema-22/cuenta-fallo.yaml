@@ -1,0 +1,32 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- contar-un-fallo
+enunciado:
+  es: Con el teclado, en "Pagar", el foco no se ve en los botones. Escribe el aviso para quien programa.
+  en: With the keyboard, on "Pay", the focus is not visible on the buttons. Write the report for whoever
+    programs.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 70
+criterios:
+- es: Dice qué pasa y dónde
+  en: Says what happens and where
+- es: Dice a quién afecta
+  en: Says who it affects
+- es: Propone el arreglo
+  en: Suggests the fix
+ejemplo:
+  es: 'En "Pagar", al ir con Tab no se ve qué botón tiene el foco. Afecta a quien usa teclado o pulsador:
+    puede pagar sin querer. Es el criterio 2.4.7, AA. Arreglo: volver a poner el borde, de 3 px y oscuro.'
+  en: 'On "Pay", when using Tab you cannot see which button has the focus. It affects people using a keyboard
+    or a switch: they may pay by mistake. It is criterion 2.4.7, AA. Fix: bring back the outline, 3 px
+    and dark.'
+pistas:
+- es: Qué, dónde, quién, criterio, arreglo.
+  en: What, where, who, criterion, fix.
+explicacion:
+  es: 'Dice también la consecuencia: pagar sin querer.'
+  en: 'It also gives the consequence: paying by mistake.'

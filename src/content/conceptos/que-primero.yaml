@@ -1,0 +1,6 @@
+nombre: { es: "Qué se arregla primero", en: "What gets fixed first" }
+tipo: regla
+definicion:
+  es: "Lo que impide una tarea importante, y lo que se repite en todas partes."
+  en: "Whatever prevents an important task, and whatever is repeated everywhere."
+relacionados: [frecuente-o-critica]

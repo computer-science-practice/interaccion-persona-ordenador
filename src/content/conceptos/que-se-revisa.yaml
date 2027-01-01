@@ -1,0 +1,7 @@
+nombre: { es: "Qué se revisa", en: "What is reviewed" }
+tipo: metodo
+definicion:
+  es: "Una muestra de páginas distintas y los procesos enteros, más alguna al azar."
+  en: "A sample of different pages and the whole processes, plus some at random."
+alias: { es: ["WCAG-EM"], en: ["WCAG-EM"] }
+relacionados: [conformidad]

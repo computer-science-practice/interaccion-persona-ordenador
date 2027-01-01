@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- que-se-revisa
+enunciado:
+  es: Una tienda tiene 4000 páginas de producto, todas iguales por dentro. ¿Qué muestra es mejor?
+  en: A shop has 4,000 product pages, all the same inside. Which sample is best?
+opciones:
+- texto:
+    es: Portada, dos productos, la compra entera y la ayuda
+    en: Front page, two products, the whole purchase and help
+  correcta: true
+  porque:
+    es: Un ejemplo de cada tipo y el proceso.
+    en: One of each kind and the process.
+- texto:
+    es: Solo la portada, que es la que ve todo el mundo al entrar
+    en: Just the front page, which everyone sees on arrival
+  porque:
+    es: Falta comprar.
+    en: Buying is missing.
+- texto:
+    es: Las 4000
+    en: All 4,000
+  porque:
+    es: No hace falta.
+    en: No need.
+- texto:
+    es: Cien productos
+    en: A hundred products
+  porque:
+    es: Cien veces los mismos fallos.
+    en: The same faults a hundred times.
+pistas:
+- es: ¿Cuántos tipos de página hay?
+  en: How many kinds of page are there?
+explicacion:
+  es: Distintas, y [[que-se-revisa|con los procesos enteros]].
+  en: Different ones, and [[que-se-revisa|with the whole processes]].

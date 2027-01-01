@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- nombre-en-html
+- como-lee-un-lector
+enunciado:
+  es: ¿Qué dice el lector al llegar a este botón?
+  en: What does the reader say on reaching this button?
+figura:
+  codigo:
+    es: <button aria-label="Cerrar el aviso">X</button>
+    en: <button aria-label="Close the notice">X</button>
+opciones:
+- texto:
+    es: '"X, botón"'
+    en: '"X, button"'
+  porque:
+    es: Lo diría sin el `aria-label`.
+    en: It would without the `aria-label`.
+- texto:
+    es: '"Botón"'
+    en: '"Button"'
+  porque:
+    es: Tiene nombre.
+    en: It has a name.
+- texto:
+    es: '"Cerrar el aviso, botón"'
+    en: '"Close the notice, button"'
+  correcta: true
+  porque:
+    es: '`aria-label` manda sobre el texto.'
+    en: '`aria-label` overrides the text.'
+- texto:
+    es: '"X, cerrar el aviso, botón, aria-label"'
+    en: '"X, close the notice, button, aria-label"'
+  porque:
+    es: No lee los nombres de los atributos.
+    en: It does not read attribute names.
+pistas:
+- es: Nombre y qué es.
+  en: Name and what it is.
+explicacion:
+  es: Con el nombre va también [[nombre-en-html|lo que es]], porque es un `button`.
+  en: Along with the name goes [[nombre-en-html|what it is]], because it is a `button`.

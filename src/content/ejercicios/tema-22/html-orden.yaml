@@ -1,0 +1,47 @@
+tipo: test
+dificultad: media
+conceptos:
+- html-por-dentro
+enunciado:
+  es: ¿Qué escribe este trozo en la página?
+  en: What does this piece write on the page?
+figura:
+  codigo:
+    es: '<h2>Horario</h2>
+
+      <p>Abrimos a las <a href="/horas">9:00</a>.</p>'
+    en: '<h2>Opening hours</h2>
+
+      <p>We open at <a href="/hours">9:00</a>.</p>'
+opciones:
+- texto:
+    es: El texto con las etiquetas, tal como está escrito
+    en: The text with the tags, just as written
+  porque:
+    es: El navegador no enseña las etiquetas.
+    en: The browser does not show the tags.
+- texto:
+    es: Dos títulos
+    en: Two headings
+  porque:
+    es: Solo `h2` es título.
+    en: Only `h2` is a heading.
+- texto:
+    es: Un título y una frase en la que "9:00" es un enlace
+    en: A heading and a sentence where "9:00" is a link
+  correcta: true
+  porque:
+    es: '`a` va dentro de `p`.'
+    en: '`a` is inside `p`.'
+- texto:
+    es: Un título y un botón que pone "9:00"
+    en: A heading and a button saying "9:00"
+  porque:
+    es: '`a` es un enlace.'
+    en: '`a` is a link.'
+pistas:
+- es: '`h2`, `p` y `a`.'
+  en: '`h2`, `p` and `a`.'
+explicacion:
+  es: Unas etiquetas pueden ir [[html-por-dentro|dentro de otras]].
+  en: Tags can go [[html-por-dentro|inside others]].

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- pasada-teclado
+- operar
+enunciado:
+  es: Pulsas Tab seis veces y no ves nada marcado. A la séptima, el foco aparece en el buscador. ¿Qué
+    dos cosas pueden estar pasando?
+  en: You press Tab six times and see nothing marked. On the seventh, the focus appears in the search
+    field. Which two things may be happening?
+opciones:
+- texto:
+    es: El teclado está estropeado, o es de otro idioma
+    en: The keyboard is broken, or is for another language
+  porque:
+    es: A la séptima funciona.
+    en: It works on the seventh.
+- texto:
+    es: La página va lenta, o hay poca conexión
+    en: The page is slow, or the connection is poor
+  porque:
+    es: El foco no depende de eso.
+    en: Focus does not depend on that.
+- texto:
+    es: El foco no se ve, o pasa por cosas escondidas
+    en: The focus is not visible, or it goes through hidden things
+  correcta: true
+  porque:
+    es: Hay que mirar por dónde ha ido.
+    en: You have to check where it went.
+- texto:
+    es: El buscador es lo primero, o no hay más enlaces
+    en: The search field comes first, or there are no more links
+  porque:
+    es: Entonces saldría a la primera.
+    en: Then it would appear on the first press.
+pistas:
+- es: Seis pulsaciones fueron a algún sitio.
+  en: Six presses went somewhere.
+explicacion:
+  es: Un menú cerrado cuyos enlaces [[pasada-teclado|siguen cogiendo el foco]] es un clásico.
+  en: A closed menu whose links [[pasada-teclado|still take the focus]] is a classic.

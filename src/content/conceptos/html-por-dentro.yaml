@@ -1,0 +1,6 @@
+nombre: { es: "HTML", en: "HTML" }
+tipo: definicion
+definicion:
+  es: "Texto con etiquetas que dicen qué es cada parte de una página: título, párrafo, enlace, botón…"
+  en: "Text with tags that say what each part of a page is: heading, paragraph, link, button…"
+relacionados: [etiqueta-correcta, la-web]

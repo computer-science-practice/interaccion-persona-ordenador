@@ -1,0 +1,93 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- pasada-ampliar
+- pasada-teclado
+- criterios
+enunciado:
+  es: Pantalla de un móvil pequeño con letra grande, con medidas y contrastes a la vista. Señala los cuatro
+    elementos que incumplen un criterio AA.
+  en: A small phone's screen with large text, with sizes and contrasts shown. Mark the four elements that
+    fail an AA criterion.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Tu billete|Your ticket
+  medidas: true
+  contraste: true
+  fallos: true
+  partes:
+  - tipo: titulo
+    id: tit
+    texto: Madrid a Valdeloma|Madrid to Valdeloma
+  - tipo: texto
+    id: hor
+    texto: 'Salida: 9:1…|Departure: 9:1…'
+  - tipo: texto
+    id: and
+    texto: Andén 4|Platform 4
+    color: '#9a9a9a'
+  - tipo: fila
+    partes:
+    - tipo: boton
+      id: imp
+      texto: i
+      alto: 18.0
+      ancho: 18.0
+    - tipo: boton
+      id: cor
+      texto: '?'
+      alto: 18.0
+      ancho: 18.0
+  - tipo: boton
+    id: com
+    texto: Añadir al calendario|Add to calendar
+    ancho: 268.0
+problemas:
+- id: corta
+  texto:
+    es: Al agrandar la letra se pierde información (1.4.4)
+    en: Enlarging the text loses information (1.4.4)
+- id: contraste
+  texto:
+    es: No llega a 4,5:1 (1.4.3)
+    en: It does not reach 4.5:1 (1.4.3)
+- id: tamano24
+  texto:
+    es: Mide menos de 24 px y está pegado a otro (2.5.8)
+    en: It is under 24 px and next to another (2.5.8)
+elementos:
+- id: hor
+  problema: corta
+  porque:
+    es: La hora se ha cortado justo en los minutos.
+    en: The time is cut off right at the minutes.
+- id: and
+  problema: contraste
+  porque:
+    es: Gris claro.
+    en: Light grey.
+- id: imp
+  problema: tamano24
+  porque:
+    es: 18 px, al lado de otro.
+    en: 18 px, next to another.
+- id: cor
+  problema: tamano24
+  porque:
+    es: 18 px, al lado de otro.
+    en: 18 px, next to another.
+- id: tit
+  porque:
+    es: Se lee entero.
+    en: It can be read in full.
+- id: com
+  porque:
+    es: Grande, claro y con contraste.
+    en: Large, clear and with contrast.
+pistas:
+- es: Una cosa se corta, otra casi no se ve y dos son pequeñas.
+  en: One thing is cut off, another is hard to see and two are small.
+explicacion:
+  es: 'La hora cortada es la más grave: [[pasada-ampliar|se pierde el dato]].'
+  en: 'The cut-off time is the most serious: [[pasada-ampliar|the information is lost]].'

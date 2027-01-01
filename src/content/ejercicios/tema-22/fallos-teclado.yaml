@@ -1,0 +1,72 @@
+tipo: encontrar-fallos
+dificultad: media
+conceptos:
+- pasada-teclado
+- pasada-contenido
+- nombre-en-html
+enunciado:
+  es: Una persona revisa esta pantalla con lector. Entre corchetes, lo que oye en cada cosa. Señala los
+    dos elementos que hay que arreglar.
+  en: Someone reviews this screen with a reader. In brackets, what they hear for each thing. Mark the
+    two elements that need fixing.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Mi compra|My shopping
+  atras: true
+  fallos: true
+  partes:
+  - tipo: texto
+    id: pan
+    texto: Pan, 2 unidades [Pan, 2 unidades]|Bread, 2 items [Bread, 2 items]
+  - tipo: boton
+    id: mas
+    texto: + [botón]|+ [button]
+  - tipo: enlace
+    id: env
+    texto: Ver más [Ver más, enlace]|See more [See more, link]
+  - tipo: casilla
+    id: bol
+    texto: Sin bolsa [Sin bolsa, casilla, no marcada]|No bag [No bag, checkbox, not checked]
+  - tipo: boton
+    id: pag
+    texto: Pagar 3 € [Pagar 3 euros, botón]|Pay €3 [Pay 3 euros, button]
+    ancho: 268.0
+problemas:
+- id: nombre
+  texto:
+    es: El botón se anuncia sin nombre
+    en: The button is announced without a name
+- id: fuera
+  texto:
+    es: No se entiende fuera de su sitio
+    en: It is not understood out of context
+elementos:
+- id: mas
+  problema: nombre
+  porque:
+    es: '"Añadir otro pan".'
+    en: '"Add another loaf".'
+- id: env
+  problema: fuera
+  porque:
+    es: '"Ver los gastos de envío".'
+    en: '"See delivery costs".'
+- id: pan
+  porque:
+    es: Se oye lo mismo que se ve.
+    en: What is heard is what is seen.
+- id: bol
+  porque:
+    es: Nombre, qué es y cómo está.
+    en: Name, what it is and its state.
+- id: pag
+  porque:
+    es: Nombre claro.
+    en: A clear name.
+pistas:
+- es: Lee solo lo que va entre corchetes.
+  en: Read only what is in brackets.
+explicacion:
+  es: La [[pasada-lector|pasada con lector]] se hace con los oídos.
+  en: The [[pasada-lector|reader pass]] is done with your ears.

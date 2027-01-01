@@ -1,0 +1,20 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- que-primero
+enunciado:
+  es: Ordena estos fallos del que se arregla primero al último.
+  en: Put these faults in order from first to last to fix.
+pasos:
+- es: Con lector no se puede enviar la solicitud
+  en: The application cannot be sent with a reader
+- es: Con teclado hay que pulsar 40 veces para llegar al contenido
+  en: With the keyboard you have to press 40 times to reach the content
+- es: El texto alternativo de una foto de la historia del centro es demasiado largo
+  en: The alternative text of a photo about the centre's history is too long
+pistas:
+- es: Impide, dificulta, molesta.
+  en: Prevents, makes hard, annoys.
+explicacion:
+  es: '[[que-primero|Primero]] lo que deja a alguien fuera.'
+  en: '[[que-primero|First]] whatever leaves someone out.'

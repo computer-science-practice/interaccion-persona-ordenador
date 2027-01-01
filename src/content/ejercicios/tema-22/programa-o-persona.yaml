@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- pasada-automatica
+- pasada-contenido
+enunciado:
+  es: ¿Quién lo encuentra?
+  en: Who finds it?
+grupos:
+- id: pr
+  nombre:
+    es: Un programa
+    en: A program
+- id: pe
+  nombre:
+    es: Hace falta una persona
+    en: A person is needed
+elementos:
+- texto:
+    es: Un texto alternativo que describe otra foto
+    en: Alternative text describing another photo
+  grupo: pe
+  porque:
+    es: Hay que mirar la foto.
+    en: You have to look at the photo.
+- texto:
+    es: Una página sin idioma
+    en: A page without a language
+  grupo: pr
+  porque:
+    es: Falta un atributo.
+    en: An attribute is missing.
+- texto:
+    es: Un mensaje de error que no se entiende
+    en: An error message that is not understood
+  grupo: pe
+  porque:
+    es: Hay que leerlo.
+    en: You have to read it.
+- texto:
+    es: Un campo sin etiqueta
+    en: A field without a label
+  grupo: pr
+  porque:
+    es: Falta o no falta.
+    en: It is missing or not.
+- texto:
+    es: Un texto con contraste 2:1
+    en: Text with a contrast of 2:1
+  grupo: pr
+  porque:
+    es: Se mide.
+    en: It is measured.
+pistas:
+- es: ¿Se mide o se entiende?
+  en: Is it measured or understood?
+explicacion:
+  es: Por eso son [[pasada-contenido|cinco pasadas]] y no una.
+  en: That is why there are [[pasada-contenido|five passes]] and not one.

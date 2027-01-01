@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- aria-con-cuidado
+enunciado:
+  es: Alguien convierte un `div` en botón poniendo `role="button"`. ¿Qué pasa al llegar con el teclado?
+  en: Someone turns a `div` into a button by adding `role="button"`. What happens with the keyboard?
+opciones:
+- texto:
+    es: Desaparece
+    en: It disappears
+  porque:
+    es: Se ve igual.
+    en: It looks the same.
+- texto:
+    es: El navegador lo cambia por un `button` de verdad
+    en: The browser swaps it for a real `button`
+  porque:
+    es: No lo hace.
+    en: It does not.
+- texto:
+    es: 'Nada: sigue sin poder usarse con él'
+    en: 'Nothing: it still cannot be used with it'
+  correcta: true
+  porque:
+    es: Solo cambia lo que se anuncia.
+    en: Only what is announced changes.
+- texto:
+    es: Funciona igual que un `button`
+    en: It works just like a `button`
+  porque:
+    es: Hay que programar el resto.
+    en: The rest has to be programmed.
+pistas:
+- es: '`aria` y `role` hablan; no hacen.'
+  en: '`aria` and `role` talk; they do not act.'
+explicacion:
+  es: 'Peor aún: promete un botón [[aria-con-cuidado|que no responde]].'
+  en: 'Worse still: it promises a button [[aria-con-cuidado|that does not respond]].'

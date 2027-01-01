@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nombre-en-html
+enunciado:
+  es: Una raya decorativa separa dos apartados. ¿Qué `alt` lleva?
+  en: A decorative line separates two sections. What `alt` does it have?
+opciones:
+- texto:
+    es: '`alt=""`, vacío'
+    en: '`alt=""`, empty'
+  correcta: true
+  porque:
+    es: El lector se la salta.
+    en: The reader skips it.
+- texto:
+    es: '`alt="imagen"`'
+    en: '`alt="image"`'
+  porque:
+    es: No dice nada.
+    en: It says nothing.
+- texto:
+    es: 'Ninguno: no se pone el atributo'
+    en: 'None: leave the attribute out'
+  porque:
+    es: Puede leer el nombre del archivo.
+    en: It may read the file name.
+- texto:
+    es: '`alt="Raya decorativa de color rosa"`'
+    en: '`alt="Pink decorative line"`'
+  porque:
+    es: Ruido que no aporta.
+    en: Noise that adds nothing.
+pistas:
+- es: ¿Se pierde algo si no se oye?
+  en: Is anything lost if it is not heard?
+explicacion:
+  es: Vacío no es lo mismo que [[nombre-en-html|no ponerlo]].
+  en: Empty is not the same as [[nombre-en-html|leaving it out]].

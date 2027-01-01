@@ -1,0 +1,70 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- contar-un-fallo
+- que-primero
+- criterios
+enunciado:
+  es: 'Has encontrado en la web de un teatro: (a) las butacas se eligen solo arrastrando el plano con
+    el ratón; (b) los precios tienen un contraste de 3,2:1; (c) las fotos de los actores no tienen `alt`;
+    (d) el botón de cerrar la ventana de cookies se lee "botón". Escribe el informe, en orden de arreglo.'
+  en: 'On a theatre''s website you found: (a) seats are chosen only by dragging the plan with the mouse;
+    (b) prices have a contrast of 3.2:1; (c) the actors'' photos have no `alt`; (d) the button that closes
+    the cookie window is read as "button". Write the report, in order of fixing.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 130
+  max: 270
+criterios:
+- es: El orden tiene motivo
+  en: The order has a reason
+- es: Cada fallo dice a quién afecta
+  en: Each fault says who it affects
+- es: Los criterios son correctos
+  en: The criteria are correct
+- es: Los arreglos son concretos
+  en: The fixes are specific
+ejemplo:
+  es: '1. Elegir butaca. Impide comprar. En el plano solo se arrastra con el ratón: se queda fuera quien
+    usa teclado, lector, pulsador o un dedo que tiembla. Criterios 2.1.1 (A) y 2.5.7 (AA). Arreglo: una
+    lista al lado del plano, "Fila 4, butaca 12, 18 €, libre", con un botón para elegirla. Mientras, poner
+    el teléfono de la taquilla bien visible.
+
+    2. Cerrar la ventana de cookies. Está en todas las páginas y es lo primero que se encuentra. Con lector
+    se oye "botón", sin saber qué hace. Criterio 4.1.2 (A). Arreglo: `aria-label="Cerrar el aviso de cookies"`.
+    Diez minutos, y se arregla en toda la web.
+
+    3. Precios. 3,2:1 cuando hace falta 4,5:1. Afecta a quien ve poco y a cualquiera que mire el móvil
+    en la calle. Criterio 1.4.3 (AA). Arreglo: oscurecer el gris de los precios en un solo sitio, el estilo
+    común.
+
+    4. Fotos de actores. Criterio 1.1.1 (A). Es de nivel A, pero el nombre ya está escrito debajo, así
+    que nadie se queda sin comprar. Arreglo: `alt` con el personaje y lo que se ve, y pedirlo al subir
+    cada foto.
+
+    Muestra: portada, una obra y la compra entera. Falta probarlo con personas.'
+  en: '1. Choosing a seat. It prevents buying. The plan can only be dragged with the mouse: anyone using
+    a keyboard, a reader, a switch or a shaky finger is left out. Criteria 2.1.1 (A) and 2.5.7 (AA). Fix:
+    a list next to the plan, "Row 4, seat 12, €18, free", with a button to choose it. Meanwhile, show
+    the box office phone number clearly.
+
+    2. Closing the cookie window. It is on every page and is the first thing people meet. With a reader
+    you hear "button", not knowing what it does. Criterion 4.1.2 (A). Fix: `aria-label="Close the cookie
+    notice"`. Ten minutes, and it is fixed on the whole website.
+
+    3. Prices. 3.2:1 when 4.5:1 is needed. It affects people with low vision and anyone looking at their
+    phone in the street. Criterion 1.4.3 (AA). Fix: darken the grey of the prices in a single place, the
+    shared style.
+
+    4. Actors'' photos. Criterion 1.1.1 (A). It is level A, but the name is already written underneath,
+    so nobody is prevented from buying. Fix: an `alt` with the character and what is seen, and ask for
+    it when each photo is uploaded.
+
+    Sample: front page, one play and the whole purchase. Testing with people is still to be done.'
+pistas:
+- es: ¿Cuál impide comprar? ¿Cuál sale en todas las páginas?
+  en: Which prevents buying? Which appears on every page?
+explicacion:
+  es: 'El último es de nivel A y aun así va el último: lo decide la tarea.'
+  en: 'The last is level A and still goes last: the task decides.'

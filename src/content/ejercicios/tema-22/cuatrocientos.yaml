@@ -1,0 +1,23 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- pasada-ampliar
+enunciado:
+  es: Con una ventana de 1280 px y el zoom al 400%, ¿cuántos píxeles de ancho quedan para la página? Escribe
+    solo el número.
+  en: With a 1280 px window and zoom at 400%, how many pixels wide are left for the page? Write only the
+    number.
+respuestas:
+  es:
+  - '320'
+  - 320 px
+  en:
+  - '320'
+  - 320 px
+pistas:
+- es: 1280 entre 4.
+  en: 1280 divided by 4.
+explicacion:
+  es: 'El ancho de un móvil pequeño: por eso el [[diseno-adaptable|diseño adaptable]] sirve también para
+    [[pasada-ampliar|ampliar]].'
+  en: 'The width of a small phone: that is why [[diseno-adaptable|responsive design]] also works for [[pasada-ampliar|magnifying]].'

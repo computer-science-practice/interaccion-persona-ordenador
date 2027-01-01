@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- pasada-teclado
+enunciado:
+  es: En una ventana de aviso bien hecha, ordena lo que pasa al usar solo el teclado.
+  en: In a well-made notice window, put in order what happens when using only the keyboard.
+pasos:
+- es: Se pulsa Intro en "Borrar"
+  en: You press Enter on "Delete"
+- es: Se abre la ventana y el foco entra en ella
+  en: The window opens and the focus goes into it
+- es: Tab recorre solo lo de la ventana
+  en: Tab goes only through what is in the window
+- es: Escape la cierra
+  en: Escape closes it
+- es: El foco vuelve a "Borrar"
+  en: The focus returns to "Delete"
+pistas:
+- es: Al cerrar, no se empieza desde arriba.
+  en: On closing, you do not start again from the top.
+explicacion:
+  es: El foco [[pasada-teclado|acompaña]] a la persona.
+  en: The focus [[pasada-teclado|accompanies]] the person.

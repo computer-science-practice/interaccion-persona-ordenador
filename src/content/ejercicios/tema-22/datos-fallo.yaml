@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contar-un-fallo
+enunciado:
+  es: '"La web va mal con el lector." ¿Qué le falta a este aviso para poder arreglarlo?'
+  en: '"The website works badly with the reader." What is this report missing for it to be fixed?'
+opciones:
+- texto:
+    es: Las leyes que se incumplen, con sus artículos
+    en: The laws being broken, with their articles
+  porque:
+    es: Ayuda menos que decir dónde.
+    en: Less helpful than saying where.
+- texto:
+    es: Un tono más enfadado
+    en: An angrier tone
+  porque:
+    es: No ayuda.
+    en: That does not help.
+- texto:
+    es: Qué pasa y en qué página
+    en: What happens and on which page
+  correcta: true
+  porque:
+    es: Sin eso no se encuentra.
+    en: Without that it cannot be found.
+- texto:
+    es: El nombre del programador
+    en: The programmer's name
+  porque:
+    es: No se busca culpables.
+    en: Nobody is looking for culprits.
+pistas:
+- es: ¿Por dónde empezarías a buscar?
+  en: Where would you start looking?
+explicacion:
+  es: '[[contar-un-fallo|Qué, dónde, a quién, criterio, arreglo y gravedad]].'
+  en: '[[contar-un-fallo|What, where, who, criterion, fix and seriousness]].'

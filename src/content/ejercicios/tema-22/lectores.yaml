@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- pasada-lector
+enunciado:
+  es: ¿Cuál de estos es un lector de pantalla?
+  en: Which of these is a screen reader?
+opciones:
+- texto:
+    es: Lighthouse
+    en: Lighthouse
+  porque:
+    es: También revisa páginas.
+    en: It also reviews pages.
+- texto:
+    es: Inspeccionar
+    en: Inspect
+  porque:
+    es: Enseña el HTML.
+    en: It shows the HTML.
+- texto:
+    es: Axe
+    en: Axe
+  porque:
+    es: Es un programa de revisión.
+    en: It is a review program.
+- texto:
+    es: VoiceOver
+    en: VoiceOver
+  correcta: true
+  porque:
+    es: Viene en Mac y iPhone.
+    en: It comes with Mac and iPhone.
+pistas:
+- es: ¿Cuál habla?
+  en: Which one speaks?
+explicacion:
+  es: 'Otros: TalkBack en Android y NVDA en Windows, para la [[pasada-lector|cuarta pasada]].'
+  en: 'Others: TalkBack on Android and NVDA on Windows, for the [[pasada-lector|fourth pass]].'

@@ -1,0 +1,67 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- contar-un-fallo
+- criterios
+enunciado:
+  es: Ficha de un fallo en un informe. Señala los dos apartados que no sirven para arreglarlo.
+  en: A fault sheet in a report. Mark the two sections that do not help to fix it.
+pantalla:
+  tipo: pantalla
+  aparato: ordenador
+  nombre: Fallo 7|Fault 7
+  fallos: true
+  partes:
+  - tipo: texto
+    id: que
+    texto: 'Qué: la lupa se lee solo como botón|What: the magnifying glass reads only as button'
+  - tipo: texto
+    id: don
+    texto: 'Dónde: por la web|Where: around the website'
+  - tipo: texto
+    id: qui
+    texto: 'A quién: lector y control por voz|Who: reader and voice control'
+  - tipo: texto
+    id: cri
+    texto: 'Criterio: 4.1.2, nivel A|Criterion: 4.1.2, level A'
+  - tipo: texto
+    id: arr
+    texto: 'Arreglo: hacerlo más accesible|Fix: make it more accessible'
+problemas:
+- id: vago
+  texto:
+    es: No dice nada que se pueda buscar o hacer
+    en: It says nothing that can be looked for or done
+- id: falso
+  texto:
+    es: El criterio no es ese
+    en: That is not the criterion
+elementos:
+- id: don
+  problema: vago
+  porque:
+    es: '"En la cabecera, en todas las páginas".'
+    en: '"In the header, on all pages".'
+- id: arr
+  problema: vago
+  porque:
+    es: '`aria-label="Buscar"`.'
+    en: '`aria-label="Search"`.'
+- id: que
+  porque:
+    es: Lo que pasa, tal cual.
+    en: What happens, as it is.
+- id: qui
+  porque:
+    es: Dice quién se queda fuera.
+    en: It says who is left out.
+- id: cri
+  porque:
+    es: Nombre, tipo y estado.
+    en: Name, type and state.
+pistas:
+- es: ¿Con cuáles podrías ponerte a trabajar?
+  en: Which could you start work with?
+explicacion:
+  es: '[[contar-un-fallo|Un informe]] se escribe para quien va a arreglarlo.'
+  en: '[[contar-un-fallo|A report]] is written for whoever will fix it.'

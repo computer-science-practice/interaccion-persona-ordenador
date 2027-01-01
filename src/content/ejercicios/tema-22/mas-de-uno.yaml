@@ -1,0 +1,38 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- nombre-en-html
+- etiqueta-correcta
+- aria-con-cuidado
+enunciado:
+  es: ¿Cuántos de estos cuatro controles se pueden usar con teclado y además dicen bien su nombre?
+  en: How many of these four controls can be used with the keyboard and also give their name properly?
+figura:
+  codigo:
+    es: '1. <button>Buscar</button>
+
+      2. <div role="button" aria-label="Buscar">🔍</div>
+
+      3. <button><svg>…</svg></button>
+
+      4. <a href="/buscar">Buscar en la web</a>'
+    en: '1. <button>Search</button>
+
+      2. <div role="button" aria-label="Search">🔍</div>
+
+      3. <button><svg>…</svg></button>
+
+      4. <a href="/search">Search the site</a>'
+respuestas:
+  es:
+  - '2'
+  - dos
+  en:
+  - '2'
+  - two
+pistas:
+- es: El 2 no se alcanza con Tab; el 3 no tiene nombre.
+  en: Number 2 cannot be reached with Tab; number 3 has no name.
+explicacion:
+  es: El 1 y el 4. Los dos usan [[etiqueta-correcta|la etiqueta correcta]] con texto.
+  en: 1 and 4. Both use [[etiqueta-correcta|the right tag]] with text.

@@ -1,0 +1,6 @@
+nombre: { es: "Pasada de lectura", en: "Reading pass" }
+tipo: metodo
+definicion:
+  es: "Juzgar lo que un programa no puede: si los textos, enlaces y errores sirven."
+  en: "Judging what a program cannot: whether texts, links and errors are useful."
+relacionados: [lenguaje-claro]

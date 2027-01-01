@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- nombre-en-html
+- etiqueta-correcta
+- idioma-y-titulo
+enunciado:
+  es: ¿Qué le falta a cada trozo?
+  en: What is missing from each piece?
+grupos:
+- id: 'no'
+  nombre:
+    es: Un nombre
+    en: A name
+- id: et
+  nombre:
+    es: La etiqueta correcta
+    en: The right tag
+- id: ni
+  nombre:
+    es: 'Nada: está bien'
+    en: 'Nothing: it is fine'
+elementos:
+- texto:
+    es: '`<span class="enlace">Ver el mapa</span>`'
+    en: '`<span class="link">See the map</span>`'
+  grupo: et
+  porque:
+    es: Tendría que ser `<a href="…">`.
+    en: It should be `<a href="…">`.
+- texto:
+    es: '`<img src="plano.png">`'
+    en: '`<img src="map.png">`'
+  grupo: 'no'
+  porque:
+    es: Falta el `alt`.
+    en: The `alt` is missing.
+- texto:
+    es: '`<img src="raya.svg" alt="">`'
+    en: '`<img src="line.svg" alt="">`'
+  grupo: ni
+  porque:
+    es: Un adorno, bien marcado.
+    en: An ornament, properly marked.
+- texto:
+    es: '`<button><svg>…</svg></button>`'
+    en: '`<button><svg>…</svg></button>`'
+  grupo: 'no'
+  porque:
+    es: 'Solo un dibujo: falta `aria-label`.'
+    en: 'Just a drawing: `aria-label` is missing.'
+- texto:
+    es: '`<div class="titulo-grande">Horarios</div>`'
+    en: '`<div class="big-title">Opening hours</div>`'
+  grupo: et
+  porque:
+    es: Tendría que ser `<h2>`.
+    en: It should be `<h2>`.
+pistas:
+- es: ¿Dice cómo se llama y qué es?
+  en: Does it say its name and what it is?
+explicacion:
+  es: Casi todo se arregla con [[etiqueta-correcta|HTML normal]].
+  en: Almost everything is fixed with [[etiqueta-correcta|plain HTML]].

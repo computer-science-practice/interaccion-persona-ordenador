@@ -1,0 +1,6 @@
+nombre: { es: "Contar un fallo", en: "Reporting a fault" }
+tipo: metodo
+definicion:
+  es: "Qué pasa, dónde, a quién afecta, criterio, cómo arreglarlo y gravedad."
+  en: "What happens, where, who it affects, criterion, how to fix it and seriousness."
+relacionados: [criterios]

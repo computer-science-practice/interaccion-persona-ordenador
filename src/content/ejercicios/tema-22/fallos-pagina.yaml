@@ -1,0 +1,67 @@
+tipo: encontrar-fallos
+dificultad: media
+conceptos:
+- pasada-contenido
+- nombre-en-html
+- entender
+enunciado:
+  es: 'Página de un museo, vista con la quinta pasada: leer. Señala los dos elementos que un programa
+    daría por buenos y una persona no.'
+  en: 'A museum''s page, seen with the fifth pass: reading. Mark the two elements a program would accept
+    and a person would not.'
+pantalla:
+  tipo: pantalla
+  aparato: ordenador
+  nombre: Museo del Agua|Water Museum
+  fallos: true
+  partes:
+  - tipo: texto
+    id: bar
+    texto: '[foto con alternativo: Noria de madera del siglo XV]|[photo with alternative: 15th-century
+      wooden waterwheel]'
+  - tipo: texto
+    id: dos
+    texto: '[foto con alternativo: foto]|[photo with alternative: photo]'
+  - tipo: campo
+    id: cor
+    etiqueta: Correo|Email
+    valor: ana@
+    error: Entrada incorrecta|Incorrect input
+  - tipo: enlace
+    id: pre
+    texto: Precios y descuentos|Prices and discounts
+problemas:
+- id: alternativa
+  texto:
+    es: El alternativo está, pero no dice nada
+    en: The alternative is there, but says nothing
+- id: error
+  texto:
+    es: El error está, pero no ayuda
+    en: The error is there, but does not help
+elementos:
+- id: dos
+  problema: alternativa
+  porque:
+    es: Hay texto, así que el programa calla.
+    en: There is text, so the program says nothing.
+- id: cor
+  problema: error
+  porque:
+    es: '"Falta lo que va después de la @".'
+    en: '"The part after @ is missing".'
+- id: bar
+  porque:
+    es: Dice lo que aporta la foto.
+    en: It says what the photo contributes.
+- id: pre
+  porque:
+    es: Se entiende fuera de su sitio.
+    en: It is understood out of context.
+pistas:
+- es: Todo tiene texto. ¿Sirve?
+  en: Everything has text. Is it useful?
+explicacion:
+  es: '[[pasada-automatica|El programa]] ve que hay texto; [[pasada-contenido|leerlo]] es cosa tuya.'
+  en: '[[pasada-automatica|The program]] sees that there is text; [[pasada-contenido|reading it]] is up
+    to you.'

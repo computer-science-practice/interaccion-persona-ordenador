@@ -1,0 +1,48 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- pasada-teclado
+enunciado:
+  es: ¿Qué tecla se usa para cada cosa?
+  en: Which key is used for each thing?
+grupos:
+- id: in
+  nombre:
+    es: Intro
+    en: Enter
+- id: es
+  nombre:
+    es: Espacio
+    en: Space
+- id: ec
+  nombre:
+    es: Escape
+    en: Escape
+elementos:
+- texto:
+    es: Marcar una casilla
+    en: Tick a checkbox
+  grupo: es
+  porque:
+    es: Las casillas, con Espacio.
+    en: Checkboxes, with Space.
+- texto:
+    es: Abrir el enlace que tiene el foco
+    en: Open the link that has the focus
+  grupo: in
+  porque:
+    es: Los enlaces, con Intro.
+    en: Links, with Enter.
+- texto:
+    es: Cerrar una ventana que ha salido encima
+    en: Close a window that has appeared on top
+  grupo: ec
+  porque:
+    es: Lo habitual.
+    en: The usual one.
+pistas:
+- es: ¿Abrir, marcar o cerrar?
+  en: Open, tick or close?
+explicacion:
+  es: Los botones responden a [[pasada-teclado|Intro y a Espacio]].
+  en: Buttons respond to [[pasada-teclado|both Enter and Space]].

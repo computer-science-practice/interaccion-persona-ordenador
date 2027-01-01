@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- pasada-contenido
+enunciado:
+  es: Pones la pantalla en blanco y negro y ya no sabes qué días están ocupados en el calendario. ¿Qué
+    has encontrado?
+  en: You switch the screen to black and white and can no longer tell which days are taken on the calendar.
+    What have you found?
+opciones:
+- texto:
+    es: Nada, porque nadie usa la pantalla en blanco y negro
+    en: Nothing, because nobody uses a black and white screen
+  porque:
+    es: Es una manera de comprobarlo.
+    en: It is a way of checking.
+- texto:
+    es: Que el color iba solo
+    en: That colour was going alone
+  correcta: true
+  porque:
+    es: Criterio 1.4.1.
+    en: Criterion 1.4.1.
+- texto:
+    es: Que el calendario tiene poco contraste
+    en: That the calendar has low contrast
+  porque:
+    es: Puede tenerlo bien y fallar esto.
+    en: The contrast may be fine and this still fail.
+- texto:
+    es: Que la pantalla está rota
+    en: That the screen is broken
+  porque:
+    es: No.
+    en: No.
+pistas:
+- es: ¿Qué era lo único que los distinguía?
+  en: What was the only thing telling them apart?
+explicacion:
+  es: Una prueba de diez segundos de la [[pasada-contenido|quinta pasada]].
+  en: A ten-second test from the [[pasada-contenido|fifth pass]].

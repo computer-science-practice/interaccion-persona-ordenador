@@ -47,3 +47,4 @@ Exams include two of them, at the end, and they do not count either.
 
 20. [Diversity and universal design](tema-20/) · [exam](tema-20/examen/)
 21. [Accessibility standards](tema-21/) · [exam](tema-21/examen/)
+22. [Reviewing the accessibility of a website](tema-22/) · [exam](tema-22/examen/)

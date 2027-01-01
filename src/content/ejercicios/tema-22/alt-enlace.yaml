@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- nombre-en-html
+- pasada-contenido
+enunciado:
+  es: El logotipo de una web es una imagen que lleva a la portada. ¿Qué texto alternativo es mejor?
+  en: A website's logo is an image that leads to the front page. Which alternative text is best?
+opciones:
+- texto:
+    es: '"Logotipo"'
+    en: '"Logo"'
+  porque:
+    es: No dice a dónde lleva.
+    en: It does not say where it leads.
+- texto:
+    es: '"Panadería Sol, ir al inicio"'
+    en: '"Sol Bakery, go to home"'
+  correcta: true
+  porque:
+    es: Dice de quién es y a dónde lleva.
+    en: It says whose it is and where it leads.
+- texto:
+    es: '"" (vacío)'
+    en: '"" (empty)'
+  porque:
+    es: El enlace se quedaría sin nombre.
+    en: The link would be left without a name.
+- texto:
+    es: '"Un sol amarillo con un pan dentro y letras marrones"'
+    en: '"A yellow sun with a loaf inside and brown letters"'
+  porque:
+    es: Describe el dibujo, no para qué sirve.
+    en: It describes the drawing, not its purpose.
+pistas:
+- es: Aquí la imagen es un enlace.
+  en: Here the image is a link.
+explicacion:
+  es: El texto depende de [[pasada-contenido|para qué está]] la imagen.
+  en: The text depends on [[pasada-contenido|what the image is for]].

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- que-no-vuelva
+enunciado:
+  es: Una web se arregló entera en enero. En junio tiene 60 fotos sin texto alternativo. ¿Qué lo habría
+    evitado mejor?
+  en: A website was entirely fixed in January. In June it has 60 photos without alternative text. What
+    would best have prevented it?
+opciones:
+- texto:
+    es: No poner fotos
+    en: Not using photos
+  porque:
+    es: Se pierde información.
+    en: Information is lost.
+- texto:
+    es: Otra revisión completa dentro de dos años
+    en: Another full review in two years' time
+  porque:
+    es: Dos años con fallos.
+    en: Two years of faults.
+- texto:
+    es: Un informe más largo en enero
+    en: A longer report in January
+  porque:
+    es: No para las fotos de junio.
+    en: It does not stop June's photos.
+- texto:
+    es: Que el programa no deje publicar una foto sin él
+    en: The system not letting a photo be published without it
+  correcta: true
+  porque:
+    es: El fallo no llega a salir.
+    en: The fault never gets out.
+pistas:
+- es: ¿En qué momento se pone la foto?
+  en: When is the photo added?
+explicacion:
+  es: Lo que se comprueba [[que-no-vuelva|en cada cambio]] no se acumula.
+  en: Whatever is checked [[que-no-vuelva|on each change]] does not build up.

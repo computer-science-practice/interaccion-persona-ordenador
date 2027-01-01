@@ -1,0 +1,23 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- que-primero
+- que-no-vuelva
+enunciado:
+  es: Un icono sin nombre está en el menú, que sale en 800 páginas. ¿Cuántos sitios hay que arreglar si
+    el menú es un componente común? Escribe solo el número.
+  en: A nameless icon is in the menu, which appears on 800 pages. How many places have to be fixed if
+    the menu is a shared component? Write only the number.
+respuestas:
+  es:
+  - '1'
+  - uno
+  en:
+  - '1'
+  - one
+pistas:
+- es: ¿Dónde está escrito el menú?
+  en: Where is the menu written?
+explicacion:
+  es: Un cambio y desaparecen [[que-primero|800 fallos]].
+  en: One change and [[que-primero|800 faults]] disappear.

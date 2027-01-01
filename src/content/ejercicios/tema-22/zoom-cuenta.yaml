@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- pasada-ampliar
+enunciado:
+  es: Tu ventana mide 1600 px. ¿A qué tanto por ciento hay que ampliar para dejar la página en 320 px?
+    Escribe solo el número.
+  en: Your window is 1600 px wide. To what percentage do you have to zoom to leave the page at 320 px?
+    Write only the number.
+respuestas:
+  es:
+  - '500'
+  - 500%
+  en:
+  - '500'
+  - 500%
+pistas:
+- es: ¿Cuántas veces cabe 320 en 1600?
+  en: How many times does 320 fit into 1600?
+explicacion:
+  es: 1600 ÷ 320 = 5. También se puede [[pasada-ampliar|estrechar la ventana]] a 1280 y ampliar al 400%.
+  en: 1600 ÷ 320 = 5. You can also [[pasada-ampliar|narrow the window]] to 1280 and zoom to 400%.

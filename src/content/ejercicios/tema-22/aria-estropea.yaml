@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- aria-con-cuidado
+enunciado:
+  es: ¿Qué se consigue quitando el `aria-label`?
+  en: What is achieved by removing the `aria-label`?
+figura:
+  codigo:
+    es: <button aria-label="btn3">Anular la cita</button>
+    en: <button aria-label="btn3">Cancel the appointment</button>
+opciones:
+- texto:
+    es: Que se oiga "Anular la cita"
+    en: '"Cancel the appointment" being heard'
+  correcta: true
+  porque:
+    es: El texto ya era un buen nombre.
+    en: The text was already a good name.
+- texto:
+    es: Que el botón se quede sin nombre
+    en: The button being left without a name
+  porque:
+    es: Tiene texto.
+    en: It has text.
+- texto:
+    es: Que deje de funcionar cuando se pulsa con el ratón
+    en: It no longer working when clicked with the mouse
+  porque:
+    es: No afecta a lo que hace.
+    en: It does not affect what it does.
+- texto:
+    es: Nada, el lector seguiría diciendo "btn3"
+    en: Nothing, the reader would still say "btn3"
+  porque:
+    es: Ya no estaría.
+    en: It would no longer be there.
+pistas:
+- es: ¿Quién manda, el atributo o el texto?
+  en: Which one rules, the attribute or the text?
+explicacion:
+  es: Aquí [[aria-con-cuidado|ARIA]] empeora algo que estaba bien.
+  en: Here [[aria-con-cuidado|ARIA]] spoils something that was fine.

@@ -1,0 +1,6 @@
+nombre: { es: "Que no vuelva", en: "Stop it coming back" }
+tipo: regla
+definicion:
+  es: "Comprobación automática en cada cambio, componentes bien hechos y gente que sabe escribir un `alt`."
+  en: "An automated check on each change, well-made components and people who know how to write an `alt`."
+relacionados: [sistema-de-diseno]

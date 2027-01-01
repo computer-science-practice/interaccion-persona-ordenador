@@ -1,0 +1,6 @@
+nombre: { es: "Pasada ampliando", en: "Magnifying pass" }
+tipo: metodo
+definicion:
+  es: "Ver la página al 200% y al 400% y comprobar que nada se corta ni se tapa."
+  en: "Viewing the page at 200% and 400% and checking nothing is cut off or covered."
+relacionados: [letra-grande-y-giro, diseno-adaptable]

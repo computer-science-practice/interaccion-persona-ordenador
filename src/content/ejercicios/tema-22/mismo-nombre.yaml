@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- nombre-en-html
+- pasada-lector
+enunciado:
+  es: Una lista de citas tiene, en cada fila, un botón cuyo `aria-label` es "Anular". Hay cinco. ¿Cumple
+    4.1.2? ¿Es cómodo?
+  en: A list of appointments has, in each row, a button whose `aria-label` is "Cancel". There are five.
+    Does it meet 4.1.2? Is it convenient?
+opciones:
+- texto:
+    es: No cumple, porque un botón no puede llevar `aria-label`
+    en: It fails, because a button cannot have an `aria-label`
+  porque:
+    es: Puede.
+    en: It can.
+- texto:
+    es: Cumple y no hay nada que mejorar
+    en: It meets it and nothing needs improving
+  porque:
+    es: Hay que ir fila a fila.
+    en: You have to go row by row.
+- texto:
+    es: Cumple, pero en la lista de botones no se sabe cuál es cuál
+    en: It meets it, but in the list of buttons there is no telling which is which
+  correcta: true
+  porque:
+    es: Mejor "Anular la del martes 4".
+    en: Better "Cancel Tuesday 4's".
+- texto:
+    es: No cumple, porque los nombres repetidos están prohibidos
+    en: It fails, because repeated names are forbidden
+  porque:
+    es: No lo están.
+    en: They are not.
+pistas:
+- es: Son dos preguntas distintas.
+  en: They are two different questions.
+explicacion:
+  es: '[[norma-no-basta|El suelo y la comodidad]], otra vez.'
+  en: '[[norma-no-basta|The floor and convenience]], again.'

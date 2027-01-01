@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- idioma-y-titulo
+enunciado:
+  es: ¿Qué dos letras van en el hueco si la página está en español?
+  en: Which two letters go in the gap if the page is in Spanish?
+figura:
+  codigo:
+    es: <html lang="____">
+    en: <html lang="____">
+respuestas:
+  es:
+  - es
+  en:
+  - es
+pistas:
+- es: Las dos primeras de "español".
+  en: The first two of "español".
+explicacion:
+  es: Con ese atributo, el lector [[idioma-y-titulo|elige la voz]].
+  en: With that attribute, the reader [[idioma-y-titulo|picks the voice]].

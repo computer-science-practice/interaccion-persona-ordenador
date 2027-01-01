@@ -1,0 +1,6 @@
+nombre: { es: "Pasada con lector", en: "Screen reader pass" }
+tipo: metodo
+definicion:
+  es: "Hacer la tarea escuchando, sin mirar la pantalla."
+  en: "Doing the task by listening, without looking at the screen."
+relacionados: [como-lee-un-lector, nada-sin-nosotras]
