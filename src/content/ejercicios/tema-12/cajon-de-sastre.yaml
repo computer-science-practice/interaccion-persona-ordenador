@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nombres-de-las-categorias
+enunciado:
+  es: ¿Qué nombre de apartado dice menos de lo que hay dentro?
+  en: Which section name says least about what is inside?
+opciones:
+- texto:
+    es: '"Horarios"'
+    en: '"Timetables"'
+  porque:
+    es: Se sabe qué hay.
+    en: You know what is there.
+- texto:
+    es: '"Alquilar una bici"'
+    en: '"Rent a bike"'
+  porque:
+    es: Una acción clara.
+    en: A clear action.
+- texto:
+    es: '"Otros"'
+    en: '"Other"'
+  correcta: true
+  porque:
+    es: Solo dice lo que no es.
+    en: It only says what it is not.
+- texto:
+    es: '"Averías"'
+    en: '"Faults"'
+  porque:
+    es: Se adivina.
+    en: You can guess it.
+pistas:
+- es: ¿Entrarías en él a buscar algo?
+  en: Would you go in there to look for something?
+explicacion:
+  es: Un [[nombres-de-las-categorias|nombre]] de categoría tiene que dejar adivinar.
+  en: A category [[nombres-de-las-categorias|name]] has to let people guess.

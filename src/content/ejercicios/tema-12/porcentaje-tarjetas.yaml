@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- ordenar-tarjetas
+enunciado:
+  es: De 36 personas, 27 ponen "Bufandas" con "Abrigos", 18 con "Regalos" —algunas hacen dos copias— y
+    5 con "Deporte". ¿Dónde va seguro y dónde conviene además un enlace?
+  en: Of 36 people, 27 put "Scarves" with "Coats", 18 with "Gifts" —some make two copies— and 5 with "Sport".
+    Where does it definitely go, and where should there also be a link?
+opciones:
+- texto:
+    es: En un apartado nuevo, "Bufandas"
+    en: In a new section, "Scarves"
+  porque:
+    es: Ya tiene un sitio claro.
+    en: It already has a clear place.
+- texto:
+    es: En "Regalos", y un enlace desde "Deporte"
+    en: In "Gifts", with a link from "Sport"
+  porque:
+    es: Son la segunda y la tercera.
+    en: They are the second and third.
+- texto:
+    es: En "Abrigos", y un enlace desde "Regalos"
+    en: In "Coats", with a link from "Gifts"
+  correcta: true
+  porque:
+    es: Un 75% y un 50%.
+    en: 75% and 50%.
+- texto:
+    es: En los tres por igual
+    en: In all three equally
+  porque:
+    es: Solo 5 de 36 lo esperan en "Deporte".
+    en: Only 5 of 36 expect it in "Sport".
+pistas:
+- es: Calcula el porcentaje de cada uno.
+  en: Work out each percentage.
+explicacion:
+  es: La [[ordenar-tarjetas|ordenación de tarjetas]] dice dónde lo esperará la mayoría, y también la segunda
+    opción.
+  en: '[[ordenar-tarjetas|Card sorting]] tells you where most people will expect it, and also the second
+    choice.'

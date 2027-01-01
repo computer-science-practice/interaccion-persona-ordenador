@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- paginas-o-sin-fin
+enunciado:
+  es: En una lista sin fin de 300 pisos, alguien abre el número 87, vuelve atrás y la lista empieza otra
+    vez por arriba. ¿Qué lo arregla mejor?
+  en: In an endless list of 300 flats, someone opens number 87, goes back and the list starts again at
+    the top. What fixes it best?
+opciones:
+- texto:
+    es: Que los pisos salgan en un orden distinto cada vez
+    en: Showing the flats in a different order each time
+  porque:
+    es: Peor.
+    en: Worse.
+- texto:
+    es: Páginas numeradas, o que vuelva al mismo sitio
+    en: Numbered pages, or going back to the same place
+  correcta: true
+  porque:
+    es: Se recupera dónde estaba.
+    en: They recover their place.
+- texto:
+    es: Quitar el botón "atrás"
+    en: Removing the "back" button
+  porque:
+    es: Quita la salida.
+    en: It removes the way out.
+- texto:
+    es: Cargar los 300 más deprisa
+    en: Loading all 300 faster
+  porque:
+    es: Seguiría empezando por arriba.
+    en: It would still start at the top.
+pistas:
+- es: ¿Qué ha perdido la persona?
+  en: What has the person lost?
+explicacion:
+  es: 'Quien compara va y vuelve: necesita [[paginas-o-sin-fin|un sitio fijo]].'
+  en: 'Those who compare go back and forth: they need [[paginas-o-sin-fin|a fixed place]].'

@@ -1,0 +1,85 @@
+tipo: encontrar-fallos
+dificultad: media
+conceptos:
+- menu-a-la-vista
+- nombres-de-las-categorias
+- donde-estoy
+enunciado:
+  es: Estás en la página "Alquilar" de una tienda de bicis. Señala los dos elementos con un fallo.
+  en: You are on the "Rent" page of a bike shop. Mark the two elements with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: ordenador
+  nombre: Bicis del Puerto|Harbour Bikes
+  fallos: true
+  partes:
+  - tipo: fila
+    partes:
+    - tipo: enlace
+      id: ini
+      texto: Inicio|Home
+    - tipo: enlace
+      id: alq
+      texto: Alquilar|Rent
+      negrita: true
+    - tipo: enlace
+      id: arr
+      texto: Arreglar|Repair
+    - tipo: enlace
+      id: var
+      texto: Varios|Miscellaneous
+  - tipo: titulo
+    id: tit
+    texto: Página 2|Page 2
+  - tipo: texto
+    id: txt
+    texto: Una bici, 12 € al día. Trae el DNI.|One bike, €12 a day. Bring your ID.
+  - tipo: boton
+    id: ok
+    texto: Elegir una bici|Choose a bike
+problemas:
+- id: vago
+  texto:
+    es: El nombre no deja adivinar lo que hay
+    en: The name does not let you guess what is there
+- id: sitio
+  texto:
+    es: No dice dónde estás
+    en: It does not say where you are
+elementos:
+- id: var
+  problema: vago
+  porque:
+    es: ¿Cascos? ¿Rutas? ¿El horario?
+    en: Helmets? Routes? Opening hours?
+- id: tit
+  problema: sitio
+  porque:
+    es: Tendría que decir "Alquilar una bici".
+    en: It should say "Rent a bike".
+- id: ini
+  porque:
+    es: Siempre en el mismo sitio.
+    en: Always in the same place.
+- id: alq
+  porque:
+    es: Está marcado, y es donde estás.
+    en: It is marked, and it is where you are.
+- id: arr
+  porque:
+    es: Una tarea clara.
+    en: A clear task.
+- id: txt
+  porque:
+    es: Dice precio y qué traer.
+    en: It gives the price and what to bring.
+- id: ok
+  porque:
+    es: Verbo y qué.
+    en: Verb and what.
+pistas:
+- es: Un nombre vacío en el menú y otro en la página.
+  en: One empty name in the menu and another on the page.
+explicacion:
+  es: '[[nombres-de-las-categorias|Nombres]] que se adivinan y [[donde-estoy|títulos]] que sitúan.'
+  en: '[[nombres-de-las-categorias|Names]] you can guess and [[donde-estoy|titles]] that place you.'

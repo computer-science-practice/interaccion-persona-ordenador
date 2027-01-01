@@ -1,0 +1,6 @@
+nombre: { es: "Nombres de las categorías", en: "Category names" }
+tipo: regla
+definicion:
+  es: "Dejan adivinar lo que hay dentro, no se pisan y evitan cajones de sastre como \"Otros\"."
+  en: "They let people guess what is inside, do not overlap and avoid ragbags such as \"Other\"."
+relacionados: [lenguaje-claro, textos-de-la-interfaz]

@@ -1,0 +1,102 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- filtrar-y-ordenar
+- busqueda-que-perdona
+enunciado:
+  es: 'En esta tienda hay puestos dos filtros: talla 38 y color rojo. Hay 4 zapatos. Señala los tres elementos
+    con un fallo.'
+  en: 'In this shop two filters are in use: size 38 and red. There are 4 shoes. Mark the three elements
+    with a fault.'
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Zapatos|Shoes
+  atras: true
+  fallos: true
+  partes:
+  - tipo: campo
+    id: bus
+    etiqueta: Buscar|Search
+    valor: botas|boots
+    icono: lupa
+  - tipo: texto
+    id: cua
+    texto: Algunos resultados|Some results
+  - tipo: boton
+    id: fil
+    texto: Filtros|Filters
+    estilo: secundario
+    icono: filtro
+  - tipo: enlace
+    id: ord
+    texto: 'Ordenar: más baratos primero|Sort: cheapest first'
+  - tipo: fila
+    partes:
+    - tipo: imagen
+      id: f1
+      texto: Bota roja, 30 €|Red boot, €30
+      alto: 60.0
+    - tipo: imagen
+      id: f2
+      texto: Bota roja, 40 €|Red boot, €40
+      alto: 60.0
+  - tipo: boton
+    id: qui
+    texto: Quitar filtros y búsqueda|Clear filters and search
+    estilo: texto
+problemas:
+- id: cuantos
+  texto:
+    es: No dice cuántos hay
+    en: It does not say how many there are
+- id: puestos
+  texto:
+    es: No se ve qué filtros hay puestos
+    en: You cannot see which filters are in use
+- id: todo
+  texto:
+    es: Obliga a quitarlo todo a la vez
+    en: It makes you remove everything at once
+- id: orden
+  texto:
+    es: El orden no es el que dice
+    en: The order is not the one stated
+elementos:
+- id: cua
+  problema: cuantos
+  porque:
+    es: '"4 resultados" cabe igual.'
+    en: '"4 results" takes the same space.'
+- id: fil
+  problema: puestos
+  porque:
+    es: Tendría que decir "38" y "Rojo".
+    en: It should say "38" and "Red".
+- id: qui
+  problema: todo
+  porque:
+    es: Para cambiar de talla se pierde también la búsqueda.
+    en: To change the size you lose the search too.
+- id: bus
+  porque:
+    es: Conserva lo escrito.
+    en: It keeps what was typed.
+- id: ord
+  porque:
+    es: Dice cómo está ordenado.
+    en: It says how it is sorted.
+- id: f1
+  porque:
+    es: Cumple el filtro, y es la más barata.
+    en: It matches the filter, and it is the cheapest.
+- id: f2
+  porque:
+    es: También.
+    en: So does this one.
+pistas:
+- es: Uno es un número, otro es lo que no se ve y otro es una salida demasiado grande.
+  en: One is a number, one is what cannot be seen and one is a way out that goes too far.
+explicacion:
+  es: 'Cuántos, cuáles y quitar de uno en uno: las tres reglas de [[filtrar-y-ordenar|filtrar]].'
+  en: 'How many, which ones and removing one by one: the three rules of [[filtrar-y-ordenar|filtering]].'

@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- ancho-o-profundo
+enunciado:
+  es: ¿Cómo se llama un menú con pocas opciones en cada nivel y muchos niveles?
+  en: What is a menu with few options at each level and many levels called?
+respuestas:
+  es:
+  - profundo
+  - un menú profundo
+  - menú profundo
+  en:
+  - deep
+  - a deep menu
+  - deep menu
+pistas:
+- es: Lo contrario es ancho.
+  en: The opposite is broad.
+explicacion:
+  es: Un menú [[ancho-o-profundo|profundo]] obliga a decidir muchas veces.
+  en: A [[ancho-o-profundo|deep]] menu makes people decide many times.

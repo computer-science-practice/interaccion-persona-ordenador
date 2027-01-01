@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- menu-a-la-vista
+enunciado:
+  es: Una barra inferior tiene "Inicio", "Citas", "Mensajes", "Perfil" y "Más". El registro dice que el
+    40% de los toques en "Más" son para "Recetas" y que "Perfil" casi no se usa. ¿Qué se hace?
+  en: A bottom bar has "Home", "Appointments", "Messages", "Profile" and "More". The log says 40% of touches
+    on "More" are for "Prescriptions" and that "Profile" is hardly used. What should be done?
+opciones:
+- texto:
+    es: Quitar "Más", para que no se esconda nada
+    en: Remove "More", so that nothing is hidden
+  porque:
+    es: Hay cosas que se perderían.
+    en: Some things would be lost.
+- texto:
+    es: Cambiar "Perfil" por "Recetas"
+    en: Swap "Profile" for "Prescriptions"
+  correcta: true
+  porque:
+    es: Lo usado, a la vista; lo raro, en "Más".
+    en: What is used, in view; what is rare, in "More".
+- texto:
+    es: Poner "Recetas" la primera dentro de "Más"
+    en: Put "Prescriptions" first inside "More"
+  porque:
+    es: Mejora un poco, pero sigue escondida.
+    en: Slightly better, but still hidden.
+- texto:
+    es: Añadir "Recetas" y dejar seis
+    en: Add "Prescriptions" and have six
+  porque:
+    es: Más estrechos, y "Perfil" sigue sin usarse.
+    en: Narrower, and "Profile" is still not used.
+pistas:
+- es: 'El sitio a la vista es poco: ¿quién se lo merece?'
+  en: 'Space in view is scarce: who deserves it?'
+explicacion:
+  es: La barra es para [[menu-a-la-vista|lo que más se usa]], y eso se mide.
+  en: The bar is for [[menu-a-la-vista|what is used most]], and that can be measured.

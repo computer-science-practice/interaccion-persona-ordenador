@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- busqueda-que-perdona
+enunciado:
+  es: En la web de una biblioteca con 90 000 libros, ¿cómo conviene enseñar la búsqueda?
+  en: On the website of a library with 90,000 books, how should search be shown?
+opciones:
+- texto:
+    es: Dentro del apartado "Servicios"
+    en: Inside the "Services" section
+  porque:
+    es: Nadie la buscaría ahí.
+    en: Nobody would look for it there.
+- texto:
+    es: Solo si se entra con contraseña
+    en: Only after signing in with a password
+  porque:
+    es: Para mirar si hay un libro no hace falta.
+    en: It is not needed to check for a book.
+- texto:
+    es: Como una lupa pequeña en una esquina
+    en: As a small magnifying glass in a corner
+  porque:
+    es: Se ve menos y pide un toque más.
+    en: It is less visible and needs an extra touch.
+- texto:
+    es: Como un campo para escribir, a la vista
+    en: As a field to type in, in view
+  correcta: true
+  porque:
+    es: Es lo que viene a hacer casi todo el mundo.
+    en: It is what almost everyone comes to do.
+pistas:
+- es: ¿Cuántas categorías harían falta para 90 000 libros?
+  en: How many categories would 90,000 books need?
+explicacion:
+  es: Cuanto más contenido, más [[busqueda-que-perdona|a la vista]] la búsqueda.
+  en: The more content, the more [[busqueda-que-perdona|visible]] the search.

@@ -1,0 +1,63 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- paginas-o-sin-fin
+- filtrar-y-ordenar
+enunciado:
+  es: ¿Qué manera de enseñar la lista conviene a cada caso?
+  en: Which way of showing the list suits each case?
+grupos:
+- id: pa
+  nombre:
+    es: Páginas
+    en: Pages
+- id: si
+  nombre:
+    es: Lista sin fin
+    en: Endless list
+- id: fi
+  nombre:
+    es: Filtros primero
+    en: Filters first
+elementos:
+- texto:
+    es: Mensajes de desconocidos en una red, un rato en el autobús
+    en: Strangers' posts on a network, for a while on the bus
+  grupo: si
+  porque:
+    es: No se busca ninguno.
+    en: None in particular is sought.
+- texto:
+    es: 12 000 coches de segunda mano
+    en: 12,000 second-hand cars
+  grupo: fi
+  porque:
+    es: 'Ni páginas ni nada: primero reducir.'
+    en: 'Neither pages nor anything else: reduce first.'
+- texto:
+    es: Sentencias de un juzgado que se citan por su sitio en la lista
+    en: Court rulings cited by their place in the list
+  grupo: pa
+  porque:
+    es: Hay que poder volver a la misma página.
+    en: You must be able to return to the same page.
+- texto:
+    es: Fotos de gatos
+    en: Photos of cats
+  grupo: si
+  porque:
+    es: Se mira sin buscar.
+    en: You browse without searching.
+- texto:
+    es: Un médico que hable árabe entre 900
+    en: A doctor who speaks Arabic among 900
+  grupo: fi
+  porque:
+    es: Hay un criterio claro.
+    en: There is a clear criterion.
+pistas:
+- es: ¿Se vuelve, se mira o se reduce?
+  en: Do you return, browse or narrow down?
+explicacion:
+  es: La [[paginas-o-sin-fin|lista]] depende de la tarea, no de la moda.
+  en: The [[paginas-o-sin-fin|list]] depends on the task, not on fashion.

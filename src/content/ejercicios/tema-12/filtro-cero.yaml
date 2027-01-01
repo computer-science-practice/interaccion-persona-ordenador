@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- filtrar-y-ordenar
+enunciado:
+  es: Una web de pisos deja elegir "3 habitaciones" y "menos de 400 €" aunque juntos no den nada, y solo
+    lo dice después. ¿Qué mejora es mejor?
+  en: A flats website lets people choose "3 bedrooms" and "under €400" although together they give nothing,
+    and only says so afterwards. Which improvement is best?
+opciones:
+- texto:
+    es: Enseñar pisos de otra ciudad sin avisar
+    en: Showing flats in another city without saying so
+  porque:
+    es: Confunde.
+    en: It is confusing.
+- texto:
+    es: Poner junto a cada filtro cuántos pisos quedarían
+    en: Showing next to each filter how many flats would be left
+  correcta: true
+  porque:
+    es: Se ve antes de elegir.
+    en: It is seen before choosing.
+- texto:
+    es: Pedir que se elijan menos filtros
+    en: Asking people to choose fewer filters
+  porque:
+    es: No dice cuáles.
+    en: It does not say which.
+- texto:
+    es: Quitar los filtros y dejar solo la opción de ordenar por precio
+    en: Removing the filters and leaving only sorting by price
+  porque:
+    es: Habría que mirar todos.
+    en: All would have to be looked through.
+pistas:
+- es: Mejor saberlo antes que después.
+  en: Better to know before than after.
+explicacion:
+  es: Los números junto a cada [[filtrar-y-ordenar|filtro]] evitan el callejón.
+  en: Numbers next to each [[filtrar-y-ordenar|filter]] avoid the dead end.

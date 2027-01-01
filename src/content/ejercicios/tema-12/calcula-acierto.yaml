@@ -1,0 +1,28 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- prueba-de-arbol
+enunciado:
+  es: 'En una prueba de árbol, 40 personas buscan lo mismo: 22 llegan directas, 10 llegan tras volver
+    atrás y 8 no llegan. ¿Qué porcentaje de las que llegan lo hizo sin volver atrás? Escribe el número,
+    redondeado a la unidad.'
+  en: 'In a tree test, 40 people look for the same thing: 22 get there directly, 10 get there after going
+    back and 8 do not get there. What percentage of those who got there did so without going back? Write
+    the number, rounded to the nearest whole.'
+respuestas:
+  es:
+  - '69'
+  - 69%
+  - 69 %
+  en:
+  - '69'
+  - 69%
+  - 69 %
+pistas:
+- es: Divide entre las que llegan, no entre todas.
+  en: Divide by those who got there, not by everyone.
+explicacion:
+  es: 'Llegan 32, y 22 / 32 = 68,75%, que son 69. Sobre el total serían 55: fíjate siempre en [[prueba-de-arbol|entre
+    cuántas]] se divide.'
+  en: '32 got there, and 22 / 32 = 68.75%, which is 69. Out of the total it would be 55: always check
+    [[prueba-de-arbol|how many]] you are dividing by.'

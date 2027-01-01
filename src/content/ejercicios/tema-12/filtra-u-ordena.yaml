@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- filtrar-y-ordenar
+enunciado:
+  es: 'En una tienda, ¿qué hace cada opción: filtrar u ordenar?'
+  en: 'In a shop, what does each option do: filter or sort?'
+grupos:
+- id: f
+  nombre:
+    es: Filtrar
+    en: Filter
+- id: o
+  nombre:
+    es: Ordenar
+    en: Sort
+elementos:
+- texto:
+    es: Por fecha, de nuevo a viejo
+    en: By date, newest to oldest
+  grupo: o
+  porque:
+    es: Cambia el orden.
+    en: It changes the order.
+- texto:
+    es: Con envío gratis
+    en: With free delivery
+  grupo: f
+  porque:
+    es: Los demás desaparecen.
+    en: The others disappear.
+- texto:
+    es: Hasta 20 euros
+    en: Up to 20 euros
+  grupo: f
+  porque:
+    es: Quita los más caros.
+    en: It removes the dearer ones.
+- texto:
+    es: Más baratos primero
+    en: Cheapest first
+  grupo: o
+  porque:
+    es: Siguen estando todos.
+    en: They are all still there.
+- texto:
+    es: Solo talla 38
+    en: Size 38 only
+  grupo: f
+  porque:
+    es: Quita las demás.
+    en: It removes the others.
+pistas:
+- es: ¿Quedan menos o quedan los mismos?
+  en: Are there fewer left or the same number?
+explicacion:
+  es: '[[filtrar-y-ordenar|Filtrar]] quita; ordenar recoloca.'
+  en: '[[filtrar-y-ordenar|Filtering]] removes; sorting rearranges.'

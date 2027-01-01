@@ -1,0 +1,58 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- menu-a-la-vista
+- ancho-o-profundo
+- mostrar-poco-a-poco
+enunciado:
+  es: 'Dirección quiere la portada de la aplicación "limpia": un logotipo grande y un botón de tres rayas.
+    Escribe un mensaje que lo discuta con respeto, con razones y con una propuesta.'
+  en: 'Management wants the app''s home screen to be "clean": a large logo and a three-line button. Write
+    a message that argues against it respectfully, with reasons and a proposal.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 90
+  max: 180
+criterios:
+- es: Reconoce lo que buscan
+  en: Acknowledges what they are after
+- es: Explica qué se pierde al esconder
+  en: Explains what is lost by hiding
+- es: Propone algo concreto
+  en: Proposes something specific
+- es: Ofrece comprobarlo con datos
+  en: Offers to check it with data
+ejemplo:
+  es: 'Estoy de acuerdo en que la portada de ahora cansa: tiene 14 cosas y ninguna manda. Quitar es buena
+    idea. Lo que me preocupa es quitarlo todo.
+
+    Si solo queda el logotipo, quien abre la aplicación para pedir cita no ve ninguna cita. Tiene que
+    saber que las tres rayas son un menú, abrirlo, leer y elegir. Las personas mayores, que son la mitad
+    de quien nos usa, suelen quedarse en el primer paso. Y lo que no se ve se usa menos.
+
+    Propongo una portada igual de limpia, pero con lo que se viene a hacer: "Pedir cita", grande; la próxima
+    cita, debajo; y una barra con cuatro destinos. Las otras diez cosas, en "Más". El logotipo, pequeño,
+    arriba.
+
+    Podemos probar las dos con ocho personas el jueves. Les pedimos lo mismo, "pide cita para mañana",
+    y miramos cuánto tardan y cuántas lo consiguen. Si gana la del logotipo, la ponemos.'
+  en: 'I agree that the current home screen is tiring: it has 14 things and none stands out. Removing
+    is a good idea. What worries me is removing everything.
+
+    If only the logo is left, someone opening the app to book sees no appointment at all. They have to
+    know that the three lines are a menu, open it, read and choose. Older people, who are half of our
+    users, often get stuck on the first step. And what is not seen is used less.
+
+    I propose a home screen just as clean, but with what people come to do: "Book an appointment", large;
+    the next appointment, below; and a bar with four destinations. The other ten things, in "More". The
+    logo, small, at the top.
+
+    We can try both with eight people on Thursday. We ask them the same thing, "book for tomorrow", and
+    look at how long they take and how many manage. If the one with the logo wins, we use it.'
+pistas:
+- es: Empieza por lo que tenéis en común.
+  en: Start with what you have in common.
+explicacion:
+  es: Cede en lo que es verdad, explica un caso y cambia la discusión por una prueba.
+  en: It concedes what is true, explains a case and replaces the argument with a test.

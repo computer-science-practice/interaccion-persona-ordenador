@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ordenar-tarjetas
+enunciado:
+  es: En una ordenación abierta con 20 personas, "Seguro de viaje" acaba en siete grupos distintos, ninguno
+    con más de 4 personas. ¿Qué es lo más razonable?
+  en: In an open sort with 20 people, "Travel insurance" ends up in seven different groups, none with
+    more than 4 people. What is the most reasonable thing to do?
+opciones:
+- texto:
+    es: Enlazarlo desde varios sitios y que salga al buscar
+    en: Link it from several places and make it findable by search
+  correcta: true
+  porque:
+    es: Cada cual lo esperará en uno.
+    en: Everyone will expect it somewhere else.
+- texto:
+    es: Repetir la prueba con otras personas hasta que coincidan
+    en: Repeat the test with other people until they agree
+  porque:
+    es: No van a coincidir.
+    en: They will not agree.
+- texto:
+    es: Ponerlo donde lo pusieron 4 y olvidarse
+    en: Put it where 4 people put it and forget about it
+  porque:
+    es: Las otras 16 no lo encontrarán.
+    en: The other 16 will not find it.
+- texto:
+    es: Crear "Otros" para estos casos
+    en: Create "Other" for these cases
+  porque:
+    es: Nadie mirará ahí.
+    en: Nobody will look there.
+pistas:
+- es: El desacuerdo también es un resultado.
+  en: Disagreement is a result too.
+explicacion:
+  es: La [[ordenar-tarjetas|prueba]] enseña también lo que no tiene un solo sitio.
+  en: The [[ordenar-tarjetas|sort]] also shows what has no single place.

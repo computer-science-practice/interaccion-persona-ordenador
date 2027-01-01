@@ -1,0 +1,31 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- nombres-de-las-categorias
+enunciado:
+  es: Propón otro nombre para el apartado "Cartera de servicios" de un centro de salud y di por qué es
+    mejor.
+  en: Suggest another name for a health centre's "Service portfolio" section and say why it is better.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 10
+  max: 40
+criterios:
+- es: El nombre usa palabras corrientes
+  en: The name uses ordinary words
+- es: Deja adivinar lo que hay dentro
+  en: It lets people guess what is inside
+- es: Da un motivo
+  en: Gives a reason
+ejemplo:
+  es: '"Qué hacemos aquí". Lo entiende cualquiera, y quien busca vacunas o curas sabe que puede mirar
+    ahí. "Cartera" hace pensar en un monedero.'
+  en: '"What we do here". Anyone understands it, and people looking for vaccines or dressings know they
+    can look there. "Portfolio" sounds like investments.'
+pistas:
+- es: ¿Cómo lo preguntaría alguien en el mostrador?
+  en: How would someone ask about it at the counter?
+explicacion:
+  es: Usa la pregunta de la gente como título.
+  en: It uses people's own question as a title.

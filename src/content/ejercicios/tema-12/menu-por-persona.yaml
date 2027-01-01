@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- consistencia
+- menu-a-la-vista
+enunciado:
+  es: Un equipo propone que el menú se reordene solo según lo que más usa cada persona. ¿Qué se pierde?
+  en: A team proposes that the menu should rearrange itself according to what each person uses most. What
+    is lost?
+opciones:
+- texto:
+    es: 'Nada: lo más usado queda siempre más cerca del pulgar y se llega antes'
+    en: 'Nothing: what is used most is always closer to the thumb and reached sooner'
+  porque:
+    es: Solo si no cambia de sitio cada día.
+    en: Only if it does not move every day.
+- texto:
+    es: 'El sitio fijo: la mano ya sabe dónde está cada cosa'
+    en: 'The fixed place: the hand already knows where everything is'
+  correcta: true
+  porque:
+    es: Cada cambio obliga a leer otra vez.
+    en: Each change forces people to read again.
+- texto:
+    es: El color del menú
+    en: The colour of the menu
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: La búsqueda
+    en: The search
+  porque:
+    es: Sigue estando.
+    en: It is still there.
+pistas:
+- es: ¿Qué pasa con la costumbre?
+  en: What happens to habit?
+explicacion:
+  es: 'Mejor el menú quieto y, aparte, un atajo a lo reciente: así se respeta la [[consistencia|consistencia]].'
+  en: 'Better a fixed menu plus a shortcut to recent items: that respects [[consistencia|consistency]].'

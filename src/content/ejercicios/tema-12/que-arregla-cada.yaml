@@ -1,0 +1,68 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- arquitectura-de-la-informacion
+- busqueda-que-perdona
+- donde-estoy
+enunciado:
+  es: ¿Qué hay que arreglar en cada caso?
+  en: What needs fixing in each case?
+grupos:
+- id: ag
+  nombre:
+    es: La agrupación
+    en: The grouping
+- id: 'no'
+  nombre:
+    es: El nombre
+    en: The name
+- id: bu
+  nombre:
+    es: La búsqueda
+    en: The search
+- id: ub
+  nombre:
+    es: La orientación
+    en: Finding your way
+elementos:
+- texto:
+    es: Casi todas las personas juntan "Pilas" con "Linternas", y están en apartados distintos
+    en: Almost everyone puts "Batteries" with "Torches", and they are in different sections
+  grupo: ag
+  porque:
+    es: Lo dicen las tarjetas.
+    en: The cards say so.
+- texto:
+    es: El menú no marca en qué apartado se está
+    en: The menu does not mark the current section
+  grupo: ub
+  porque:
+    es: Falta la primera pregunta.
+    en: The first question is unanswered.
+- texto:
+    es: Todos entran en "Recursos" buscando dinero, y son vídeos
+    en: Everyone goes into "Resources" looking for money, and it is videos
+  grupo: 'no'
+  porque:
+    es: Promete otra cosa.
+    en: It promises something else.
+- texto:
+    es: '"calcetin" no encuentra "calcetín"'
+    en: '"socks" does not find "sock"'
+  grupo: bu
+  porque:
+    es: No perdona una tilde ni un plural.
+    en: It does not forgive an accent or a plural.
+- texto:
+    es: La gente llega a una página y pregunta de qué tienda es
+    en: People reach a page and ask which shop it is
+  grupo: ub
+  porque:
+    es: No se presenta.
+    en: It does not introduce itself.
+pistas:
+- es: ¿Está mal puesto, mal llamado, mal buscado o mal señalado?
+  en: Is it badly placed, badly named, badly searched or badly signposted?
+explicacion:
+  es: Cuatro causas de "no lo encuentro", y cada una tiene su [[arquitectura-de-la-informacion|arreglo]].
+  en: Four causes of "I can't find it", each with its [[arquitectura-de-la-informacion|fix]].

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ancho-o-profundo
+enunciado:
+  es: Una regla popular dice "todo a tres pulsaciones como mucho". Un equipo mete 40 enlaces en la portada
+    para cumplirla y la gente tarda más. ¿Por qué?
+  en: A popular rule says "everything within three clicks". A team puts 40 links on the home page to comply
+    and people take longer. Why?
+opciones:
+- texto:
+    es: La gente pulsa despacio
+    en: People click slowly
+  porque:
+    es: Pulsar es lo de menos.
+    en: Clicking is the least of it.
+- texto:
+    es: Los enlaces tardan en cargar
+    en: The links take time to load
+  porque:
+    es: No se dice.
+    en: That is not stated.
+- texto:
+    es: Cuenta pulsaciones, pero lo que cuesta es decidir
+    en: It counts clicks, but deciding is what costs
+  correcta: true
+  porque:
+    es: Cuarenta nombres que leer.
+    en: Forty names to read.
+- texto:
+    es: 'Tres pulsaciones son demasiadas: deberían ser dos'
+    en: 'Three clicks are too many: it should be two'
+  porque:
+    es: Haría falta aún más enlaces.
+    en: That would need even more links.
+pistas:
+- es: ¿Qué se hace antes de cada pulsación?
+  en: What is done before each click?
+explicacion:
+  es: Cuatro pasos seguros cansan menos que uno dudoso. Ni [[ancho-o-profundo|muy ancho ni muy profundo]].
+  en: Four sure steps are less tiring than one doubtful one. Neither [[ancho-o-profundo|too broad nor
+    too deep]].

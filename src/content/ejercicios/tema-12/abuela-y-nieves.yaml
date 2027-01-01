@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ancho-o-profundo
+- menu-a-la-vista
+- flexibilidad
+enunciado:
+  es: Nieves, que usa la aplicación 200 veces al día, pide las 30 funciones a la vista. Amparo, dos veces
+    al año, se pierde con más de cinco. ¿Qué solución sirve a las dos?
+  en: Nieves, who uses the app 200 times a day, asks for all 30 functions in view. Amparo, twice a year,
+    gets lost with more than five. Which solution suits both?
+opciones:
+- texto:
+    es: Cinco para las dos
+    en: Five for both
+  porque:
+    es: Nieves perdería horas.
+    en: Nieves would lose hours.
+- texto:
+    es: Las 30 para las dos, con un curso para Amparo
+    en: All 30 for both, with a course for Amparo
+  porque:
+    es: Dos veces al año se le olvida.
+    en: Twice a year, she forgets.
+- texto:
+    es: Quince para las dos, que es más o menos el punto medio
+    en: Fifteen for both, which is roughly the halfway point
+  porque:
+    es: No sirve a ninguna.
+    en: It suits neither.
+- texto:
+    es: 'Dos pantallas: 30 para Nieves y 5 para Amparo'
+    en: 'Two screens: 30 for Nieves and 5 for Amparo'
+  correcta: true
+  porque:
+    es: Hacen tareas distintas.
+    en: They do different tasks.
+pistas:
+- es: ¿Hacen el mismo trabajo?
+  en: Do they do the same job?
+explicacion:
+  es: 'La media no existe: [[flexibilidad|se adapta]] a cada uso.'
+  en: 'There is no average person: [[flexibilidad|adapt]] to each use.'

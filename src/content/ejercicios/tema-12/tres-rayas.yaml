@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- menu-a-la-vista
+enunciado:
+  es: Una aplicación tiene cuatro apartados, los cuatro muy usados. ¿Dónde conviene ponerlos en el móvil?
+  en: An app has four sections, all four heavily used. Where is it best to put them on a phone?
+opciones:
+- texto:
+    es: Al final de la pantalla de inicio, después de todas las noticias
+    en: At the end of the home screen, after all the news
+  porque:
+    es: Hay que bajar mucho.
+    en: There is a lot of scrolling.
+- texto:
+    es: Detrás de un botón de tres rayas
+    en: Behind a three-line button
+  porque:
+    es: Se usarían menos.
+    en: They would be used less.
+- texto:
+    es: En la página de ayuda
+    en: On the help page
+  porque:
+    es: Nadie los buscaría ahí.
+    en: Nobody would look for them there.
+- texto:
+    es: En una barra a la vista, abajo
+    en: In a bar in view, at the bottom
+  correcta: true
+  porque:
+    es: Caben, y están al alcance del pulgar.
+    en: They fit, and the thumb reaches them.
+pistas:
+- es: Son pocos e importantes.
+  en: They are few and important.
+explicacion:
+  es: Lo principal, [[menu-a-la-vista|a la vista]].
+  en: What is main, [[menu-a-la-vista|in view]].

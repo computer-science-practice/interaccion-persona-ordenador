@@ -1,0 +1,6 @@
+nombre: { es: "Búsqueda que perdona", en: "Forgiving search" }
+tipo: regla
+definicion:
+  es: "Está a la vista, acepta errores y otras palabras, propone mientras se escribe y conserva lo escrito."
+  en: "It is in view, accepts errors and other words, suggests while typing and keeps what was typed."
+relacionados: [sin-resultados, prevenir-errores]

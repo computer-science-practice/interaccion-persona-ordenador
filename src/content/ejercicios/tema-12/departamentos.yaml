@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- maneras-de-agrupar
+enunciado:
+  es: La web de un ayuntamiento tiene "Concejalía de Movilidad", "Área de Hacienda" y "Gerencia de Urbanismo".
+    Una vecina quiere pagar el vado de su garaje. ¿Cuál es el problema de fondo?
+  en: A town council's website has "Mobility Department", "Finance Area" and "Planning Office". A resident
+    wants to pay for her garage's no-parking permit. What is the underlying problem?
+opciones:
+- texto:
+    es: Está agrupada como el ayuntamiento, no como la tarea
+    en: It is grouped like the council, not like the task
+  correcta: true
+  porque:
+    es: Tendría que saber quién lleva los vados.
+    en: She would have to know who handles permits.
+- texto:
+    es: El orden no es alfabético
+    en: The order is not alphabetical
+  porque:
+    es: Seguiría sin saber cuál es.
+    en: She still would not know which one.
+- texto:
+    es: Hay pocas categorías para todo lo que hace un ayuntamiento tan grande
+    en: There are too few categories for all that such a large council does
+  porque:
+    es: Con treinta áreas sería peor.
+    en: With thirty areas it would be worse.
+- texto:
+    es: Faltan iconos al lado de los nombres
+    en: There are no icons next to the names
+  porque:
+    es: No dirían quién lleva el vado.
+    en: They would not say who handles permits.
+pistas:
+- es: ¿Qué tendría que saber la vecina para acertar?
+  en: What would the resident need to know to get it right?
+explicacion:
+  es: '"Pagar", "Pedir", "Avisar de un problema": mejor [[maneras-de-agrupar|por tarea]].'
+  en: '"Pay", "Apply", "Report a problem": better [[maneras-de-agrupar|by task]].'

@@ -1,0 +1,39 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- sin-resultados
+- busqueda-que-perdona
+enunciado:
+  es: Diseña con palabras la pantalla que sale cuando alguien busca "paragüas" en una tienda que tiene
+    paraguas pero están agotados.
+  en: Design in words the screen that appears when someone searches for "umbrela" in a shop that sells
+    umbrellas but has run out.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 110
+criterios:
+- es: Conserva o repite lo buscado
+  en: Keeps or repeats the search
+- es: Corrige el error sin regañar
+  en: Corrects the error without scolding
+- es: 'Dice la verdad: hay, pero están agotados'
+  en: 'Tells the truth: they sell them, but have run out'
+- es: Da al menos una salida
+  en: Gives at least one way out
+ejemplo:
+  es: 'Arriba, el campo con "paragüas" todavía escrito. Debajo: "Te enseñamos los resultados de paraguas".
+    Luego, los tres modelos con su foto y, en cada uno, "Agotado. Llegan el 12 de enero" y el botón "Avisarme
+    cuando llegue". Después, "Mientras tanto": dos impermeables. Y al final, "¿Lo necesitas hoy? Pregunta
+    en la tienda: 900 000 000".'
+  en: 'At the top, the field with "umbrela" still typed in. Below: "Showing results for umbrella". Then
+    the three models with their photos and, on each, "Out of stock. Arriving on 12 January" and the button
+    "Tell me when it arrives". After that, "In the meantime": two raincoats. And at the end, "Need it
+    today? Ask the shop: 900 000 000".'
+pistas:
+- es: 'Hay dos problemas distintos: la palabra y las existencias.'
+  en: 'There are two different problems: the word and the stock.'
+explicacion:
+  es: Separa el error de escritura, que se arregla solo, de la falta de existencias, que se cuenta.
+  en: It separates the spelling mistake, which fixes itself, from the lack of stock, which is explained.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- migas-de-pan
+enunciado:
+  es: ¿Qué enseñan las migas de pan de una página?
+  en: What do a page's breadcrumbs show?
+opciones:
+- texto:
+    es: Su sitio en el mapa, desde el inicio
+    en: Its place on the map, from the home page
+  correcta: true
+  porque:
+    es: Y dejan subir un nivel.
+    en: And they let you go up a level.
+- texto:
+    es: Las últimas páginas que se han visitado
+    en: The last pages visited
+  porque:
+    es: Eso es el historial.
+    en: That is the history.
+- texto:
+    es: Las páginas que más visita la gente
+    en: The pages people visit most
+  porque:
+    es: No dicen nada de eso.
+    en: They say nothing about that.
+- texto:
+    es: Los pasos que faltan para terminar
+    en: The steps left to finish
+  porque:
+    es: Eso es una barra de pasos.
+    en: That is a step bar.
+pistas:
+- es: '"Inicio › Ropa › Zapatos".'
+  en: '"Home › Clothes › Shoes".'
+explicacion:
+  es: '[[migas-de-pan|Migas de pan]]: el sitio, no el recorrido.'
+  en: '[[migas-de-pan|Breadcrumbs]]: the place, not the route taken.'

@@ -1,0 +1,9 @@
+nombre: { es: "Maneras de agrupar", en: "Ways of grouping" }
+tipo: definicion
+definicion:
+  es: "Por tema, tarea, público, fecha o alfabeto, según lo que sabe quien busca."
+  en: "By topic, task, audience, date or alphabet, depending on what the person looking knows."
+relacionados: [arquitectura-de-la-informacion, ordenar-tarjetas]
+errores:
+  - es: "Agrupar por departamentos: de fuera no se conocen."
+    en: "Grouping by department: outsiders do not know them."

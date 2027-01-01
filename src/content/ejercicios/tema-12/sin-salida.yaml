@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sin-resultados
+enunciado:
+  es: Alguien busca "ginmasio" y sale una página en blanco con "0 resultados". ¿Qué mejora ayuda más?
+  en: Someone searches for "ginmasium" and gets a blank page with "0 results". Which improvement helps
+    most?
+opciones:
+- texto:
+    es: Volver sola a la portada a los cinco segundos
+    en: Going back to the home page by itself after five seconds
+  porque:
+    es: Se pierde lo que buscaba.
+    en: The search is lost.
+- texto:
+    es: '"¿Querías decir gimnasio?", con un enlace'
+    en: '"Did you mean gymnasium?", with a link'
+  correcta: true
+  porque:
+    es: Arregla el error con un toque.
+    en: It fixes the error with one touch.
+- texto:
+    es: '"0 resultados" en letra más grande'
+    en: '"0 results" in bigger type'
+  porque:
+    es: Sigue siendo un callejón.
+    en: It is still a dead end.
+- texto:
+    es: '"Escribe bien la palabra"'
+    en: '"Spell the word properly"'
+  porque:
+    es: Regaña y no ayuda.
+    en: It scolds and does not help.
+pistas:
+- es: La persona ha cambiado dos letras de sitio.
+  en: The person has swapped two letters.
+explicacion:
+  es: '[[sin-resultados|Sin resultados]] no quiere decir sin salida.'
+  en: '[[sin-resultados|No results]] does not mean no way out.'

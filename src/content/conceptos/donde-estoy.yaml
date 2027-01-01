@@ -1,0 +1,6 @@
+nombre: { es: "Tres preguntas de cada pantalla", en: "Three questions for each screen" }
+tipo: regla
+definicion:
+  es: "¿Dónde estoy?, ¿a dónde puedo ir? y ¿cómo vuelvo?"
+  en: "Where am I?, where can I go? and how do I get back?"
+relacionados: [migas-de-pan, visibilidad]

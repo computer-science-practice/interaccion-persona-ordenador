@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- paginas-o-sin-fin
+enunciado:
+  es: ¿Para qué va bien una lista sin fin?
+  en: What is an endless list good for?
+opciones:
+- texto:
+    es: Para buscar una factura de marzo
+    en: Looking for an invoice from March
+  porque:
+    es: Habría que pasar por todas.
+    en: You would have to go through them all.
+- texto:
+    es: Para comparar precios y volver al tercero
+    en: Comparing prices and going back to the third
+  porque:
+    es: Cuesta volver al mismo sitio.
+    en: It is hard to return to the same place.
+- texto:
+    es: Para mirar fotos sin buscar ninguna
+    en: Looking at photos without searching for one
+  correcta: true
+  porque:
+    es: Da igual dónde se quede uno.
+    en: It does not matter where you stop.
+- texto:
+    es: Para llegar al teléfono que está al pie de la página
+    en: Reaching the phone number at the foot of the page
+  porque:
+    es: El pie se aleja siempre.
+    en: The footer keeps moving away.
+pistas:
+- es: ¿Cuándo da igual no llegar al final?
+  en: When does it not matter if you never reach the end?
+explicacion:
+  es: La [[paginas-o-sin-fin|lista sin fin]] es para pasar el rato.
+  en: The [[paginas-o-sin-fin|endless list]] is for passing the time.

@@ -1,0 +1,7 @@
+nombre: { es: "Prueba de árbol", en: "Tree testing" }
+tipo: metodo
+definicion:
+  es: "Pedir que busquen algo en la lista de categorías, sin diseño, y contar cuántas personas aciertan."
+  en: "Asking people to look for something in the list of categories, with no design, and counting how many get it right."
+alias: { es: ["tree testing"], en: ["tree test"] }
+relacionados: [ordenar-tarjetas]

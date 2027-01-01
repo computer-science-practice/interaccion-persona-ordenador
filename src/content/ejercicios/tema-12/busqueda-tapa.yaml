@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- busqueda-que-perdona
+- arquitectura-de-la-informacion
+enunciado:
+  es: '"No hace falta arreglar el menú: tenemos un buscador muy bueno." ¿Cuál es la mejor respuesta?'
+  en: '"There is no need to fix the menu: we have a very good search engine." Which is the best answer?'
+opciones:
+- texto:
+    es: Para buscar hay que saber qué hay y cómo se llama
+    en: To search you have to know what there is and what it is called
+  correcta: true
+  porque:
+    es: El menú lo enseña.
+    en: The menu shows it.
+- texto:
+    es: El buscador es más caro
+    en: The search is more expensive
+  porque:
+    es: No va de precio.
+    en: It is not about price.
+- texto:
+    es: Hay que quitar el buscador para que la gente aprenda el menú
+    en: The search should be removed so that people learn the menu
+  porque:
+    es: Hay quien lo prefiere.
+    en: Some people prefer it.
+- texto:
+    es: 'Es verdad: con un buen buscador el menú sobra siempre'
+    en: 'That is true: with a good search the menu is always unnecessary'
+  porque:
+    es: No para quien mira qué hay.
+    en: Not for those seeing what there is.
+pistas:
+- es: Piensa en quien no sabe que existe una ayuda para gafas.
+  en: Think of someone who does not know that there is a grant for glasses.
+explicacion:
+  es: 'Menú y [[busqueda-que-perdona|búsqueda]] sirven a momentos distintos: reconocer y recordar.'
+  en: 'Menu and [[busqueda-que-perdona|search]] serve different moments: recognising and recalling.'

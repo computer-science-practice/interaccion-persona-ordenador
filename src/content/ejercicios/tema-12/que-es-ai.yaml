@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- arquitectura-de-la-informacion
+enunciado:
+  es: ¿De qué se ocupa la arquitectura de la información?
+  en: What does information architecture deal with?
+opciones:
+- texto:
+    es: De escoger los colores del menú
+    en: Picking the menu's colours
+  porque:
+    es: El menú viene después.
+    en: The menu comes later.
+- texto:
+    es: De agrupar y nombrar el contenido para que se encuentre
+    en: Grouping and naming content so that it can be found
+  correcta: true
+  porque:
+    es: Y de relacionarlo.
+    en: And relating it.
+- texto:
+    es: De elegir el servidor donde se guardan los datos
+    en: Choosing the server where the data is kept
+  porque:
+    es: Eso es otra arquitectura.
+    en: That is another architecture.
+- texto:
+    es: De dibujar los planos de una biblioteca
+    en: Drawing the plans of a library
+  porque:
+    es: Se parece en el nombre.
+    en: It is similar in name.
+pistas:
+- es: Piensa en cómo se ordena una biblioteca, no en su edificio.
+  en: Think of how a library is organised, not of its building.
+explicacion:
+  es: La [[arquitectura-de-la-informacion|arquitectura de la información]] se decide antes que el menú.
+  en: '[[arquitectura-de-la-informacion|Information architecture]] is decided before the menu.'

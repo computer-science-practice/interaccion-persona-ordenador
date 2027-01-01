@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sin-resultados
+- busqueda-que-perdona
+enunciado:
+  es: 'El registro de una web de trámites dice: "paro" 900 búsquedas sin resultado, "desempleo" 12 búsquedas
+    con resultado. ¿Qué dos cosas se hacen?'
+  en: 'The log of a public services website says: "dole" 900 searches with no result, "unemployment" 12
+    searches with a result. Which two things should be done?'
+opciones:
+- texto:
+    es: Que "paro" lleve ahí y que el título también lo diga
+    en: Make "dole" lead there, and say it in the title too
+  correcta: true
+  porque:
+    es: Así se encuentra buscando y mirando.
+    en: It is found by searching and by looking.
+- texto:
+    es: Borrar las búsquedas raras
+    en: Delete the odd searches
+  porque:
+    es: 'Son 900: no son raras.'
+    en: 'There are 900: they are not odd.'
+- texto:
+    es: Explicar la diferencia entre "paro" y "desempleo"
+    en: Explain the difference between "dole" and "unemployment"
+  porque:
+    es: A quien busca le da igual.
+    en: The person searching does not care.
+- texto:
+    es: Quitar la página, porque solo la buscan 12 personas al mes
+    en: Remove the page, because only 12 people a month look for it
+  porque:
+    es: La buscan 912.
+    en: 912 look for it.
+pistas:
+- es: 'Suma las dos filas: todas querían lo mismo.'
+  en: 'Add both rows: they all wanted the same.'
+explicacion:
+  es: Las búsquedas [[sin-resultados|sin resultado]] dicen cómo habla la gente.
+  en: Searches with [[sin-resultados|no results]] tell you how people talk.

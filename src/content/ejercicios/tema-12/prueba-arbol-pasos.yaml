@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- prueba-de-arbol
+enunciado:
+  es: Ordena los pasos de una prueba de árbol.
+  en: Put the steps of a tree test in order.
+pasos:
+- es: Se escribe la lista de categorías, sin diseño
+  en: The list of categories is written out, with no design
+- es: 'Se prepara una pregunta: "¿Dónde mirarías…?"'
+  en: 'A question is prepared: "Where would you look for…?"'
+- es: Cada persona elige su camino por la lista
+  en: Each person chooses their path through the list
+- es: Se cuenta cuántas aciertan y cuántas vuelven atrás
+  en: You count how many get it right and how many go back
+- es: Se cambian los nombres que confunden
+  en: The confusing names are changed
+pistas:
+- es: Primero lo que se prueba, luego quién lo prueba.
+  en: First what is tested, then who tests it.
+explicacion:
+  es: 'La [[prueba-de-arbol|prueba de árbol]] es barata: no hace falta ninguna pantalla.'
+  en: 'A [[prueba-de-arbol|tree test]] is cheap: no screen is needed.'

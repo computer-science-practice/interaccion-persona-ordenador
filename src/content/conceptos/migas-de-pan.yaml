@@ -1,0 +1,9 @@
+nombre: { es: "Migas de pan", en: "Breadcrumbs" }
+tipo: definicion
+definicion:
+  es: "La línea que enseña el camino desde el inicio hasta la página."
+  en: "The line showing the path from the home page to the current one."
+relacionados: [donde-estoy]
+errores:
+  - es: "Pensar que son el historial: dicen el sitio en el mapa, no por dónde se ha venido."
+    en: "Thinking they are the history: they tell the place on the map, not the way you came."

@@ -1,0 +1,6 @@
+nombre: { es: "Menú a la vista", en: "Menu in view" }
+tipo: regla
+definicion:
+  es: "Los destinos principales se ven siempre; lo secundario se puede esconder."
+  en: "The main destinations are always visible; what is secondary can be hidden."
+relacionados: [visibilidad, reconocer-antes-que-recordar]

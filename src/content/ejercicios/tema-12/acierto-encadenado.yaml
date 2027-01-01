@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- ancho-o-profundo
+enunciado:
+  es: En cada nivel de un menú acierta el 90% de la gente. ¿Qué pasa con un camino de 5 niveles frente
+    a uno de 2?
+  en: At each level of a menu, 90% of people choose correctly. What happens with a path of 5 levels compared
+    with one of 2?
+opciones:
+- texto:
+    es: Llega el 90% en los dos
+    en: 90% get there in both
+  porque:
+    es: Hay que acertar en todos los niveles.
+    en: Every level has to be right.
+- texto:
+    es: Llegan más en el de 5, porque cada decisión es más fácil
+    en: More get there with 5, because each decision is easier
+  porque:
+    es: Aquí el acierto es el mismo en todas.
+    en: Here the success rate is the same in each.
+- texto:
+    es: Llega el 50%, frente al 80%
+    en: 50% get there, against 80%
+  porque:
+    es: 'No se resta un 10% cada vez: se multiplica.'
+    en: 'You do not subtract 10% each time: you multiply.'
+- texto:
+    es: Llega a la primera cerca del 59%, frente al 81%
+    en: About 59% get there first time, against 81%
+  correcta: true
+  porque:
+    es: 0,9 multiplicado por sí mismo.
+    en: 0.9 multiplied by itself.
+pistas:
+- es: 0,9 × 0,9 = 0,81.
+  en: 0.9 × 0.9 = 0.81.
+explicacion:
+  es: 'Los errores se acumulan con cada nivel: por eso conviene poco [[ancho-o-profundo|profundo]].'
+  en: 'Errors build up with each level: that is why it should not be too [[ancho-o-profundo|deep]].'

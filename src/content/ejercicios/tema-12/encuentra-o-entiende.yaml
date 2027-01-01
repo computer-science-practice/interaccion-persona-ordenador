@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- prueba-de-arbol
+- nombres-de-las-categorias
+enunciado:
+  es: En una prueba de árbol, el 80% llega a "Devoluciones", pero la mitad pasa antes por "Mi cuenta"
+    y vuelve atrás. ¿Qué dicen los datos?
+  en: In a tree test, 80% reach "Returns", but half of them go through "My account" first and come back.
+    What does the data say?
+opciones:
+- texto:
+    es: Se encuentra, pero no donde se espera
+    en: It is found, but not where it is expected
+  correcta: true
+  porque:
+    es: Un enlace en "Mi cuenta" ahorraría la vuelta.
+    en: A link in "My account" would save the detour.
+- texto:
+    es: 'Está bien colocado: llega casi todo el mundo'
+    en: 'It is well placed: almost everyone gets there'
+  porque:
+    es: Acertar tras dar vueltas es más caro.
+    en: Succeeding after wandering is more costly.
+- texto:
+    es: El 80% es un fracaso y hay que empezar de cero
+    en: 80% is a failure and you must start from scratch
+  porque:
+    es: Es un resultado aceptable que se puede mejorar.
+    en: It is an acceptable result that can be improved.
+- texto:
+    es: Hay que quitar "Mi cuenta", porque despista
+    en: '"My account" should be removed, because it misleads'
+  porque:
+    es: Hace falta para otras cosas.
+    en: It is needed for other things.
+pistas:
+- es: Separa cuántas llegan y cómo llegan.
+  en: Separate how many get there from how they get there.
+explicacion:
+  es: 'La [[prueba-de-arbol|prueba]] mide dos cosas: el acierto y el camino.'
+  en: 'The [[prueba-de-arbol|test]] measures two things: success and the route.'

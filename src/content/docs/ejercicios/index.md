@@ -31,3 +31,4 @@ En los exámenes salen dos, al final, y tampoco cuentan.
 9. [Organizar la pantalla](tema-9/) · [examen](tema-9/examen/)
 10. [Color, letra e iconos](tema-10/) · [examen](tema-10/examen/)
 11. [Textos y formularios](tema-11/) · [examen](tema-11/examen/)
+12. [Menús, navegación y búsqueda](tema-12/) · [examen](tema-12/examen/)

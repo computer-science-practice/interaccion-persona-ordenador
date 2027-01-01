@@ -1,0 +1,182 @@
+---
+title: 'Topic 12. Menus, navigation and search'
+description: 'Organising content so that it can be found: categories people understand, menus in view, always knowing where you are and a search that forgives.'
+sidebar:
+  label: '12. Menus, navigation and search'
+  order: 12
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Rubén wants to know which vaccines Leo is due. The centre's website has five sections: "Management", "Units", "Service portfolio", "Procedures" and "Other". The vaccines are there. He cannot find them. To him it is as if they were not.
+
+## Organising the content
+
+<Explica concepto="arquitectura-de-la-informacion">
+
+
+**Information architecture** is how content is grouped, named and related so that people find it and understand it. It is decided **before** the menu: the menu only shows it.
+
+<Diagrama nombre="tema-12/mapa" />
+
+This drawing is a **navigation map**: which screens there are and from which one each is reached.
+
+
+</Explica>
+
+<Explica concepto="maneras-de-agrupar">
+
+
+The same content can be grouped in many ways:
+
+| By… | Example | Works well if |
+|---|---|---|
+| **Topic** | Vaccines, pregnancy, allergies | people know what they want to read about |
+| **Task** | Book, cancel an appointment | people come to do something |
+| **Audience** | Older people, families | each person fits in a single group |
+| **Date** | January's news | what is recent matters |
+| **Alphabet** | Streets from A to Z | people know the exact name |
+
+Grouping **as the institution is organised** is the commonest mistake: nobody from outside knows what each department does.
+
+
+</Explica>
+
+<Explica concepto="nombres-de-las-categorias">
+
+
+A good category name lets people **guess what is inside** before going in, and also what is not. It takes people's own words, categories that do not overlap and no ragbags: "Other", "Miscellaneous" or "More" mean that nobody knew where to put something.
+
+
+</Explica>
+
+<Explica concepto="ordenar-tarjetas">
+
+
+And how do you know what people group together? By asking. In **card sorting**, each piece of content is written on a card and several people put them together as seems natural to them.
+
+- **Open**: they also name the groups. It is for **discovering** categories.
+- **Closed**: the groups are already set. It is for **checking** them.
+
+You look at which cards often end up together. If 16 out of 20 people put "Vaccines" and "Child check-up" together, they will go together.
+
+
+</Explica>
+
+<Explica concepto="prueba-de-arbol">
+
+
+**Tree testing** goes the other way. Only the list of categories is shown, with no design, and people are asked to look for something: "Where would you look for vaccines?". You note how many get it right and how many do so **without going back**. If it fails here, no colour will fix it.
+
+
+</Explica>
+
+## Moving around
+
+<Explica concepto="ancho-o-profundo">
+
+
+A menu is **broad** if it has many options at each level and **deep** if it has many levels. For 64 pages:
+
+| Menu | Options per level | Levels |
+|---|---|---|
+| Deep | 2 | 6 |
+| Medium | 4 | 3 |
+| Broad | 8 | 2 |
+
+The rather **broad** one usually wins: at each level there is a decision, and each decision can go wrong. The number of presses matters less than **being sure** about each one.
+
+
+</Explica>
+
+<Explica concepto="menu-a-la-vista">
+
+
+A menu **in view** is used more than one hidden behind a three-line button: what is not seen is not remembered.
+
+- **On a phone**, a bar with 3 to 5 destinations, at the bottom; the rest, under "More" or in the hidden menu.
+- **On a computer**, there is room: the menu stays open.
+
+The three-line button is for what is **secondary**. And it is better understood with "Menu" next to it.
+
+
+</Explica>
+
+<Explica concepto="donde-estoy">
+
+
+Each screen answers three questions:
+
+1. **Where am I?** With the title and the marked menu option.
+2. **Where can I go?** With links that can be seen.
+3. **How do I get back?** With "back" and the home link always in the same place.
+
+Many people arrive from a search engine at a page deep inside. They have not been through the home page: each page has to introduce itself.
+
+
+</Explica>
+
+<Explica concepto="migas-de-pan">
+
+
+**Breadcrumbs** are the line showing the path from the home page: "Home › Staying well › Vaccines". Each step but the last is a link. They show **where the page is on the map**, not how the person got there. They help if there are three levels or more; with two, they are unnecessary.
+
+
+</Explica>
+
+## Searching
+
+<Explica concepto="busqueda-que-perdona">
+
+
+Some people go straight to **search**, especially if there is a lot of content. A good search:
+
+- Is **in view**, as a field and not just a magnifying glass.
+- **Forgives**: accents, plurals, swapped letters and other words for the same thing ("jab" finds "vaccine").
+- **Suggests** as people type.
+- **Keeps what was typed** next to the results, so that it can be changed.
+
+
+</Explica>
+
+<Explica concepto="sin-resultados">
+
+
+The **no results** screen cannot be a dead end. It repeats what was searched for, suggests something similar and gives another way out: the categories, or a phone number.
+
+What people search for and do not find is a free list of what is missing or badly named.
+
+
+</Explica>
+
+<Explica concepto="filtrar-y-ordenar">
+
+
+**Filtering** removes what is not of interest. **Sorting** changes what comes first, without removing anything.
+
+- The filters in use **can be seen** and are removed one by one.
+- People are told **how many** results are left, before applying if possible.
+- A filter that gives zero cannot be chosen.
+
+
+</Explica>
+
+<Explica concepto="paginas-o-sin-fin">
+
+
+For a long list:
+
+| | Works well for | Problem |
+|---|---|---|
+| **Pages** | Looking for something specific and going back to it | You have to press |
+| **"Show more" button** | Almost everything | |
+| **Endless list** | Browsing to pass the time | You never reach the footer, do not know how much is left and it is hard to return to the same place |
+
+
+</Explica>
+
+## Practice
+
+- Write 20 things from your kitchen on slips of paper and ask two people to group them. Do they agree?
+- Enter a website from a search engine link. Do you know where you are?

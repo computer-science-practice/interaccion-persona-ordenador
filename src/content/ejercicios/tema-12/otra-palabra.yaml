@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- busqueda-que-perdona
+enunciado:
+  es: 'En la web de una ferretería, el registro dice que mucha gente busca "llave inglesa" y no sale nada:
+    en el catálogo pone "llave ajustable". ¿Qué se hace?'
+  en: 'On a hardware shop''s website, the log says that many people search for "monkey wrench" and get
+    nothing: the catalogue says "adjustable spanner". What should be done?'
+opciones:
+- texto:
+    es: Que la búsqueda entienda los dos nombres
+    en: Make the search understand both names
+  correcta: true
+  porque:
+    es: Cada cual usa su palabra.
+    en: Everyone uses their own word.
+- texto:
+    es: Un aviso que explique el nombre correcto
+    en: A notice explaining the right name
+  porque:
+    es: Corrige a quien compra.
+    en: It corrects the customer.
+- texto:
+    es: 'Nada: el nombre técnico es más exacto y queda mejor'
+    en: 'Nothing: the technical name is more exact and looks better'
+  porque:
+    es: No lo encuentran.
+    en: They cannot find it.
+- texto:
+    es: Quitar la búsqueda
+    en: Remove the search
+  porque:
+    es: Es la que ha descubierto el problema.
+    en: It is what revealed the problem.
+pistas:
+- es: ¿Quién tiene que adaptarse a quién?
+  en: Who has to adapt to whom?
+explicacion:
+  es: Una [[busqueda-que-perdona|búsqueda que perdona]] conoce los sinónimos.
+  en: A [[busqueda-que-perdona|forgiving search]] knows synonyms.

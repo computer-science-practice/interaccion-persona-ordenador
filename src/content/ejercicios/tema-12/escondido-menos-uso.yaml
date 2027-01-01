@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- menu-a-la-vista
+enunciado:
+  es: Una aplicación cambia su barra de cuatro destinos por un botón de tres rayas "para que respire".
+    Las visitas a tres de los cuatro apartados bajan a la mitad. ¿Por qué?
+  en: An app replaces its bar of four destinations with a three-line button "to let it breathe". Visits
+    to three of the four sections drop by half. Why?
+opciones:
+- texto:
+    es: La gente se ha cansado de la aplicación justo a la vez
+    en: People grew tired of the app at exactly the same time
+  porque:
+    es: Sería mucha casualidad.
+    en: That would be quite a coincidence.
+- texto:
+    es: El botón es demasiado grande
+    en: The button is too big
+  porque:
+    es: El tamaño no quita visitas.
+    en: Size does not reduce visits.
+- texto:
+    es: Los apartados ya no funcionan
+    en: The sections no longer work
+  porque:
+    es: Funcionan igual.
+    en: They work the same.
+- texto:
+    es: Lo que no está a la vista se olvida
+    en: What is out of sight is forgotten
+  correcta: true
+  porque:
+    es: Y pide un toque más.
+    en: And it needs an extra touch.
+pistas:
+- es: ¿Qué ve ahora quien abre la aplicación?
+  en: What does someone opening the app see now?
+explicacion:
+  es: 'Lo [[menu-a-la-vista|escondido]] se usa menos: solo para lo secundario.'
+  en: 'What is [[menu-a-la-vista|hidden]] is used less: only for what is secondary.'

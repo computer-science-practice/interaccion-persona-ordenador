@@ -1,0 +1,6 @@
+nombre: { es: "Arquitectura de la información", en: "Information architecture" }
+tipo: definicion
+definicion:
+  es: "Cómo se agrupa, se nombra y se relaciona el contenido para que se encuentre y se entienda."
+  en: "How content is grouped, named and related so that it is found and understood."
+relacionados: [maneras-de-agrupar, modelo-mental]

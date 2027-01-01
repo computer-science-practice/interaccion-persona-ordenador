@@ -45,7 +45,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 9. [Organizar la pantalla](temario/tema-9/) · [resumen](resumen/tema-9/) · [ejercicios](ejercicios/tema-9/) · [examen](ejercicios/tema-9/examen/)
 10. [Color, letra e iconos](temario/tema-10/) · [resumen](resumen/tema-10/) · [ejercicios](ejercicios/tema-10/) · [examen](ejercicios/tema-10/examen/)
 11. [Textos y formularios](temario/tema-11/) · [resumen](resumen/tema-11/) · [ejercicios](ejercicios/tema-11/) · [examen](ejercicios/tema-11/examen/)
-12. Menús, navegación y búsqueda
+12. [Menús, navegación y búsqueda](temario/tema-12/) · [resumen](resumen/tema-12/) · [ejercicios](ejercicios/tema-12/) · [examen](ejercicios/tema-12/examen/)
 13. Diseñar para móvil y para cualquier pantalla
 14. Diseño honesto: los patrones engañosos
 

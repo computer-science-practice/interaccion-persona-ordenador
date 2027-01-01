@@ -1,0 +1,6 @@
+nombre: { es: "Sin resultados", en: "No results" }
+tipo: regla
+definicion:
+  es: "Repite lo buscado, propone algo parecido y da otra salida."
+  en: "It repeats the search, suggests something similar and gives another way out."
+relacionados: [pantallas-vacias, mensajes-de-error]

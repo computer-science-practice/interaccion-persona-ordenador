@@ -1,0 +1,61 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- maneras-de-agrupar
+- nombres-de-las-categorias
+- ancho-o-profundo
+enunciado:
+  es: Propón el menú de la web de una biblioteca de barrio (libros, sala de estudio, cuentacuentos, carné,
+    multas, horario, wifi, ordenadores, club de lectura, comprar un libro que no tienen). Di qué criterio
+    has seguido.
+  en: Suggest the menu for a neighbourhood library's website (books, study room, storytelling, card, fines,
+    opening hours, Wi-Fi, computers, reading club, asking for a book they do not have). Say which criterion
+    you followed.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 60
+  max: 130
+criterios:
+- es: Tiene entre 3 y 6 apartados
+  en: It has between 3 and 6 sections
+- es: Sigue un solo criterio y lo dice
+  en: It follows a single criterion and says so
+- es: Cada contenido tiene su sitio
+  en: Every item has its place
+- es: No hay cajón de sastre
+  en: There is no ragbag
+ejemplo:
+  es: 'Cuatro apartados, por lo que se viene a hacer:
+
+    "Buscar un libro": el catálogo y pedir uno que no tengamos.
+
+    "Venir a la biblioteca": horario, sala de estudio, wifi y ordenadores.
+
+    "Actividades": cuentacuentos y club de lectura.
+
+    "Mi carné": hacerse el carné, lo que tengo prestado, renovar y multas.
+
+    He seguido la tarea y no el departamento. "Actividades" es la única que no es un verbo, pero la probaría
+    así porque es la palabra que se oye en el mostrador. El horario saldría además en la portada, porque
+    es lo que más se mira. Lo comprobaría con una prueba de árbol: "¿Dónde mirarías si debes una multa?".'
+  en: 'Four sections, by what people come to do:
+
+    "Find a book": the catalogue and asking for one we do not have.
+
+    "Come to the library": opening hours, study room, Wi-Fi and computers.
+
+    "Activities": storytelling and reading club.
+
+    "My card": getting a card, what I have borrowed, renewing and fines.
+
+    I followed the task, not the department. "Activities" is the only one that is not a verb, but I would
+    test it like that because it is the word heard at the counter. Opening hours would also be on the
+    home page, because that is what people check most. I would check it with a tree test: "Where would
+    you look if you owe a fine?".'
+pistas:
+- es: Agrupa primero sin poner nombres.
+  en: Group first, without giving names.
+explicacion:
+  es: Un criterio, cuatro grupos y una manera de comprobarlo.
+  en: One criterion, four groups and a way of checking it.

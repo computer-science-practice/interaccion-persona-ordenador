@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- migas-de-pan
+- donde-estoy
+enunciado:
+  es: Alguien entra desde un buscador a la página "Botas", que está dentro de "Calzado", dentro de "Tienda".
+    ¿Qué migas tiene que ver?
+  en: Someone arrives from a search engine at the page "Boots", which is inside "Footwear", inside "Shop".
+    Which breadcrumbs should they see?
+opciones:
+- texto:
+    es: Ninguna, porque no ha pasado por "Tienda"
+    en: None, because they have not been through "Shop"
+  porque:
+    es: Justo por eso le ayudan.
+    en: That is exactly why they help.
+- texto:
+    es: Buscador › Botas
+    en: Search engine › Boots
+  porque:
+    es: Eso es por donde ha venido.
+    en: That is how they came.
+- texto:
+    es: Tienda › Calzado › Botas
+    en: Shop › Footwear › Boots
+  correcta: true
+  porque:
+    es: El sitio en el mapa.
+    en: The place on the map.
+- texto:
+    es: Botas › Calzado › Tienda
+    en: Boots › Footwear › Shop
+  porque:
+    es: Al revés.
+    en: The wrong way round.
+pistas:
+- es: No dependen de quién mira.
+  en: They do not depend on who is looking.
+explicacion:
+  es: Las [[migas-de-pan|migas]] son iguales para todo el mundo.
+  en: '[[migas-de-pan|Breadcrumbs]] are the same for everyone.'

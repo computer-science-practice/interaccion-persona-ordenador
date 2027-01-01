@@ -1,0 +1,182 @@
+---
+title: 'Tema 12. Menús, navegación y búsqueda'
+description: 'Ordenar el contenido para que se encuentre: categorías que entiende la gente, menús a la vista, saber siempre dónde se está y una búsqueda que perdona.'
+sidebar:
+  label: '12. Menús, navegación y búsqueda'
+  order: 12
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Rubén quiere saber qué vacunas le tocan a Leo. En la web del centro hay cinco apartados: "Gerencia", "Unidades", "Cartera de servicios", "Procedimientos" y "Otros". Las vacunas están. Él no las encuentra. Para él es como si no estuvieran.
+
+## Ordenar el contenido
+
+<Explica concepto="arquitectura-de-la-informacion">
+
+
+La **arquitectura de la información** es cómo se agrupa, se nombra y se relaciona el contenido para que la gente lo encuentre y lo entienda. Se decide **antes** que el menú: el menú solo la enseña.
+
+<Diagrama nombre="tema-12/mapa" />
+
+Este dibujo es un **mapa de navegación**: qué pantallas hay y desde cuál se llega a cada una.
+
+
+</Explica>
+
+<Explica concepto="maneras-de-agrupar">
+
+
+El mismo contenido se puede agrupar de muchas maneras:
+
+| Por… | Ejemplo | Va bien si |
+|---|---|---|
+| **Tema** | Vacunas, embarazo, alergias | se sabe de qué se quiere leer |
+| **Tarea** | Pedir cita, anular cita | se viene a hacer algo |
+| **Público** | Mayores, familias | cada persona cabe en un solo grupo |
+| **Fecha** | Noticias de enero | importa lo reciente |
+| **Alfabeto** | Calles de la A a la Z | se sabe el nombre exacto |
+
+Agrupar **como está organizada la institución** es el error más común: nadie de fuera sabe qué hace cada departamento.
+
+
+</Explica>
+
+<Explica concepto="nombres-de-las-categorias">
+
+
+Un buen nombre de categoría permite **adivinar lo que hay dentro** antes de entrar, y también lo que no hay. Se consigue con palabras de la gente, categorías que no se pisan y sin cajones de sastre: "Otros", "Varios" o "Más" dicen que no se supo dónde poner algo.
+
+
+</Explica>
+
+<Explica concepto="ordenar-tarjetas">
+
+
+¿Y cómo se sabe qué agrupa la gente? Preguntando. En la **ordenación de tarjetas** se escribe cada contenido en una tarjeta y varias personas las juntan como les parece natural.
+
+- **Abierta**: también ponen nombre a los grupos. Sirve para **descubrir** categorías.
+- **Cerrada**: los grupos ya están puestos. Sirve para **comprobarlos**.
+
+Se mira qué tarjetas acaban juntas a menudo. Si 16 de 20 personas juntan "Vacunas" y "Revisión del niño", irán juntas.
+
+
+</Explica>
+
+<Explica concepto="prueba-de-arbol">
+
+
+La **prueba de árbol** hace el camino contrario. Se enseña solo la lista de categorías, sin diseño, y se pide buscar algo: "¿Dónde mirarías las vacunas?". Se apunta cuántas personas aciertan y cuántas lo hacen **sin volver atrás**. Si falla aquí, no lo arreglará ningún color.
+
+
+</Explica>
+
+## Moverse
+
+<Explica concepto="ancho-o-profundo">
+
+
+Un menú es **ancho** si tiene muchas opciones en cada nivel y **profundo** si tiene muchos niveles. Para 64 páginas:
+
+| Menú | Opciones por nivel | Niveles |
+|---|---|---|
+| Profundo | 2 | 6 |
+| Medio | 4 | 3 |
+| Ancho | 8 | 2 |
+
+Suele ganar el más bien **ancho**: en cada nivel hay que decidir, y cada decisión se puede fallar. Importa menos el número de pulsaciones que **estar seguro** en cada una.
+
+
+</Explica>
+
+<Explica concepto="menu-a-la-vista">
+
+
+Un menú **a la vista** se usa más que uno escondido tras un botón de tres rayas: lo que no se ve no se recuerda.
+
+- **En el móvil**, una barra con 3 a 5 destinos, abajo; el resto, en "Más" o en el menú escondido.
+- **En el ordenador**, hay sitio: el menú va abierto.
+
+El botón de tres rayas sirve para lo **secundario**. Y se entiende mejor si pone "Menú" al lado.
+
+
+</Explica>
+
+<Explica concepto="donde-estoy">
+
+
+Cada pantalla contesta a tres preguntas:
+
+1. **¿Dónde estoy?** Con el título y con la opción del menú marcada.
+2. **¿A dónde puedo ir?** Con enlaces que se ven.
+3. **¿Cómo vuelvo?** Con "atrás" y con el inicio siempre en el mismo sitio.
+
+Mucha gente entra por un buscador a una página de dentro. No ha pasado por la portada: cada página tiene que presentarse sola.
+
+
+</Explica>
+
+<Explica concepto="migas-de-pan">
+
+
+Las **migas de pan** son la línea que enseña el camino desde el inicio: "Inicio › Cuidarse › Vacunas". Cada paso, menos el último, es un enlace. Muestran **dónde está la página en el mapa**, no por dónde ha venido la persona. Ayudan si hay tres niveles o más; con dos, sobran.
+
+
+</Explica>
+
+## Buscar
+
+<Explica concepto="busqueda-que-perdona">
+
+
+Hay quien va directo a **buscar**, sobre todo si hay mucho contenido. Una buena búsqueda:
+
+- Está **a la vista**, como un campo y no solo como una lupa.
+- **Perdona**: tildes, plurales, letras cambiadas y otras palabras para lo mismo ("pinchazo" encuentra "vacuna").
+- **Propone** mientras se escribe.
+- **Conserva lo escrito** junto a los resultados, para cambiarlo.
+
+
+</Explica>
+
+<Explica concepto="sin-resultados">
+
+
+La pantalla de **sin resultados** no puede ser un callejón. Repite lo que se buscó, propone algo parecido y da otra salida: las categorías, o un teléfono.
+
+Lo que la gente busca y no encuentra es una lista gratis de lo que falta o está mal nombrado.
+
+
+</Explica>
+
+<Explica concepto="filtrar-y-ordenar">
+
+
+**Filtrar** quita lo que no interesa. **Ordenar** cambia lo que va primero, sin quitar nada.
+
+- Los filtros puestos **se ven** y se quitan de uno en uno.
+- Se dice **cuántos** resultados quedan, antes de aplicar si se puede.
+- No se deja elegir un filtro que da cero.
+
+
+</Explica>
+
+<Explica concepto="paginas-o-sin-fin">
+
+
+Para una lista larga:
+
+| | Va bien para | Problema |
+|---|---|---|
+| **Páginas** | Buscar algo concreto y volver a ello | Hay que pulsar |
+| **Botón "Ver más"** | Casi todo | |
+| **Lista sin fin** | Pasar el rato mirando | No se llega al pie, no se sabe cuánto queda y cuesta volver al mismo sitio |
+
+
+</Explica>
+
+## Para practicar
+
+- Escribe en papeles 20 cosas de tu cocina y pide a dos personas que las agrupen. ¿Coinciden?
+- Entra en una web por un enlace de un buscador. ¿Sabes dónde estás?

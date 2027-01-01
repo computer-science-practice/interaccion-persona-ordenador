@@ -1,0 +1,6 @@
+nombre: { es: "Filtrar y ordenar", en: "Filtering and sorting" }
+tipo: definicion
+definicion:
+  es: "Filtrar quita resultados; ordenar cambia cuál va primero."
+  en: "Filtering removes results; sorting changes which comes first."
+relacionados: [busqueda-que-perdona]

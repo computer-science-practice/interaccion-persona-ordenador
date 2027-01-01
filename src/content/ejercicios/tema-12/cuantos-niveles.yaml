@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- ancho-o-profundo
+enunciado:
+  es: Hay que repartir 81 páginas. Con 3 opciones por nivel, ¿cuántos niveles hacen falta? Escribe solo
+    el número.
+  en: 81 pages have to be distributed. With 3 options per level, how many levels are needed? Write only
+    the number.
+respuestas:
+  es:
+  - '4'
+  - 4 niveles
+  en:
+  - '4'
+  - 4 levels
+pistas:
+- es: 3, 9, 27…
+  en: 3, 9, 27…
+explicacion:
+  es: '3 × 3 × 3 × 3 = 81: cuatro decisiones. Con 9 por nivel bastarían dos: es más [[ancho-o-profundo|ancho]].'
+  en: '3 × 3 × 3 × 3 = 81: four decisions. With 9 per level two would be enough: it is [[ancho-o-profundo|broader]].'

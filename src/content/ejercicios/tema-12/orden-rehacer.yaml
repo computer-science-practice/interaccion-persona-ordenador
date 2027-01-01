@@ -1,0 +1,28 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- arquitectura-de-la-informacion
+- ordenar-tarjetas
+- prueba-de-arbol
+enunciado:
+  es: Ordena el trabajo para rehacer el menú de una web que nadie entiende.
+  en: Put the work of redoing the menu of a website nobody understands in order.
+pasos:
+- es: Hacer la lista de todo el contenido que hay
+  en: List all the content there is
+- es: Quitar lo que nadie usa
+  en: Remove what nobody uses
+- es: Pedir a unas personas que lo agrupen con tarjetas
+  en: Ask some people to group it with cards
+- es: Escribir las categorías y sus nombres
+  en: Write the categories and their names
+- es: Comprobarlas con una prueba de árbol
+  en: Check them with a tree test
+- es: Dibujar el menú
+  en: Draw the menu
+pistas:
+- es: El dibujo es lo último, y no se agrupa lo que sobra.
+  en: The drawing comes last, and you do not group what is unnecessary.
+explicacion:
+  es: La [[arquitectura-de-la-informacion|arquitectura]] va antes que el menú.
+  en: '[[arquitectura-de-la-informacion|The architecture]] comes before the menu.'

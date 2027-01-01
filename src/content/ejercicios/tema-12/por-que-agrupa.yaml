@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- maneras-de-agrupar
+enunciado:
+  es: ¿Cómo está agrupado cada contenido?
+  en: How is each piece of content grouped?
+grupos:
+- id: te
+  nombre:
+    es: Por tema
+    en: By topic
+- id: ta
+  nombre:
+    es: Por tarea
+    en: By task
+- id: pu
+  nombre:
+    es: Por público
+    en: By audience
+elementos:
+- texto:
+    es: Alquilar, vender, tasar
+    en: Rent, sell, value
+  grupo: ta
+  porque:
+    es: Lo que se viene a hacer.
+    en: What people come to do.
+- texto:
+    es: Para empezar, para quien ya sabe
+    en: For beginners, for experts
+  grupo: pu
+  porque:
+    es: Según quién lo lee.
+    en: Depending on who reads it.
+- texto:
+    es: Estudiantes, profesorado, familias
+    en: Students, teachers, families
+  grupo: pu
+  porque:
+    es: Quién eres.
+    en: Who you are.
+- texto:
+    es: Darse de alta, cambiar mis datos, darse de baja
+    en: Join, change my details, leave
+  grupo: ta
+  porque:
+    es: Acciones.
+    en: Actions.
+- texto:
+    es: Plantas, animales, minerales
+    en: Plants, animals, minerals
+  grupo: te
+  porque:
+    es: De qué tratan.
+    en: What they are about.
+pistas:
+- es: ¿Son cosas, acciones o personas?
+  en: Are they things, actions or people?
+explicacion:
+  es: El mismo contenido admite varias [[maneras-de-agrupar|agrupaciones]].
+  en: The same content allows several [[maneras-de-agrupar|groupings]].

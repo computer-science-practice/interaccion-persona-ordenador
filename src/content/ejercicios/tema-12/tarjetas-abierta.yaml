@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ordenar-tarjetas
+enunciado:
+  es: Se dan 30 tarjetas a unas personas para que las agrupen como quieran y pongan nombre a cada montón.
+    ¿Qué es?
+  en: People are given 30 cards to group as they like and to name each pile. What is it?
+opciones:
+- texto:
+    es: Una lista sin fin
+    en: An endless list
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: Una ordenación de tarjetas abierta
+    en: An open card sort
+  correcta: true
+  porque:
+    es: Los grupos los ponen ellas.
+    en: They create the groups.
+- texto:
+    es: Una ordenación de tarjetas cerrada
+    en: A closed card sort
+  porque:
+    es: En la cerrada los grupos ya están.
+    en: In a closed one the groups are already set.
+- texto:
+    es: Una prueba de árbol
+    en: A tree test
+  porque:
+    es: En esa se busca, no se agrupa.
+    en: There, people search, not group.
+pistas:
+- es: ¿Quién decide los grupos?
+  en: Who decides the groups?
+explicacion:
+  es: '[[ordenar-tarjetas|Abierta]] para descubrir.'
+  en: '[[ordenar-tarjetas|Open]] to discover.'

@@ -1,0 +1,63 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- ordenar-tarjetas
+- prueba-de-arbol
+enunciado:
+  es: ¿Qué método conviene a cada pregunta?
+  en: Which method suits each question?
+grupos:
+- id: ab
+  nombre:
+    es: Tarjetas, abierta
+    en: Cards, open
+- id: ce
+  nombre:
+    es: Tarjetas, cerrada
+    en: Cards, closed
+- id: ar
+  nombre:
+    es: Prueba de árbol
+    en: Tree test
+elementos:
+- texto:
+    es: ¿En cuál de estas cinco secciones pondrían cada artículo?
+    en: In which of these five sections would they put each article?
+  grupo: ce
+  porque:
+    es: Los grupos ya están.
+    en: The groups are already set.
+- texto:
+    es: ¿Cómo agruparía la gente estas recetas?
+    en: How would people group these recipes?
+  grupo: ab
+  porque:
+    es: Aún no hay grupos.
+    en: There are no groups yet.
+- texto:
+    es: ¿Qué nombre darían a cada grupo?
+    en: What would they call each group?
+  grupo: ab
+  porque:
+    es: Los nombres los ponen ellas.
+    en: They provide the names.
+- texto:
+    es: ¿Encuentran la devolución con este menú?
+    en: Can they find returns with this menu?
+  grupo: ar
+  porque:
+    es: Buscan, no agrupan.
+    en: They search, not group.
+- texto:
+    es: ¿Cuántas personas llegan sin volver atrás?
+    en: How many people get there without going back?
+  grupo: ar
+  porque:
+    es: Es lo que mide.
+    en: That is what it measures.
+pistas:
+- es: ¿Agrupan o buscan? ¿Están ya los grupos?
+  en: Do they group or search? Are the groups already there?
+explicacion:
+  es: Primero se [[ordenar-tarjetas|agrupa]] y después se [[prueba-de-arbol|comprueba buscando]].
+  en: First you [[ordenar-tarjetas|group]] and then [[prueba-de-arbol|check by searching]].

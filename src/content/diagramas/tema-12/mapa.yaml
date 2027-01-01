@@ -1,0 +1,68 @@
+tipo: arquitectura
+piezas:
+  inicio:
+    tipo: pantalla
+    nombre: Inicio|Home
+    en:
+    - 1.5
+    - 0.0
+  citas:
+    tipo: pantalla
+    nombre: Citas|Appointments
+    en:
+    - 0.0
+    - 1.0
+  salud:
+    tipo: pantalla
+    nombre: Cuidarse|Staying well
+    en:
+    - 1.5
+    - 1.0
+  centro:
+    tipo: pantalla
+    nombre: El centro|The centre
+    en:
+    - 3.0
+    - 1.0
+  pedir:
+    tipo: pantalla
+    nombre: Pedir cita|Book
+    en:
+    - 0.0
+    - 2.0
+  vacunas:
+    tipo: pantalla
+    nombre: Vacunas|Vaccines
+    en:
+    - 1.0
+    - 2.0
+  embarazo:
+    tipo: pantalla
+    nombre: Embarazo|Pregnancy
+    en:
+    - 2.0
+    - 2.0
+  horario:
+    tipo: pantalla
+    nombre: Horario|Opening hours
+    en:
+    - 3.0
+    - 2.0
+llamadas:
+- de: inicio
+  a: citas
+- de: inicio
+  a: salud
+- de: inicio
+  a: centro
+- de: citas
+  a: pedir
+- de: salud
+  a: vacunas
+- de: salud
+  a: embarazo
+- de: centro
+  a: horario
+descripcion: De Inicio salen Citas, Cuidarse y El centro|Home leads to Appointments, Staying well and
+  The centre
+leyenda: false

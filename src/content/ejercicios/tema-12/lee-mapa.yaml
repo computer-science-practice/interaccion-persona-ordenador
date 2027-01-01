@@ -1,0 +1,86 @@
+tipo: test
+dificultad: media
+conceptos:
+- arquitectura-de-la-informacion
+- ancho-o-profundo
+enunciado:
+  es: Según este mapa, ¿cuántas pantallas se pulsan, saliendo de Inicio, para llegar a "Anular"?
+  en: According to this map, how many screens do you go through, starting from Home, to reach "Cancel"?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      ini:
+        tipo: pantalla
+        nombre: Inicio|Home
+        en:
+        - 1.0
+        - 0.0
+      res:
+        tipo: pantalla
+        nombre: Reservas|Bookings
+        en:
+        - 0.0
+        - 1.0
+      ayu:
+        tipo: pantalla
+        nombre: Ayuda|Help
+        en:
+        - 2.0
+        - 1.0
+      mis:
+        tipo: pantalla
+        nombre: Mis reservas|My bookings
+        en:
+        - 0.0
+        - 2.0
+      anu:
+        tipo: pantalla
+        nombre: Anular|Cancel
+        en:
+        - 0.0
+        - 3.0
+    llamadas:
+    - de: ini
+      a: res
+    - de: ini
+      a: ayu
+    - de: res
+      a: mis
+    - de: mis
+      a: anu
+    descripcion: Inicio lleva a Reservas y a Ayuda; Reservas, a Mis reservas; Mis reservas, a Anular|Home
+      leads to Bookings and Help; Bookings, to My bookings; My bookings, to Cancel
+    leyenda: false
+opciones:
+- texto:
+    es: Tres
+    en: Three
+  correcta: true
+  porque:
+    es: Reservas, Mis reservas y Anular.
+    en: Bookings, My bookings and Cancel.
+- texto:
+    es: No se puede llegar
+    en: It cannot be reached
+  porque:
+    es: Hay un camino.
+    en: There is a path.
+- texto:
+    es: Una
+    en: One
+  porque:
+    es: No hay flecha directa.
+    en: There is no direct arrow.
+- texto:
+    es: Dos
+    en: Two
+  porque:
+    es: Falta contar "Anular".
+    en: '"Cancel" still has to be counted.'
+pistas:
+- es: Sigue las flechas sin contar Inicio.
+  en: Follow the arrows without counting Home.
+explicacion:
+  es: El [[arquitectura-de-la-informacion|mapa de navegación]] enseña lo escondido que está algo.
+  en: The [[arquitectura-de-la-informacion|navigation map]] shows how hidden something is.

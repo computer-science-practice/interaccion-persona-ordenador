@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- maneras-de-agrupar
+- nombres-de-las-categorias
+enunciado:
+  es: 'Un museo tiene este menú: "Visitar", "Comprar entrada", "Siglo XIX", "Familias" y "Martes gratis".
+    Un cambio lo arregla de raíz. ¿Cuál?'
+  en: 'A museum has this menu: "Visit", "Buy a ticket", "19th century", "Families" and "Free Tuesdays".
+    One change fixes it at the root. Which?'
+opciones:
+- texto:
+    es: Ordenarlo por el alfabeto
+    en: Sorting it alphabetically
+  porque:
+    es: Seguiría mezclando tareas, épocas y públicos.
+    en: It would still mix tasks, periods and audiences.
+- texto:
+    es: Esconderlo tras tres rayas
+    en: Hiding it behind three lines
+  porque:
+    es: No se ve, pero sigue mal.
+    en: It is out of sight, but still wrong.
+- texto:
+    es: 'Un solo criterio: la tarea ("Visitar", "Ver obras", "Comprar")'
+    en: 'A single criterion: the task ("Visit", "See works", "Buy")'
+  correcta: true
+  porque:
+    es: Lo demás entra dentro.
+    en: The rest goes inside.
+- texto:
+    es: Añadir "Siglo XVIII" y "Siglo XX", para que la lista quede completa
+    en: Adding "18th century" and "20th century", to make the list complete
+  porque:
+    es: Más mezcla.
+    en: More mixing.
+pistas:
+- es: ¿Cuántos criterios distintos cuentas?
+  en: How many different criteria can you count?
+explicacion:
+  es: Mezclar [[maneras-de-agrupar|criterios]] en el mismo nivel hace dudar en cada búsqueda.
+  en: Mixing [[maneras-de-agrupar|criteria]] on the same level makes people hesitate at every search.

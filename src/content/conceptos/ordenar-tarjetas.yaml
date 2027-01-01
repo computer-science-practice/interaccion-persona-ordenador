@@ -1,0 +1,7 @@
+nombre: { es: "Ordenación de tarjetas", en: "Card sorting" }
+tipo: metodo
+definicion:
+  es: "Varias personas agrupan tarjetas con los contenidos. Abierta: también nombran los grupos. Cerrada: los grupos ya están."
+  en: "Several people group cards bearing the content. Open: they also name the groups. Closed: the groups are already set."
+alias: { es: ["card sorting"], en: ["card sorting"] }
+relacionados: [maneras-de-agrupar, prueba-de-arbol]

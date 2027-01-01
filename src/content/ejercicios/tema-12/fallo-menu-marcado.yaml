@@ -1,0 +1,64 @@
+tipo: encontrar-fallos
+dificultad: baja
+conceptos:
+- donde-estoy
+enunciado:
+  es: Estás en la página de "Horarios". Señala el elemento que se equivoca al decir dónde estás.
+  en: You are on the "Timetables" page. Mark the element that is wrong about where you are.
+pantalla:
+  tipo: pantalla
+  aparato: ordenador
+  nombre: Piscina municipal|Town swimming pool
+  fallos: true
+  partes:
+  - tipo: menu
+    id: men
+    items:
+    - Inicio|Home
+    - Horarios|Timetables
+    - Precios|Prices
+    activa: 2.0
+  - tipo: migas
+    id: mig
+    items:
+    - Inicio|Home
+    - Horarios|Timetables
+  - tipo: titulo
+    id: tit
+    texto: Horarios de invierno|Winter timetables
+  - tipo: texto
+    id: txt
+    texto: De lunes a viernes, de 7 a 22 h.|Monday to Friday, 7 am to 10 pm.
+problemas:
+- id: sitio
+  texto:
+    es: Marca un sitio que no es
+    en: It marks the wrong place
+- id: nombre
+  texto:
+    es: El nombre no se entiende
+    en: The name makes no sense
+elementos:
+- id: men
+  problema: sitio
+  porque:
+    es: Está marcado "Precios".
+    en: '"Prices" is marked.'
+- id: mig
+  porque:
+    es: Dicen bien el camino.
+    en: They give the right path.
+- id: tit
+  porque:
+    es: Coincide con la página.
+    en: It matches the page.
+- id: txt
+  porque:
+    es: Es el contenido.
+    en: It is the content.
+pistas:
+- es: Mira cuál está marcado en el menú.
+  en: Look at which one is marked in the menu.
+explicacion:
+  es: Menú, migas y título tienen que [[donde-estoy|decir lo mismo]].
+  en: Menu, breadcrumbs and title have to [[donde-estoy|say the same]].

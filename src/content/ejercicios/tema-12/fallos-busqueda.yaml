@@ -1,0 +1,70 @@
+tipo: encontrar-fallos
+dificultad: media
+conceptos:
+- busqueda-que-perdona
+- sin-resultados
+enunciado:
+  es: Alguien ha buscado "zapatilas" en una tienda de deportes que vende zapatillas. Señala los dos elementos
+    con un fallo.
+  en: Someone searched for "trainners" in a sports shop that sells trainers. Mark the two elements with
+    a fault.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Buscar|Search
+  atras: true
+  fallos: true
+  partes:
+  - tipo: campo
+    id: caja
+    etiqueta: Buscar|Search
+    icono: lupa
+  - tipo: mensaje
+    id: nada
+    texto: No hay resultados.|There are no results.
+  - tipo: enlace
+    id: cat
+    texto: Ver todas las categorías|See all categories
+  - tipo: enlace
+    id: tel
+    texto: Preguntar en la tienda|Ask the shop
+problemas:
+- id: pierde
+  texto:
+    es: No conserva lo que se escribió
+    en: It does not keep what was typed
+- id: muro
+  texto:
+    es: No ayuda a corregir la búsqueda
+    en: It does not help to correct the search
+- id: sobra
+  texto:
+    es: No hace falta aquí
+    en: It is not needed here
+elementos:
+- id: caja
+  problema: pierde
+  porque:
+    es: 'Está vacía: hay que escribirlo otra vez.'
+    en: 'It is empty: it has to be typed again.'
+- id: nada
+  problema: muro
+  porque:
+    es: No repite la palabra ni propone "zapatillas".
+    en: It neither repeats the word nor suggests "trainers".
+- id: cat
+  porque:
+    es: Es otra salida.
+    en: It is another way out.
+- id: tel
+  porque:
+    es: También.
+    en: So is this.
+pistas:
+- es: ¿Ve la persona que le falta una letra?
+  en: Can the person see that there is a misspelling?
+explicacion:
+  es: 'Con lo buscado a la vista y una propuesta, el error se arregla en un toque: [[sin-resultados|sin
+    resultados]], pero con salida.'
+  en: 'With the search in view and a suggestion, the error is fixed in one touch: [[sin-resultados|no
+    results]], but with a way out.'

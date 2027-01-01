@@ -1,0 +1,7 @@
+nombre: { es: "Páginas, \"Ver más\" o lista sin fin", en: "Pages, \"Show more\" or endless list" }
+tipo: definicion
+definicion:
+  es: "Tres maneras de enseñar una lista larga. La lista sin fin solo va bien para mirar sin buscar nada."
+  en: "Three ways of showing a long list. The endless list only works for browsing without looking for anything."
+alias: { es: ["scroll infinito"], en: ["infinite scroll"] }
+relacionados: [listas-tarjetas-tablas]

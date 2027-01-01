@@ -1,0 +1,74 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- arquitectura-de-la-informacion
+- ordenar-tarjetas
+- prueba-de-arbol
+- sin-resultados
+enunciado:
+  es: La web del centro de salud tiene 120 páginas y cinco apartados con nombres de departamentos. Nadie
+    encuentra nada. Explica cómo la reorganizarías, paso a paso, y cómo sabrías que ha mejorado.
+  en: The health centre's website has 120 pages and five sections named after departments. Nobody can
+    find anything. Explain how you would reorganise it, step by step, and how you would know it has improved.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 230
+criterios:
+- es: Empieza por mirar lo que hay y lo que se busca
+  en: Starts by looking at what there is and what people search for
+- es: Quita páginas antes de ordenar
+  en: Removes pages before organising
+- es: Pregunta a la gente cómo agrupa
+  en: Asks people how they group things
+- es: Comprueba antes de dibujar
+  en: Checks before drawing
+- es: Da una medida de antes y otra de después
+  en: Gives a measure before and one after
+ejemplo:
+  es: 'Primero, los datos que ya hay: qué páginas se visitan, qué se busca y qué búsquedas no dan nada.
+    Y una tarde en el mostrador, apuntando lo que pregunta la gente que "no lo encontró en la web".
+
+    Segundo, mediría cómo está ahora: una prueba de árbol con 30 personas y seis encargos, como "¿Dónde
+    mirarías las vacunas de un niño de dos años?". Apunto cuántas aciertan sin volver atrás. Es mi número
+    de salida.
+
+    Tercero, quitar. De 120 páginas seguro que hay avisos viejos y textos repetidos. Lo que nadie visita
+    y no obliga ninguna norma, fuera.
+
+    Cuarto, tarjetas: los 40 contenidos principales y 20 personas que los agrupan y ponen nombre a los
+    montones. Espero algo parecido a "Citas", "Cuidarse" y "El centro", pero lo deciden ellas.
+
+    Quinto, escribir el mapa con esos nombres y repetir la misma prueba de árbol, con otras 30 personas
+    y los mismos seis encargos. Si no mejora, cambio nombres y repito: es una lista de texto, cuesta un
+    rato.
+
+    Solo entonces dibujo el menú. Y a los tres meses vuelvo a mirar las búsquedas sin resultado y las
+    llamadas al mostrador.'
+  en: 'First, the data we already have: which pages are visited, what is searched for and which searches
+    give nothing. And an afternoon at the counter, noting what is asked by people who "could not find
+    it on the website".
+
+    Second, I would measure how things are now: a tree test with 30 people and six tasks, such as "Where
+    would you look for a two-year-old''s vaccines?". I note how many succeed without going back. That
+    is my starting number.
+
+    Third, remove. Among 120 pages there are bound to be old notices and repeated texts. Whatever nobody
+    visits and no rule requires goes.
+
+    Fourth, cards: the 40 main items and 20 people who group them and name the piles. I expect something
+    like "Appointments", "Staying well" and "The centre", but they decide.
+
+    Fifth, write the map with those names and repeat the same tree test, with 30 other people and the
+    same six tasks. If it does not improve, I change names and repeat: it is a list of text, it takes
+    very little.
+
+    Only then do I draw the menu. And three months later I look again at searches with no results and
+    at calls to the counter.'
+pistas:
+- es: Sin un número de antes, no hay después.
+  en: Without a before, there is no after.
+explicacion:
+  es: Los mismos encargos antes y después permiten comparar; el dibujo llega al final.
+  en: The same tasks before and after allow comparison; the drawing comes at the end.

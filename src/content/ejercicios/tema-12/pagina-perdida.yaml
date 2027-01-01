@@ -1,0 +1,32 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- donde-estoy
+enunciado:
+  es: Abre una página cualquiera de una web, que no sea la portada, y di si contesta a las tres preguntas.
+  en: Open any page of a website, other than the home page, and say whether it answers the three questions.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 60
+criterios:
+- es: Dice qué página es
+  en: Says which page it is
+- es: Contesta a las tres
+  en: Answers all three
+- es: Señala con qué lo hace o qué falta
+  en: Points out how it does so or what is missing
+ejemplo:
+  es: 'Miro la receta de gazpacho de una web de cocina. Dónde estoy: sí, por el título y las migas. A
+    dónde puedo ir: sí, hay recetas parecidas. Cómo vuelvo: regular, porque el menú está escondido y el
+    logotipo no lleva al inicio.'
+  en: 'I am looking at the gazpacho recipe on a cookery site. Where am I: yes, from the title and the
+    breadcrumbs. Where can I go: yes, there are similar recipes. How do I get back: so-so, because the
+    menu is hidden and the logo does not lead home.'
+pistas:
+- es: Haz como si acabaras de llegar de un buscador.
+  en: Pretend you have just arrived from a search engine.
+explicacion:
+  es: Contesta a cada pregunta con algo que se ve.
+  en: It answers each question with something visible.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- maneras-de-agrupar
+enunciado:
+  es: Una universidad divide su web en "Estudiantes" y "Personal". Una doctoranda que da clase no sabe
+    dónde entrar. ¿Qué muestra este caso?
+  en: A university divides its website into "Students" and "Staff". A doctoral student who teaches does
+    not know where to go. What does this case show?
+opciones:
+- texto:
+    es: Que por público falla si alguien está en dos grupos
+    en: That grouping by audience fails if someone is in two groups
+  correcta: true
+  porque:
+    es: Ella es las dos cosas.
+    en: She is both.
+- texto:
+    es: Que hay que ordenar siempre por el alfabeto
+    en: That alphabetical order should always be used
+  porque:
+    es: No resuelve nada aquí.
+    en: It solves nothing here.
+- texto:
+    es: Que hace falta otro apartado para cada caso raro que aparezca
+    en: That another section is needed for each odd case that turns up
+  porque:
+    es: Cada vez habría más.
+    en: There would be more and more.
+- texto:
+    es: Que sobra gente en la universidad
+    en: That the university has too many people
+  porque:
+    es: El fallo es del menú.
+    en: The fault is the menu's.
+pistas:
+- es: ¿En cuántos grupos cabe ella?
+  en: How many groups does she fit into?
+explicacion:
+  es: '[[maneras-de-agrupar|Por público]] solo si cada persona cabe en uno.'
+  en: '[[maneras-de-agrupar|By audience]] only if each person fits into one.'

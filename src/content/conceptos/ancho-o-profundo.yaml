@@ -1,0 +1,6 @@
+nombre: { es: "Ancho o profundo", en: "Broad or deep" }
+tipo: regla
+definicion:
+  es: "Un menú más bien ancho suele ir mejor que uno con muchos niveles: cada nivel es una decisión que se puede fallar."
+  en: "A rather broad menu usually works better than one with many levels: each level is a decision that can go wrong."
+relacionados: [ley-de-hick, menus-de-seleccion]

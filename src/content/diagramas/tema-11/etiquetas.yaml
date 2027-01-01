@@ -21,5 +21,5 @@ pantallas:
     valor: 12/03/1949
     ayuda: Día, mes y año|Day, month and year
   - tipo: campo
-    etiqueta: Teléfono móvil|Mobile phone
+    etiqueta: Tu teléfono móvil|Your mobile phone
     valor: '600123456'

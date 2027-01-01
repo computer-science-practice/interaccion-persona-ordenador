@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- donde-estoy
+enunciado:
+  es: Iria abre un enlace que le ha mandado una amiga. La página no dice de qué web es ni de qué trata.
+    ¿Qué pregunta queda sin contestar?
+  en: Iria opens a link a friend sent her. The page does not say which website it belongs to or what it
+    is about. Which question is left unanswered?
+opciones:
+- texto:
+    es: ¿Quién me lo ha mandado?
+    en: Who sent it to me?
+  porque:
+    es: Eso lo sabe.
+    en: She knows that.
+- texto:
+    es: ¿Dónde estoy?
+    en: Where am I?
+  correcta: true
+  porque:
+    es: Ni título ni nombre.
+    en: Neither title nor name.
+- texto:
+    es: ¿Cuánto falta?
+    en: How much is left?
+  porque:
+    es: No es una de las tres.
+    en: It is not one of the three.
+- texto:
+    es: ¿Cómo vuelvo?
+    en: How do I get back?
+  porque:
+    es: Puede que también, pero lo descrito es lo otro.
+    en: Perhaps that too, but what is described is the other one.
+pistas:
+- es: No ha pasado por la portada.
+  en: She has not been through the home page.
+explicacion:
+  es: Cada página [[donde-estoy|se presenta sola]].
+  en: Each page [[donde-estoy|introduces itself]].

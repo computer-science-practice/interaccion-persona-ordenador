@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- nombres-de-las-categorias
+enunciado:
+  es: Una tienda tiene "Ofertas", "Novedades", "Ropa" y "Otoño". Un abrigo nuevo rebajado podría estar
+    en los cuatro. ¿Qué falla?
+  en: A shop has "Offers", "New", "Clothes" and "Autumn". A new reduced coat could be in all four. What
+    is wrong?
+opciones:
+- texto:
+    es: El abrigo no debería estar rebajado, porque es nuevo
+    en: The coat should not be reduced, because it is new
+  porque:
+    es: No es cosa del menú.
+    en: That is not the menu's business.
+- texto:
+    es: 'Las categorías se pisan: mezclan cuatro criterios'
+    en: 'The categories overlap: they mix four criteria'
+  correcta: true
+  porque:
+    es: Precio, fecha, tipo y estación.
+    en: Price, date, type and season.
+- texto:
+    es: Hay pocas categorías
+    en: There are too few categories
+  porque:
+    es: El problema es que se solapan.
+    en: The problem is that they overlap.
+- texto:
+    es: Los nombres son palabras técnicas
+    en: The names are technical words
+  porque:
+    es: Son corrientes.
+    en: They are ordinary.
+pistas:
+- es: ¿Con qué criterio está hecho cada apartado?
+  en: By what criterion is each section made?
+explicacion:
+  es: 'Un criterio para el menú y los demás como filtros: así las [[nombres-de-las-categorias|categorías]]
+    no se pisan.'
+  en: 'One criterion for the menu and the rest as filters: that way the [[nombres-de-las-categorias|categories]]
+    do not overlap.'

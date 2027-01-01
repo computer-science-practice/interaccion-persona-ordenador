@@ -1,0 +1,95 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- donde-estoy
+- migas-de-pan
+- nombres-de-las-categorias
+enunciado:
+  es: Esta página explica cómo reciclar aceite. Alguien llega desde un buscador. Señala los tres elementos
+    con un fallo.
+  en: This page explains how to recycle oil. Someone arrives from a search engine. Mark the three elements
+    with a fault.
+pantalla:
+  tipo: pantalla
+  aparato: ordenador
+  nombre: Vallehondo limpio|Clean Vallehondo
+  fallos: true
+  partes:
+  - tipo: fila
+    partes:
+    - tipo: enlace
+      id: ini
+      texto: Inicio|Home
+    - tipo: enlace
+      id: que
+      texto: Qué reciclo|What to recycle
+    - tipo: enlace
+      id: sed
+      texto: SGR-2|SGR-2
+  - tipo: migas
+    id: mig
+    items:
+    - Inicio|Home
+    - Ver más|See more
+    - Aceite|Oil
+  - tipo: titulo
+    id: tit
+    texto: ¡Bienvenido!|Welcome!
+  - tipo: texto
+    id: txt
+    texto: Guarda el aceite frío en una botella y llévala al punto limpio.|Keep cold oil in a bottle and
+      take it to the recycling point.
+  - tipo: enlace
+    id: map
+    texto: Ver dónde está el punto limpio|See where the recycling point is
+problemas:
+- id: nombre
+  texto:
+    es: El nombre no se entiende desde fuera
+    en: The name makes no sense to outsiders
+- id: camino
+  texto:
+    es: No dice un sitio de verdad
+    en: It does not name a real place
+- id: tema
+  texto:
+    es: No dice de qué trata la página
+    en: It does not say what the page is about
+elementos:
+- id: sed
+  problema: nombre
+  porque:
+    es: Es una sigla de dentro.
+    en: It is an internal acronym.
+- id: mig
+  problema: camino
+  porque:
+    es: '"Ver más" no es un apartado: es un botón que se pulsó.'
+    en: '"See more" is not a section: it is a button that was pressed.'
+- id: tit
+  problema: tema
+  porque:
+    es: Tendría que decir "Cómo reciclar aceite".
+    en: It should say "How to recycle oil".
+- id: ini
+  porque:
+    es: En su sitio.
+    en: In its place.
+- id: que
+  porque:
+    es: Se adivina lo que hay.
+    en: You can guess what is there.
+- id: txt
+  porque:
+    es: Claro y corto.
+    en: Clear and short.
+- id: map
+  porque:
+    es: Dice a dónde lleva.
+    en: It says where it leads.
+pistas:
+- es: Lee el menú, las migas y el título como si acabaras de llegar.
+  en: Read the menu, the breadcrumbs and the title as if you had just arrived.
+explicacion:
+  es: Quien llega de fuera solo tiene estas tres pistas para saber [[donde-estoy|dónde está]].
+  en: Someone arriving from outside has only these three clues to know [[donde-estoy|where they are]].
