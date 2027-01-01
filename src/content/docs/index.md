@@ -21,6 +21,16 @@ Accesibilidad". El contenido también puede variar: compáralo con la guía doce
 - **Conceptos**: una ficha por idea, norma o método. Los términos enlazados del texto abren
   una ventanita con la definición, sin salir de la página.
 - **Resumen**: cada tema en una página, para repasar.
+- **[Ejercicios](ejercicios/)**: 45 por tema, de nivel fácil, medio y difícil, con corrección al momento, y unos cuantos más, sin nota, para
+  justificar un diseño por escrito. En muchos hay que encontrar los fallos de una pantalla. Cada tema tiene además un examen.
+- **[Práctica rápida](practica-rapida/)**: ejercicios al azar de uno en uno, para un rato suelto.
+  Eliges los temas y el nivel, y lo dejas cuando quieras.
+- **[Examen final](examen-final/)**: diez preguntas de los temas que elijas, ocho con nota y dos para escribir, sin saber de cuál es cada una.
+- **[Proyectos](proyectos/)**: diseñar una aplicación desde cero, y revisar y arreglar una web con fallos. Sin instalar nada.
+- **[Plantillas](plantillas/)**: guion de entrevista, ficha de persona, plan de prueba e informes, para rellenar.
+- **[Herramientas](herramientas/)**: contraste entre dos colores, puntuación del cuestionario SUS y lista para revisar la accesibilidad.
+- **[Recursos](recursos/)**: normas, libros abiertos y herramientas gratuitas.
+- **[Referencias](referencias/)**: de dónde sale el material, con la bibliografía de la asignatura.
 
 Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 

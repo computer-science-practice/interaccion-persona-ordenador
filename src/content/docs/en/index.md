@@ -21,6 +21,16 @@ Accesibilidad" in Spanish. The content may also vary: compare it with the syllab
 - **Concepts**: one card per idea, standard or method. Linked terms in the text open a small window
   with the definition, without leaving the page.
 - **Summary**: each topic on one page, for revision.
+- **[Exercises](ejercicios/)**: 45 per topic, easy, intermediate and hard, checked instantly, and a few more, not marked, to justify a
+  design in writing. In many of them you have to find the faults in a screen. Each topic also has an exam.
+- **[Quick practice](practica-rapida/)**: random exercises one at a time, for when you have a
+  moment. You choose the topics and the level, and stop whenever you want.
+- **[Final exam](examen-final/)**: ten questions from the topics you choose, eight marked and two to write, without knowing which topic each one comes from.
+- **[Projects](proyectos/)**: designing an app from scratch, and reviewing and fixing a website with faults. Nothing to install.
+- **[Templates](plantillas/)**: interview script, persona card, test plan and reports, ready to fill in.
+- **[Tools](herramientas/)**: contrast between two colours, SUS questionnaire score and a checklist for reviewing accessibility.
+- **[Resources](recursos/)**: standards, open books and free tools.
+- **[References](referencias/)**: where the material comes from, with the subject's bibliography.
 
 Each topic builds on the previous ones, so it is best to follow the order.
 
