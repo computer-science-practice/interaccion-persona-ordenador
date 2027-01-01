@@ -1,0 +1,6 @@
+nombre: { es: "Principios de la Gestalt", en: "Gestalt principles" }
+tipo: ley
+definicion:
+  es: "Dicen cuándo unas cosas sueltas se ven como un conjunto."
+  en: "They say when separate things are seen as a whole."
+relacionados: [proximidad, semejanza, region-comun, continuidad-y-cierre, figura-y-fondo]

@@ -34,7 +34,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 ### Las personas
 
-4. Percibir y prestar atención
+4. [Percibir y prestar atención](temario/tema-4/) · [resumen](resumen/tema-4/) · [ejercicios](ejercicios/tema-4/) · [examen](ejercicios/tema-4/examen/)
 5. Recordar y decidir
 6. Por qué nos equivocamos
 7. Modelos mentales, metáforas y pistas de uso

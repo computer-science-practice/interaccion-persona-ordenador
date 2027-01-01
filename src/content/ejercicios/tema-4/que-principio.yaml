@@ -1,0 +1,69 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- principios-de-la-gestalt
+enunciado:
+  es: ¿Qué principio hace que cada cosa se vea como un grupo?
+  en: Which principle makes each thing look like a group?
+grupos:
+- id: pr
+  nombre:
+    es: Proximidad
+    en: Proximity
+- id: se
+  nombre:
+    es: Semejanza
+    en: Similarity
+- id: re
+  nombre:
+    es: Región común
+    en: Common region
+elementos:
+- texto:
+    es: En un número de teléfono, las cifras van de tres en tres
+    en: In a phone number, the digits go in threes
+  grupo: pr
+  porque:
+    es: Los huecos hacen los grupos.
+    en: The gaps make the groups.
+- texto:
+    es: En un mapa, todas las farmacias son cruces verdes
+    en: On a map, all the pharmacies are green crosses
+  grupo: se
+  porque:
+    es: Mismo color y misma forma.
+    en: Same colour and same shape.
+- texto:
+    es: Cada foto tiene su pie justo debajo y mucho hueco hasta la siguiente
+    en: Each photo has its caption right below and a big gap before the next
+  grupo: pr
+  porque:
+    es: Lo cercano va junto.
+    en: What is close goes together.
+- texto:
+    es: En un horario, las clases de la tarde están en naranja
+    en: In a timetable, afternoon classes are in orange
+  grupo: se
+  porque:
+    es: Se parecen en el color.
+    en: They share a colour.
+- texto:
+    es: El total y el botón de pagar están sobre un mismo fondo gris
+    en: The total and the pay button are on the same grey background
+  grupo: re
+  porque:
+    es: Comparten fondo.
+    en: They share a background.
+- texto:
+    es: Cada receta está dentro de su tarjeta
+    en: Each recipe is inside its card
+  grupo: re
+  porque:
+    es: El borde las junta.
+    en: The border groups them.
+pistas:
+- es: ¿Están cerca, se parecen o comparten borde?
+  en: Are they close, alike, or do they share a border?
+explicacion:
+  es: Son tres de los [[principios-de-la-gestalt|principios de la Gestalt]].
+  en: They are three of the [[principios-de-la-gestalt|Gestalt principles]].

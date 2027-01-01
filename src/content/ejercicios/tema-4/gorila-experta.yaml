@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ceguera-por-falta-de-atencion
+enunciado:
+  es: Una radióloga con veinte años de experiencia busca manchas pequeñas en una imagen y no ve una figura
+    rara, grande, en la misma imagen. ¿Qué conclusión es correcta?
+  en: A radiologist with twenty years' experience looks for small spots in an image and does not see a
+    strange, large shape in the same image. Which conclusion is right?
+opciones:
+- texto:
+    es: No sabe hacer su trabajo y necesita más formación
+    en: She cannot do her job and needs more training
+  porque:
+    es: Le pasa también a quien es experta.
+    en: It happens to experts too.
+- texto:
+    es: Tiene un problema en la visión central
+    en: She has a problem with her central vision
+  porque:
+    es: La ceguera es de la atención.
+    en: The blindness is one of attention.
+- texto:
+    es: La experiencia no libra de esta ceguera
+    en: Experience does not protect you from this blindness
+  correcta: true
+  porque:
+    es: Cuanto más se centra en algo, más deja fuera.
+    en: The more you focus on one thing, the more you leave out.
+- texto:
+    es: La imagen era mala, porque lo grande siempre se ve
+    en: The image was bad, because big things are always seen
+  porque:
+    es: No, si no se busca.
+    en: Not if you are not looking for them.
+pistas:
+- es: ¿Era buena o mala su vista? ¿Y su atención?
+  en: Was her eyesight good or bad? And her attention?
+explicacion:
+  es: 'La [[ceguera-por-falta-de-atencion|ceguera por falta de atención]] no es un despiste: es el precio
+    de concentrarse.'
+  en: '[[ceguera-por-falta-de-atencion|Inattentional blindness]] is not carelessness: it is the price
+    of concentrating.'

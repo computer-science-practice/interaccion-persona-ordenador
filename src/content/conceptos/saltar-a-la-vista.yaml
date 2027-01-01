@@ -1,0 +1,9 @@
+nombre: { es: "Saltar a la vista", en: "Popping out" }
+tipo: definicion
+definicion:
+  es: "Lo que difiere en color, tamaño, inclinación o movimiento se ve de golpe, si es poco."
+  en: "What differs in colour, size, tilt or movement is seen at once, if it is rare."
+relacionados: [atencion-selectiva]
+errores:
+  - es: "Destacar diez cosas: entonces no destaca ninguna."
+    en: "Highlighting ten things: then none of them stands out."

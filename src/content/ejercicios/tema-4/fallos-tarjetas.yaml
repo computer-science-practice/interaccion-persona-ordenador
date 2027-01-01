@@ -1,0 +1,96 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- proximidad
+- region-comun
+enunciado:
+  es: Cada obra de teatro tiene su nombre, su hora y su botón. Señala los dos elementos mal colocados
+    y di qué les pasa.
+  en: Each play has its name, its time and its button. Mark the two badly placed elements and say what
+    is wrong with them.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Teatro|Theatre
+  fallos: true
+  partes:
+  - tipo: tarjeta
+    partes:
+    - tipo: titulo
+      id: n1
+      texto: El faro|The lighthouse
+      tam: 16.0
+    - tipo: texto
+      id: h1
+      texto: Viernes, 20:00|Friday, 20:00
+  - tipo: tarjeta
+    partes:
+    - tipo: boton
+      id: b1
+      texto: Comprar "El faro"|Buy "The lighthouse"
+      estilo: secundario
+    - tipo: titulo
+      id: n2
+      texto: La visita|The visit
+      tam: 16.0
+    - tipo: texto
+      id: h2
+      texto: Sábado, 19:00|Saturday, 19:00
+    - tipo: boton
+      id: b2
+      texto: Comprar "La visita"|Buy "The visit"
+      estilo: secundario
+  - tipo: espacio
+  - tipo: texto
+    id: nota
+    texto: 'Precio de "El faro": 12 €|Price of "The lighthouse": €12'
+problemas:
+- id: otra
+  texto:
+    es: Está dentro de la tarjeta de otra obra
+    en: It is inside another play's card
+- id: fuera
+  texto:
+    es: Está fuera de su tarjeta y lejos de ella
+    en: It is outside its card and far from it
+- id: distinto
+  texto:
+    es: Se ve distinto a los de su clase
+    en: It looks different from others of its kind
+elementos:
+- id: b1
+  problema: otra
+  porque:
+    es: Por la región común parece de "La visita".
+    en: Through common region it seems to belong to "The visit".
+- id: nota
+  problema: fuera
+  porque:
+    es: El precio está al final, lejos de su obra.
+    en: The price is at the end, far from its play.
+- id: n1
+  porque:
+    es: Encabeza su tarjeta.
+    en: It heads its card.
+- id: h1
+  porque:
+    es: Junto a su nombre y en su tarjeta.
+    en: Next to its name and in its card.
+- id: n2
+  porque:
+    es: Encabeza los datos de su obra.
+    en: It heads its play's details.
+- id: h2
+  porque:
+    es: Justo debajo de su nombre.
+    en: Right below its name.
+- id: b2
+  porque:
+    es: En su tarjeta, tras sus datos.
+    en: In its card, after its details.
+pistas:
+- es: Lee cada texto y mira en qué tarjeta está.
+  en: Read each text and see which card it is in.
+explicacion:
+  es: 'Lo que es de una cosa va con ella: [[region-comun|región común]] y [[proximidad|proximidad]].'
+  en: 'What belongs to a thing goes with it: [[region-comun|common region]] and [[proximidad|proximity]].'

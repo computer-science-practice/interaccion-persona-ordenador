@@ -1,0 +1,61 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- saltar-a-la-vista
+enunciado:
+  es: En un plano de asientos hay 200 sitios. ¿Qué marcas se encuentran de un vistazo y cuáles obligan
+    a buscar?
+  en: A seating plan has 200 seats. Which marks are found at a glance and which force you to search?
+grupos:
+- id: va
+  nombre:
+    es: De un vistazo
+    en: At a glance
+- id: bu
+  nombre:
+    es: Hay que buscar
+    en: You have to search
+elementos:
+- texto:
+    es: Tu asiento es el que pone 14F
+    en: Your seat is the one that says 14F
+  grupo: bu
+  porque:
+    es: Hay que leer números.
+    en: You have to read numbers.
+- texto:
+    es: Tu asiento es naranja y redondo; hay muchos naranjas cuadrados y muchos azules redondos
+    en: Your seat is orange and round; there are many orange squares and many blue circles
+  grupo: bu
+  porque:
+    es: Ni el color ni la forma bastan por sí solos.
+    en: Neither colour nor shape is enough alone.
+- texto:
+    es: Tu asiento es el único naranja
+    en: Your seat is the only orange one
+  grupo: va
+  porque:
+    es: Un color que no se repite.
+    en: A colour that is not repeated.
+- texto:
+    es: Tu asiento es el único que se mueve
+    en: Your seat is the only one that moves
+  grupo: va
+  porque:
+    es: El movimiento salta.
+    en: Movement pops out.
+- texto:
+    es: Tu asiento es el doble de grande que los demás
+    en: Your seat is twice the size of the others
+  grupo: va
+  porque:
+    es: El tamaño salta.
+    en: Size pops out.
+pistas:
+- es: ¿Basta con una sola diferencia?
+  en: Is a single difference enough?
+explicacion:
+  es: Una diferencia [[saltar-a-la-vista|salta]]; una combinación de dos que se repiten por separado,
+    no.
+  en: One difference [[saltar-a-la-vista|pops out]]; a combination of two that are repeated separately
+    does not.

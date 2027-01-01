@@ -1,0 +1,66 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- ceguera-al-cambio
+- ceguera-por-falta-de-atencion
+- cambio-de-tarea
+enunciado:
+  es: ¿Qué causa ataca cada arreglo?
+  en: Which cause does each fix tackle?
+grupos:
+- id: ca
+  nombre:
+    es: Ceguera al cambio
+    en: Change blindness
+- id: an
+  nombre:
+    es: Ceguera a los anuncios
+    en: Banner blindness
+- id: ta
+  nombre:
+    es: Coste de cambiar de tarea
+    en: Cost of switching tasks
+elementos:
+- texto:
+    es: Al volver, la aplicación abre la última carta a medias
+    en: On coming back, the app opens the last unfinished letter
+  grupo: ta
+  porque:
+    es: Recuerda por dónde se iba.
+    en: It remembers where you were.
+- texto:
+    es: La fila recién guardada se queda un momento con fondo amarillo
+    en: The row just saved keeps a yellow background for a moment
+  grupo: ca
+  porque:
+    es: Señala lo que ha cambiado.
+    en: It marks what has changed.
+- texto:
+    es: Los mensajes se juntan y llegan una vez por hora
+    en: Messages are grouped and arrive once an hour
+  grupo: ta
+  porque:
+    es: Menos cortes.
+    en: Fewer breaks.
+- texto:
+    es: El total se actualiza sin recargar la página
+    en: The total updates without loading the page again
+  grupo: ca
+  porque:
+    es: Quita el corte que esconde el cambio.
+    en: It removes the break that hides the change.
+- texto:
+    es: El aviso pasa del lateral al texto, con el mismo aspecto que este
+    en: The notice moves from the side into the text, looking just like it
+  grupo: an
+  porque:
+    es: Deja de parecer publicidad.
+    en: It no longer looks like advertising.
+pistas:
+- es: ¿Se nota el cambio, se deja de saltar o se pierde menos el hilo?
+  en: Is the change noticed, is it no longer skipped, or is the thread kept?
+explicacion:
+  es: 'Cada fenómeno tiene su arreglo: por eso hay que distinguir la [[ceguera-al-cambio|ceguera al cambio]]
+    de las demás.'
+  en: 'Each phenomenon has its own fix: that is why [[ceguera-al-cambio|change blindness]] must be told
+    apart from the others.'

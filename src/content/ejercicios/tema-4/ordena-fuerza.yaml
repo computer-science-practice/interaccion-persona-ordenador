@@ -1,0 +1,27 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- principios-de-la-gestalt
+enunciado:
+  es: Una lista tiene 12 contactos seguidos, todos iguales. Se quiere que se vean tres grupos de 4. Ordena
+    los cambios del que menos separa los grupos al que más. Cada uno incluye lo anterior.
+  en: A list has 12 contacts in a row, all alike. Three groups of 4 should be visible. Put the changes
+    in order, from the one that separates the groups least to the one that separates them most. Each includes
+    the previous ones.
+pasos:
+- es: 'Nada: 12 filas con el mismo hueco'
+  en: 'Nothing: 12 rows with the same gap'
+- es: Un poco más de hueco cada 4 filas
+  en: A slightly larger gap every 4 rows
+- es: Además, un título encima de cada grupo
+  en: Also, a heading above each group
+- es: Además, cada grupo dentro de un recuadro
+  en: Also, each group inside a box
+pistas:
+- es: Cada paso suma una señal.
+  en: Each step adds a signal.
+explicacion:
+  es: 'Hueco, título y borde: las señales se suman, y la [[region-comun|región común]] es la que más cierra
+    el grupo.'
+  en: 'Gap, heading and border: signals add up, and [[region-comun|common region]] is what closes the
+    group most.'

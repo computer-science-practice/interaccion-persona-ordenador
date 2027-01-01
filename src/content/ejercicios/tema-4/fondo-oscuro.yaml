@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- figura-y-fondo
+enunciado:
+  es: Al abrir un cuadro de diálogo, el resto de la página se oscurece. ¿Qué se consigue?
+  en: When a dialogue box opens, the rest of the page goes dark. What does this achieve?
+opciones:
+- texto:
+    es: Que la página gaste menos batería mientras tanto
+    en: That the page uses less battery meanwhile
+  porque:
+    es: No es el motivo.
+    en: That is not the reason.
+- texto:
+    es: Que se vea claro qué está delante
+    en: That it is clear what is in front
+  correcta: true
+  porque:
+    es: El cuadro es la figura; la página, el fondo.
+    en: The box is the figure; the page, the ground.
+- texto:
+    es: Que la persona crea que la página se ha cerrado
+    en: That the person believes the page has closed
+  porque:
+    es: Sigue viéndose detrás.
+    en: It is still visible behind.
+- texto:
+    es: Que no se pueda leer el cuadro
+    en: That the box cannot be read
+  porque:
+    es: Se lee mejor.
+    en: It is easier to read.
+pistas:
+- es: ¿A qué se mira primero?
+  en: What do you look at first?
+explicacion:
+  es: Separar [[figura-y-fondo|figura y fondo]] dice dónde hay que actuar.
+  en: Separating [[figura-y-fondo|figure and ground]] says where to act.

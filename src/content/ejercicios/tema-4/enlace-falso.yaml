@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- semejanza
+enunciado:
+  es: En una web los enlaces son azules y subrayados. Un título también, pero no lleva a ningún sitio.
+    ¿Qué principio hace que la gente lo pulse?
+  en: On a website, links are blue and underlined. So is one heading, but it goes nowhere. Which principle
+    makes people press it?
+opciones:
+- texto:
+    es: La proximidad
+    en: Proximity
+  porque:
+    es: No importa lo cerca que esté.
+    en: How close it is does not matter.
+- texto:
+    es: La región común
+    en: Common region
+  porque:
+    es: No hay ningún borde.
+    en: There is no border.
+- texto:
+    es: El cierre
+    en: Closure
+  porque:
+    es: No falta ningún trozo.
+    en: No part is missing.
+- texto:
+    es: La semejanza
+    en: Similarity
+  correcta: true
+  porque:
+    es: Parece un enlace.
+    en: It looks like a link.
+pistas:
+- es: ¿Por qué piensan que es un enlace?
+  en: Why do they think it is a link?
+explicacion:
+  es: 'Lo que se parece se toma por igual: es la [[semejanza|semejanza]].'
+  en: 'What looks alike is taken to be the same: that is [[semejanza|similarity]].'

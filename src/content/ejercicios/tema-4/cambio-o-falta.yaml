@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ceguera-al-cambio
+- ceguera-por-falta-de-atencion
+enunciado:
+  es: Alguien ve un vídeo con dos tomas de la misma sala. Entre las dos, un cuadro cambia de pared y no
+    lo nota. ¿Qué es y por qué no es lo otro?
+  en: Someone watches a video with two shots of the same room. Between the two, a painting changes walls
+    and they do not notice. What is it, and why is it not the other one?
+opciones:
+- texto:
+    es: 'Ceguera por falta de atención: no conocía la sala'
+    en: 'Inattentional blindness: they did not know the room'
+  porque:
+    es: No depende de conocerla.
+    en: It does not depend on knowing it.
+- texto:
+    es: 'Ceguera por falta de atención: el cuadro no se ve en ninguna toma'
+    en: 'Inattentional blindness: the painting is not seen in either shot'
+  porque:
+    es: Puede verse en las dos.
+    en: It may be seen in both.
+- texto:
+    es: 'Ceguera al cambio: nunca se ven los cambios lentos'
+    en: 'Change blindness: slow changes are never seen'
+  porque:
+    es: Aquí el cambio es de golpe, en un corte.
+    en: Here the change is sudden, at a cut.
+- texto:
+    es: 'Ceguera al cambio: hay que comparar antes y después'
+    en: 'Change blindness: you have to compare before and after'
+  correcta: true
+  porque:
+    es: El cuadro se vio; lo que no se notó es que cambió.
+    en: The painting was seen; what went unnoticed is that it changed.
+pistas:
+- es: ¿El fallo es no ver una cosa o no comparar dos momentos?
+  en: Is the failure not seeing one thing, or not comparing two moments?
+explicacion:
+  es: La [[ceguera-al-cambio|ceguera al cambio]] necesita dos momentos; la otra, solo uno.
+  en: '[[ceguera-al-cambio|Change blindness]] needs two moments; the other needs only one.'

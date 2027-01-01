@@ -1,0 +1,6 @@
+nombre: { es: "Visión central y periférica", en: "Central and peripheral vision" }
+tipo: definicion
+definicion:
+  es: "La central es una zona pequeña con detalle; la periférica la rodea, es borrosa y nota el movimiento."
+  en: "Central vision is a small detailed area; peripheral vision surrounds it, is blurred and notices movement."
+relacionados: [percepcion, ceguera-al-cambio]

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- atencion-selectiva
+- vision-central
+enunciado:
+  es: Junto a un texto largo hay un dibujo que se mueve sin parar. ¿Por qué molesta aunque no se mire?
+  en: Next to a long text there is a picture that keeps moving. Why is it annoying even if you do not
+    look at it?
+opciones:
+- texto:
+    es: La visión central ve siempre la pantalla entera con detalle
+    en: Central vision always sees the whole screen in detail
+  porque:
+    es: Ve una zona muy pequeña.
+    en: It sees a very small area.
+- texto:
+    es: Los dibujos tardan más que el texto en cargarse en la página
+    en: Pictures take longer than text to load on the page
+  porque:
+    es: No es la causa.
+    en: That is not the cause.
+- texto:
+    es: Lo que se mueve se agrupa con el texto por proximidad
+    en: What moves is grouped with the text by proximity
+  porque:
+    es: No es lo que molesta.
+    en: That is not what is annoying.
+- texto:
+    es: La visión periférica nota el movimiento y tira de la atención
+    en: Peripheral vision notices movement and pulls at attention
+  correcta: true
+  porque:
+    es: Es un estímulo que arrastra.
+    en: It is a stimulus that drags it.
+pistas:
+- es: ¿Qué hace bien la visión de los lados?
+  en: What is side vision good at?
+explicacion:
+  es: Lo que se mueve gana a la [[atencion-selectiva|atención]] que se quería dirigir al texto.
+  en: What moves beats the [[atencion-selectiva|attention]] meant for the text.

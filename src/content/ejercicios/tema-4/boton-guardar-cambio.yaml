@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- ceguera-al-cambio
+enunciado:
+  es: Al pulsar "Guardar", la página entera vuelve a cargarse y aparece igual, salvo una línea verde arriba.
+    Mucha gente no sabe si se ha guardado. ¿Qué arreglo ataca la causa?
+  en: When you press "Save", the whole page loads again and looks the same, except for a green line at
+    the top. Many people do not know whether it was saved. Which fix tackles the cause?
+opciones:
+- texto:
+    es: No recargar y cambiar el botón a "Guardado"
+    en: Not reloading and changing the button to "Saved"
+  correcta: true
+  porque:
+    es: Sin corte y donde se está mirando.
+    en: No break, and where they are looking.
+- texto:
+    es: Poner la línea un poco más verde
+    en: Making the line a little greener
+  porque:
+    es: Sigue lejos y tras un corte.
+    en: It is still far away and after a break.
+- texto:
+    es: Explicar en la ayuda que hay una línea verde
+    en: Explaining in the help that there is a green line
+  porque:
+    es: Nadie lo leerá.
+    en: Nobody will read it.
+- texto:
+    es: Recargar la página dos veces para que se note
+    en: Loading the page twice so that it is noticed
+  porque:
+    es: Dos cortes.
+    en: Two breaks.
+pistas:
+- es: 'Dos causas: el corte y el sitio.'
+  en: 'Two causes: the break and the place.'
+explicacion:
+  es: La [[ceguera-al-cambio|ceguera al cambio]] aparece con un corte y lejos de la mirada.
+  en: '[[ceguera-al-cambio|Change blindness]] appears with a break and far from the gaze.'

@@ -1,0 +1,6 @@
+nombre: { es: "Continuidad y cierre", en: "Continuity and closure" }
+tipo: ley
+definicion:
+  es: "Continuidad: lo alineado se ve como una serie. Cierre: completamos lo que falta."
+  en: "Continuity: aligned things are seen as a series. Closure: we complete what is missing."
+relacionados: [principios-de-la-gestalt]

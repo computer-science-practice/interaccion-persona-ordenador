@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- cambio-de-tarea
+enunciado:
+  es: Mientras Nieves apunta una cita, sale en medio de la pantalla "¿Qué te parece la aplicación?". ¿Cuándo
+    debería salir?
+  en: While Nieves is entering an appointment, "What do you think of the app?" appears in the middle of
+    the screen. When should it appear?
+opciones:
+- texto:
+    es: Cada vez que se equivoque en algo
+    en: Each time she makes a mistake
+  porque:
+    es: Es el peor momento.
+    en: That is the worst moment.
+- texto:
+    es: En medio, pero más pequeña y en otro color
+    en: In the middle, but smaller and in another colour
+  porque:
+    es: Sigue cortando.
+    en: It still cuts in.
+- texto:
+    es: Al empezar la cita, para quitárselo de encima
+    en: When she starts the appointment, to get it over with
+  porque:
+    es: También interrumpe.
+    en: It interrupts too.
+- texto:
+    es: Cuando haya terminado, y sin tapar nada
+    en: When she has finished, and without covering anything
+  correcta: true
+  porque:
+    es: No corta la tarea.
+    en: It does not cut into the task.
+pistas:
+- es: ¿Cuándo no pierde el hilo?
+  en: When does she not lose her thread?
+explicacion:
+  es: Cada interrupción obliga a un [[cambio-de-tarea|cambio de tarea]], que cuesta más de lo que dura.
+  en: Each interruption forces a [[cambio-de-tarea|task switch]], which costs more than it lasts.

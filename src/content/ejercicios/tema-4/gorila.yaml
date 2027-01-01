@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ceguera-por-falta-de-atencion
+enunciado:
+  es: ¿Verdadero o falso? Si algo está en el centro de la pantalla y es grande, seguro que la persona
+    lo ve.
+  en: True or false? If something is in the centre of the screen and is big, the person is sure to see
+    it.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Piensa en el vídeo del gorila.
+  en: Think of the gorilla video.
+explicacion:
+  es: 'Si atiende a otra cosa, puede no verlo: es la [[ceguera-por-falta-de-atencion|ceguera por falta
+    de atención]].'
+  en: 'If they are attending to something else, they may not see it: that is [[ceguera-por-falta-de-atencion|inattentional
+    blindness]].'

@@ -1,0 +1,54 @@
+tipo: test
+dificultad: media
+conceptos:
+- proximidad
+- region-comun
+enunciado:
+  es: ¿Qué cambio hace que se vea enseguida qué datos son del niño y cuáles de la madre?
+  en: Which change makes it immediately clear which details are the child's and which are the mother's?
+figura:
+  diagrama:
+    tipo: pantalla
+    aparato: movil
+    nombre: Inscripción|Sign-up
+    partes:
+    - tipo: campo
+      etiqueta: Nombre|Name
+    - tipo: campo
+      etiqueta: Edad|Age
+    - tipo: campo
+      etiqueta: Nombre|Name
+    - tipo: campo
+      etiqueta: Teléfono|Phone
+opciones:
+- texto:
+    es: Ordenar los cuatro campos por orden alfabético
+    en: Putting the four fields in alphabetical order
+  porque:
+    es: Los mezcla más.
+    en: It mixes them more.
+- texto:
+    es: Escribir una nota al final que lo explique
+    en: Writing a note at the end to explain it
+  porque:
+    es: Hay que verlo antes de rellenar.
+    en: You need to see it before filling them in.
+- texto:
+    es: Dos tarjetas, "Niño" y "Madre", con sus campos dentro
+    en: Two cards, "Child" and "Mother", with their fields inside
+  correcta: true
+  porque:
+    es: El borde y el título separan los grupos.
+    en: The border and the heading separate the groups.
+- texto:
+    es: Poner los cuatro campos del mismo color
+    en: Giving all four fields the same colour
+  porque:
+    es: Ya se parecen, y ese es el problema.
+    en: They already look alike, and that is the problem.
+pistas:
+- es: Hay dos campos "Nombre".
+  en: There are two "Name" fields.
+explicacion:
+  es: La [[region-comun|región común]] agrupa más que la distancia.
+  en: '[[region-comun|Common region]] groups more strongly than distance.'

@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- atencion-selectiva
+enunciado:
+  es: ¿Qué dirige la atención en cada caso?
+  en: What directs attention in each case?
+grupos:
+- id: ob
+  nombre:
+    es: El objetivo de la persona
+    en: The person's goal
+- id: es
+  nombre:
+    es: Un estímulo que arrastra
+    en: A stimulus that drags it
+elementos:
+- texto:
+    es: Repasar una lista para ver si está la leche
+    en: Going through a list to see whether milk is on it
+  grupo: ob
+  porque:
+    es: Lo decide la persona.
+    en: The person decides.
+- texto:
+    es: Un globo rojo que bota en una esquina
+    en: A red balloon bouncing in a corner
+  grupo: es
+  porque:
+    es: Nadie lo buscaba.
+    en: Nobody was looking for it.
+- texto:
+    es: Buscar en el cartel la puerta de un vuelo
+    en: Looking for a flight's gate on the board
+  grupo: ob
+  porque:
+    es: Sabe lo que quiere.
+    en: They know what they want.
+- texto:
+    es: Un vídeo que empieza solo al lado de la noticia
+    en: A video that starts by itself next to the news story
+  grupo: es
+  porque:
+    es: Se mueve y suena.
+    en: It moves and makes noise.
+pistas:
+- es: ¿Lo buscaba la persona o le ha llegado?
+  en: Was the person looking for it, or did it come to them?
+explicacion:
+  es: La [[atencion-selectiva|atención]] se puede dirigir o nos la pueden llevar.
+  en: '[[atencion-selectiva|Attention]] can be directed, or it can be taken from us.'

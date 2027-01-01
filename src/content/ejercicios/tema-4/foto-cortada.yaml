@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- continuidad-y-cierre
+enunciado:
+  es: En una fila de portadas de libros, la última se ve cortada por la mitad en el borde de la pantalla.
+    ¿Qué entiende la gente?
+  en: In a row of book covers, the last one is cut in half at the edge of the screen. What do people understand?
+opciones:
+- texto:
+    es: Que el libro está agotado
+    en: That the book is out of stock
+  porque:
+    es: Eso se diría con palabras.
+    en: That would be said in words.
+- texto:
+    es: Que la imagen no se ha cargado del todo
+    en: That the picture has not fully loaded
+  porque:
+    es: Se ve bien, solo cortada.
+    en: It looks fine, just cut off.
+- texto:
+    es: Que la pantalla está estropeada en el borde
+    en: That the screen is broken at the edge
+  porque:
+    es: El resto se ve bien.
+    en: The rest looks fine.
+- texto:
+    es: Que hay más libros hacia ese lado
+    en: That there are more books that way
+  correcta: true
+  porque:
+    es: Completan lo que falta.
+    en: They complete what is missing.
+pistas:
+- es: Imaginas el resto del libro sin pensarlo.
+  en: You imagine the rest of the book without thinking.
+explicacion:
+  es: Es el [[continuidad-y-cierre|cierre]], usado como pista.
+  en: It is [[continuidad-y-cierre|closure]], used as a clue.

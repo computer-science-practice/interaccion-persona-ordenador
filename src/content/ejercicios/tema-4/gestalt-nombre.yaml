@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- principios-de-la-gestalt
+enunciado:
+  es: ¿Qué escuela de psicólogos estudió cómo agrupamos lo que vemos? Su nombre es una palabra alemana.
+  en: Which school of psychologists studied how we group what we see? Its name is a German word.
+respuestas:
+  es:
+  - Gestalt
+  - la Gestalt
+  - escuela de la Gestalt
+  en:
+  - Gestalt
+  - the Gestalt school
+  - Gestalt school
+pistas:
+- es: Significa "forma".
+  en: It means "form".
+explicacion:
+  es: Sus [[principios-de-la-gestalt|principios]] siguen siendo la base para ordenar una pantalla.
+  en: Its [[principios-de-la-gestalt|principles]] are still the basis for organising a screen.

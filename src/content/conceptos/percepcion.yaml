@@ -1,0 +1,6 @@
+nombre: { es: "Percepción", en: "Perception" }
+tipo: definicion
+definicion:
+  es: "Lo que hace el cerebro para dar sentido a lo que llega por los sentidos, con ayuda de lo que espera."
+  en: "What the brain does to make sense of what arrives through the senses, helped by what it expects."
+relacionados: [vision-central, atencion-selectiva]

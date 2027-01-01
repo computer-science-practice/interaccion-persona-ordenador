@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- region-comun
+- proximidad
+enunciado:
+  es: Dos fotos están muy juntas, pero hay una línea entre ellas. ¿Cómo se ven?
+  en: Two photos are very close together, but there is a line between them. How are they seen?
+opciones:
+- texto:
+    es: Como fondo de la página
+    en: As the page background
+  porque:
+    es: Las fotos son figura.
+    en: The photos are the figure.
+- texto:
+    es: Como una sola foto más grande
+    en: As one bigger photo
+  porque:
+    es: La línea lo impide.
+    en: The line prevents it.
+- texto:
+    es: Como cosas separadas, porque la línea pesa más
+    en: As separate things, because the line weighs more
+  correcta: true
+  porque:
+    es: Cada una queda en su región.
+    en: Each is left in its own region.
+- texto:
+    es: Como un grupo, porque lo cercano siempre gana
+    en: As a group, because closeness always wins
+  porque:
+    es: El borde suele ganar.
+    en: The border usually wins.
+pistas:
+- es: Piensa en dos casillas de una tabla.
+  en: Think of two cells in a table.
+explicacion:
+  es: Cuando chocan, la [[region-comun|región común]] suele ganar a la [[proximidad|proximidad]].
+  en: When they clash, [[region-comun|common region]] usually beats [[proximidad|proximity]].

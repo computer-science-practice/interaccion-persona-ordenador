@@ -16,7 +16,7 @@ Versión condensada de cada tema, pensada para repasar.
 
 ## Las personas
 
-4. Percibir y prestar atención
+4. [Percibir y prestar atención](tema-4/)
 5. Recordar y decidir
 6. Por qué nos equivocamos
 7. Modelos mentales, metáforas y pistas de uso

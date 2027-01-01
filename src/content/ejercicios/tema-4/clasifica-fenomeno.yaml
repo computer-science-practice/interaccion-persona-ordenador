@@ -1,0 +1,66 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- ceguera-por-falta-de-atencion
+- ceguera-al-cambio
+- cambio-de-tarea
+enunciado:
+  es: ¿Qué le ha pasado a cada persona?
+  en: What happened to each person?
+grupos:
+- id: fa
+  nombre:
+    es: Ceguera por falta de atención
+    en: Inattentional blindness
+- id: ca
+  nombre:
+    es: Ceguera al cambio
+    en: Change blindness
+- id: ta
+  nombre:
+    es: Coste de cambiar de tarea
+    en: Cost of switching tasks
+elementos:
+- texto:
+    es: Buscando un enchufe, no ve a una amiga sentada al lado
+    en: Looking for a socket, they do not see a friend sitting next to it
+  grupo: fa
+  porque:
+    es: Atendía a otra cosa.
+    en: They were attending to something else.
+- texto:
+    es: Cuenta monedas y no oye que la llaman
+    en: They are counting coins and do not hear their name called
+  grupo: fa
+  porque:
+    es: La atención estaba en las monedas.
+    en: Attention was on the coins.
+- texto:
+    es: La página parpadea y ahora el precio es otro, pero no lo nota
+    en: The page flickers and the price is now different, but they do not notice
+  grupo: ca
+  porque:
+    es: Cambió en un corte.
+    en: It changed during a break.
+- texto:
+    es: Al volver a la lista, hay una fila nueva y no se da cuenta
+    en: Back on the list, there is a new row and they do not realise
+  grupo: ca
+  porque:
+    es: Algo ha cambiado y no se nota.
+    en: Something changed and was not noticed.
+- texto:
+    es: Contesta a un mensaje y luego no sabe qué fila estaba copiando
+    en: They answer a message and then do not know which row they were copying
+  grupo: ta
+  porque:
+    es: Ha perdido el hilo.
+    en: They lost the thread.
+pistas:
+- es: ¿No lo vio, no notó que cambiaba o perdió el hilo?
+  en: Did they not see it, not notice it change, or lose the thread?
+explicacion:
+  es: 'Se parecen, pero se arreglan de otra manera: [[ceguera-por-falta-de-atencion|falta de atención]],
+    [[ceguera-al-cambio|cambio]] y [[cambio-de-tarea|tarea]].'
+  en: 'They look alike, but are fixed differently: [[ceguera-por-falta-de-atencion|inattention]], [[ceguera-al-cambio|change]]
+    and [[cambio-de-tarea|task]].'

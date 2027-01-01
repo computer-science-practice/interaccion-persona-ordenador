@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- semejanza
+enunciado:
+  es: En una aplicación, "Responder", "Archivar" y "Borrar para siempre" son tres botones grises iguales.
+    ¿Cuál es el problema?
+  en: In an app, "Reply", "Archive" and "Delete forever" are three identical grey buttons. What is the
+    problem?
+opciones:
+- texto:
+    es: El gris no se puede usar en un botón
+    en: Grey cannot be used on a button
+  porque:
+    es: Sí se puede.
+    en: It can.
+- texto:
+    es: Parecen igual de inofensivos
+    en: They look equally harmless
+  correcta: true
+  porque:
+    es: La semejanza dice "son lo mismo".
+    en: Similarity says "they are the same".
+- texto:
+    es: Deberían estar en orden alfabético
+    en: They should be in alphabetical order
+  porque:
+    es: No cambia nada.
+    en: It changes nothing.
+- texto:
+    es: Hay demasiados botones para la visión central
+    en: There are too many buttons for central vision
+  porque:
+    es: Son solo tres.
+    en: There are only three.
+pistas:
+- es: ¿Hacen cosas de la misma clase?
+  en: Do they do the same kind of thing?
+explicacion:
+  es: 'Lo que hace algo distinto tiene que verse distinto: [[semejanza|semejanza]] al revés.'
+  en: 'What does something different must look different: [[semejanza|similarity]] in reverse.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- continuidad-y-cierre
+enunciado:
+  es: Cuatro botones forman una fila recta; un quinto está 15 px más abajo. ¿Cómo se ve?
+  en: Four buttons form a straight row; a fifth is 15 px lower. How is it seen?
+opciones:
+- texto:
+    es: Como el más importante de los cinco, siempre
+    en: As the most important of the five, always
+  porque:
+    es: Solo se ve distinto.
+    en: It only looks different.
+- texto:
+    es: Como el fondo de la fila
+    en: As the background of the row
+  porque:
+    es: Sigue siendo figura.
+    en: It is still a figure.
+- texto:
+    es: Igual que los demás, porque 15 px no se notan
+    en: The same as the others, because 15 px is not noticeable
+  porque:
+    es: Se nota mucho en una fila.
+    en: In a row it is very noticeable.
+- texto:
+    es: Como algo aparte de los otros cuatro
+    en: As something separate from the other four
+  correcta: true
+  porque:
+    es: Rompe la línea que se seguía.
+    en: It breaks the line being followed.
+pistas:
+- es: El ojo sigue la línea.
+  en: The eye follows the line.
+explicacion:
+  es: 'Lo alineado se ve como una serie: [[continuidad-y-cierre|continuidad]]. Si es un despiste, parece
+    que significa algo.'
+  en: 'Aligned things are seen as a series: [[continuidad-y-cierre|continuity]]. If it is an oversight,
+    it seems to mean something.'

@@ -1,0 +1,6 @@
+nombre: { es: "Región común", en: "Common region" }
+tipo: ley
+definicion:
+  es: "Lo que está dentro del mismo borde o sobre el mismo fondo se ve como un grupo."
+  en: "Things inside the same border or on the same background are seen as a group."
+relacionados: [principios-de-la-gestalt, proximidad]

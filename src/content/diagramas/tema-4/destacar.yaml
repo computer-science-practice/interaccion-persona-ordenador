@@ -1,0 +1,37 @@
+tipo: pantallas
+pantallas:
+- rotulo: Un destacado|One highlight
+  aparato: movil
+  nombre: Mi cita|My appointment
+  atras: true
+  partes:
+  - tipo: texto
+    texto: Martes 14, 9:30, con enfermería|Tuesday 14, 9:30, with nursing
+  - tipo: boton
+    texto: Cambiar la cita|Change it
+    ancho: 268.0
+  - tipo: boton
+    texto: Añadir al calendario|Add to calendar
+    ancho: 268.0
+    estilo: secundario
+  - tipo: boton
+    texto: Cómo llegar|How to get there
+    ancho: 268.0
+    estilo: secundario
+- rotulo: Todo destacado|Everything highlighted
+  aparato: movil
+  nombre: Mi cita|My appointment
+  atras: true
+  partes:
+  - tipo: texto
+    texto: MARTES 14, 9:30, CON ENFERMERÍA|TUESDAY 14, 9:30, WITH NURSING
+    negrita: true
+  - tipo: boton
+    texto: Cambiar la cita|Change it
+    ancho: 268.0
+  - tipo: boton
+    texto: Añadir al calendario|Add to calendar
+    ancho: 268.0
+  - tipo: boton
+    texto: Cómo llegar|How to get there
+    ancho: 268.0

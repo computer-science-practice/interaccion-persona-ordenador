@@ -1,0 +1,32 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- principios-de-la-gestalt
+enunciado:
+  es: Busca en un objeto de tu casa (un mando, un electrodoméstico, una carta) dos cosas que se vean como
+    un grupo y di qué principio lo consigue.
+  en: Find, on an object at home (a remote, an appliance, a letter), two things that look like a group
+    and say which principle does it.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 60
+criterios:
+- es: Dice qué objeto y qué cosas
+  en: Says which object and which things
+- es: Nombra un principio del tema
+  en: Names a principle from the topic
+- es: Explica por qué es ese
+  en: Explains why it is that one
+ejemplo:
+  es: 'En la lavadora, los tres botones de temperatura están juntos y lejos de los demás: proximidad.
+    Además, están dentro de una línea blanca que los rodea, así que también es región común.'
+  en: 'On the washing machine, the three temperature buttons are close together and far from the rest:
+    proximity. They are also inside a white line that goes round them, so it is common region too.'
+pistas:
+- es: Huecos, colores y bordes.
+  en: Gaps, colours and borders.
+explicacion:
+  es: Une lo que se ve con el nombre del principio.
+  en: It ties what is seen to the name of the principle.

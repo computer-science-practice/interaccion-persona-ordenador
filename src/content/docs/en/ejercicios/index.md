@@ -17,3 +17,7 @@ Exams include two of them, at the end, and they do not count either.
 1. [Interaction, usability and user experience](tema-1/) · [exam](tema-1/examen/)
 2. [From typed commands to voice: a little history](tema-2/) · [exam](tema-2/examen/)
 3. [Interaction styles and devices](tema-3/) · [exam](tema-3/examen/)
+
+## People
+
+4. [Perceiving and paying attention](tema-4/) · [exam](tema-4/examen/)

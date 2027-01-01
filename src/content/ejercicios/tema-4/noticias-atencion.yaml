@@ -1,0 +1,49 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- atencion-selectiva
+enunciado:
+  es: 'Un periódico digital pone un vídeo que arranca solo al lado de cada noticia, porque "así la gente
+    se queda más tiempo". Escribe una respuesta a quien lo dirige: qué pasa en la cabeza de quien lee,
+    qué dato pedirías y qué harías tú.'
+  en: 'An online newspaper puts a video that starts by itself next to each story, because "that way people
+    stay longer". Write a reply to its director: what happens in a reader''s mind, what data you would
+    ask for and what you would do.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 90
+  max: 180
+criterios:
+- es: Explica el efecto con la visión periférica o la atención por el estímulo
+  en: Explains the effect with peripheral vision or stimulus-driven attention
+- es: 'Duda del dato: más tiempo no es mejor lectura'
+  en: 'Questions the figure: more time is not better reading'
+- es: Pide un dato que de verdad lo aclare
+  en: Asks for data that would really settle it
+- es: Propone una alternativa que también le sirva al periódico
+  en: Proposes an alternative that also suits the newspaper
+- es: El tono es respetuoso
+  en: The tone is respectful
+ejemplo:
+  es: Entiendo que el vídeo haga subir el tiempo en la página, pero creo que no mide lo que buscamos.
+    Lo que se mueve a un lado se nota sin querer, y cada vez que tira de los ojos hay que volver a buscar
+    la línea. Parte de ese tiempo extra puede ser gente releyendo el mismo párrafo. Antes de decidir,
+    miraría cuántas personas llegan al final de la noticia con vídeo y sin él, y cuántas vuelven esa semana.
+    Mientras tanto, propongo dejar el vídeo parado, con una imagen y un botón claro que diga cuánto dura.
+    Quien quiera verlo lo pondrá, y esas visitas valen más para quien se anuncia, porque son de personas
+    que lo están mirando. Si en un mes los datos dicen otra cosa, lo cambiamos.
+  en: I understand that the video increases time on the page, but I do not think it measures what we want.
+    Something moving to one side is noticed whether you like it or not, and each time it pulls your eyes
+    you have to find the line again. Part of that extra time may be people rereading the same paragraph.
+    Before deciding, I would look at how many people reach the end of the story with and without video,
+    and how many come back that week. Meanwhile, I suggest leaving the video stopped, with a picture and
+    a clear button saying how long it lasts. Those who want to see it will play it, and those views are
+    worth more to advertisers, because they come from people who are watching. If in a month the data
+    says otherwise, we will change it.
+pistas:
+- es: ¿Cuánto de ese tiempo es leer?
+  en: How much of that time is reading?
+explicacion:
+  es: Discute el dato con otro dato, y ofrece una salida.
+  en: It challenges the figure with another figure, and offers a way out.

@@ -1,0 +1,33 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- atencion-selectiva
+enunciado:
+  es: Mira una pantalla cualquiera durante cinco segundos y tápala. Di qué recuerdas y si era lo importante.
+  en: Look at any screen for five seconds and cover it. Say what you remember and whether it was what
+    mattered.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 60
+criterios:
+- es: Dice qué pantalla es
+  en: Says which screen it is
+- es: Nombra lo que recuerda
+  en: Names what is remembered
+- es: Dice si coincide con lo importante
+  en: Says whether it matches what matters
+ejemplo:
+  es: He mirado la web de mi gimnasio. Recuerdo una foto de una chica corriendo y un botón naranja, "Apúntate".
+    Yo ya estoy apuntado y venía a ver el horario, que no he visto. Para mí, lo que destacaba no era lo
+    importante.
+  en: I looked at my gym's website. I remember a photo of a girl running and an orange button, "Join".
+    I am already a member and came to see the timetable, which I did not see. For me, what stood out was
+    not what mattered.
+pistas:
+- es: Lo primero que te viene es lo que más destacaba.
+  en: The first thing that comes to mind is what stood out most.
+explicacion:
+  es: Distingue lo que se lleva los ojos de lo que la persona buscaba.
+  en: It separates what takes the eyes from what the person was looking for.

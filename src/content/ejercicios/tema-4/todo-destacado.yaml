@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- saltar-a-la-vista
+enunciado:
+  es: Una página tiene ocho textos en rojo y negrita para que se vean. ¿Qué ocurre?
+  en: A page has eight texts in bold red so that they are noticed. What happens?
+opciones:
+- texto:
+    es: No destaca ninguno
+    en: None of them stands out
+  correcta: true
+  porque:
+    es: Para destacar hay que ser la excepción.
+    en: To stand out you have to be the exception.
+- texto:
+    es: Solo destaca el que está más abajo
+    en: Only the lowest one stands out
+  porque:
+    es: No hay motivo.
+    en: There is no reason for that.
+- texto:
+    es: Se leen los ocho antes que lo demás
+    en: All eight are read before the rest
+  porque:
+    es: El ojo no sabe a cuál ir.
+    en: The eye does not know which to go to.
+- texto:
+    es: El rojo deja de verse después de un rato
+    en: Red stops being visible after a while
+  porque:
+    es: Se sigue viendo.
+    en: It is still visible.
+pistas:
+- es: ¿Qué es lo distinto si casi todo es rojo?
+  en: What is different if almost everything is red?
+explicacion:
+  es: Lo que [[saltar-a-la-vista|salta a la vista]] es lo raro.
+  en: What [[saltar-a-la-vista|pops out]] is what is rare.

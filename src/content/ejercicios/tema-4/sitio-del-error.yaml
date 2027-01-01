@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- vision-central
+- ceguera-al-cambio
+enunciado:
+  es: En una pantalla de ordenador grande, el botón "Enviar" está abajo a la derecha. ¿Dónde se ve mejor
+    el aviso de que falta un dato?
+  en: On a large computer screen, the "Send" button is at the bottom right. Where is a notice that something
+    is missing best seen?
+opciones:
+- texto:
+    es: Junto al campo que falta, y llevando allí a la persona
+    en: Next to the missing field, taking the person there
+  correcta: true
+  porque:
+    es: Queda donde se mira y donde se arregla.
+    en: It is where they look and where it is fixed.
+- texto:
+    es: Arriba a la izquierda, porque se empieza a leer por ahí
+    en: At the top left, because reading starts there
+  porque:
+    es: En ese momento mira abajo a la derecha.
+    en: At that moment they are looking at the bottom right.
+- texto:
+    es: En el título de la pestaña del navegador
+    en: In the title of the browser tab
+  porque:
+    es: Nadie mira allí.
+    en: Nobody looks there.
+- texto:
+    es: En una página aparte con todos los fallos
+    en: On a separate page with all the mistakes
+  porque:
+    es: Corta y aleja del campo.
+    en: It cuts in and moves them away from the field.
+pistas:
+- es: ¿Dónde tiene los ojos al pulsar?
+  en: Where are their eyes when they press?
+explicacion:
+  es: Fuera de la [[vision-central|visión central]] casi no se lee nada.
+  en: Outside [[vision-central|central vision]] almost nothing is read.

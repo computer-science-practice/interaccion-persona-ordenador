@@ -1,0 +1,44 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- proximidad
+- region-comun
+- saltar-a-la-vista
+enunciado:
+  es: 'Reorganiza esta pantalla con palabras: di qué va junto, en qué orden y qué destaca. Nombra al menos
+    dos principios.'
+  en: 'Reorganise this screen in words: say what goes together, in what order and what stands out. Name
+    at least two principles.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 60
+  max: 130
+criterios:
+- es: Agrupa fechas y datos de la persona por separado
+  en: Groups the dates and the personal details separately
+- es: El orden sigue el de la tarea
+  en: The order follows the task
+- es: Solo destaca una cosa
+  en: Only one thing stands out
+- es: Nombra dos principios y los usa bien
+  en: Names two principles and uses them well
+ejemplo:
+  es: 'Haría tres grupos, cada uno en su tarjeta (región común). El primero, el viaje: fecha de ida y,
+    pegada a ella, la de vuelta, en ese orden. El segundo, tus datos: nombre y correo. El tercero, el
+    precio: "84 €, seguro incluido", junto al botón de pagar, porque el seguro explica el precio y ahora
+    está perdido entre campos. Dentro de cada tarjeta, poco hueco, y más entre tarjetas (proximidad).
+    Solo "Pagar" iría en color, y al final, cuando ya se ha rellenado todo. "Ver fotos" lo dejaría como
+    enlace, arriba, junto al nombre del coche: se parece demasiado a "Pagar" y no hace lo mismo.'
+  en: 'I would make three groups, each in its card (common region). First, the trip: pick-up date and,
+    right next to it, the return date, in that order. Second, your details: name and email. Third, the
+    price: "€84, insurance included", next to the pay button, because the insurance explains the price
+    and is now lost among the fields. Inside each card, small gaps, and larger ones between cards (proximity).
+    Only "Pay" would be in colour, and at the end, once everything is filled in. I would leave "See photos"
+    as a link at the top, next to the car''s name: it looks too much like "Pay" and does not do the same.'
+pistas:
+- es: ¿Qué se decide primero al alquilar un coche?
+  en: What do you decide first when hiring a car?
+explicacion:
+  es: Agrupa por lo que va junto en la cabeza de la persona, no por tipo de control.
+  en: It groups by what goes together in the person's mind, not by type of control.

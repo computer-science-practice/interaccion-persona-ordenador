@@ -1,0 +1,37 @@
+tipo: pantallas
+pantallas:
+- rotulo: Separadas igual|Evenly spaced
+  aparato: movil
+  nombre: Tus datos|Your details
+  partes:
+  - tipo: texto
+    texto: Nombre|Name
+  - tipo: espacio
+  - tipo: campo
+  - tipo: espacio
+  - tipo: texto
+    texto: Calle|Street
+  - tipo: espacio
+  - tipo: campo
+  - tipo: espacio
+  - tipo: texto
+    texto: Ciudad|Town
+  - tipo: espacio
+  - tipo: campo
+- rotulo: Agrupadas|Grouped
+  aparato: movil
+  nombre: Tus datos|Your details
+  partes:
+  - tipo: texto
+    texto: Nombre|Name
+  - tipo: campo
+  - tipo: espacio
+  - tipo: espacio
+  - tipo: texto
+    texto: Calle|Street
+  - tipo: campo
+  - tipo: espacio
+  - tipo: espacio
+  - tipo: texto
+    texto: Ciudad|Town
+  - tipo: campo

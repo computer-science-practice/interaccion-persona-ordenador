@@ -1,0 +1,62 @@
+tipo: test
+dificultad: media
+conceptos:
+- saltar-a-la-vista
+- atencion-selectiva
+enunciado:
+  es: En esta pantalla, la mayoría viene a cambiar la cita. ¿Qué botón debería ser el único destacado?
+  en: On this screen, most people come to change their appointment. Which button should be the only one
+    highlighted?
+figura:
+  diagrama:
+    tipo: pantalla
+    aparato: movil
+    nombre: Mi cita|My appointment
+    atras: true
+    partes:
+    - tipo: texto
+      texto: Martes 14, 9:30|Tuesday 14, 9:30
+    - tipo: boton
+      texto: Imprimir|Print
+      ancho: 268.0
+    - tipo: boton
+      texto: Cambiar|Change
+      ancho: 268.0
+    - tipo: boton
+      texto: Compartir|Share
+      ancho: 268.0
+    - tipo: boton
+      texto: Opinar|Give feedback
+      ancho: 268.0
+opciones:
+- texto:
+    es: Los cuatro, como ahora
+    en: All four, as now
+  porque:
+    es: Entonces ninguno destaca.
+    en: Then none stands out.
+- texto:
+    es: '"Imprimir", porque es el primero'
+    en: '"Print", because it comes first'
+  porque:
+    es: El orden no es el motivo.
+    en: Order is not the reason.
+- texto:
+    es: '"Opinar", para que alguien lo pulse'
+    en: '"Give feedback", so that somebody presses it'
+  porque:
+    es: Roba atención a lo que importa.
+    en: It robs attention from what matters.
+- texto:
+    es: '"Cambiar"'
+    en: '"Change"'
+  correcta: true
+  porque:
+    es: Es lo que vienen a hacer.
+    en: It is what they come for.
+pistas:
+- es: ¿A qué viene la gente?
+  en: What do people come for?
+explicacion:
+  es: Lo que [[saltar-a-la-vista|salta]] tiene que coincidir con el objetivo de la persona.
+  en: What [[saltar-a-la-vista|pops out]] has to match the person's goal.

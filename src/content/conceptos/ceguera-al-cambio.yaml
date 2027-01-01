@@ -1,0 +1,6 @@
+nombre: { es: "Ceguera al cambio", en: "Change blindness" }
+tipo: definicion
+definicion:
+  es: "No notar que algo ha cambiado, sobre todo si cambia durante un corte o lejos de donde se mira."
+  en: "Not noticing that something has changed, especially if it changes during a break or far from where you are looking."
+relacionados: [vision-central, ceguera-por-falta-de-atencion]

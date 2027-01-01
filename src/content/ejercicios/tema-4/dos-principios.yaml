@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- principios-de-la-gestalt
+enunciado:
+  es: En una factura, los conceptos están en una columna a la izquierda y los importes en otra, muy lejos,
+    a la derecha. La gente lee por columnas y se equivoca de importe. ¿Qué arreglo hace que se lea por
+    filas sin mover las columnas?
+  en: On an invoice, items are in a column on the left and amounts in another, far away on the right.
+    People read by columns and take the wrong amount. Which fix makes it read by rows without moving the
+    columns?
+opciones:
+- texto:
+    es: Los importes en negrita y de color azul
+    en: The amounts in bold and blue
+  porque:
+    es: Refuerza la columna.
+    en: It reinforces the column.
+- texto:
+    es: Más espacio entre las dos columnas
+    en: More space between the two columns
+  porque:
+    es: Empeora la distancia.
+    en: It makes the distance worse.
+- texto:
+    es: Un fondo gris en una fila sí y otra no
+    en: A grey background on every other row
+  correcta: true
+  porque:
+    es: Cada fila pasa a ser una región.
+    en: Each row becomes a region.
+- texto:
+    es: Una línea vertical entre las dos columnas
+    en: A vertical line between the two columns
+  porque:
+    es: Separa más lo que va junto.
+    en: It further separates what goes together.
+pistas:
+- es: Hace falta algo que una concepto e importe.
+  en: You need something joining item and amount.
+explicacion:
+  es: La [[region-comun|región común]] vence a la distancia y a la semejanza dentro de cada columna.
+  en: '[[region-comun|Common region]] beats the distance and the similarity within each column.'

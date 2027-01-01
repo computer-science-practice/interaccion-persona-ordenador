@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- saltar-a-la-vista
+- atencion-selectiva
+enunciado:
+  es: En un panel de control, diez luces parpadean en rojo desde hace días, aunque todo va bien. Hoy se
+    enciende una más por un problema serio. ¿Qué arreglo es el bueno?
+  en: On a control panel, ten lights have been flashing red for days, although everything is fine. Today
+    one more comes on for a serious problem. Which fix is the right one?
+opciones:
+- texto:
+    es: Pedir al personal que esté más atento a las luces
+    en: Asking staff to pay more attention to the lights
+  porque:
+    es: La atención no da para todo.
+    en: There is not enough attention for everything.
+- texto:
+    es: Añadir un segundo panel igual al lado del primero
+    en: Adding a second identical panel next to the first
+  porque:
+    es: El doble de ruido.
+    en: Twice the noise.
+- texto:
+    es: Apagar las diez que no piden hacer nada
+    en: Turning off the ten that call for no action
+  correcta: true
+  porque:
+    es: La seria volverá a ser la única.
+    en: The serious one will be the only one again.
+- texto:
+    es: Que la luz seria parpadee también, pero más deprisa
+    en: Making the serious light flash too, but faster
+  porque:
+    es: Entre once luces cuesta compararlo.
+    en: Among eleven lights it is hard to compare.
+pistas:
+- es: ¿Por qué ya no mira nadie las luces?
+  en: Why does nobody look at the lights any more?
+explicacion:
+  es: Para que algo [[saltar-a-la-vista|salte a la vista]] tiene que ser la excepción.
+  en: For something to [[saltar-a-la-vista|pop out]] it has to be the exception.

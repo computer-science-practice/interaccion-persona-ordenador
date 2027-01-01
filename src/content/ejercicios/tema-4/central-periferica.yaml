@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- vision-central
+enunciado:
+  es: ¿De qué visión es propia cada cosa?
+  en: Which vision does each thing belong to?
+grupos:
+- id: ce
+  nombre:
+    es: Central
+    en: Central
+- id: pe
+  nombre:
+    es: Periférica
+    en: Peripheral
+elementos:
+- texto:
+    es: Distinguir una "c" de una "e"
+    en: Telling a "c" from an "e"
+  grupo: ce
+  porque:
+    es: Son casi iguales.
+    en: They are almost the same.
+- texto:
+    es: Leer el precio de un producto
+    en: Reading the price of a product
+  grupo: ce
+  porque:
+    es: Hace falta detalle.
+    en: Detail is needed.
+- texto:
+    es: Notar que algo se mueve a un lado
+    en: Noticing that something moves to one side
+  grupo: pe
+  porque:
+    es: Es lo que mejor hace.
+    en: It is what it does best.
+- texto:
+    es: Notar, sin mirarla, que se ha encendido una luz
+    en: Noticing, without looking, that a light has come on
+  grupo: pe
+  porque:
+    es: Llega de fuera de la mirada.
+    en: It comes from outside your gaze.
+pistas:
+- es: ¿Hace falta detalle o basta con notar algo?
+  en: Is detail needed or is it enough to notice something?
+explicacion:
+  es: La [[vision-central|central]] es pequeña y precisa; la periférica avisa de dónde mirar.
+  en: '[[vision-central|Central]] vision is small and precise; peripheral vision tells you where to look.'

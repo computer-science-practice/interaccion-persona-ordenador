@@ -1,0 +1,6 @@
+nombre: { es: "Cambio de tarea", en: "Task switching" }
+tipo: definicion
+definicion:
+  es: "Pasar de una tarea que pide pensar a otra. Cuesta tiempo y errores."
+  en: "Going from one task that needs thinking to another. It costs time and mistakes."
+relacionados: [atencion-selectiva]

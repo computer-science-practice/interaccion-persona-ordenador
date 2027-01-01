@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ceguera-por-falta-de-atencion
+enunciado:
+  es: Un museo avisa de que mañana cierra con un rectángulo de colores a la derecha de su web. Casi nadie
+    lo ve. ¿Por qué?
+  en: A museum announces that it closes tomorrow in a colourful rectangle on the right of its website.
+    Hardly anyone sees it. Why?
+opciones:
+- texto:
+    es: Porque parece publicidad, y eso se salta
+    en: Because it looks like advertising, and people skip that
+  correcta: true
+  porque:
+    es: Ceguera a los anuncios.
+    en: Banner blindness.
+- texto:
+    es: Porque los rectángulos no se ven bien en una pantalla
+    en: Because rectangles are hard to see on a screen
+  porque:
+    es: Casi todo son rectángulos.
+    en: Almost everything is a rectangle.
+- texto:
+    es: Porque la gente no lee nunca en una web
+    en: Because people never read on a website
+  porque:
+    es: Leen lo que buscan.
+    en: They read what they are looking for.
+- texto:
+    es: Porque a la derecha no llega la vista
+    en: Because eyes cannot reach the right-hand side
+  porque:
+    es: Sí llega.
+    en: They can.
+pistas:
+- es: ¿Qué suele haber en ese sitio y con ese aspecto?
+  en: What is usually in that place with that look?
+explicacion:
+  es: Un aviso importante no debe parecer un [[ceguera-por-falta-de-atencion|anuncio]].
+  en: An important notice must not look like an [[ceguera-por-falta-de-atencion|advert]].

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- percepcion
+enunciado:
+  es: Quien escribió un cartel lo lee cinco veces y no ve que falta una letra. Otra persona la ve enseguida.
+    ¿Por qué?
+  en: The person who wrote a sign reads it five times and does not see that a letter is missing. Someone
+    else sees it at once. Why?
+opciones:
+- texto:
+    es: Porque las letras pequeñas solo se ven con la visión periférica
+    en: Because small letters are only seen with peripheral vision
+  porque:
+    es: La periférica es borrosa.
+    en: Peripheral vision is blurred.
+- texto:
+    es: Porque quien lo escribió ve lo que espera ver
+    en: Because the writer sees what they expect to see
+  correcta: true
+  porque:
+    es: La percepción completa con lo que ya sabe.
+    en: Perception fills in with what it already knows.
+- texto:
+    es: Porque leer cinco veces cansa los ojos
+    en: Because reading five times tires the eyes
+  porque:
+    es: Le pasa también la primera vez.
+    en: It happens the first time too.
+- texto:
+    es: Porque quien lo escribió tiene peor vista que la otra persona
+    en: Because the writer has worse eyesight than the other person
+  porque:
+    es: No es un problema de los ojos.
+    en: It is not an eye problem.
+pistas:
+- es: ¿Qué sabe quien lo escribió que la otra persona no?
+  en: What does the writer know that the other person does not?
+explicacion:
+  es: La [[percepcion|percepción]] junta lo que llega y lo que se espera.
+  en: '[[percepcion|Perception]] joins what arrives and what is expected.'

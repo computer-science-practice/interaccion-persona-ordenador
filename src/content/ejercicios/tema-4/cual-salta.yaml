@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- saltar-a-la-vista
+enunciado:
+  es: ¿Cuál de estas búsquedas se hace de un vistazo?
+  en: Which of these searches takes a single glance?
+opciones:
+- texto:
+    es: El único punto rojo entre cincuenta azules
+    en: The only red dot among fifty blue ones
+  correcta: true
+  porque:
+    es: El color salta.
+    en: Colour pops out.
+- texto:
+    es: El nombre mal escrito entre cincuenta nombres
+    en: The misspelt name among fifty names
+  porque:
+    es: Hay que leerlos con cuidado.
+    en: You have to read them carefully.
+- texto:
+    es: La palabra "pera" en una lista de cincuenta frutas
+    en: The word "pear" in a list of fifty fruits
+  porque:
+    es: Hay que leerlas.
+    en: You have to read them.
+- texto:
+    es: El número 7184 en una página de números
+    en: The number 7184 on a page of numbers
+  porque:
+    es: Uno por uno.
+    en: One by one.
+pistas:
+- es: ¿En cuál no hace falta leer?
+  en: In which one do you not need to read?
+explicacion:
+  es: Color, tamaño, inclinación y movimiento [[saltar-a-la-vista|saltan a la vista]]; las letras, no.
+  en: Colour, size, tilt and movement [[saltar-a-la-vista|pop out]]; letters do not.

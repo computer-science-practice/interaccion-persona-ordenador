@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ceguera-al-cambio
+- vision-central
+enunciado:
+  es: Iván llena un carro en una tienda en línea desde un monitor de 32 pulgadas. Mira los productos,
+    en el centro. ¿Qué forma de decir "añadido" notará más, sin cortarle?
+  en: Iván fills a basket in an online shop on a 32-inch monitor. He is looking at the products, in the
+    centre. Which way of saying "added" will he notice most, without interrupting him?
+opciones:
+- texto:
+    es: Un texto al final de la página, debajo de todo
+    en: A text at the end of the page, below everything
+  porque:
+    es: Ni siquiera está a la vista.
+    en: It is not even in view.
+- texto:
+    es: El carro de la esquina pasa de 4 a 5
+    en: The basket in the corner goes from 4 to 5
+  porque:
+    es: Un cambio pequeño y lejos de la mirada.
+    en: A small change, far from his gaze.
+- texto:
+    es: Una ventana con "Seguir" y "Pagar" en medio de la pantalla
+    en: A window with "Continue" and "Pay" in the middle of the screen
+  porque:
+    es: Se nota, pero le corta cada vez.
+    en: It is noticed, but interrupts him each time.
+- texto:
+    es: El botón pulsado pasa a decir "Añadido (1)"
+    en: The pressed button changes to "Added (1)"
+  correcta: true
+  porque:
+    es: Cambia donde está mirando.
+    en: It changes where he is looking.
+pistas:
+- es: 'Dos condiciones: que se note y que no corte.'
+  en: 'Two conditions: noticed and not interrupting.'
+explicacion:
+  es: Así se evitan a la vez la [[ceguera-al-cambio|ceguera al cambio]] y la interrupción.
+  en: This avoids both [[ceguera-al-cambio|change blindness]] and interruption.

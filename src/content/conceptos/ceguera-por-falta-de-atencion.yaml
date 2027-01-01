@@ -1,0 +1,9 @@
+nombre: { es: "Ceguera por falta de atención", en: "Inattentional blindness" }
+tipo: definicion
+definicion:
+  es: "No ver algo que está a la vista porque se atiende a otra cosa."
+  en: "Not seeing something in plain view because you are attending to something else."
+ejemplo:
+  es: "La ceguera a los anuncios: saltarse lo que parece publicidad."
+  en: "Banner blindness: skipping whatever looks like advertising."
+relacionados: [atencion-selectiva, ceguera-al-cambio]

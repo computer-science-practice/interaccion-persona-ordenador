@@ -1,0 +1,23 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- saltar-a-la-vista
+enunciado:
+  es: En una lista de 40 tareas hay 2 urgentes. Ordena estas formas de marcarlas de la que antes se ve
+    a la que más cuesta encontrar.
+  en: In a list of 40 tasks, 2 are urgent. Put these ways of marking them in order, from the quickest
+    to see to the hardest to find.
+pasos:
+- es: Solo las urgentes llevan un círculo de color
+  en: Only the urgent ones have a coloured circle
+- es: Las 40 llevan un círculo de color, distinto según la prioridad, con cinco colores
+  en: All 40 have a coloured circle, different for each priority, with five colours
+- es: 'No llevan marca: la palabra "urgente" está dentro del texto'
+  en: 'There is no mark: the word "urgent" is inside the text'
+pistas:
+- es: ¿Cuántas cosas compiten? ¿Hay que leer?
+  en: How many things compete? Do you have to read?
+explicacion:
+  es: Lo único [[saltar-a-la-vista|salta]]; entre cinco colores hay que buscar; en el texto, leer.
+  en: What is unique [[saltar-a-la-vista|pops out]]; among five colours you have to search; in the text,
+    you have to read.

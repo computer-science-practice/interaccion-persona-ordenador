@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- percepcion
+- ceguera-por-falta-de-atencion
+enunciado:
+  es: '"El aviso está bien visible: en la reunión lo hemos visto todos." ¿Por qué no vale este argumento?'
+  en: '"The notice is clearly visible: in the meeting we all saw it." Why is this argument no good?'
+opciones:
+- texto:
+    es: Porque sabían que estaba y lo buscaban
+    en: Because they knew it was there and looked for it
+  correcta: true
+  porque:
+    es: Lo esperado se percibe antes.
+    en: What is expected is perceived sooner.
+- texto:
+    es: Porque en una reunión hay mejor luz que en casa
+    en: Because a meeting has better light than a home
+  porque:
+    es: No es lo decisivo.
+    en: That is not decisive.
+- texto:
+    es: Porque hay que verlo en blanco y negro para comprobarlo
+    en: Because it must be seen in black and white to check it
+  porque:
+    es: Comprobaría otra cosa.
+    en: That would check something else.
+- texto:
+    es: Porque lo vieron varias personas a la vez y eso ayuda
+    en: Because several people saw it at once and that helps
+  porque:
+    es: Cada cual ve con su atención.
+    en: Each person sees with their own attention.
+pistas:
+- es: ¿Qué sabían ellos que el público no sabe?
+  en: What did they know that the public does not?
+explicacion:
+  es: La [[percepcion|percepción]] depende de lo que se espera. Hay que probarlo con quien no sabe nada.
+  en: '[[percepcion|Perception]] depends on what is expected. You have to test it with someone who knows
+    nothing.'

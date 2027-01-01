@@ -1,0 +1,64 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- ceguera-por-falta-de-atencion
+- ceguera-al-cambio
+enunciado:
+  es: El centro de salud pone en la aplicación "El jueves no hay extracciones" en un recuadro verde, arriba
+    del todo, encima del logotipo. El jueves aparecen 30 personas. Explica por qué puede haber pasado
+    y propón otra manera de avisar.
+  en: The health centre puts "No blood tests on Thursday" in the app, in a green box at the very top,
+    above the logo. On Thursday 30 people turn up. Explain why this may have happened and suggest another
+    way of giving notice.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 50
+  max: 120
+criterios:
+- es: Da una causa con un concepto del tema
+  en: Gives a cause using a concept from the topic
+- es: La causa encaja con el sitio o el aspecto del aviso
+  en: The cause fits the notice's place or look
+- es: El aviso nuevo sale donde y cuando la persona mira
+  en: The new notice appears where and when the person is looking
+- es: No depende de que la gente "se fije más"
+  en: It does not rely on people "paying more attention"
+ejemplo:
+  es: 'Un recuadro de color por encima del logotipo es justo donde suele ir la publicidad, y la gente
+    lo salta sin leerlo: ceguera a los anuncios. Además, quien entra viene a ver su cita y va directo
+    a ella. Yo pondría el aviso en la propia cita: si alguien tiene una extracción el jueves, en la tarjeta
+    de su cita diría "Anulada: elige otro día", con el botón al lado. Y a esas 30 personas les mandaría
+    un mensaje, porque muchas no abrirán la aplicación. El resto no necesita verlo.'
+  en: 'A coloured box above the logo is exactly where advertising usually goes, and people skip it without
+    reading: banner blindness. Besides, whoever opens the app comes to see their appointment and goes
+    straight to it. I would put the notice on the appointment itself: if someone has a blood test on Thursday,
+    their appointment card would say "Cancelled: choose another day", with the button next to it. And
+    I would send those 30 people a message, because many will not open the app. The rest do not need to
+    see it.'
+pistas:
+- es: ¿A dónde van los ojos de quien abre la aplicación?
+  en: Where do the eyes of someone opening the app go?
+explicacion:
+  es: Cambia el sitio y el destinatario, no el color del recuadro.
+  en: It changes the place and the recipient, not the colour of the box.
+figura:
+  diagrama:
+    tipo: pantalla
+    aparato: movil
+    nombre: Coche de alquiler|Car hire
+    partes:
+    - tipo: boton
+      texto: Pagar 84 €|Pay €84
+    - tipo: campo
+      etiqueta: Fecha de vuelta|Return date
+    - tipo: texto
+      texto: Seguro incluido|Insurance included
+    - tipo: campo
+      etiqueta: Correo|Email
+    - tipo: campo
+      etiqueta: Fecha de ida|Pick-up date
+    - tipo: boton
+      texto: Ver fotos|See photos
+    - tipo: campo
+      etiqueta: Nombre|Name

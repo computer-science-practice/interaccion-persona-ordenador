@@ -1,0 +1,86 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- proximidad
+- semejanza
+- saltar-a-la-vista
+enunciado:
+  es: Esta pantalla enseña la reserva de un taller. La persona entra para confirmar o cambiar la hora.
+    En esta aplicación los enlaces son azules, y "Trae ropa vieja" no lleva a ningún sitio. Señala los
+    dos elementos que tienen un fallo y di cuál.
+  en: This screen shows a workshop booking. The person comes to confirm or change the time. In this app
+    links are blue, and "Bring old clothes" goes nowhere. Mark the two elements that have a fault and
+    say which.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Tu reserva|Your booking
+  atras: true
+  fallos: true
+  partes:
+  - tipo: titulo
+    texto: Taller de cerámica|Pottery workshop
+  - tipo: texto
+    id: hora
+    texto: Sábado 20, de 10:00 a 12:00|Saturday 20, 10:00 to 12:00
+  - tipo: texto
+    id: lugar
+    texto: Trae ropa vieja.|Bring old clothes.
+    color: '#0b57d0'
+    dato: en azul, no lleva a ningún sitio|in blue, goes nowhere
+  - tipo: boton
+    id: ok
+    texto: Confirmar|Confirm
+    ancho: 268.0
+  - tipo: boton
+    id: cambiar
+    texto: Cambiar la hora|Change the time
+    ancho: 268.0
+    estilo: secundario
+  - tipo: mensaje
+    id: promo
+    texto: ¡Gana un viaje! Participa ya|Win a trip! Enter now
+    estilo: error
+problemas:
+- id: parece
+  texto:
+    es: Parece un enlace y no lo es
+    en: It looks like a link and is not one
+- id: roba
+  texto:
+    es: Llama más la atención que lo importante
+    en: It draws more attention than what matters
+- id: lejos
+  texto:
+    es: Está lejos de lo que explica
+    en: It is far from what it explains
+elementos:
+- id: lugar
+  problema: parece
+  porque:
+    es: 'Azul, como los enlaces: la gente lo pulsará.'
+    en: 'Blue, like links: people will press it.'
+- id: promo
+  problema: roba
+  porque:
+    es: Un fondo de aviso para algo que no tiene que ver con la reserva.
+    en: A warning background for something unrelated to the booking.
+- id: hora
+  porque:
+    es: Está justo debajo del nombre del taller.
+    en: It is right below the workshop's name.
+- id: ok
+  porque:
+    es: Destaca porque es lo principal.
+    en: It stands out because it is the main thing.
+- id: cambiar
+  porque:
+    es: Se ve menos que "Confirmar", como tiene que ser.
+    en: It is less visible than "Confirm", as it should be.
+pistas:
+- es: Mira qué parece lo que no es y qué se lleva los ojos.
+  en: Look for what seems to be something it is not, and what takes your eyes.
+explicacion:
+  es: La [[semejanza|semejanza]] promete un enlace, y lo que [[saltar-a-la-vista|salta a la vista]] no
+    es lo que importa.
+  en: '[[semejanza|Similarity]] promises a link, and what [[saltar-a-la-vista|pops out]] is not what matters.'

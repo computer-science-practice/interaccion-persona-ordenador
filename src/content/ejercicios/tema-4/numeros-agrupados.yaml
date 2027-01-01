@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- proximidad
+enunciado:
+  es: Para que se lea mejor un código de 12 cifras, ¿cómo conviene escribirlo?
+  en: To make a 12-digit code easier to read, how should it be written?
+opciones:
+- texto:
+    es: '482109375516'
+    en: '482109375516'
+  porque:
+    es: No hay grupos y el ojo se pierde.
+    en: There are no groups and the eye gets lost.
+- texto:
+    es: 4821 0937 5516
+    en: 4821 0937 5516
+  correcta: true
+  porque:
+    es: Tres grupos con huecos iguales.
+    en: Three groups with equal gaps.
+- texto:
+    es: 4 8 2 1 0 9 3 7 5 5 1 6
+    en: 4 8 2 1 0 9 3 7 5 5 1 6
+  porque:
+    es: 'Todos los huecos son iguales: tampoco hay grupos.'
+    en: 'All the gaps are the same: no groups either.'
+- texto:
+    es: 48210 9 37551 6
+    en: 48210 9 37551 6
+  porque:
+    es: Grupos desiguales, difíciles de seguir.
+    en: Uneven groups, hard to follow.
+pistas:
+- es: ¿Dónde hay grupos cortos y regulares?
+  en: Where are there short, regular groups?
+explicacion:
+  es: La [[proximidad|proximidad]] hace los grupos con solo dos huecos.
+  en: '[[proximidad|Proximity]] makes the groups with just two gaps.'

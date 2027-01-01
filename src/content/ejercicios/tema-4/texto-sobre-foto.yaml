@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- figura-y-fondo
+enunciado:
+  es: Una web pone el título en blanco sobre una foto de una calle llena de gente. Cuesta leerlo. ¿Qué
+    arreglo separa mejor figura y fondo?
+  en: A website puts its heading in white over a photo of a crowded street. It is hard to read. Which
+    fix best separates figure and ground?
+opciones:
+- texto:
+    es: Una foto de otra calle con aún más gente
+    en: A photo of another street with even more people
+  porque:
+    es: Más ruido detrás.
+    en: More noise behind.
+- texto:
+    es: El texto en colores distintos en cada letra
+    en: The text with a different colour for each letter
+  porque:
+    es: Se confunde más.
+    en: It gets more confusing.
+- texto:
+    es: Una franja oscura detrás del texto
+    en: A dark band behind the text
+  correcta: true
+  porque:
+    es: El fondo queda liso.
+    en: The background becomes plain.
+- texto:
+    es: Poner el texto un poco inclinado
+    en: Tilting the text a little
+  porque:
+    es: No separa nada.
+    en: It separates nothing.
+pistas:
+- es: ¿Qué le sobra al fondo?
+  en: What does the background have too much of?
+explicacion:
+  es: Un fondo tranquilo deja claro cuál es la [[figura-y-fondo|figura]].
+  en: A calm background makes it clear which is the [[figura-y-fondo|figure]].

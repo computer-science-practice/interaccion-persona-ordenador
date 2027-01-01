@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- vision-central
+- atencion-selectiva
+enunciado:
+  es: ¿En cuál de estos casos está bien usar un movimiento para llevarse la atención?
+  en: In which of these cases is it right to use movement to take attention?
+opciones:
+- texto:
+    es: En un plano de metro, el tren que va a salir ya
+    en: On a metro map, the train about to leave
+  correcta: true
+  porque:
+    es: Es urgente y es lo que se busca.
+    en: It is urgent and it is what people are looking for.
+- texto:
+    es: En una enciclopedia, un dibujo que salta junto al texto
+    en: In an encyclopaedia, a picture that jumps next to the text
+  porque:
+    es: Impide leer.
+    en: It prevents reading.
+- texto:
+    es: En un formulario largo, el logotipo que da vueltas
+    en: On a long form, the logo spinning round
+  porque:
+    es: No aporta nada.
+    en: It adds nothing.
+- texto:
+    es: En un examen en línea, un anuncio que se desliza
+    en: In an online exam, an advert that slides in
+  porque:
+    es: Roba la atención a quien la necesita.
+    en: It robs attention from those who need it.
+pistas:
+- es: ¿En cuál coincide con lo que la persona quiere?
+  en: In which one does it match what the person wants?
+explicacion:
+  es: 'El movimiento gana a la [[atencion-selectiva|atención]]: hay que guardarlo para lo que urge.'
+  en: 'Movement beats [[atencion-selectiva|attention]]: save it for what is urgent.'

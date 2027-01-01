@@ -1,0 +1,53 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- atencion-selectiva
+- cambio-de-tarea
+- saltar-a-la-vista
+enunciado:
+  es: 'Diseña los avisos de la pantalla de una cocina de restaurante: llega un plato nuevo, un plato lleva
+    demasiado tiempo y se ha acabado un ingrediente. Di cómo se ve cada uno, qué interrumpe y qué no,
+    y por qué.'
+  en: 'Design the notices for a restaurant kitchen''s screen: a new order arrives, a dish is taking too
+    long and an ingredient has run out. Say how each looks, which interrupts and which does not, and why.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 100
+  max: 200
+criterios:
+- es: Trata los tres avisos de forma distinta
+  en: Treats the three notices differently
+- es: El más llamativo es el más urgente o grave
+  en: The most striking is the most urgent or serious
+- es: Lo que no urge espera sin interrumpir
+  en: What is not urgent waits without interrupting
+- es: Usa al menos dos conceptos del tema
+  en: Uses at least two concepts from the topic
+- es: 'Tiene en cuenta la cocina: ruido, manos ocupadas, distancia'
+  en: 'Takes the kitchen into account: noise, busy hands, distance'
+ejemplo:
+  es: 'El plato nuevo llega cada minuto, así que no puede interrumpir: aparece al final de la lista, con
+    un fondo más claro durante unos segundos para que se note el cambio, y se queda ahí. Quien cocina
+    mira la lista cuando acaba un plato, que es cuando cambiar de tarea no cuesta. El plato que tarda
+    demasiado sí tiene que saltar a la vista: su tarjeta pasa a ser la única roja, con los minutos en
+    grande. Nada más en la pantalla es rojo, porque si hubiera varias cosas rojas no destacaría ninguna.
+    El ingrediente que se acaba es lo único que interrumpe: afecta a todos los platos que vienen y seguir
+    sin saberlo hace trabajar en vano. Suena una vez y ocupa la parte de arriba hasta que alguien toca
+    "Visto", con un botón grande que se acierta con el codo. No me fío solo del sonido, porque hay mucho
+    ruido, ni solo de la pantalla, porque a menudo se está de espaldas.'
+  en: 'A new order arrives every minute, so it cannot interrupt: it appears at the end of the list, with
+    a lighter background for a few seconds so that the change is noticed, and it stays there. The cooks
+    look at the list when they finish a dish, which is when switching tasks costs nothing. The dish taking
+    too long does have to pop out: its card becomes the only red one, with the minutes in large type.
+    Nothing else on the screen is red, because if several things were red none would stand out. Running
+    out of an ingredient is the only thing that interrupts: it affects every dish to come, and carrying
+    on without knowing means wasted work. It sounds once and takes up the top of the screen until someone
+    touches "Seen", on a big button you can hit with your elbow. I do not rely on sound alone, because
+    it is very noisy, nor on the screen alone, because people often have their backs to it.'
+pistas:
+- es: ¿Qué pasa si cada aviso se ve cinco minutos tarde?
+  en: What happens if each notice is seen five minutes late?
+explicacion:
+  es: Reparte la atención según lo que cuesta enterarse tarde.
+  en: It shares out attention according to the cost of finding out late.

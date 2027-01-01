@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ceguera-por-falta-de-atencion
+- atencion-selectiva
+enunciado:
+  es: En una web de trenes, el botón "Comprar ida y vuelta" está en un recuadro con una foto y muchos
+    colores. En las pruebas, quien quiere comprar ida y vuelta no lo encuentra; quien entra a curiosear
+    sí lo ve. ¿Por qué?
+  en: On a train website, the "Buy a return" button is in a box with a photo and a lot of colours. In
+    tests, those who want to buy a return do not find it; those who are just browsing do see it. Why?
+opciones:
+- texto:
+    es: Quien curiosea tiene mejor visión periférica que quien busca
+    en: Those browsing have better peripheral vision than those searching
+  porque:
+    es: Son las mismas personas.
+    en: They are the same people.
+- texto:
+    es: Quien busca descarta lo que parece un anuncio
+    en: Those searching discard what looks like an advert
+  correcta: true
+  porque:
+    es: La atención por el objetivo filtra más.
+    en: Attention led by the goal filters more.
+- texto:
+    es: Quien busca tarda más en mirar la pantalla, y se cansa
+    en: Those searching take longer to look at the screen, and get tired
+  porque:
+    es: No explica que lo vean los otros.
+    en: That does not explain why the others see it.
+- texto:
+    es: El botón solo aparece cuando se entra sin prisa
+    en: The button only appears when you are in no hurry
+  porque:
+    es: Está siempre.
+    en: It is always there.
+pistas:
+- es: ¿Qué filtra quien tiene un objetivo?
+  en: What does someone with a goal filter out?
+explicacion:
+  es: La [[ceguera-por-falta-de-atencion|ceguera a los anuncios]] afecta más a quien más lo necesita.
+  en: '[[ceguera-por-falta-de-atencion|Banner blindness]] hits hardest those who need it most.'

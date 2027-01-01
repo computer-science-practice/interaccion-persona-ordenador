@@ -1,0 +1,7 @@
+nombre: { es: "Semejanza", en: "Similarity" }
+tipo: ley
+definicion:
+  es: "Lo que se parece en color, forma o tamaño se ve como de la misma clase."
+  en: "Things that look alike in colour, shape or size are seen as the same kind."
+alias: { es: ["similitud"], en: ["likeness"] }
+relacionados: [principios-de-la-gestalt]

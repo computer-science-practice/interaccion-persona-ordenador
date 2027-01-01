@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cambio-de-tarea
+enunciado:
+  es: Alguien escribe un correo y a la vez sigue una reunión. ¿Qué hace en realidad?
+  en: Someone is writing an email and following a meeting at the same time. What are they really doing?
+opciones:
+- texto:
+    es: Ahorrar la mitad del tiempo
+    en: Saving half the time
+  porque:
+    es: Cada cambio cuesta.
+    en: Each switch has a cost.
+- texto:
+    es: Usar la visión periférica para el correo
+    en: Using peripheral vision for the email
+  porque:
+    es: No sirve para leer.
+    en: It is no good for reading.
+- texto:
+    es: Pasar de una cosa a la otra
+    en: Switching from one to the other
+  correcta: true
+  porque:
+    es: Las dos piden pensar.
+    en: Both need thinking.
+- texto:
+    es: Atender a las dos con toda su atención
+    en: Attending to both with full attention
+  porque:
+    es: No hay para las dos.
+    en: There is not enough for both.
+pistas:
+- es: ¿Puedes leer y escuchar dos historias a la vez?
+  en: Can you read and listen to two stories at once?
+explicacion:
+  es: Se [[cambio-de-tarea|cambia de tarea]], y en cada cambio se pierde algo.
+  en: They [[cambio-de-tarea|switch tasks]], and something is lost in each switch.

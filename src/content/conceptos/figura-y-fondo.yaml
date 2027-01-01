@@ -1,0 +1,6 @@
+nombre: { es: "Figura y fondo", en: "Figure and ground" }
+tipo: ley
+definicion:
+  es: "Separamos lo que está delante de lo que está detrás."
+  en: "We separate what is in front from what is behind."
+relacionados: [principios-de-la-gestalt]

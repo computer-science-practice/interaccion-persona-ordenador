@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- semejanza
+- proximidad
+enunciado:
+  es: En un menú de restaurante, cada precio está junto a su plato. Además, los platos picantes y los
+    precios rebajados van en rojo. La gente cree que los platos picantes están rebajados. ¿Qué principio
+    confunde?
+  en: On a restaurant menu, each price is next to its dish. Also, spicy dishes and reduced prices are
+    in red. People think that the spicy dishes are reduced. Which principle is confusing them?
+opciones:
+- texto:
+    es: 'El cierre: faltan trozos de los nombres de los platos'
+    en: 'Closure: parts of the dishes'' names are missing'
+  porque:
+    es: No falta nada.
+    en: Nothing is missing.
+- texto:
+    es: 'La semejanza: el mismo rojo dice dos cosas'
+    en: 'Similarity: the same red says two things'
+  correcta: true
+  porque:
+    es: Un color, un significado.
+    en: One colour, one meaning.
+- texto:
+    es: 'La proximidad: los precios están demasiado cerca'
+    en: 'Proximity: the prices are too close'
+  porque:
+    es: Eso ayuda a saber de qué plato son.
+    en: That helps tell which dish they belong to.
+- texto:
+    es: 'La figura y el fondo: el rojo no se lee'
+    en: 'Figure and ground: red cannot be read'
+  porque:
+    es: Se lee; se entiende mal.
+    en: It is read; it is misunderstood.
+pistas:
+- es: ¿Qué tienen en común picante y rebajado?
+  en: What do spicy and reduced have in common?
+explicacion:
+  es: Se arregla dejando el rojo para una sola cosa. Es la otra cara de la [[semejanza|semejanza]].
+  en: It is fixed by keeping red for one thing only. It is the other side of [[semejanza|similarity]].

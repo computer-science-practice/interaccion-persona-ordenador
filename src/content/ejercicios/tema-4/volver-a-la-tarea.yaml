@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- cambio-de-tarea
+enunciado:
+  es: Una profesora corrige 30 exámenes en una aplicación y la llaman por teléfono. ¿Qué le ayuda más
+    al volver?
+  en: A teacher is marking 30 exams in an app and the phone rings. What helps her most on coming back?
+opciones:
+- texto:
+    es: Un aviso que diga cuántos minutos ha perdido
+    en: A notice saying how many minutes she has lost
+  porque:
+    es: No ayuda a seguir.
+    en: It does not help her carry on.
+- texto:
+    es: Ver el examen donde lo dejó y "12 de 30"
+    en: Seeing the exam where she left it and "12 of 30"
+  correcta: true
+  porque:
+    es: No tiene que recordar por dónde iba.
+    en: She does not have to remember where she was.
+- texto:
+    es: Que la aplicación cierre la sesión a los dos minutos
+    en: The app logging her out after two minutes
+  porque:
+    es: Pierde el sitio.
+    en: She loses her place.
+- texto:
+    es: Volver a la portada, para empezar con orden
+    en: Going back to the home page, to start in order
+  porque:
+    es: Tiene que rehacer el camino.
+    en: She has to retrace her steps.
+pistas:
+- es: ¿Qué pregunta se hace al volver?
+  en: What does she ask herself on coming back?
+explicacion:
+  es: Se abarata el [[cambio-de-tarea|cambio de tarea]] dejando a la vista dónde se estaba.
+  en: '[[cambio-de-tarea|Switching tasks]] becomes cheaper if you leave in view where the person was.'

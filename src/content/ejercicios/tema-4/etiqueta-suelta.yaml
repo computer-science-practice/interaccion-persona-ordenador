@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- proximidad
+enunciado:
+  es: En un formulario, la palabra "Ciudad" está a la misma distancia del campo de arriba que del de abajo.
+    ¿Qué pasa?
+  en: In a form, the word "Town" is the same distance from the field above as from the field below. What
+    happens?
+opciones:
+- texto:
+    es: Se entiende que es de los dos campos
+    en: It is understood to belong to both fields
+  porque:
+    es: Solo es de uno.
+    en: It belongs to only one.
+- texto:
+    es: Nada, porque la gente lee de arriba abajo siempre
+    en: Nothing, because people always read from top to bottom
+  porque:
+    es: Aun así hay que adivinar.
+    en: They still have to guess.
+- texto:
+    es: No se sabe de qué campo es
+    en: You cannot tell which field it belongs to
+  correcta: true
+  porque:
+    es: La distancia no ayuda.
+    en: The distance does not help.
+- texto:
+    es: Se ve menos porque está en medio
+    en: It is less visible because it is in the middle
+  porque:
+    es: Se ve igual.
+    en: It is just as visible.
+pistas:
+- es: ¿Cuál está más cerca?
+  en: Which one is closer?
+explicacion:
+  es: 'Basta con acercarla a su campo: [[proximidad|proximidad]].'
+  en: 'Just move it closer to its field: [[proximidad|proximity]].'

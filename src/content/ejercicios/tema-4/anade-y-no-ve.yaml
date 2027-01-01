@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ceguera-al-cambio
+enunciado:
+  es: Al pulsar "Añadir", solo cambia un 2 por un 3 en la esquina de arriba. Mucha gente pulsa otra vez.
+    ¿Cómo se llama lo que les pasa?
+  en: When you press "Add", only a 2 changes to a 3 in the top corner. Many people press again. What is
+    this called?
+opciones:
+- texto:
+    es: Cambio de tarea
+    en: Task switching
+  porque:
+    es: Siguen en la misma tarea.
+    en: They are still on the same task.
+- texto:
+    es: Ceguera al cambio
+    en: Change blindness
+  correcta: true
+  porque:
+    es: Cambia algo y no se nota.
+    en: Something changes and is not noticed.
+- texto:
+    es: Semejanza
+    en: Similarity
+  porque:
+    es: Es un principio para agrupar.
+    en: That is a grouping principle.
+- texto:
+    es: Visión central
+    en: Central vision
+  porque:
+    es: No es un fallo.
+    en: That is not a failure.
+pistas:
+- es: Algo ha cambiado lejos de donde miran.
+  en: Something changed far from where they are looking.
+explicacion:
+  es: Contra la [[ceguera-al-cambio|ceguera al cambio]], el cambio se enseña en el propio botón.
+  en: Against [[ceguera-al-cambio|change blindness]], show the change on the button itself.

@@ -1,0 +1,6 @@
+nombre: { es: "Atención selectiva", en: "Selective attention" }
+tipo: definicion
+definicion:
+  es: "Elige una parte de lo que llega, por el objetivo o porque un estímulo arrastra, y deja pasar el resto."
+  en: "It picks one part of what arrives, by the goal or because a stimulus drags it, and lets the rest go by."
+relacionados: [ceguera-por-falta-de-atencion, saltar-a-la-vista]

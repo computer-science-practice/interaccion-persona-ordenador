@@ -1,0 +1,9 @@
+nombre: { es: "Proximidad", en: "Proximity" }
+tipo: ley
+definicion:
+  es: "Lo que está cerca se ve como un grupo."
+  en: "Things that are close are seen as a group."
+relacionados: [principios-de-la-gestalt, region-comun]
+errores:
+  - es: "Dejar la etiqueta a la misma distancia de dos campos."
+    en: "Leaving a label at the same distance from two fields."

@@ -16,7 +16,7 @@ A condensed version of each topic, for revision.
 
 ## People
 
-4. Perceiving and paying attention
+4. [Perceiving and paying attention](tema-4/)
 5. Remembering and deciding
 6. Why we make mistakes
 7. Mental models, metaphors and clues for use

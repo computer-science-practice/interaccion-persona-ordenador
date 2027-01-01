@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cambio-de-tarea
+- atencion-selectiva
+enunciado:
+  es: El programa de Nieves puede avisar de que llega un paciente de cuatro maneras. Ella está casi siempre
+    apuntando otra cita. ¿Cuál la interrumpe menos sin que se pierda el aviso?
+  en: Nieves's program can tell her that a patient has arrived in four ways. She is almost always entering
+    another appointment. Which interrupts her least without losing the notice?
+opciones:
+- texto:
+    es: Un cartel que cruza la pantalla y desaparece al segundo
+    en: A banner that crosses the screen and disappears after a second
+  porque:
+    es: Arrastra la atención y además se pierde.
+    en: It drags attention and then is lost.
+- texto:
+    es: Un número fijo al lado de "En sala", que sube sin moverse
+    en: A fixed number next to "Waiting", which goes up without moving
+  correcta: true
+  porque:
+    es: Está cuando quiere mirarlo.
+    en: It is there when she wants to look.
+- texto:
+    es: Una ventana en medio que hay que cerrar para seguir
+    en: A window in the middle that she has to close to carry on
+  porque:
+    es: Corta 200 veces al día.
+    en: It cuts in 200 times a day.
+- texto:
+    es: Nada en la pantalla, y un correo al final del día
+    en: Nothing on the screen, and an email at the end of the day
+  porque:
+    es: Llega tarde.
+    en: It arrives too late.
+pistas:
+- es: Tiene que quedarse, pero sin moverse.
+  en: It has to stay, but without moving.
+explicacion:
+  es: Un aviso que espera evita el [[cambio-de-tarea|cambio de tarea]]; uno que se mueve lo fuerza.
+  en: A notice that waits avoids the [[cambio-de-tarea|task switch]]; one that moves forces it.

@@ -1,0 +1,176 @@
+---
+title: 'Topic 4. Perceiving and paying attention'
+description: 'How the eye groups what it sees, why we do not see everything in front of us and what draws attention on a screen.'
+sidebar:
+  label: '4. Perceiving and paying attention'
+  order: 4
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Amparo looks at the appointments screen and cannot find the cancel button. It is there, in red, at the top right. Her eyesight is not the problem: she was looking at something else. Seeing, perceiving and paying attention are three different things.
+
+## Perceiving
+
+<Explica concepto="percepcion">
+
+
+**Perception** is what the brain does to make sense of what arrives through the senses. The eyes pick up patches of light; perception says "it is a button".
+
+It works with two ingredients at once:
+
+- **What arrives**: shapes, colours, movement.
+- **What is expected**: what we already know and what we are looking for.
+
+That is why we read a word with a missing letter without noticing, and why the person who wrote a text is the worst at spotting its typos.
+
+
+</Explica>
+
+<Explica concepto="vision-central">
+
+
+We only see in detail a **very small** area, at the centre of our gaze: more or less what your thumb covers with your arm stretched out. This is **central vision**.
+
+Around it is **peripheral vision**. It is blurred and bad at telling letters apart, but it notices **movement** very well.
+
+To read a screen, the eye jumps and stops at some points. Between two stops almost nothing is seen. What is far from where you are looking can go unnoticed even if it is big.
+
+
+</Explica>
+
+## Grouping
+
+<Explica concepto="principios-de-la-gestalt">
+
+
+In the early 20th century, some German psychologists studied how we put what we see into groups. They are known as the **Gestalt** school, from the German for "form". Their **principles** say when separate things are seen as a whole.
+
+You do not have to think about it or learn it: it happens by itself, before reading anything. That is why a well-grouped screen is understood at a glance.
+
+
+</Explica>
+
+<Explica concepto="proximidad">
+
+
+**Proximity**: things that are **close** are seen as a group.
+
+<Diagrama nombre="tema-4/proximidad" />
+
+On the left, each label is the same distance from two fields and you cannot tell which it belongs to. On the right, each is right next to its own.
+
+
+</Explica>
+
+<Explica concepto="semejanza">
+
+
+**Similarity**: things that **look alike** in colour, shape or size are seen as the same kind.
+
+If links are blue and underlined, blue underlined text that is not a link is misleading. Things that do different jobs must look different.
+
+
+</Explica>
+
+<Explica concepto="region-comun">
+
+
+**Common region**: things **inside the same border** or on the same background are seen as a group. It is the whole point of cards.
+
+It is a strong effect: it usually beats proximity. Two things close together with a line between them look separate.
+
+
+</Explica>
+
+<Explica concepto="continuidad-y-cierre">
+
+
+Two more principles:
+
+- **Continuity**: we follow lines and rows. Things that are **aligned** are seen as a series.
+- **Closure**: we complete what is missing. A picture **cut off** at the edge of the screen says there is more to the side.
+
+
+</Explica>
+
+<Explica concepto="figura-y-fondo">
+
+
+**Figure and ground**: we separate what is in front from what is behind. A dialogue box over a darkened page is seen in front, and the rest seems to be waiting.
+
+If it is not clear which is the figure and which is the ground, as with text on top of a photo, reading is hard.
+
+
+</Explica>
+
+## Paying attention
+
+<Explica concepto="atencion-selectiva">
+
+
+**Attention** picks one part of what arrives and lets the rest go by. It is **selective**: there is not enough for everything.
+
+It can be directed in two ways:
+
+- **By the goal**: I am looking for the cancel button.
+- **By the stimulus**: something moves, sounds or shines and drags me along, even if I do not want it to.
+
+A design that uses the second for things that do not matter robs the person of the first.
+
+
+</Explica>
+
+<Explica concepto="ceguera-por-falta-de-atencion">
+
+
+Not seeing something in plain view because you are attending to something else is called **inattentional blindness**. It happens to everyone, including people with perfect eyesight.
+
+In a 1999 experiment, Simons and Chabris asked people to count a basketball team's passes in a video. About half did not see a person in a gorilla suit crossing the scene.
+
+A case typical of the web is **banner blindness**: whatever looks like advertising is skipped without a glance. An important notice that looks like an advert is seen by nobody.
+
+
+</Explica>
+
+<Explica concepto="ceguera-al-cambio">
+
+
+**Change blindness** is failing to notice that something has changed. It happens when the change arrives during a break: a blink, a jump of the eyes or a page that loads again.
+
+If Rubén presses "Add" and only a small number in a corner changes, he will think nothing has happened. The change has to be seen **where the person is looking**.
+
+
+</Explica>
+
+<Explica concepto="saltar-a-la-vista">
+
+
+Some differences **pop out**: they are seen at once, whether there are ten things or a hundred. Colour, size, tilt and movement do this.
+
+Others force you to look one by one, like finding a word among words of the same size and colour.
+
+<Diagrama nombre="tema-4/destacar" />
+
+It only works if what is different is **rare**. If ten things are highlighted, none of them stands out.
+
+
+</Explica>
+
+<Explica concepto="cambio-de-tarea">
+
+
+Nobody attends to two tasks that need thinking. What we do is **switch from one to the other**, and each switch costs time and mistakes: you have to remember where you were.
+
+That is why an interruption costs more than it lasts. Good design **interrupts little** and keeps in view where the person was.
+
+Things that are already automatic, such as walking, can be done at the same time as something else. But at a difficult junction even very good drivers stop talking.
+
+
+</Explica>
+
+## Practice
+
+- Open a website you do not know for five seconds and close it. Write down what you saw. Was it the important part?
+- Find a screen with more than three highlighted things. Which would you remove first?
