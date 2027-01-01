@@ -1,0 +1,74 @@
+tipo: encontrar-fallos
+dificultad: media
+conceptos:
+- heuristicas-1-5
+- consistencia
+enunciado:
+  es: Pantalla para pagar un recibo. Señala los dos elementos que incumplen una heurística de la 1 a la
+    5.
+  en: Screen for paying a bill. Mark the two elements that break a heuristic from 1 to 5.
+pantalla:
+  tipo: pantalla
+  aparato: ordenador
+  nombre: Recibo del agua|Water bill
+  fallos: true
+  partes:
+  - tipo: pasos
+    items:
+    - Recibo|Bill
+    - Pago|Payment
+    - Fin|End
+    activa: 1.0
+  - tipo: texto
+    id: imp
+    texto: 'Importe: 31,20 €|Amount: €31.20'
+  - tipo: campo
+    id: fec
+    etiqueta: Día del cobro (acepta días pasados)|Payment day (accepts past days)
+  - tipo: texto
+    id: sal
+    texto: No se puede volver al paso anterior|You cannot go back to the previous step
+  - tipo: boton
+    id: pag
+    texto: Pagar 31,20 €|Pay €31.20
+  - tipo: enlace
+    id: ayu
+    texto: Ayuda con los recibos|Help with bills
+problemas:
+- id: prevenir
+  texto:
+    es: 5, deja cometer un error que se podía evitar
+    en: 5, it allows an error that could be avoided
+- id: libertad
+  texto:
+    es: 3, no hay marcha atrás
+    en: 3, there is no way back
+elementos:
+- id: fec
+  problema: prevenir
+  porque:
+    es: El calendario solo tendría que dejar elegir días que valgan.
+    en: The calendar should only allow valid days.
+- id: sal
+  problema: libertad
+  porque:
+    es: Falta "Volver al recibo".
+    en: '"Back to the bill" is missing.'
+- id: imp
+  porque:
+    es: A la vista antes de pagar.
+    en: In view before paying.
+- id: pag
+  porque:
+    es: Dice cuánto.
+    en: It says how much.
+- id: ayu
+  porque:
+    es: Está donde hace falta.
+    en: It is where it is needed.
+pistas:
+- es: Uno te deja equivocarte y el otro te encierra.
+  en: One lets you go wrong and the other locks you in.
+explicacion:
+  es: Las dos se arreglan [[heuristicas-1-5|sin programar mucho]].
+  en: Both are fixed [[heuristicas-1-5|without much programming]].

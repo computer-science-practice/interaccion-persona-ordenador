@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- gravedad
+enunciado:
+  es: ¿Qué problema tiene más gravedad?
+  en: Which problem is most severe?
+opciones:
+- texto:
+    es: Un atajo de teclado está sin explicar
+    en: A keyboard shortcut is not explained
+  porque:
+    es: Leve.
+    en: Minor.
+- texto:
+    es: La primera vez cuesta encontrar "Ajustes"
+    en: '"Settings" is hard to find the first time'
+  porque:
+    es: Una sola vez, y no impide.
+    en: Once only, and it does not prevent.
+- texto:
+    es: El logotipo está dos píxeles torcido
+    en: The logo is two pixels off
+  porque:
+    es: 'Estético: 1.'
+    en: 'Cosmetic: 1.'
+- texto:
+    es: Nadie puede confirmar la cita con la letra grande
+    en: Nobody can confirm the appointment with large text
+  correcta: true
+  porque:
+    es: Impide, siempre, a mucha gente.
+    en: It prevents it, always, for many people.
+pistas:
+- es: ¿A cuántas, impide, se repite?
+  en: How many, does it prevent, does it repeat?
+explicacion:
+  es: 'Las [[gravedad|tres preguntas]] dan lo mismo: lo primero.'
+  en: 'The [[gravedad|three questions]] all say the same: that one first.'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cada-una-sola
+- varias-personas
+enunciado:
+  es: Cinco expertas evalúan una web juntas, en una sala, con una pantalla. Salen 9 problemas. Otras cinco,
+    cada una en su casa, sacan 23 distintos. ¿Qué es lo más probable?
+  en: Five experts evaluate a website together, in a room, with one screen. 9 problems come up. Another
+    five, each at home, get 23 different ones. What is most likely?
+opciones:
+- texto:
+    es: En la sala todas miraron lo que señalaba la primera
+    en: In the room everyone looked at what the first one pointed out
+  correcta: true
+  porque:
+    es: Cinco ojos en el mismo sitio.
+    en: Five pairs of eyes on the same spot.
+- texto:
+    es: Las segundas se inventaron los problemas para entregar una lista más larga
+    en: The second five made up problems to hand in a longer list
+  porque:
+    es: No hay motivo para pensarlo.
+    en: There is no reason to think so.
+- texto:
+    es: Las segundas son mejores expertas
+    en: The second five are better experts
+  porque:
+    es: Nada lo dice.
+    en: Nothing says so.
+- texto:
+    es: En casa se ve mejor la pantalla
+    en: You see the screen better at home
+  porque:
+    es: No lo explica.
+    en: That does not explain it.
+pistas:
+- es: ¿Cuántas evaluaciones hubo de verdad en la sala?
+  en: How many evaluations were there really in the room?
+explicacion:
+  es: '[[cada-una-sola|Solas]], son cinco miradas; juntas, poco más de una.'
+  en: '[[cada-una-sola|Alone]], there are five views; together, little more than one.'

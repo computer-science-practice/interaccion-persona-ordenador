@@ -47,6 +47,6 @@ Versión condensada de cada tema, pensada para repasar.
 
 ## Evaluar
 
-23. Evaluar con expertos
+23. [Evaluar con expertos](tema-23/)
 24. Pruebas con usuarios
 25. Medir y comparar

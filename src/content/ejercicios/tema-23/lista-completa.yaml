@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- evaluacion-heuristica
+- norma-no-basta
+enunciado:
+  es: Una pantalla no incumple ninguna de las diez heurísticas. ¿Qué se puede afirmar?
+  en: A screen breaks none of the ten heuristics. What can be claimed?
+opciones:
+- texto:
+    es: Que no se han visto problemas de ese tipo; falta probarla
+    en: That no problems of that kind were seen; it still has to be tested
+  correcta: true
+  porque:
+    es: La lista no lo cubre todo.
+    en: The list does not cover everything.
+- texto:
+    es: Que la gente va a querer usarla, porque no tiene fallos
+    en: That people will want to use it, because it has no faults
+  porque:
+    es: Puede no servirles para nada.
+    en: It may be no use to them.
+- texto:
+    es: Que es usable
+    en: That it is usable
+  porque:
+    es: Aún no la ha usado nadie.
+    en: Nobody has used it yet.
+- texto:
+    es: Que es accesible
+    en: That it is accessible
+  porque:
+    es: Es otra revisión.
+    en: That is another review.
+pistas:
+- es: ¿Quién la ha usado?
+  en: Who has used it?
+explicacion:
+  es: Y puede ser [[utilidad|inútil]] sin un solo fallo.
+  en: And it can be [[utilidad|useless]] without a single fault.

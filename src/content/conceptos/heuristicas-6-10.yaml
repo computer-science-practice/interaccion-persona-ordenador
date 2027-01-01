@@ -1,0 +1,6 @@
+nombre: { es: "Heurísticas 6 a 10", en: "Heuristics 6 to 10" }
+tipo: regla
+definicion:
+  es: "6 reconocer, 7 flexible y eficiente, 8 estética y mínima, 9 ayuda con los errores, 10 ayuda y documentación."
+  en: "6 recognition, 7 flexible and efficient, 8 aesthetic and minimalist, 9 help with errors, 10 help and documentation."
+relacionados: [reconocer-antes-que-recordar, flexibilidad, simplicidad, mensajes-de-error]

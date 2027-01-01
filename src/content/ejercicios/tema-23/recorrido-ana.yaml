@@ -1,0 +1,56 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- recorrido-cognitivo
+enunciado:
+  es: 'Haz el recorrido cognitivo de tres pasos para que Amparo anule una cita: abrir la aplicación, tocar
+    la cita y tocar "Gestionar". Di en qué paso falla y cómo lo arreglas.'
+  en: 'Do a three-step cognitive walkthrough for Amparo cancelling an appointment: opening the app, touching
+    the appointment and touching "Manage". Say at which step it fails and how you fix it.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 80
+  max: 180
+criterios:
+- es: Usa las cuatro preguntas
+  en: Uses the four questions
+- es: Contesta pensando en Amparo
+  en: Answers thinking of Amparo
+- es: Encuentra al menos un "no" con motivo
+  en: Finds at least one "no" with a reason
+- es: El arreglo sale de ese "no"
+  en: The fix comes from that "no"
+ejemplo:
+  es: 'Paso 1, abrir la aplicación. ¿Querrá? Dudoso: lo que hace siempre es llamar. Su hija le ha dicho
+    que puede, así que sí. ¿La verá? Sí, su hija se la puso en la primera pantalla. ¿Entenderá? Sí. ¿Sabrá
+    que va bien? Sí: sale su nombre.
+
+    Paso 2, tocar la cita. ¿Verá que se puede? No: la cita parece un cartel, sin flecha ni borde. Lo mirará
+    y pensará que ahí solo se lee.
+
+    Paso 3, tocar "Gestionar". ¿Entenderá que eso es lo que busca? No. Ella quiere "anular", y "gestionar"
+    le suena a papeleo.
+
+    Arreglo: los dos fallos desaparecen si en la propia portada, bajo la cita, hay un botón que pone "Anular
+    esta cita". Así sobra el paso 2, que nadie echará de menos. Al tocarlo, la pregunta "¿Anulamos la
+    del martes 4?" le dice que va bien.'
+  en: 'Step 1, opening the app. Will she want to? Doubtful: what she always does is ring. Her daughter
+    has told her she can, so yes. Will she see it? Yes, her daughter put it on the first screen. Will
+    she understand? Yes. Will she know it is going well? Yes: her name appears.
+
+    Step 2, touching the appointment. Will she see that she can? No: the appointment looks like a sign,
+    with no arrow or border. She will look at it and think it is just for reading.
+
+    Step 3, touching "Manage". Will she understand that it is what she is looking for? No. She wants to
+    "cancel", and "manage" sounds like paperwork to her.
+
+    Fix: both faults disappear if, on the front page itself, under the appointment, there is a button
+    saying "Cancel this appointment". That makes step 2, which nobody will miss, unnecessary. On touching
+    it, the question "Cancel the one on Tuesday 4?" tells her it is going well.'
+pistas:
+- es: ¿Qué palabra usaría Amparo?
+  en: Which word would Amparo use?
+explicacion:
+  es: Dos "no" de tipo distinto y un solo arreglo.
+  en: Two "nos" of different kinds and a single fix.

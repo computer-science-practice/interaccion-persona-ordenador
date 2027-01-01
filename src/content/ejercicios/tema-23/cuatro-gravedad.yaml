@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- gravedad
+enunciado:
+  es: ¿Qué se hace con un problema de gravedad 4?
+  en: What is done with a severity 4 problem?
+opciones:
+- texto:
+    es: Dejarlo para cuando sobre tiempo
+    en: Leave it until there is time to spare
+  porque:
+    es: Eso es el 1.
+    en: That is a 1.
+- texto:
+    es: Ponerlo el cuarto de la lista
+    en: Put it fourth on the list
+  porque:
+    es: Va el primero.
+    en: It goes first.
+- texto:
+    es: Arreglarlo antes de publicar
+    en: Fix it before publishing
+  correcta: true
+  porque:
+    es: Es una catástrofe.
+    en: It is a catastrophe.
+- texto:
+    es: 'Nada: no es un problema'
+    en: 'Nothing: it is not a problem'
+  porque:
+    es: Eso es el 0.
+    en: That is a 0.
+pistas:
+- es: Es el más alto.
+  en: It is the highest.
+explicacion:
+  es: De [[gravedad|0 a 4]], al revés que un podio.
+  en: From [[gravedad|0 to 4]], the other way round from a podium.

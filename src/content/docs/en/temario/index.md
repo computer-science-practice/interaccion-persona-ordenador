@@ -47,6 +47,6 @@ A full explanation of each topic in the subject.
 
 ## Evaluating
 
-23. Evaluating with experts
+23. [Evaluating with experts](tema-23/)
 24. User testing
 25. Measuring and comparing

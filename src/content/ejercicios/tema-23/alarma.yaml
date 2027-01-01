@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- falsas-alarmas
+enunciado:
+  es: ¿Verdadero o falso? Todo lo que señala una persona experta es un problema de verdad para la gente.
+  en: True or false? Everything an expert points out is a real problem for people.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Es la experta la que va a usarlo?
+  en: Is the expert the one who will use it?
+explicacion:
+  es: Hay [[falsas-alarmas|falsas alarmas]], y también olvidos.
+  en: There are [[falsas-alarmas|false alarms]], and also misses.

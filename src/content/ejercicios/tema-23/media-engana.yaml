@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- gravedad
+enunciado:
+  es: 'Cuatro personas puntúan un problema: 3, 4, 2 y 4. ¿Cuál es la media? Escribe el número con dos
+    decimales.'
+  en: 'Four people score a problem: 3, 4, 2 and 4. What is the average? Write the number with two decimals.'
+respuestas:
+  es:
+  - 3,25
+  - '3.25'
+  en:
+  - '3.25'
+  - 3,25
+pistas:
+- es: 13 entre 4.
+  en: 13 divided by 4.
+explicacion:
+  es: 3,25. Y conviene preguntar a quien puso un 2 [[gravedad|qué ha visto]] distinto.
+  en: 3.25. And it is worth asking whoever gave a 2 [[gravedad|what they saw]] differently.

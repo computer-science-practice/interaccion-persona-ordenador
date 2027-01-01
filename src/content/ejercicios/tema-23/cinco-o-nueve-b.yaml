@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- heuristicas-6-10
+- heuristicas-1-5
+enunciado:
+  es: 'Una web deja escribir el correo sin arroba y, al enviar, dice: "Falta la @". ¿Qué está bien y qué
+    se puede mejorar?'
+  en: 'A website lets you type an email without an at sign and, on sending, says: "The @ is missing".
+    What is right and what can be improved?'
+opciones:
+- texto:
+    es: Bien la 5; mal la 9
+    en: 5 is fine; 9 is bad
+  porque:
+    es: El mensaje dice qué falta.
+    en: The message says what is missing.
+- texto:
+    es: Las dos están mal
+    en: Both are bad
+  porque:
+    es: El mensaje ayuda.
+    en: The message helps.
+- texto:
+    es: Bien la 9; la 5 mejora si avisa al salir del campo
+    en: 9 is fine; 5 improves if it warns on leaving the field
+  correcta: true
+  porque:
+    es: El error se explica, pero tarde.
+    en: The error is explained, but late.
+- texto:
+    es: Las dos están bien y no hay nada más que se pueda mejorar
+    en: Both are fine and there is nothing more to improve
+  porque:
+    es: Se puede avisar antes.
+    en: It can warn earlier.
+pistas:
+- es: ¿Antes o después del error?
+  en: Before or after the error?
+explicacion:
+  es: Con las dos, el error [[validar|dura un segundo]].
+  en: With both, the error [[validar|lasts a second]].

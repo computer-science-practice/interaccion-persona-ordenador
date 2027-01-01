@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- escribir-un-problema
+- heuristicas-1-5
+- heuristicas-6-10
+enunciado:
+  es: Tocas "Pagar", no pasa nada a la vista, tocas otra vez y pagas dos veces. ¿Qué heurística explica
+    la causa?
+  en: You touch "Pay", nothing visible happens, you touch again and pay twice. Which heuristic explains
+    the cause?
+opciones:
+- texto:
+    es: 9, ayuda con los errores
+    en: 9, help with errors
+  porque:
+    es: No hay ningún mensaje de error que mejorar.
+    en: There is no error message to improve.
+- texto:
+    es: 4, consistencia
+    en: 4, consistency
+  porque:
+    es: No hay dos maneras.
+    en: There are no two ways.
+- texto:
+    es: '10, ayuda: falta un manual que explique cómo se paga'
+    en: '10, help: a manual on how to pay is missing'
+  porque:
+    es: Nadie lo leería antes de pagar.
+    en: Nobody would read it before paying.
+- texto:
+    es: 1, no se ve en qué estado está
+    en: 1, you cannot see what state it is in
+  correcta: true
+  porque:
+    es: Con "Pagando…" no habrías tocado otra vez.
+    en: With "Paying…" you would not have touched again.
+pistas:
+- es: ¿Por qué tocaste la segunda vez?
+  en: Why did you touch the second time?
+explicacion:
+  es: También ayudaría la 5, apagando el botón. Se escribe la que [[escribir-un-problema|mejor lo explica]].
+  en: 5 would help too, by disabling the button. You write the one that [[escribir-un-problema|best explains
+    it]].

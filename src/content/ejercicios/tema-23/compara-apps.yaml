@@ -1,0 +1,54 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- listas-y-comparar
+- convenciones
+enunciado:
+  es: Vas a diseñar cómo se elige la hora en la aplicación del centro de salud. Describe cómo lo hacen
+    dos aplicaciones que conozcas (de cualquier tema), qué te llevas y qué no.
+  en: You are going to design how the time is chosen in the health centre's app. Describe how two apps
+    you know (on any subject) do it, what you take and what you do not.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 170
+criterios:
+- es: Describe dos maneras distintas
+  en: Describes two different ways
+- es: Se lleva algo con un motivo
+  en: Takes something with a reason
+- es: Rechaza algo con un motivo
+  en: Rejects something with a reason
+- es: Piensa en las personas del centro
+  en: Considers the centre's people
+ejemplo:
+  es: 'La de la peluquería enseña una lista de botones con las horas libres: "10:00, 10:30, 12:00". La
+    del despertador del móvil tiene dos ruedas, horas y minutos, que se giran con el dedo.
+
+    Me llevo los botones. En el centro solo hay unas pocas horas posibles, y enseñar solo las libres evita
+    pedir una ocupada. Además Rubén llega con el pulgar y a Iria se las lee el lector una a una.
+
+    No me llevo las ruedas: sirven para poner cualquier minuto, y aquí nadie puede venir a las 9:47. A
+    Amparo, con el temblor, se le pasaría de largo.
+
+    De la peluquería tampoco me llevo que esconde las horas ocupadas sin decirlo: la gente no entiende
+    por qué faltan. Pondría "Por la tarde ya no queda nada el martes".'
+  en: 'The hairdresser''s shows a list of buttons with the free times: "10:00, 10:30, 12:00". The phone''s
+    alarm clock has two wheels, hours and minutes, which you spin with your finger.
+
+    I take the buttons. The centre has only a few possible times, and showing only the free ones prevents
+    asking for a taken one. Also, Rubén can reach with his thumb and the reader reads them to Iria one
+    by one.
+
+    I do not take the wheels: they are for setting any minute, and here nobody can come at 9:47. Amparo,
+    with her tremor, would overshoot.
+
+    Nor do I take from the hairdresser''s that it hides taken times without saying so: people do not understand
+    why they are missing. I would write "Nothing left on Tuesday afternoon".'
+pistas:
+- es: ¿Cuántas opciones hay de verdad?
+  en: How many options are there really?
+explicacion:
+  es: Mira la costumbre y el caso propio, y decide por el segundo.
+  en: It looks at the habit and at its own case, and decides by the second.

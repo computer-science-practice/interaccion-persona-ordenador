@@ -65,7 +65,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 ### Evaluating
 
-23. Evaluating with experts
+23. [Evaluating with experts](temario/tema-23/) · [summary](resumen/tema-23/) · [exercises](ejercicios/tema-23/) · [exam](ejercicios/tema-23/examen/)
 24. User testing
 25. Measuring and comparing
 

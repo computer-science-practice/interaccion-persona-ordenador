@@ -1,0 +1,63 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- heuristicas-1-5
+- heuristicas-6-10
+enunciado:
+  es: Cada caso se parece a dos heurísticas. ¿Cuál lo explica mejor?
+  en: Each case resembles two heuristics. Which explains it best?
+grupos:
+- id: tres
+  nombre:
+    es: 3 Control y libertad
+    en: 3 Control and freedom
+- id: cinco
+  nombre:
+    es: 5 Prevenir errores
+    en: 5 Error prevention
+- id: nueve
+  nombre:
+    es: 9 Ayuda con los errores
+    en: 9 Help with errors
+elementos:
+- texto:
+    es: Estás en mitad de un pago y solo puedes seguir
+    en: You are in the middle of a payment and can only go on
+  grupo: tres
+  porque:
+    es: No hay salida.
+    en: There is no way out.
+- texto:
+    es: '"No se ha podido borrar", y no dice por qué'
+    en: '"Could not delete", and it does not say why'
+  grupo: nueve
+  porque:
+    es: El error no se explica.
+    en: The error is not explained.
+- texto:
+    es: '"Borrar" está pegado a "Abrir" y son iguales'
+    en: '"Delete" is right next to "Open" and they look the same'
+  grupo: cinco
+  porque:
+    es: Invita al desliz.
+    en: It invites the slip.
+- texto:
+    es: El campo de fecha admite "32/13"
+    en: The date field accepts "32/13"
+  grupo: cinco
+  porque:
+    es: Se podía evitar.
+    en: It could be avoided.
+- texto:
+    es: Borraste una foto sin querer y no hay "Deshacer"
+    en: You deleted a photo by mistake and there is no "Undo"
+  grupo: tres
+  porque:
+    es: Falta la marcha atrás.
+    en: The way back is missing.
+pistas:
+- es: ¿Evitar, deshacer o explicar?
+  en: Avoid, undo or explain?
+explicacion:
+  es: Evitar es la 5; [[heuristicas-1-5|deshacer, la 3]]; explicar, [[heuristicas-6-10|la 9]].
+  en: Avoiding is 5; [[heuristicas-1-5|undoing, 3]]; explaining, [[heuristicas-6-10|9]].

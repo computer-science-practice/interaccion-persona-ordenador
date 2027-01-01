@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- expertos-y-usuarios
+- informe-de-expertos
+enunciado:
+  es: Una empresa encarga una evaluación con expertos cuando la aplicación ya está publicada y no hay
+    dinero para cambiar nada. ¿Cuál es el error?
+  en: A company commissions an expert evaluation when the app is already published and there is no money
+    to change anything. What is the mistake?
+opciones:
+- texto:
+    es: 'El método: con la aplicación terminada no se puede'
+    en: 'The method: it cannot be done on a finished app'
+  porque:
+    es: Se puede; lo que falta es poder arreglar.
+    en: It can; what is missing is being able to fix.
+- texto:
+    es: 'El orden: primero se escribe el informe'
+    en: 'The order: the report is written first'
+  porque:
+    es: Se escribe al final.
+    en: It is written at the end.
+- texto:
+    es: 'El tamaño: tendrían que haber llamado a cincuenta expertos'
+    en: 'The size: they should have called fifty experts'
+  porque:
+    es: No cambia nada.
+    en: That changes nothing.
+- texto:
+    es: 'El momento: se hace cuando aún se puede cambiar'
+    en: 'The timing: it is done while things can still change'
+  correcta: true
+  porque:
+    es: Un informe que no se puede usar.
+    en: A report that cannot be used.
+pistas:
+- es: ¿Para qué se evalúa?
+  en: What do you evaluate for?
+explicacion:
+  es: Pequeñas y [[iterar|a menudo]], mejor que una grande al final.
+  en: Small and [[iterar|often]], better than one big one at the end.

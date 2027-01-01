@@ -1,0 +1,42 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- expertos-y-usuarios
+- falsas-alarmas
+enunciado:
+  es: 'Te dicen: "Ya lo han revisado tres expertas, no hace falta probarlo con usuarios". Contesta en
+    un párrafo.'
+  en: 'You are told: "Three experts have already reviewed it, there is no need to test it with users".
+    Answer in a paragraph.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 60
+  max: 150
+criterios:
+- es: Reconoce lo que aporta la revisión
+  en: Acknowledges what the review contributes
+- es: Dice qué no puede ver
+  en: Says what it cannot see
+- es: Da un ejemplo del proyecto
+  en: Gives an example from the project
+- es: Propone algo pequeño
+  en: Suggests something small
+ejemplo:
+  es: 'La revisión nos ha ido muy bien: hemos quitado doce problemas antes de enseñarla a nadie. Pero
+    las tres saben lo que es un "volante" y ninguna lleva a un niño en brazos. Lo que me preocupa no lo
+    pueden ver ellas: si Amparo toca la pantalla o llama a su hija, y si en el centro entienden los avisos
+    que nos parecen claros. No pido un estudio enorme: cinco personas, una mañana, cuatro tareas. Si sale
+    bien, publicamos más tranquilos; si sale algo gordo, lo habremos visto cinco veces y no quinientas.'
+  en: 'The review has been very useful: we have removed twelve problems before showing it to anyone. But
+    all three know what a "referral" is and none of them is carrying a child. What worries me is something
+    they cannot see: whether Amparo touches the screen or rings her daughter, and whether people at the
+    centre understand notices that seem clear to us. I''m not asking for a huge study: five people, one
+    morning, four tasks. If it goes well, we publish with more peace of mind; if something big turns up,
+    we will have seen it five times and not five hundred.'
+pistas:
+- es: ¿Qué saben las expertas que los usuarios no?
+  en: What do the experts know that users do not?
+explicacion:
+  es: El mismo conocimiento que ayuda a las expertas les tapa cosas.
+  en: The same knowledge that helps the experts hides things from them.

@@ -1,0 +1,84 @@
+tipo: encontrar-fallos
+dificultad: media
+conceptos:
+- heuristicas-1-5
+- heuristicas-6-10
+enunciado:
+  es: Evalúa esta pantalla de un cine. Señala los tres elementos que incumplen una heurística.
+  en: Evaluate this cinema screen. Mark the three elements that break a heuristic.
+pantalla:
+  tipo: pantalla
+  aparato: movil
+  nombre: Tus entradas|Your tickets
+  atras: true
+  fallos: true
+  partes:
+  - tipo: texto
+    id: pel
+    texto: El faro, hoy a las 20:15|The Lighthouse, today at 8:15 pm
+  - tipo: campo
+    id: cod
+    etiqueta: Código de la sala (pantalla anterior)|Room code (previous screen)
+  - tipo: mensaje
+    id: err
+    texto: Error 417|Error 417
+    estilo: error
+  - tipo: texto
+    id: but
+    texto: Butaca 7, fila 4|Seat 7, row 4
+  - tipo: boton
+    id: dev
+    texto: Ejecutar reembolso de título|Execute title refund
+    estilo: secundario
+    ancho: 268.0
+  - tipo: boton
+    id: pag
+    texto: Pagar 8 €|Pay €8
+    ancho: 268.0
+problemas:
+- id: recordar
+  texto:
+    es: 6, obliga a recordar
+    en: 6, it forces you to remember
+- id: error
+  texto:
+    es: 9, el error no ayuda
+    en: 9, the error does not help
+- id: palabras
+  texto:
+    es: 2, no habla como la gente
+    en: 2, it does not speak like people
+elementos:
+- id: cod
+  problema: recordar
+  porque:
+    es: El sistema ya sabe qué sala es.
+    en: The system already knows which room it is.
+- id: err
+  problema: error
+  porque:
+    es: Ni qué ha pasado ni qué hacer.
+    en: Neither what happened nor what to do.
+- id: dev
+  problema: palabras
+  porque:
+    es: '"Devolver la entrada".'
+    en: '"Return the ticket".'
+- id: pel
+  porque:
+    es: Película y hora, claras.
+    en: Film and time, clear.
+- id: but
+  porque:
+    es: Lo que hace falta para sentarse.
+    en: What you need to sit down.
+- id: pag
+  porque:
+    es: Dice qué y cuánto.
+    en: It says what and how much.
+pistas:
+- es: Uno examina tu memoria, uno habla en números y otro en jerga.
+  en: One tests your memory, one speaks in numbers and another in jargon.
+explicacion:
+  es: Con la lista delante, [[evaluacion-heuristica|no se escapan]].
+  en: With the list in front of you, [[evaluacion-heuristica|they do not escape]].

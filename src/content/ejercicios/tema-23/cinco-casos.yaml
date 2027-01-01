@@ -1,0 +1,67 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- heuristicas-1-5
+- heuristicas-6-10
+enunciado:
+  es: ¿Qué heurística se incumple?
+  en: Which heuristic is broken?
+grupos:
+- id: uno
+  nombre:
+    es: 1 Estado a la vista
+    en: 1 Visible state
+- id: seis
+  nombre:
+    es: 6 Reconocer
+    en: 6 Recognition
+- id: siete
+  nombre:
+    es: 7 Eficiencia
+    en: 7 Efficiency
+- id: ocho
+  nombre:
+    es: 8 Mínima
+    en: 8 Minimalist
+elementos:
+- texto:
+    es: Una subida de diez minutos sin ninguna señal de avance
+    en: A ten-minute upload with no sign of progress
+  grupo: uno
+  porque:
+    es: No se sabe cómo va.
+    en: Nobody knows how it is going.
+- texto:
+    es: La factura tiene 40 datos y el total está en la línea 27
+    en: The bill has 40 pieces of data and the total is on line 27
+  grupo: ocho
+  porque:
+    es: Lo importante, escondido entre ruido.
+    en: What matters is hidden in noise.
+- texto:
+    es: Hay que copiar en un papel el número de pedido para usarlo en la pantalla siguiente
+    en: You have to copy the order number onto paper to use it on the next screen
+  grupo: seis
+  porque:
+    es: Lo tendría que recordar la pantalla.
+    en: The screen should remember it.
+- texto:
+    es: El buscador no enseña lo que buscaste hace un minuto
+    en: The search does not show what you searched for a minute ago
+  grupo: seis
+  porque:
+    es: Hay que volver a recordarlo.
+    en: You have to remember it again.
+- texto:
+    es: Para dar 200 citas hay que pasar 200 veces por cinco pantallas
+    en: To give 200 appointments you have to go through five screens 200 times
+  grupo: siete
+  porque:
+    es: Sin atajos para quien lo usa mucho.
+    en: No shortcuts for heavy users.
+pistas:
+- es: ¿Saber, recordar, ir deprisa o encontrar entre ruido?
+  en: Knowing, remembering, going fast or finding in the noise?
+explicacion:
+  es: Cada síntoma tiene su [[heuristicas-6-10|número]].
+  en: Each symptom has its [[heuristicas-6-10|number]].

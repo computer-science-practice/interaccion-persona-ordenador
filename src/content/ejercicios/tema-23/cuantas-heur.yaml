@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- evaluacion-heuristica
+enunciado:
+  es: ¿Cuántas heurísticas tiene la lista de Nielsen? Escribe solo el número.
+  en: How many heuristics are on Nielsen's list? Write only the number.
+respuestas:
+  es:
+  - '10'
+  - diez
+  en:
+  - '10'
+  - ten
+pistas:
+- es: Dos tablas de cinco.
+  en: Two tables of five.
+explicacion:
+  es: Una lista [[evaluacion-heuristica|corta]] se puede tener en la cabeza.
+  en: A [[evaluacion-heuristica|short]] list can be kept in mind.

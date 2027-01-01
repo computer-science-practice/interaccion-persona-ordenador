@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- inspeccion
+enunciado:
+  es: ¿Quién participa en una inspección?
+  en: Who takes part in an inspection?
+opciones:
+- texto:
+    es: Personas que saben de diseño, sin usuarios
+    en: People who know about design, without users
+  correcta: true
+  porque:
+    es: Con un método.
+    en: With a method.
+- texto:
+    es: Usuarios elegidos al azar
+    en: Users chosen at random
+  porque:
+    es: Eso es una prueba con usuarios.
+    en: That is a user test.
+- texto:
+    es: La policía
+    en: The police
+  porque:
+    es: No es ese tipo de inspección.
+    en: It is not that kind of inspection.
+- texto:
+    es: Solo quien ha programado la aplicación
+    en: Only whoever programmed the app
+  porque:
+    es: Conviene que mire alguien de fuera.
+    en: Someone from outside should look.
+pistas:
+- es: ¿Hace falta Amparo para hacerla?
+  en: Is Amparo needed for it?
+explicacion:
+  es: La [[inspeccion|inspección]] da problemas probables.
+  en: An [[inspeccion|inspection]] gives likely problems.

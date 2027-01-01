@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- cada-una-sola
+enunciado:
+  es: ¿Para qué se hacen dos vueltas?
+  en: What are the two rounds for?
+opciones:
+- texto:
+    es: La primera para entender el conjunto; la segunda, para mirar cada detalle
+    en: The first to understand the whole; the second to look at each detail
+  correcta: true
+  porque:
+    es: Sin el conjunto se critica lo que tiene sentido.
+    en: Without the whole you criticise what makes sense.
+- texto:
+    es: Para que el informe tenga el doble de páginas y parezca más completo
+    en: To make the report twice as long and look more complete
+  porque:
+    es: No.
+    en: No.
+- texto:
+    es: La primera se hace en español y la segunda en inglés
+    en: The first is done in Spanish and the second in English
+  porque:
+    es: No.
+    en: No.
+- texto:
+    es: Porque la primera vez siempre sale mal y hay que borrarla entera
+    en: Because the first time always goes wrong and has to be thrown away
+  porque:
+    es: Sirve.
+    en: It is useful.
+pistas:
+- es: ¿Corregirías un libro leyendo solo una página?
+  en: Would you correct a book reading just one page?
+explicacion:
+  es: Algo raro en una pantalla puede tener [[cada-una-sola|explicación en la siguiente]].
+  en: Something odd on one screen may be [[cada-una-sola|explained on the next]].

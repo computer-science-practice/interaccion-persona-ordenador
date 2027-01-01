@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- heuristicas-6-10
+enunciado:
+  es: ¿7 (eficiente) u 8 (mínima)?
+  en: 7 (efficient) or 8 (minimalist)?
+grupos:
+- id: si
+  nombre:
+    es: 7 Flexible y eficiente
+    en: 7 Flexible and efficient
+- id: oc
+  nombre:
+    es: 8 Estética y mínima
+    en: 8 Aesthetic and minimalist
+elementos:
+- texto:
+    es: Cinco colores distintos sin ningún significado
+    en: Five different colours with no meaning
+  grupo: oc
+  porque:
+    es: Distraen.
+    en: They distract.
+- texto:
+    es: Once iconos en cada fila, y se usan dos
+    en: Eleven icons on each row, and two are used
+  grupo: oc
+  porque:
+    es: Compiten con lo que sirve.
+    en: They compete with what is useful.
+- texto:
+    es: No se puede repetir el pedido de la semana pasada
+    en: Last week's order cannot be repeated
+  grupo: si
+  porque:
+    es: Hay que hacerlo todo otra vez.
+    en: You have to do it all again.
+- texto:
+    es: Tres párrafos de bienvenida encima del buscador
+    en: Three paragraphs of welcome above the search
+  grupo: oc
+  porque:
+    es: Ruido antes de lo importante.
+    en: Noise before what matters.
+- texto:
+    es: Hay que abrir cada mensaje para borrarlo; no se pueden marcar varios
+    en: You have to open each message to delete it; you cannot select several
+  grupo: si
+  porque:
+    es: Muchos pasos para quien tiene muchos.
+    en: Many steps for those with many.
+pistas:
+- es: ¿Sobran cosas o sobran pasos?
+  en: Too many things or too many steps?
+explicacion:
+  es: La [[heuristicas-6-10|8]] quita ruido; la 7 quita pasos a quien repite.
+  en: '[[heuristicas-6-10|8]] removes noise; 7 removes steps for those who repeat.'

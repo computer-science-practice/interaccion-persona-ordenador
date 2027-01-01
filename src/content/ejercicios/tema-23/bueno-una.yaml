@@ -1,0 +1,34 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- escribir-un-problema
+- heuristicas-1-5
+enunciado:
+  es: Elige algo que funcione bien en una aplicación que uses y explica qué heurística cumple y por qué
+    no habría que tocarlo.
+  en: Choose something that works well in an app you use and explain which heuristic it meets and why
+    it should not be touched.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 70
+criterios:
+- es: Es algo concreto
+  en: It is something specific
+- es: La heurística encaja
+  en: The heuristic fits
+- es: Dice qué se perdería
+  en: Says what would be lost
+ejemplo:
+  es: En mi correo, al enviar sale "Mensaje enviado. Deshacer" durante unos segundos. Cumple la 1 y la
+    3. Si alguien lo quitara por limpiar la pantalla, perderíamos la única manera de parar un correo enviado
+    a quien no era.
+  en: In my email, on sending, "Message sent. Undo" appears for a few seconds. It meets 1 and 3. If someone
+    removed it to tidy the screen, we would lose the only way of stopping an email sent to the wrong person.
+pistas:
+- es: ¿Qué echarías de menos?
+  en: What would you miss?
+explicacion:
+  es: 'Dice qué se pierde: así se defiende lo que está bien.'
+  en: 'It says what would be lost: that is how you defend what is right.'

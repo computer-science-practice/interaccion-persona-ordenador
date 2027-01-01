@@ -1,0 +1,22 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- recorrido-cognitivo
+enunciado:
+  es: Ordena las cuatro preguntas del recorrido cognitivo tal como le pasan a la persona en un paso.
+  en: Put the four cognitive walkthrough questions in the order they happen to the person at a step.
+pasos:
+- es: ¿Querrá hacer esto?
+  en: Will they want to do this?
+- es: ¿Verá que se puede?
+  en: Will they see that it can be done?
+- es: ¿Entenderá que eso es lo que busca?
+  en: Will they understand that it is what they are looking for?
+- es: ¿Sabrá que va bien?
+  en: Will they know it is going well?
+pistas:
+- es: Querer, ver, entender, comprobar.
+  en: Want, see, understand, check.
+explicacion:
+  es: Las tres primeras cruzan el golfo de la ejecución; la última, [[dos-golfos|el de la evaluación]].
+  en: The first three cross the gulf of execution; the last, [[dos-golfos|the gulf of evaluation]].

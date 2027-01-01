@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- falsas-alarmas
+- expertos-y-usuarios
+enunciado:
+  es: ¿Qué es lo más fácil que se le escape a un grupo de expertos en usabilidad que revisa una aplicación
+    para pastores?
+  en: What is a group of usability experts reviewing an app for shepherds most likely to miss?
+opciones:
+- texto:
+    es: Que falta un botón "Atrás"
+    en: That a "Back" button is missing
+  porque:
+    es: Está en la lista.
+    en: It is on the list.
+- texto:
+    es: Que los errores salen en clave
+    en: That errors are in code
+  porque:
+    es: También.
+    en: That too.
+- texto:
+    es: Que hay dos nombres para el mismo botón en dos pantallas
+    en: That there are two names for the same button on two screens
+  porque:
+    es: Lo ven enseguida.
+    en: They see it at once.
+- texto:
+    es: Que en el monte no hay cobertura y se usa con guantes
+    en: That there is no signal on the hills and it is used with gloves
+  correcta: true
+  porque:
+    es: No conocen ese trabajo.
+    en: They do not know that job.
+pistas:
+- es: ¿Qué no está en ninguna lista general?
+  en: What is not on any general list?
+explicacion:
+  es: 'Lo del [[contexto-de-uso|contexto]] lo saben quienes lo viven: se [[expertos-y-usuarios|prueba
+    con ellos]].'
+  en: 'What belongs to the [[contexto-de-uso|context]] is known by those who live it: you [[expertos-y-usuarios|test
+    with them]].'

@@ -1,0 +1,6 @@
+nombre: { es: "Evaluación heurística", en: "Heuristic evaluation" }
+tipo: metodo
+definicion:
+  es: "Recorrer la interfaz comparándola con una lista corta de principios generales."
+  en: "Going through the interface comparing it with a short list of general principles."
+relacionados: [heuristicas-1-5, heuristicas-6-10]

@@ -1,0 +1,6 @@
+nombre: { es: "Gravedad", en: "Severity" }
+tipo: definicion
+definicion:
+  es: "De 0 a 4, según a cuántas personas les pasa, si impide seguir y si se repite."
+  en: "From 0 to 4, depending on how many people it happens to, whether it prevents going on and whether it repeats."
+relacionados: [que-primero]

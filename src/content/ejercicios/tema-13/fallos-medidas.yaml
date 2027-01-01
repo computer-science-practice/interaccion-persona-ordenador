@@ -4,9 +4,10 @@ conceptos:
 - donde-se-toca
 - zona-del-pulgar
 enunciado:
-  es: Según la norma AA, lo que se toca mide 24 × 24 o más. Señala los dos elementos que no llegan.
-  en: According to the AA standard, what is touched measures 24 × 24 or more. Mark the two elements that
-    fall short.
+  es: La norma AA pide 24 × 24 píxeles, o que lo pequeño esté bien separado. Señala los dos elementos
+    que miden menos.
+  en: The AA standard asks for 24 × 24 pixels, or for what is small to be well spaced. Mark the two elements
+    that measure less.
 pantalla:
   tipo: pantalla
   aparato: movil

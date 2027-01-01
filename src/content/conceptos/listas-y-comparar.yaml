@@ -1,0 +1,6 @@
+nombre: { es: "Revisar con una lista y comparar", en: "Reviewing with a list and comparing" }
+tipo: metodo
+definicion:
+  es: "Mirar si se cumple una guía, o cómo resuelven lo mismo otras aplicaciones."
+  en: "Checking whether a guide is met, or how other apps solve the same thing."
+relacionados: [convenciones, criterios]

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- expertos-y-usuarios
+enunciado:
+  es: ¿Por qué se evalúa con expertos antes que con usuarios?
+  en: Why evaluate with experts before users?
+opciones:
+- texto:
+    es: Porque así no hacen falta usuarios
+    en: Because that way no users are needed
+  porque:
+    es: Siguen haciendo falta.
+    en: They are still needed.
+- texto:
+    es: Para no gastar a las personas en descubrir lo evidente
+    en: So as not to spend people on discovering the obvious
+  correcta: true
+  porque:
+    es: Primero se limpia.
+    en: You clean up first.
+- texto:
+    es: Porque los expertos saben más que los usuarios de lo que les pasa
+    en: Because experts know more than users about what happens to them
+  porque:
+    es: 'No: se equivocan.'
+    en: 'No: they get it wrong.'
+- texto:
+    es: Porque es más caro
+    en: Because it costs more
+  porque:
+    es: Es más barato.
+    en: It is cheaper.
+pistas:
+- es: Como lavar antes de pintar.
+  en: Like washing before painting.
+explicacion:
+  es: '[[expertos-y-usuarios|Se completan]], en ese orden.'
+  en: They [[expertos-y-usuarios|complete each other]], in that order.

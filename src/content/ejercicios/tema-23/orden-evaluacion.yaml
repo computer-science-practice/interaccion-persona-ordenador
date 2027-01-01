@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- cada-una-sola
+enunciado:
+  es: Ordena una evaluación heurística.
+  en: Put a heuristic evaluation in order.
+pasos:
+- es: Decidir qué tareas se miran
+  en: Decide which tasks are looked at
+- es: Cada persona recorre la aplicación sola
+  en: Each person goes through the app alone
+- es: Se juntan las listas
+  en: The lists are joined
+- es: Se pone la gravedad
+  en: Severity is given
+- es: Se escribe el informe
+  en: The report is written
+pistas:
+- es: La gravedad se pone cuando ya están todos.
+  en: Severity is given once they are all there.
+explicacion:
+  es: Juntar antes de puntuar evita [[cada-una-sola|puntuar lo mismo dos veces]].
+  en: Joining before scoring avoids [[cada-una-sola|scoring the same thing twice]].

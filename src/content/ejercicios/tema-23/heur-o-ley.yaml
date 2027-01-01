@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- evaluacion-heuristica
+- listas-y-comparar
+- criterios
+enunciado:
+  es: 'Un informe dice: "Incumple la ley porque no respeta la heurística 7". ¿Qué está mal?'
+  en: 'A report says: "It breaks the law because it does not respect heuristic 7". What is wrong?'
+opciones:
+- texto:
+    es: Que la 7 es la de los errores
+    en: That 7 is the errors one
+  porque:
+    es: Es la de la eficiencia, pero no es eso.
+    en: It is the efficiency one, but that is not the point.
+- texto:
+    es: Que la ley solo obliga a cumplir las cinco primeras de la lista
+    en: That the law only requires the first five on the list
+  porque:
+    es: No obliga a ninguna.
+    en: It requires none.
+- texto:
+    es: Nada
+    en: Nothing
+  porque:
+    es: Mezcla dos cosas.
+    en: It mixes two things.
+- texto:
+    es: Las heurísticas son consejos, no obligaciones legales
+    en: Heuristics are advice, not legal obligations
+  correcta: true
+  porque:
+    es: La ley se apoya en las WCAG.
+    en: The law relies on the WCAG.
+pistas:
+- es: ¿De dónde sale cada lista?
+  en: Where does each list come from?
+explicacion:
+  es: Una regla práctica [[evaluacion-heuristica|acierta casi siempre]]; una norma [[criterios|se cumple
+    o no]].
+  en: A rule of thumb is [[evaluacion-heuristica|almost always right]]; a standard [[criterios|is met
+    or not]].

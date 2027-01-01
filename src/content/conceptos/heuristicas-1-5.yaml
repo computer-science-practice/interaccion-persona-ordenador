@@ -1,0 +1,7 @@
+nombre: { es: "Heurísticas 1 a 5", en: "Heuristics 1 to 5" }
+tipo: regla
+definicion:
+  es: "1 estado a la vista, 2 mundo real, 3 control y libertad, 4 consistencia, 5 prevenir errores."
+  en: "1 visible state, 2 real world, 3 control and freedom, 4 consistency, 5 error prevention."
+alias: { es: ["heurísticas de Nielsen"], en: ["Nielsen's heuristics"] }
+relacionados: [visibilidad, consistencia, prevenir-errores]

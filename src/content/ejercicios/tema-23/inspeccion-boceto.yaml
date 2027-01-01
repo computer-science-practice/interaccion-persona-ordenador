@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- inspeccion
+- prototipo
+enunciado:
+  es: Solo tenéis seis esquemas en papel de la aplicación. ¿Se puede hacer una evaluación heurística?
+  en: You only have six paper wireframes of the app. Can a heuristic evaluation be done?
+opciones:
+- texto:
+    es: Sí, pero solo para decidir los colores
+    en: Yes, but only to decide the colours
+  porque:
+    es: Un esquema no tiene colores.
+    en: A wireframe has no colours.
+- texto:
+    es: 'No: hace falta el programa terminado'
+    en: 'No: the finished program is needed'
+  porque:
+    es: Basta con ver las pantallas y su orden.
+    en: Seeing the screens and their order is enough.
+- texto:
+    es: 'No: hacen falta usuarios'
+    en: 'No: users are needed'
+  porque:
+    es: Una inspección no los lleva.
+    en: An inspection does not involve them.
+- texto:
+    es: Sí, y sale barato arreglar lo que aparezca
+    en: Yes, and whatever turns up is cheap to fix
+  correcta: true
+  porque:
+    es: Se cambia con un lápiz.
+    en: It is changed with a pencil.
+pistas:
+- es: ¿Cuándo cuesta menos un cambio?
+  en: When does a change cost least?
+explicacion:
+  es: Algunas cosas, como los tiempos, [[prototipo-de-papel|no se verán]] en papel.
+  en: Some things, such as timing, [[prototipo-de-papel|will not show]] on paper.

@@ -1,0 +1,34 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- evaluacion-heuristica
+- heuristicas-1-5
+enunciado:
+  es: Explica la heurística 3, "control y libertad", a alguien que no sabe de informática, con un ejemplo
+    de fuera de las pantallas.
+  en: Explain heuristic 3, "control and freedom", to someone who knows nothing about computers, with an
+    example from outside screens.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 70
+criterios:
+- es: Se entiende sin palabras técnicas
+  en: Understandable without technical words
+- es: El ejemplo encaja
+  en: The example fits
+- es: Dice por qué importa
+  en: Says why it matters
+ejemplo:
+  es: 'Es poder echarse atrás. Como en un ascensor: si te equivocas de piso, pulsas otro. Un ascensor
+    que te encerrara hasta el ático cada vez que tocas mal un botón daría miedo usarlo.'
+  en: 'It is being able to back out. Like in a lift: if you press the wrong floor, you press another.
+    A lift that locked you in up to the top floor each time you pressed the wrong button would be scary
+    to use.'
+pistas:
+- es: Piensa en salir y en deshacer.
+  en: Think of getting out and undoing.
+explicacion:
+  es: El miedo a equivocarse es justo lo que esta heurística quita.
+  en: Fear of making mistakes is exactly what this heuristic removes.

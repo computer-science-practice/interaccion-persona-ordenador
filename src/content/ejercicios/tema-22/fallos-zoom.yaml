@@ -32,13 +32,13 @@ pantalla:
     - tipo: boton
       id: imp
       texto: i
-      alto: 18.0
-      ancho: 18.0
+      alto: 14.0
+      ancho: 14.0
     - tipo: boton
       id: cor
       texto: '?'
-      alto: 18.0
-      ancho: 18.0
+      alto: 14.0
+      ancho: 14.0
   - tipo: boton
     id: com
     texto: Añadir al calendario|Add to calendar
@@ -70,13 +70,13 @@ elementos:
 - id: imp
   problema: tamano24
   porque:
-    es: 18 px, al lado de otro.
-    en: 18 px, next to another.
+    es: 14 px y a solo 8 del otro.
+    en: 14 px and only 8 from the other.
 - id: cor
   problema: tamano24
   porque:
-    es: 18 px, al lado de otro.
-    en: 18 px, next to another.
+    es: 14 px y a solo 8 del otro.
+    en: 14 px and only 8 from the other.
 - id: tit
   porque:
     es: Se lee entero.

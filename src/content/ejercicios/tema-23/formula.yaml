@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- varias-personas
+enunciado:
+  es: Si cada persona encuentra el 40% de los problemas al azar, dos se dejan 0,6 × 0,6 = 0,36. ¿Qué tanto
+    por ciento encuentran entre las dos? Escribe solo el número.
+  en: If each person finds 40% of the problems at random, two miss 0.6 × 0.6 = 0.36. What percentage do
+    the two find together? Write only the number.
+respuestas:
+  es:
+  - '64'
+  - 64%
+  en:
+  - '64'
+  - 64%
+pistas:
+- es: 1 − 0,36.
+  en: 1 − 0.36.
+explicacion:
+  es: '64%, no 80%: [[varias-personas|una parte se repite]].'
+  en: '64%, not 80%: [[varias-personas|some are repeats]].'

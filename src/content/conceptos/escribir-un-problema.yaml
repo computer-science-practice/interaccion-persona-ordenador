@@ -1,0 +1,6 @@
+nombre: { es: "Escribir un problema", en: "Writing down a problem" }
+tipo: metodo
+definicion:
+  es: "Dónde, qué pasa, qué heurística se incumple y qué consecuencia tiene."
+  en: "Where, what happens, which heuristic is broken and what consequence it has."
+relacionados: [contar-un-fallo, gravedad]

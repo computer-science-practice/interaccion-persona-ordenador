@@ -1,0 +1,31 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- escribir-un-problema
+enunciado:
+  es: 'Reescribe este problema para que se pueda arreglar: "Lo de buscar es un desastre". Invéntate lo
+    que pasa.'
+  en: 'Rewrite this problem so that it can be fixed: "The search thing is a disaster". Make up what happens.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 20
+  max: 65
+criterios:
+- es: Dice dónde y qué pasa
+  en: Says where and what happens
+- es: Dice la consecuencia
+  en: Gives the consequence
+- es: Nombra una heurística que encaja
+  en: Names a heuristic that fits
+ejemplo:
+  es: 'En el buscador de libros, si escribes "Cervntes" sale "0 resultados" y nada más. Quien se equivoca
+    en una letra cree que no hay ninguno y se va. Heurística 9: el error no ayuda a seguir.'
+  en: 'In the book search, if you type "Cervntes" you get "0 results" and nothing else. Whoever gets a
+    letter wrong thinks there are none and leaves. Heuristic 9: the error does not help you go on.'
+pistas:
+- es: Dónde, qué, a quién le pasa qué.
+  en: Where, what, what happens to whom.
+explicacion:
+  es: Con "0 resultados" delante, cualquiera lo puede repetir y comprobar.
+  en: With "0 results" stated, anyone can repeat and check it.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- heuristicas-1-5
+enunciado:
+  es: Tocas "Guardar" y no cambia nada en la pantalla. ¿Qué heurística se incumple?
+  en: You touch "Save" and nothing changes on the screen. Which heuristic is broken?
+opciones:
+- texto:
+    es: 4, consistencia
+    en: 4, consistency
+  porque:
+    es: No se compara con otra pantalla.
+    en: It is not compared with another screen.
+- texto:
+    es: 10, ayuda y documentación
+    en: 10, help and documentation
+  porque:
+    es: 'No hace falta un manual: falta una respuesta.'
+    en: 'No manual is needed: a response is missing.'
+- texto:
+    es: 1, se ve en qué estado está
+    en: 1, you can see what state it is in
+  correcta: true
+  porque:
+    es: No sabes si se ha guardado.
+    en: You do not know whether it was saved.
+- texto:
+    es: 7, eficiencia
+    en: 7, efficiency
+  porque:
+    es: No se habla de atajos.
+    en: Shortcuts are not mentioned.
+pistas:
+- es: ¿Qué te gustaría saber?
+  en: What would you like to know?
+explicacion:
+  es: Basta con un "Guardado". Es la [[heuristicas-1-5|primera]].
+  en: A "Saved" is enough. It is the [[heuristicas-1-5|first]].

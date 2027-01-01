@@ -6,9 +6,9 @@ conceptos:
 - percibir
 enunciado:
   es: Página de una tienda, con las medidas puestas. Alguien maneja la página con el dedo y con el teclado.
-    Señala los dos elementos que incumplen un criterio AA.
+    Señala los tres elementos que incumplen un criterio AA.
   en: A shop's page, with measurements shown. Someone uses the page with a finger and the keyboard. Mark
-    the two elements that fail an AA criterion.
+    the three elements that fail an AA criterion.
 pantalla:
   tipo: pantalla
   aparato: movil
@@ -25,13 +25,13 @@ pantalla:
     - tipo: boton
       id: me
       texto: −
-      alto: 18.0
-      ancho: 18.0
+      alto: 14.0
+      ancho: 14.0
     - tipo: boton
       id: ma
       texto: +
-      alto: 44.0
-      ancho: 44.0
+      alto: 14.0
+      ancho: 14.0
   - tipo: texto
     id: env
     texto: Envío gratis|Free delivery
@@ -43,8 +43,8 @@ pantalla:
 problemas:
 - id: tamano24
   texto:
-    es: Se toca y mide menos de 24 px (2.5.8)
-    en: It is touched and measures less than 24 px (2.5.8)
+    es: Mide menos de 24 px y está pegado a otro (2.5.8)
+    en: It is under 24 px and next to another (2.5.8)
 - id: contraste
   texto:
     es: No llega a 4,5:1 (1.4.3)
@@ -53,8 +53,13 @@ elementos:
 - id: me
   problema: tamano24
   porque:
-    es: 18 px, pegado al otro.
-    en: 18 px, right next to the other.
+    es: 14 px y a solo 8 del otro.
+    en: 14 px and only 8 from the other.
+- id: ma
+  problema: tamano24
+  porque:
+    es: Lo mismo.
+    en: The same.
 - id: env
   problema: contraste
   porque:
@@ -64,17 +69,14 @@ elementos:
   porque:
     es: Casi negro sobre blanco.
     en: Almost black on white.
-- id: ma
-  porque:
-    es: 44 px.
-    en: 44 px.
 - id: ana
   porque:
     es: Grande y con contraste.
     en: Large and with contrast.
 pistas:
-- es: Un tamaño y un color.
-  en: A size and a colour.
+- es: Dos tamaños y un color.
+  en: Two sizes and a colour.
 explicacion:
-  es: 'Los dos se [[criterios|miden]]: no son opiniones.'
-  en: 'Both are [[criterios|measured]]: they are not opinions.'
+  es: 'Todo esto se [[criterios|mide]]: no son opiniones. Bien separados, los pequeños habrían valido.'
+  en: 'All this is [[criterios|measured]]: they are not opinions. Well spaced, the small ones would have
+    been fine.'

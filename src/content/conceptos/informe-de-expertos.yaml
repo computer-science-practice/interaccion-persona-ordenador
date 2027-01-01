@@ -1,0 +1,6 @@
+nombre: { es: "Informe de evaluación", en: "Evaluation report" }
+tipo: metodo
+definicion:
+  es: "Los problemas más graves primero; después la lista por gravedad, con captura y propuesta."
+  en: "The most serious problems first; then the list by severity, with a screenshot and a suggestion."
+relacionados: [gravedad, escribir-un-problema]

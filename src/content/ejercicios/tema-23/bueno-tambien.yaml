@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- escribir-un-problema
+enunciado:
+  es: ¿Por qué se apunta también lo que funciona bien?
+  en: Why do you also note what works well?
+opciones:
+- texto:
+    es: Porque la norma obliga a poner tantas cosas buenas como malas
+    en: Because the standard requires as many good things as bad
+  porque:
+    es: No existe esa norma.
+    en: There is no such standard.
+- texto:
+    es: Para quedar bien
+    en: To look good
+  porque:
+    es: No es por cortesía solo.
+    en: It is not just politeness.
+- texto:
+    es: Para que no se estropee al arreglar lo demás
+    en: So that it is not spoiled while fixing the rest
+  correcta: true
+  porque:
+    es: Nadie más sabe que era importante.
+    en: Nobody else knows it mattered.
+- texto:
+    es: Para llegar a diez puntos
+    en: To reach ten points
+  porque:
+    es: No hay un número.
+    en: There is no number.
+pistas:
+- es: ¿Qué pasa si alguien rediseña la pantalla entera?
+  en: What happens if someone redesigns the whole screen?
+explicacion:
+  es: Y el equipo [[escribir-un-problema|escucha mejor]] el resto.
+  en: And the team [[escribir-un-problema|listens better]] to the rest.

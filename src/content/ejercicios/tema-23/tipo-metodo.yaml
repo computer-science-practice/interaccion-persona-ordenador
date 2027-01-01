@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- inspeccion
+- evaluacion-heuristica
+- recorrido-cognitivo
+- listas-y-comparar
+enunciado:
+  es: ¿Qué método es?
+  en: Which method is it?
+grupos:
+- id: he
+  nombre:
+    es: Evaluación heurística
+    en: Heuristic evaluation
+- id: rc
+  nombre:
+    es: Recorrido cognitivo
+    en: Cognitive walkthrough
+- id: li
+  nombre:
+    es: Revisar con una lista
+    en: Reviewing with a list
+- id: co
+  nombre:
+    es: Comparar
+    en: Comparing
+elementos:
+- texto:
+    es: Se mira cómo piden la fecha otras tres aplicaciones de citas
+    en: They look at how three other appointment apps ask for the date
+  grupo: co
+  porque:
+    es: Otras parecidas.
+    en: Similar ones.
+- texto:
+    es: Se mira si se cumple cada criterio de las WCAG
+    en: They check whether each WCAG criterion is met
+  grupo: li
+  porque:
+    es: Sí o no.
+    en: Yes or no.
+- texto:
+    es: Cuatro personas recorren la web con los diez principios de Nielsen
+    en: Four people go through the website with Nielsen's ten principles
+  grupo: he
+  porque:
+    es: Principios generales.
+    en: General principles.
+- texto:
+    es: En cada paso de "crear cuenta" se pregunta si alguien nuevo verá el botón
+    en: At each step of "create account" they ask whether a newcomer will see the button
+  grupo: rc
+  porque:
+    es: Una tarea, paso a paso.
+    en: One task, step by step.
+pistas:
+- es: ¿Principios, pasos, criterios o competencia?
+  en: Principles, steps, criteria or competitors?
+explicacion:
+  es: 'Los cuatro son [[inspeccion|inspecciones]]: no hay usuarios.'
+  en: 'All four are [[inspeccion|inspections]]: there are no users.'

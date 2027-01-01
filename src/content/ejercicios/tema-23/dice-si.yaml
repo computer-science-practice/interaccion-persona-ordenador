@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- recorrido-cognitivo
+enunciado:
+  es: En el recorrido cognitivo de "anular cita" para Amparo, un evaluador contesta a todo "sí, porque
+    yo lo encontré enseguida". ¿Qué falla?
+  en: In the cognitive walkthrough of "cancel appointment" for Amparo, an evaluator answers everything
+    "yes, because I found it at once". What is wrong?
+opciones:
+- texto:
+    es: Nada, porque una persona experta puede representar a cualquier otra
+    en: Nothing, because an expert can represent anyone else
+  porque:
+    es: No es el usuario.
+    en: They are not the user.
+- texto:
+    es: Que tendría que contestar "no" a todo
+    en: That he should answer "no" to everything
+  porque:
+    es: Se contesta con un motivo.
+    en: You answer with a reason.
+- texto:
+    es: Contesta por él, no por Amparo
+    en: He answers for himself, not for Amparo
+  correcta: true
+  porque:
+    es: Hay que usar lo que ella sabe y no sabe.
+    en: You have to use what she knows and does not know.
+- texto:
+    es: Que va demasiado rápido
+    en: That he goes too fast
+  porque:
+    es: La velocidad no es el fallo.
+    en: Speed is not the fault.
+pistas:
+- es: ¿De quién es la tarea?
+  en: Whose task is it?
+explicacion:
+  es: Cada respuesta lleva [[recorrido-cognitivo|un porqué sobre esa persona]].
+  en: Each answer carries [[recorrido-cognitivo|a reason about that person]].

@@ -1,0 +1,53 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- gravedad
+- frecuente-o-critica
+enunciado:
+  es: 'Pon gravedad de 0 a 4 a estos tres problemas de una aplicación de autobuses y justifícala: (a)
+    el horario del domingo sale con el del sábado; (b) el botón de favoritos no tiene texto; (c) el mapa
+    tarda ocho segundos, con un aviso de "Cargando".'
+  en: 'Give a severity from 0 to 4 to these three problems in a bus app and justify it: (a) Sunday shows
+    Saturday''s timetable; (b) the favourites button has no text; (c) the map takes eight seconds, with
+    a "Loading" notice.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 60
+  max: 150
+criterios:
+- es: Usa las tres preguntas
+  en: Uses the three questions
+- es: Las notas son coherentes entre sí
+  en: The scores are consistent with each other
+- es: Dice qué dato cambiaría la nota
+  en: Says which information would change the score
+ejemplo:
+  es: '(a) Un 4. Le pasa a todo el que viaja en domingo, no lo puede saber y se queda sin autobús. Antes
+    de publicar.
+
+    (b) Un 2. La estrella la entiende mucha gente y, al tocarla una vez, se aprende. Pero si además no
+    tiene nombre para el lector, sube a 3: a quien no ve le pasa siempre.
+
+    (c) Un 2. Ocho segundos molestan cada vez, pero el aviso dice que va y los horarios se ven sin el
+    mapa. Si el mapa fuera la única manera de elegir parada, pondría un 3.
+
+    Lo que más cambiaría mis notas es saber cuánta gente usa el mapa: con eso la (c) puede adelantar a
+    la (b).'
+  en: '(a) A 4. It happens to everyone travelling on a Sunday, they cannot know and they miss the bus.
+    Before publishing.
+
+    (b) A 2. Many people understand the star and, after touching it once, it is learnt. But if it also
+    has no name for the reader, it goes up to 3: for those who cannot see, it happens every time.
+
+    (c) A 2. Eight seconds are annoying each time, but the notice says it is working and the timetable
+    can be seen without the map. If the map were the only way to choose a stop, I would give it a 3.
+
+    What would change my scores most is knowing how many people use the map: with that, (c) may overtake
+    (b).'
+pistas:
+- es: ¿A cuántas, impide, se repite?
+  en: How many, does it prevent, does it repeat?
+explicacion:
+  es: 'Cada nota dice de qué depende: así se puede discutir.'
+  en: 'Each score says what it depends on: that makes it open to discussion.'

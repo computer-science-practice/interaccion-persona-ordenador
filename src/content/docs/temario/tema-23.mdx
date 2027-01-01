@@ -1,0 +1,191 @@
+---
+title: 'Tema 23. Evaluar con expertos'
+description: 'Encontrar problemas sin usuarios delante: las diez heurísticas de Nielsen, cómo se hace una evaluación entre varias personas, la gravedad y el recorrido cognitivo.'
+sidebar:
+  label: '23. Evaluar con expertos'
+  order: 23
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Antes de llevar un coche a la inspección, le miras tú las ruedas y las luces. Evaluar con expertos es eso: alguien que sabe de usabilidad recorre la aplicación, encuentra lo evidente y lo arregla, para no gastar el tiempo de Amparo en descubrir que falta un botón.
+
+## Mirar sin usuarios
+
+<Explica concepto="inspeccion">
+
+
+En una **inspección** no participan usuarios: la hacen personas que saben de diseño, con un método. Es rápida y barata, y se puede hacer sobre un boceto. No da datos de uso: da **problemas probables**, que alguien con experiencia cree que tendrá la gente.
+
+
+</Explica>
+
+<Explica concepto="evaluacion-heuristica">
+
+
+La más conocida es la **evaluación heurística**: recorrer la interfaz comparándola con una lista corta de **principios generales** (las heurísticas). "Heurística" quiere decir regla práctica: acierta casi siempre, pero no es una ley. Las más usadas son las diez de **Jakob Nielsen**, de 1994, que nacieron de un trabajo anterior con Rolf Molich.
+
+
+</Explica>
+
+## Las diez
+
+<Explica concepto="heuristicas-1-5">
+
+
+| | Heurística | Se incumple si… |
+|---|---|---|
+| 1 | **Se ve en qué estado está** | Tocas "Enviar" y no pasa nada a la vista |
+| 2 | **Habla como el mundo real** | "Error de validación en el episodio asistencial" |
+| 3 | **Control y libertad** | No hay manera de salir o de deshacer |
+| 4 | **Consistencia y costumbres** | En una pantalla "Anular" y en otra "Dar de baja" |
+| 5 | **Prevenir errores** | Deja pedir cita para ayer |
+
+Son la [[visibilidad|visibilidad]], las [[convenciones|convenciones]], el [[control-de-la-persona|control]], la [[consistencia|consistencia]] y la [[prevenir-errores|prevención]] que ya conoces.
+
+
+</Explica>
+
+<Explica concepto="heuristicas-6-10">
+
+
+| | Heurística | Se incumple si… |
+|---|---|---|
+| 6 | **Reconocer antes que recordar** | Hay que acordarse del código de la pantalla anterior |
+| 7 | **Flexible y eficiente** | Nieves no tiene atajos para lo que hace 200 veces |
+| 8 | **Estética y mínima** | El dato que importa está entre diez que no |
+| 9 | **Ayuda con los errores** | "Error 403", y ya está |
+| 10 | **Ayuda y documentación** | Hay una duda difícil y no hay dónde mirar |
+
+La 5 y la 9 se confunden: la **5** es **antes** de que pase el error; la **9**, **después**. También la 1 y la 9: la 1 dice qué está pasando; la 9, qué ha salido mal y cómo seguir.
+
+
+</Explica>
+
+## Cómo se hace
+
+<Explica concepto="varias-personas">
+
+
+Una sola persona encuentra, de media, **un tercio** de los problemas: cada cual ve los suyos. Por eso se juntan **entre tres y cinco**. Si cada una encuentra el 35%, y no siempre los mismos:
+
+| Personas | Problemas encontrados |
+|---|---|
+| 1 | 35% |
+| 3 | 73% |
+| 5 | 88% |
+
+Con diez apenas se gana algo más, y cuestan el doble. Es una cuenta aproximada: cambia mucho de un proyecto a otro.
+
+
+</Explica>
+
+<Explica concepto="cada-una-sola">
+
+
+1. **Preparar**: qué se evalúa, qué tareas y qué lista se usa.
+2. **Cada persona sola**, sin hablar con las demás. Dos vueltas: una para hacerse una idea y otra, despacio, tarea a tarea.
+3. **Apuntar** cada problema por separado.
+4. **Juntar** las listas y quitar repetidos.
+5. Poner la **gravedad**, también cada una por su cuenta, y hacer la media.
+
+Si lo miran juntas, la primera que habla decide lo que ven las demás.
+
+
+</Explica>
+
+<Explica concepto="escribir-un-problema">
+
+
+"Mala usabilidad" no es un problema. Un problema dice **dónde**, **qué pasa**, **qué heurística** y **qué consecuencia** tiene:
+
+> Pantalla "Confirmar". Al tocar "Confirmar" no cambia nada durante unos 4 segundos (heurística 1). Rubén lo tocará otra vez y pedirá dos citas.
+
+Un mismo sitio puede incumplir varias. Se escribe la que mejor explica el problema. También se apunta **lo que funciona**, para que nadie lo estropee al arreglar el resto.
+
+
+</Explica>
+
+<Explica concepto="gravedad">
+
+
+Nielsen propone una escala de 0 a 4:
+
+| | Gravedad | Qué se hace |
+|---|---|---|
+| 0 | No es un problema | Nada |
+| 1 | Estético | Si sobra tiempo |
+| 2 | Leve | Poca prisa |
+| 3 | Grave | Importante arreglarlo |
+| 4 | Catástrofe | Antes de publicar |
+
+Sale de tres preguntas: ¿**a cuántas** personas les pasa?, ¿les **impide** seguir?, ¿les pasa **una vez o siempre**?
+
+**Ejemplo.** Tres personas ponen 4, 3 y 3 al mismo problema. Media: 10 ÷ 3 = 3,3: grave.
+
+
+</Explica>
+
+## Otras maneras de mirar
+
+<Explica concepto="recorrido-cognitivo">
+
+
+El **recorrido cognitivo** sirve para saber si alguien **que no ha usado nunca** la aplicación sabrá hacerlo. Se elige una persona y una tarea, y en **cada paso** se hacen cuatro preguntas:
+
+1. ¿**Querrá** hacer esto? ¿Sabe que hace falta?
+2. ¿**Verá** que se puede?
+3. ¿**Entenderá** que eso es lo que busca?
+4. Al hacerlo, ¿**sabrá** que va bien?
+
+Un solo "no" es un problema, y el número dice de qué tipo. No es el [[recorrido|recorrido]] del tema 17, que cuenta la experiencia entera de una persona: este mira **una tarea, paso a paso**.
+
+
+</Explica>
+
+<Explica concepto="listas-y-comparar">
+
+
+- **Revisar con una lista**: las WCAG, la guía del sistema (Android, iOS) o la del propio equipo. Contesta si se cumple o no.
+- **Comparar con otras** aplicaciones parecidas: cómo resuelven la misma tarea y qué costumbres trae la gente. No para copiar: el que lo hace todo el mundo puede estar mal hecho.
+
+
+</Explica>
+
+## Hasta dónde llega
+
+<Explica concepto="falsas-alarmas">
+
+
+Una inspección se equivoca en los dos sentidos: señala cosas que a la gente **no le molestan** (falsas alarmas) y **se le escapan** otras que solo salen con personas reales: que nadie entiende la palabra "triaje", que Amparo llama a su hija. Quien evalúa [[no-eres-el-usuario|no es el usuario]], por mucho que sepa.
+
+
+</Explica>
+
+<Explica concepto="expertos-y-usuarios">
+
+
+Las dos cosas se completan, y el orden importa:
+
+| | Con expertos | Con usuarios |
+|---|---|---|
+| Cuándo | Antes, también con bocetos | Después de arreglar lo evidente |
+| Encuentra | Lo que va contra los principios | Lo que nadie imaginaba |
+| Cuesta | Horas | Días |
+| Dice | Lo que **puede** pasar | Lo que **pasa** |
+
+
+</Explica>
+
+<Explica concepto="informe-de-expertos">
+
+
+El informe lo lee gente con prisa. Lo primero, **los tres problemas más graves** en media página. Después, la lista ordenada por gravedad, con una captura y una propuesta en cada uno. Y quién lo ha hecho, qué tareas se han mirado y qué no. La página de plantillas tiene una.
+
+
+</Explica>
+
+## Para practicar
+
+- Recorre la aplicación del tiempo con la lista. Encuentra un problema y algo que esté bien.
+- Haz el recorrido cognitivo de "poner una alarma para mañana" pensando en alguien que nunca ha tenido un móvil.

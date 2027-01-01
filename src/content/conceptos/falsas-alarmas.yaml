@@ -1,0 +1,6 @@
+nombre: { es: "Falsas alarmas y olvidos", en: "False alarms and misses" }
+tipo: ley
+definicion:
+  es: "Los expertos señalan cosas que no molestan a nadie y se dejan otras."
+  en: "Experts point out things that bother nobody and miss others."
+relacionados: [no-eres-el-usuario]

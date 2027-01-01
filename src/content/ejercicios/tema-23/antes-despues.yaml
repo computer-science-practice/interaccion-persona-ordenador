@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- heuristicas-1-5
+- heuristicas-6-10
+enunciado:
+  es: ¿Es la 5 (prevenir) o la 9 (ayudar con el error)?
+  en: Is it 5 (prevent) or 9 (help with the error)?
+grupos:
+- id: ci
+  nombre:
+    es: 5 Prevenir
+    en: 5 Prevent
+- id: nu
+  nombre:
+    es: 9 Ayudar
+    en: 9 Help
+elementos:
+- texto:
+    es: '"No hay conexión. Lo enviaremos cuando vuelva"'
+    en: '"No connection. We will send it when it is back"'
+  grupo: nu
+  porque:
+    es: Dice qué pasa y qué hará.
+    en: It says what is wrong and what it will do.
+- texto:
+    es: El calendario no deja elegir un día pasado
+    en: The calendar does not let you choose a past day
+  grupo: ci
+  porque:
+    es: El error no llega a ocurrir.
+    en: The error never happens.
+- texto:
+    es: El botón "Borrar todo" está lejos de "Guardar"
+    en: The "Delete all" button is far from "Save"
+  grupo: ci
+  porque:
+    es: Evita el desliz.
+    en: It prevents the slip.
+- texto:
+    es: '"Falta un número en el teléfono. Tiene que tener 9"'
+    en: '"The phone number is missing a digit. It must have 9"'
+  grupo: nu
+  porque:
+    es: Ya ha ocurrido y ayuda a salir.
+    en: It has happened and it helps you out.
+pistas:
+- es: ¿Antes o después?
+  en: Before or after?
+explicacion:
+  es: La [[heuristicas-1-5|5]] va delante del error; la [[heuristicas-6-10|9]], detrás.
+  en: '[[heuristicas-1-5|5]] goes before the error; [[heuristicas-6-10|9]], after it.'

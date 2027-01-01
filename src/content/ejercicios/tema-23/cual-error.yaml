@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- heuristicas-6-10
+enunciado:
+  es: '"Error 0x80070057." ¿Qué heurística se incumple?'
+  en: '"Error 0x80070057." Which heuristic is broken?'
+opciones:
+- texto:
+    es: 7, eficiencia
+    en: 7, efficiency
+  porque:
+    es: No va de ir deprisa.
+    en: It is not about speed.
+- texto:
+    es: 5, prevenir errores
+    en: 5, error prevention
+  porque:
+    es: El error ya ha ocurrido.
+    en: The error has already happened.
+- texto:
+    es: '8, estética: el número es feo'
+    en: '8, aesthetic: the number is ugly'
+  porque:
+    es: Lo malo es que no se entiende.
+    en: The trouble is that it is not understood.
+- texto:
+    es: 9, ayuda con los errores
+    en: 9, help with errors
+  correcta: true
+  porque:
+    es: No dice qué ha pasado ni qué hacer.
+    en: It does not say what happened or what to do.
+pistas:
+- es: El error ya está ahí. ¿Y ahora?
+  en: The error is already there. Now what?
+explicacion:
+  es: 'La [[heuristicas-6-10|novena]]: reconocer el error, entenderlo y salir de él.'
+  en: 'The [[heuristicas-6-10|ninth]]: recognise the error, understand it and get out of it.'

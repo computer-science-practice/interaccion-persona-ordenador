@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- falsas-alarmas
+- expertos-y-usuarios
+enunciado:
+  es: Una experta señala que el menú tiene 9 apartados y son demasiados. En las pruebas, todas las personas
+    encuentran lo suyo a la primera. ¿Qué era?
+  en: An expert says the menu has 9 sections, which is too many. In the tests, everyone finds what they
+    want first time. What was it?
+opciones:
+- texto:
+    es: Una prueba mal hecha, porque la experta nunca se equivoca
+    en: A badly run test, because the expert is never wrong
+  porque:
+    es: Se equivoca a veces.
+    en: Sometimes she is.
+- texto:
+    es: Un olvido
+    en: A miss
+  porque:
+    es: 'Un olvido es lo contrario: no señalarlo.'
+    en: 'A miss is the opposite: not pointing it out.'
+- texto:
+    es: Una falsa alarma
+    en: A false alarm
+  correcta: true
+  porque:
+    es: A la gente no le molestaba.
+    en: It did not bother people.
+- texto:
+    es: Un problema de gravedad 4
+    en: A severity 4 problem
+  porque:
+    es: Nadie se quedó parado.
+    en: Nobody got stuck.
+pistas:
+- es: Lo señaló, pero no pasaba.
+  en: It was pointed out, but did not happen.
+explicacion:
+  es: Por eso se [[falsas-alarmas|comprueba]] con usuarios.
+  en: That is why you [[falsas-alarmas|check]] with users.

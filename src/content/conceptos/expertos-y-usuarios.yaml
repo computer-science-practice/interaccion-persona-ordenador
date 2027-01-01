@@ -1,0 +1,6 @@
+nombre: { es: "Primero expertos, después usuarios", en: "Experts first, then users" }
+tipo: regla
+definicion:
+  es: "Los expertos limpian lo evidente; los usuarios enseñan lo que nadie imaginaba."
+  en: "Experts clear the obvious; users show what nobody imagined."
+relacionados: [metodo-para-cada-duda, inspeccion]

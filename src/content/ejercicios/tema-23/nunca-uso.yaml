@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- recorrido-cognitivo
+enunciado:
+  es: ¿Para qué sirve sobre todo el recorrido cognitivo?
+  en: What is the cognitive walkthrough mainly for?
+opciones:
+- texto:
+    es: Elegir los colores
+    en: Choosing the colours
+  porque:
+    es: No.
+    en: No.
+- texto:
+    es: Saber si alguien que no la ha usado nunca sabrá hacerlo
+    en: Knowing whether someone who has never used it will know how to
+  correcta: true
+  porque:
+    es: Paso a paso.
+    en: Step by step.
+- texto:
+    es: Saber si cumple la ley
+    en: Knowing whether it meets the law
+  porque:
+    es: Se mira con las WCAG.
+    en: That is checked with the WCAG.
+- texto:
+    es: Medir cuántos segundos tarda una persona experta
+    en: Measuring how many seconds an expert takes
+  porque:
+    es: Eso lo hace el modelo de pulsaciones.
+    en: The keystroke-level model does that.
+pistas:
+- es: La primera vez es la difícil.
+  en: The first time is the hard one.
+explicacion:
+  es: Se hace en [[recorrido-cognitivo|cada paso]] de una tarea.
+  en: It is done at [[recorrido-cognitivo|each step]] of a task.

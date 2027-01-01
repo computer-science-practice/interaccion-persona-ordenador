@@ -1,0 +1,6 @@
+nombre: { es: "Recorrido cognitivo", en: "Cognitive walkthrough" }
+tipo: metodo
+definicion:
+  es: "En cada paso de una tarea: ¿querrá hacerlo?, ¿verá que puede?, ¿entenderá que es eso?, ¿sabrá que va bien?"
+  en: "At each step of a task: will they want to do it?, see they can?, understand that is it?, know it is going well?"
+relacionados: [dos-golfos, modelo-mental]

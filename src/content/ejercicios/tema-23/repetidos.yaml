@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- cada-una-sola
+enunciado:
+  es: Ana encuentra 7 problemas, Luis 6 y Sara 8. Al juntar, 9 estaban repetidos en otra lista y se quitan.
+    ¿Cuántos distintos hay? Escribe solo el número.
+  en: Ana finds 7 problems, Luis 6 and Sara 8. On joining, 9 were repeats from another list and are removed.
+    How many different ones are there? Write only the number.
+respuestas:
+  es:
+  - '12'
+  en:
+  - '12'
+pistas:
+- es: 7 + 6 + 8 − 9.
+  en: 7 + 6 + 8 − 9.
+explicacion:
+  es: '21 − 9 = 12. La que más encontró, 8, se habría dejado 4: por eso van [[varias-personas|varias]].'
+  en: '21 − 9 = 12. The one who found most, 8, would have missed 4: that is why there are [[varias-personas|several]].'

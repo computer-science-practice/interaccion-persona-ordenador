@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- gravedad
+- frecuente-o-critica
+enunciado:
+  es: Un aviso confuso sale una vez a cada persona, el primer día, y luego lo entienden. Otro, igual de
+    confuso, sale cada vez que se guarda. ¿Cuál tiene más gravedad?
+  en: A confusing notice appears once to each person, on the first day, and then they understand it. Another,
+    equally confusing, appears every time you save. Which is more severe?
+opciones:
+- texto:
+    es: 'Ninguno: un aviso nunca es un problema, porque no impide seguir'
+    en: 'Neither: a notice is never a problem, because it does not prevent going on'
+  porque:
+    es: También cuenta aunque no impida.
+    en: It counts even if it does not prevent.
+- texto:
+    es: 'El primero: es lo primero que ven'
+    en: 'The first: it is the first thing they see'
+  porque:
+    es: Se supera en un día.
+    en: It is overcome in a day.
+- texto:
+    es: 'Igual: son igual de confusos'
+    en: 'The same: they are equally confusing'
+  porque:
+    es: Falta mirar cuánto se repite.
+    en: You also have to look at how often it repeats.
+- texto:
+    es: 'El segundo: se repite'
+    en: 'The second: it repeats'
+  correcta: true
+  porque:
+    es: La persistencia cuenta.
+    en: Persistence counts.
+pistas:
+- es: De las tres preguntas, ¿en cuál se diferencian?
+  en: Of the three questions, in which do they differ?
+explicacion:
+  es: 'La tercera: [[gravedad|una vez o siempre]].'
+  en: 'The third: [[gravedad|once or always]].'

@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- gravedad
+enunciado:
+  es: Tres personas ponen 4, 2 y 3 al mismo problema. ¿Qué gravedad media sale? Escribe solo el número.
+  en: Three people give 4, 2 and 3 to the same problem. What is the average severity? Write only the number.
+respuestas:
+  es:
+  - '3'
+  - 3,0
+  en:
+  - '3'
+  - '3.0'
+pistas:
+- es: Suma y divide entre tres.
+  en: Add up and divide by three.
+explicacion:
+  es: '9 ÷ 3 = 3: [[gravedad|grave]].'
+  en: '9 ÷ 3 = 3: [[gravedad|major]].'

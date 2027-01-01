@@ -1,0 +1,6 @@
+nombre: { es: "Varias personas encuentran más", en: "Several people find more" }
+tipo: ley
+definicion:
+  es: "Una encuentra cerca de un tercio de los problemas; entre tres y cinco, la mayoría."
+  en: "One finds about a third of the problems; between three and five, most of them."
+relacionados: [cada-una-sola]

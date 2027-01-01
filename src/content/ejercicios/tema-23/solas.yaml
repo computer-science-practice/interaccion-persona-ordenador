@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cada-una-sola
+enunciado:
+  es: ¿Por qué cada persona evalúa sola, sin hablar con las demás?
+  en: Why does each person evaluate alone, without talking to the others?
+opciones:
+- texto:
+    es: Para acabar antes
+    en: To finish sooner
+  porque:
+    es: No es el motivo.
+    en: That is not the reason.
+- texto:
+    es: Para que una no decida lo que ven las otras
+    en: So that one does not decide what the others see
+  correcta: true
+  porque:
+    es: Se junta después.
+    en: They are joined later.
+- texto:
+    es: Porque se llevan mal
+    en: Because they do not get on
+  porque:
+    es: No.
+    en: No.
+- texto:
+    es: Para poder compararlas y saber cuál es la mejor experta
+    en: To compare them and find out who is the best expert
+  porque:
+    es: No es un concurso.
+    en: It is not a contest.
+pistas:
+- es: Pasa lo mismo en un grupo de discusión.
+  en: The same happens in a focus group.
+explicacion:
+  es: Solas primero, [[cada-una-sola|juntas después]].
+  en: Alone first, [[cada-una-sola|together afterwards]].

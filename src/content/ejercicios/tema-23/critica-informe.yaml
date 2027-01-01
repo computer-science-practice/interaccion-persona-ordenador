@@ -1,0 +1,75 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- falsas-alarmas
+- escribir-un-problema
+- evaluacion-heuristica
+enunciado:
+  es: 'Lee este informe y mejóralo: "He mirado la web diez minutos. Incumple las heurísticas 1, 2, 4,
+    5, 8 y 10. El menú es feo y los usuarios se van a perder. Gravedad: 4 en todo. Recomiendo rehacerla
+    entera".'
+  en: 'Read this report and improve it: "I looked at the website for ten minutes. It breaks heuristics
+    1, 2, 4, 5, 8 and 10. The menu is ugly and users will get lost. Severity: 4 on everything. I recommend
+    redoing it all".'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 110
+  max: 240
+criterios:
+- es: Señala al menos cuatro fallos del informe
+  en: Points out at least four faults in the report
+- es: Explica por qué impiden usarlo
+  en: Explains why they make it unusable
+- es: Reescribe una parte con datos inventados razonables
+  en: Rewrites part of it with reasonable made-up data
+- es: El tono ayuda a quien lo escribió
+  en: The tone helps whoever wrote it
+ejemplo:
+  es: 'Falla en cinco cosas. Diez minutos no dan para entender la web, y menos para juzgarla. Los números
+    de las heurísticas no dicen dónde ni qué pasa: nadie puede ir a arreglar "la 4". "Feo" es un gusto.
+    "Se van a perder" es una predicción contada como un hecho. Y si todo es un 4, nada lo es: no ayuda
+    a decidir por dónde empezar. Por eso la única salida que propone es rehacerla, que es la más cara
+    y la que menos explica.
+
+    Lo escribiría así:
+
+    "He recorrido dos horas la web, haciendo tres tareas. Encuentro siete problemas; los dos primeros
+    habría que arreglarlos antes de la campaña.
+
+    1. En el menú, ''Servicios'' y ''Prestaciones'' llevan a la misma página (heurística 4). Es probable
+    que la gente entre en los dos buscando algo distinto. Gravedad 3. Arreglo: dejar solo ''Servicios''.
+
+    2. …
+
+    El buscador funciona muy bien y no lo tocaría. Soy una sola persona: convendría que otras dos lo repitieran,
+    y comprobar con visitantes lo del menú".
+
+    Tienes buen ojo para los fallos. Lo que falta es contarlos de manera que otra persona pueda repetirlos.'
+  en: 'It fails in five ways. Ten minutes is not enough to understand the website, let alone judge it.
+    The heuristic numbers do not say where or what happens: nobody can go and fix "number 4". "Ugly" is
+    a taste. "Will get lost" is a prediction told as a fact. And if everything is a 4, nothing is: it
+    does not help to decide where to start. That is why the only way out it suggests is redoing it, which
+    is the most expensive and the one that explains least.
+
+    I would write it like this:
+
+    "I spent two hours going through the website, doing three tasks. I found seven problems; the first
+    two should be fixed before the campaign.
+
+    1. In the menu, ''Services'' and ''Provision'' lead to the same page (heuristic 4). People will probably
+    go into both looking for something different. Severity 3. Fix: keep only ''Services''.
+
+    2. …
+
+    The search works very well and I would not touch it. I am only one person: two others should repeat
+    it, and the menu should be checked with visitors".
+
+    You have a good eye for faults. What is missing is telling them so that another person can repeat
+    them.'
+pistas:
+- es: ¿Podrías arreglar algo con ese informe?
+  en: Could you fix anything with that report?
+explicacion:
+  es: 'Critica el informe con el mismo método que pide: dónde, qué y consecuencia.'
+  en: 'It criticises the report with the very method it asks for: where, what and consequence.'

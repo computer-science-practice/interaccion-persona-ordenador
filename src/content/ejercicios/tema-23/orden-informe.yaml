@@ -1,0 +1,23 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- informe-de-expertos
+- gravedad
+enunciado:
+  es: Ordena lo que va en un informe de evaluación.
+  en: Put in order what goes in an evaluation report.
+pasos:
+- es: Los tres problemas más graves, en media página
+  en: The three most serious problems, in half a page
+- es: La lista completa por gravedad, con capturas y propuestas
+  en: The full list by severity, with screenshots and suggestions
+- es: Qué funciona bien
+  en: What works well
+- es: 'Cómo se hizo: quién, qué tareas y qué no se miró'
+  en: 'How it was done: who, which tasks and what was not looked at'
+pistas:
+- es: Quien decide quizá solo lea el principio.
+  en: Whoever decides may read only the beginning.
+explicacion:
+  es: '[[lo-importante-primero|Lo importante, primero]], también en un [[informe-de-expertos|informe]].'
+  en: '[[lo-importante-primero|What matters first]], in a [[informe-de-expertos|report]] too.'

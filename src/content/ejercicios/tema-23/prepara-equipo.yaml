@@ -1,0 +1,84 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- cada-una-sola
+- varias-personas
+- gravedad
+enunciado:
+  es: Organiza una evaluación heurística de la aplicación de citas con cuatro personas y un día. Explica
+    a quién eliges, el horario, qué les das y cómo juntas los resultados.
+  en: Organise a heuristic evaluation of the appointments app with four people and one day. Explain who
+    you choose, the timetable, what you give them and how you join the results.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 130
+  max: 270
+criterios:
+- es: Elige personas distintas, con motivo
+  en: Chooses different people, with a reason
+- es: Trabajan por separado
+  en: They work separately
+- es: El horario cabe en un día
+  en: The timetable fits into a day
+- es: La gravedad también se pone por separado
+  en: Severity is also given separately
+- es: Prevé los desacuerdos
+  en: Foresees disagreements
+ejemplo:
+  es: 'Personas: dos que saben de usabilidad y no han trabajado en el proyecto; una que conoce la accesibilidad;
+    y una enfermera que ha aprendido la lista esta semana. No sabe de diseño, pero sabe cómo es un día
+    en el centro. Quien ha diseñado la aplicación no evalúa: contesta dudas.
+
+    9:00. Media hora juntas: qué hace la aplicación, quiénes son Amparo, Rubén, Iria y Nieves, y cuatro
+    tareas: pedir, cambiar, anular y dar cita a otra persona. Les doy la lista de diez, un móvil con citas
+    inventadas y una hoja con columnas: dónde, qué pasa, heurística, consecuencia.
+
+    9:30. Cada una en su sitio. Una vuelta libre de veinte minutos y otra tarea a tarea. Prohibido comentar.
+
+    12:00. Pego todos los papeles en una pared y quitamos repetidos entre todas. Aquí no se discute si
+    son problemas.
+
+    13:00. Comida. Mientras, paso la lista limpia a una hoja.
+
+    14:30. Cada una puntúa sola, de 0 a 4.
+
+    15:15. Miramos solo aquellos en los que hay dos puntos o más de diferencia. Casi siempre alguien ha
+    visto algo que las demás no. Después, la media.
+
+    16:00. Escribimos los tres más graves, con su arreglo, y lo que no hay que tocar.
+
+    17:00. Se lo cuento a quien diseña y a quien programa, con la pared delante.
+
+    Lo que solo se puede saber con pacientes lo apunto aparte: es el guion de las pruebas.'
+  en: 'People: two who know about usability and have not worked on the project; one who knows accessibility;
+    and a nurse who has learnt the list this week. She knows nothing about design, but she knows what
+    a day at the centre is like. Whoever designed the app does not evaluate: they answer questions.
+
+    9:00. Half an hour together: what the app does, who Amparo, Rubén, Iria and Nieves are, and four tasks:
+    booking, changing, cancelling and giving someone else an appointment. I give them the list of ten,
+    a phone with made-up appointments and a sheet with columns: where, what happens, heuristic, consequence.
+
+    9:30. Each in her own place. A free round of twenty minutes and another task by task. No commenting.
+
+    12:00. I stick all the notes on a wall and we remove repeats together. Here we do not argue about
+    whether they are problems.
+
+    13:00. Lunch. Meanwhile, I copy the clean list onto a sheet.
+
+    14:30. Each one scores alone, from 0 to 4.
+
+    15:15. We look only at those with a difference of two points or more. Almost always someone has seen
+    something the others have not. Then, the average.
+
+    16:00. We write up the three most serious, with their fix, and what must not be touched.
+
+    17:00. I tell whoever designs and whoever programs, with the wall in front of us.
+
+    Whatever can only be found out with patients I note separately: it is the script for the tests.'
+pistas:
+- es: ¿Cuándo hablan y cuándo no?
+  en: When do they talk and when do they not?
+explicacion:
+  es: 'Solo se discute lo que de verdad separa a las personas: así cabe en un día.'
+  en: 'Only what really divides people is discussed: that is how it fits into a day.'

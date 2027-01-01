@@ -1,0 +1,94 @@
+tipo: encontrar-fallos
+dificultad: alta
+conceptos:
+- heuristicas-1-5
+- heuristicas-6-10
+- evaluacion-heuristica
+enunciado:
+  es: Nieves usa esta pantalla 200 veces al día. Señala los cuatro elementos que incumplen una heurística.
+  en: Nieves uses this screen 200 times a day. Mark the four elements that break a heuristic.
+pantalla:
+  tipo: pantalla
+  aparato: ordenador
+  nombre: Citas de hoy|Today's appointments
+  fallos: true
+  partes:
+  - tipo: texto
+    id: hoy
+    texto: Jueves, 4 de marzo. Quedan 12|Thursday, 4 March. 12 left
+  - tipo: texto
+    id: avi
+    texto: Repasa los 9 consejos de uso|Review the 9 tips for use
+  - tipo: campo
+    id: bus
+    etiqueta: Nº de historia (míralo en la otra lista)|Record no. (see the other list)
+  - tipo: boton
+    id: dar
+    texto: Dar de baja|Terminate
+    estilo: secundario
+  - tipo: boton
+    id: anu
+    texto: Anular cita|Cancel appointment
+    estilo: secundario
+  - tipo: texto
+    id: ata
+    texto: Sin atajos de teclado|No keyboard shortcuts
+  - tipo: boton
+    id: nue
+    texto: Nueva cita|New appointment
+problemas:
+- id: ruido
+  texto:
+    es: 8, estorba lo que no importa
+    en: 8, unimportant things get in the way
+- id: recordar
+  texto:
+    es: 6, obliga a recordar
+    en: 6, it forces you to remember
+- id: distinto
+  texto:
+    es: 4, dos nombres para lo mismo
+    en: 4, two names for the same thing
+- id: lento
+  texto:
+    es: 7, quien lo usa mucho no puede ir deprisa
+    en: 7, heavy users cannot go fast
+elementos:
+- id: avi
+  problema: ruido
+  porque:
+    es: El primer día, quizá; 200 veces, no.
+    en: On the first day, perhaps; 200 times, no.
+- id: bus
+  problema: recordar
+  porque:
+    es: Tendría que poder buscar por el nombre.
+    en: She should be able to search by name.
+- id: dar
+  problema: distinto
+  porque:
+    es: Hace lo mismo que "Anular cita", que es como lo dice la gente.
+    en: It does the same as "Cancel appointment", which is how people say it.
+- id: ata
+  problema: lento
+  porque:
+    es: Para quien la usa todo el día, son minutos.
+    en: For someone who uses it all day, it is minutes.
+- id: hoy
+  porque:
+    es: Dice el día y cuántas quedan.
+    en: It says the day and how many are left.
+- id: anu
+  porque:
+    es: Es el nombre claro de los dos.
+    en: It is the clearer name of the two.
+- id: nue
+  porque:
+    es: Lo más frecuente, claro.
+    en: The most frequent thing, clear.
+pistas:
+- es: De dos botones que hacen lo mismo, sobra el que nadie diría.
+  en: Of two buttons doing the same, the one nobody would say is unnecessary.
+explicacion:
+  es: La misma lista encuentra problemas distintos según [[heuristicas-6-10|quién y cuánto]] lo usa.
+  en: The same list finds different problems depending on [[heuristicas-6-10|who uses it and how much]].

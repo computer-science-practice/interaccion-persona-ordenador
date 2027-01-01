@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- listas-y-comparar
+enunciado:
+  es: Las tres tiendas más conocidas esconden los gastos de envío hasta el final. ¿Qué se concluye para
+    la tuya?
+  en: The three best-known shops hide delivery costs until the end. What do you conclude for yours?
+opciones:
+- texto:
+    es: Que la gente ya no compra por internet
+    en: That people no longer shop online
+  porque:
+    es: No se sigue de ahí.
+    en: That does not follow.
+- texto:
+    es: 'Que no por ser común está bien: los enseñas antes'
+    en: 'That common does not mean right: you show them earlier'
+  correcta: true
+  porque:
+    es: Es un patrón engañoso, tema 14.
+    en: It is a deceptive pattern, topic 14.
+- texto:
+    es: Que es una convención, y siempre hay que respetar las convenciones
+    en: That it is a convention, and conventions must always be respected
+  porque:
+    es: Las que ayudan.
+    en: The ones that help.
+- texto:
+    es: Que hay que hacerlo igual
+    en: That you should do the same
+  porque:
+    es: Comparar no es copiar.
+    en: Comparing is not copying.
+pistas:
+- es: ¿A quién ayuda esa costumbre?
+  en: Who does that habit help?
+explicacion:
+  es: '[[listas-y-comparar|Comparar]] enseña qué espera la gente, no qué está bien.'
+  en: '[[listas-y-comparar|Comparing]] shows what people expect, not what is right.'

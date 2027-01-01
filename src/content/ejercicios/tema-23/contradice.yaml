@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- falsas-alarmas
+- expertos-y-usuarios
+- dato-o-interpretacion
+enunciado:
+  es: Las expertas dicen que la palabra "Volante" se entenderá. En las pruebas, 4 de 5 personas no saben
+    qué es. ¿Qué se hace?
+  en: The experts say the word "Referral" will be understood. In the tests, 4 out of 5 people do not know
+    what it is. What do you do?
+opciones:
+- texto:
+    es: 'Dejarla: son más las expertas'
+    en: 'Leave it: there are more experts'
+  porque:
+    es: No se vota.
+    en: It is not a vote.
+- texto:
+    es: 'Cambiar la palabra: manda lo que ha pasado'
+    en: 'Change the word: what happened rules'
+  correcta: true
+  porque:
+    es: Las expertas predecían; las personas lo han enseñado.
+    en: The experts predicted; people have shown it.
+- texto:
+    es: Hacer la media de las dos opiniones
+    en: Average the two opinions
+  porque:
+    es: 'Una no es una opinión: es un hecho.'
+    en: 'One is not an opinion: it is a fact.'
+- texto:
+    es: Explicar a las cuatro personas qué es y dejar la pantalla igual
+    en: Explain to the four people what it is and leave the screen as it is
+  porque:
+    es: ¿Y a las demás?
+    en: And the rest?
+pistas:
+- es: ¿Qué es predicción y qué es dato?
+  en: What is prediction and what is data?
+explicacion:
+  es: Lo que [[expertos-y-usuarios|pasa]] pesa más que lo que puede pasar.
+  en: What [[expertos-y-usuarios|does happen]] weighs more than what may happen.

@@ -1,0 +1,6 @@
+nombre: { es: "Cada una sola, y después juntas", en: "Each alone, and then together" }
+tipo: metodo
+definicion:
+  es: "Las personas evalúan por separado, en dos vueltas, y después juntan sus listas."
+  en: "People evaluate separately, in two rounds, and then join their lists."
+relacionados: [varias-personas, grupo-de-discusion]

@@ -1,0 +1,191 @@
+---
+title: 'Topic 23. Evaluating with experts'
+description: 'Finding problems without users present: Nielsen''s ten heuristics, how several people carry out an evaluation, severity and the cognitive walkthrough.'
+sidebar:
+  label: '23. Evaluating with experts'
+  order: 23
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Before taking a car for its inspection, you check the tyres and lights yourself. Evaluating with experts is just that: someone who knows about usability goes through the app, finds the obvious and fixes it, so as not to spend Amparo's time on discovering that a button is missing.
+
+## Looking without users
+
+<Explica concepto="inspeccion">
+
+
+In an **inspection** no users take part: it is done by people who know about design, with a method. It is fast and cheap, and can be done on a sketch. It does not give data on use: it gives **likely problems**, which someone with experience believes people will have.
+
+
+</Explica>
+
+<Explica concepto="evaluacion-heuristica">
+
+
+The best known is the **heuristic evaluation**: going through the interface comparing it with a short list of **general principles** (the heuristics). "Heuristic" means a rule of thumb: it is almost always right, but is not a law. The most used are the ten by **Jakob Nielsen**, from 1994, which grew out of earlier work with Rolf Molich.
+
+
+</Explica>
+
+## The ten
+
+<Explica concepto="heuristicas-1-5">
+
+
+| | Heuristic | It is broken if… |
+|---|---|---|
+| 1 | **You can see what state it is in** | You touch "Send" and nothing visible happens |
+| 2 | **It speaks like the real world** | "Validation error in the care episode" |
+| 3 | **Control and freedom** | There is no way to get out or undo |
+| 4 | **Consistency and standards** | "Cancel" on one screen and "Terminate" on another |
+| 5 | **Error prevention** | It lets you book an appointment for yesterday |
+
+They are the [[visibilidad|visibility]], the [[convenciones|conventions]], the [[control-de-la-persona|control]], the [[consistencia|consistency]] and the [[prevenir-errores|prevention]] you already know.
+
+
+</Explica>
+
+<Explica concepto="heuristicas-6-10">
+
+
+| | Heuristic | It is broken if… |
+|---|---|---|
+| 6 | **Recognition rather than recall** | You have to remember the code from the previous screen |
+| 7 | **Flexibility and efficiency** | Nieves has no shortcuts for what she does 200 times |
+| 8 | **Aesthetic and minimalist** | The piece of information that matters is among ten that do not |
+| 9 | **Help with errors** | "Error 403", and that is it |
+| 10 | **Help and documentation** | There is a hard question and nowhere to look |
+
+5 and 9 get confused: **5** is **before** the error happens; **9**, **after**. So do 1 and 9: 1 says what is happening; 9, what has gone wrong and how to go on.
+
+
+</Explica>
+
+## How it is done
+
+<Explica concepto="varias-personas">
+
+
+A single person finds, on average, **a third** of the problems: each one sees their own. That is why **between three and five** work on it. If each finds 35%, and not always the same ones:
+
+| People | Problems found |
+|---|---|
+| 1 | 35% |
+| 3 | 73% |
+| 5 | 88% |
+
+With ten hardly anything more is gained, and they cost twice as much. It is a rough calculation: it varies a lot from one project to another.
+
+
+</Explica>
+
+<Explica concepto="cada-una-sola">
+
+
+1. **Prepare**: what is evaluated, which tasks and which list is used.
+2. **Each person alone**, without talking to the others. Two rounds: one to get an idea and another, slowly, task by task.
+3. **Note down** each problem separately.
+4. **Join** the lists and remove repeats.
+5. Give the **severity**, also each on their own, and take the average.
+
+If they look together, the first one to speak decides what the others see.
+
+
+</Explica>
+
+<Explica concepto="escribir-un-problema">
+
+
+"Bad usability" is not a problem. A problem says **where**, **what happens**, **which heuristic** and **what consequence** it has:
+
+> "Confirm" screen. On touching "Confirm" nothing changes for about 4 seconds (heuristic 1). Rubén will touch it again and book two appointments.
+
+One and the same place can break several. You write the one that best explains the problem. You also note **what works**, so that nobody spoils it while fixing the rest.
+
+
+</Explica>
+
+<Explica concepto="gravedad">
+
+
+Nielsen suggests a scale from 0 to 4:
+
+| | Severity | What is done |
+|---|---|---|
+| 0 | Not a problem | Nothing |
+| 1 | Cosmetic | If there is time to spare |
+| 2 | Minor | No rush |
+| 3 | Major | Important to fix |
+| 4 | Catastrophe | Before publishing |
+
+It comes from three questions: **how many** people does it happen to?, does it **prevent** them from going on?, does it happen **once or always**?
+
+**Example.** Three people give 4, 3 and 3 to the same problem. Average: 10 ÷ 3 = 3.3: major.
+
+
+</Explica>
+
+## Other ways of looking
+
+<Explica concepto="recorrido-cognitivo">
+
+
+The **cognitive walkthrough** tells whether someone **who has never used** the app will know how to. You choose a person and a task, and at **each step** you ask four questions:
+
+1. Will they **want** to do this? Do they know it is needed?
+2. Will they **see** that it can be done?
+3. Will they **understand** that it is what they are looking for?
+4. On doing it, will they **know** it is going well?
+
+A single "no" is a problem, and the number says what kind. It is not the [[recorrido|journey]] of topic 17, which tells a person's whole experience: this one looks at **one task, step by step**.
+
+
+</Explica>
+
+<Explica concepto="listas-y-comparar">
+
+
+- **Reviewing with a list**: the WCAG, the system's guide (Android, iOS) or the team's own. It answers whether it is met or not.
+- **Comparing with other** similar apps: how they solve the same task and what habits people bring. Not to copy: what everyone does may be badly done.
+
+
+</Explica>
+
+## How far it goes
+
+<Explica concepto="falsas-alarmas">
+
+
+An inspection is wrong in both directions: it points out things that **do not bother** people (false alarms) and **misses** others that only come up with real people: that nobody understands the word "triage", that Amparo rings her daughter. Whoever evaluates [[no-eres-el-usuario|is not the user]], however much they know.
+
+
+</Explica>
+
+<Explica concepto="expertos-y-usuarios">
+
+
+The two complete each other, and the order matters:
+
+| | With experts | With users |
+|---|---|---|
+| When | Before, also with sketches | After fixing the obvious |
+| Finds | Whatever goes against the principles | What nobody imagined |
+| Costs | Hours | Days |
+| Says | What **may** happen | What **does** happen |
+
+
+</Explica>
+
+<Explica concepto="informe-de-expertos">
+
+
+The report is read by people in a hurry. First, **the three most serious problems** in half a page. Then, the list in order of severity, with a screenshot and a suggestion for each. And who did it, which tasks were looked at and which were not. The templates page has one.
+
+
+</Explica>
+
+## Practice
+
+- Go through the weather app with the list. Find one problem and one thing that is right.
+- Do the cognitive walkthrough of "setting an alarm for tomorrow" thinking of someone who has never had a mobile phone.

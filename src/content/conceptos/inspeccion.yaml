@@ -1,0 +1,6 @@
+nombre: { es: "Inspección", en: "Inspection" }
+tipo: definicion
+definicion:
+  es: "Evaluar una interfaz con personas que saben de diseño y un método, sin usuarios."
+  en: "Evaluating an interface with people who know about design and a method, without users."
+relacionados: [evaluacion-heuristica, expertos-y-usuarios]

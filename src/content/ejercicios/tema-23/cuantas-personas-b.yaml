@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- varias-personas
+enunciado:
+  es: ¿Cuántas personas conviene que hagan una evaluación heurística?
+  en: How many people should carry out a heuristic evaluation?
+opciones:
+- texto:
+    es: 'Ninguna: la hace un programa'
+    en: 'None: a program does it'
+  porque:
+    es: La hacen personas.
+    en: People do it.
+- texto:
+    es: Una sola
+    en: Just one
+  porque:
+    es: Encuentra cerca de un tercio.
+    en: They find about a third.
+- texto:
+    es: Cien
+    en: A hundred
+  porque:
+    es: Apenas se gana nada más.
+    en: Hardly anything more is gained.
+- texto:
+    es: Entre tres y cinco
+    en: Between three and five
+  correcta: true
+  porque:
+    es: Encuentran la mayoría.
+    en: They find most of them.
+pistas:
+- es: Una se deja muchos; diez se repiten.
+  en: One misses many; ten repeat each other.
+explicacion:
+  es: Cada cual [[varias-personas|ve los suyos]].
+  en: Each one [[varias-personas|sees their own]].

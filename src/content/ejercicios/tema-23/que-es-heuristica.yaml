@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- evaluacion-heuristica
+enunciado:
+  es: ¿Qué es una heurística?
+  en: What is a heuristic?
+opciones:
+- texto:
+    es: Una ley que hay que cumplir
+    en: A law that must be obeyed
+  porque:
+    es: Las leyes de accesibilidad sí; esto, no.
+    en: Accessibility laws are; this is not.
+- texto:
+    es: Una regla práctica que casi siempre acierta
+    en: A rule of thumb that is almost always right
+  correcta: true
+  porque:
+    es: No es una ley.
+    en: It is not a law.
+- texto:
+    es: Un programa que busca errores
+    en: A program that looks for errors
+  porque:
+    es: Las usa una persona.
+    en: A person uses them.
+- texto:
+    es: Una encuesta que se pasa a los usuarios al terminar
+    en: A survey given to users at the end
+  porque:
+    es: No hay usuarios.
+    en: There are no users.
+pistas:
+- es: Ni ley ni programa.
+  en: Neither law nor program.
+explicacion:
+  es: Las más usadas son las diez de [[evaluacion-heuristica|Nielsen]].
+  en: The most used are [[evaluacion-heuristica|Nielsen's]] ten.

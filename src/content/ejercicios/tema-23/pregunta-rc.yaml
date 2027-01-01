@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- recorrido-cognitivo
+enunciado:
+  es: ¿Qué pregunta del recorrido cognitivo falla?
+  en: Which question of the cognitive walkthrough fails?
+grupos:
+- id: qu
+  nombre:
+    es: 1 ¿Querrá?
+    en: 1 Will they want to?
+- id: ve
+  nombre:
+    es: 2 ¿Verá?
+    en: 2 Will they see?
+- id: en
+  nombre:
+    es: 3 ¿Entenderá?
+    en: 3 Will they understand?
+- id: sa
+  nombre:
+    es: 4 ¿Sabrá que va bien?
+    en: 4 Will they know it is going well?
+elementos:
+- texto:
+    es: El botón se ve, pero pone "Procesar"
+    en: The button is visible, but it says "Process"
+  grupo: en
+  porque:
+    es: No sabe que es ese.
+    en: They do not know it is that one.
+- texto:
+    es: El botón "Seguir" queda debajo de la pantalla y nada lo anuncia
+    en: The "Continue" button is below the screen and nothing hints at it
+  grupo: ve
+  porque:
+    es: No lo ve.
+    en: They do not see it.
+- texto:
+    es: Hay que "activar el perfil" antes de pedir cita y nadie lo dice
+    en: You have to "activate the profile" before booking and nobody says so
+  grupo: qu
+  porque:
+    es: No se le ocurre que haga falta.
+    en: It does not occur to them that it is needed.
+- texto:
+    es: Lo pulsa y la pantalla queda igual
+    en: They press it and the screen stays the same
+  grupo: sa
+  porque:
+    es: No sabe si ha valido.
+    en: They do not know whether it worked.
+pistas:
+- es: ¿Falta la idea, la vista, el significado o la respuesta?
+  en: Is the idea, the sight, the meaning or the response missing?
+explicacion:
+  es: El número dice [[recorrido-cognitivo|cómo arreglarlo]].
+  en: The number says [[recorrido-cognitivo|how to fix it]].

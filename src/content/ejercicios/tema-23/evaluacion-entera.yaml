@@ -1,0 +1,82 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- evaluacion-heuristica
+- gravedad
+- informe-de-expertos
+enunciado:
+  es: 'Evalúa con las heurísticas este flujo para devolver un libro por internet en una biblioteca: se
+    entra con un número de 14 cifras; sale una lista de códigos sin títulos; al tocar uno pregunta "¿Procesar?";
+    después vuelve a la lista, que sigue igual. Escribe el informe.'
+  en: 'Use the heuristics to evaluate this flow for returning a book online at a library: you sign in
+    with a 14-digit number; a list of codes with no titles appears; on touching one it asks "Process?";
+    then it returns to the list, which is unchanged. Write the report.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 140
+  max: 290
+criterios:
+- es: Encuentra al menos cuatro problemas
+  en: Finds at least four problems
+- es: Las heurísticas encajan
+  en: The heuristics fit
+- es: Ordena por gravedad con motivos
+  en: Sorts by severity with reasons
+- es: Cada uno lleva su arreglo
+  en: Each comes with its fix
+- es: Dice qué no ha mirado
+  en: Says what was not looked at
+ejemplo:
+  es: 'Resumen: no se puede devolver un libro con seguridad. Lo primero es que la pantalla diga qué libro
+    es y que ya está devuelto.
+
+    1. Al acabar, la lista sigue igual (heurística 1). Gravedad 4: nadie sabe si lo ha devuelto, le pasa
+    siempre, y puede acabar pagando una multa. Arreglo: "Devuelto: El camino", y el libro desaparece de
+    la lista o pasa a "Devueltos".
+
+    2. La lista enseña códigos en vez de títulos (6 y 2). Gravedad 4: se puede devolver el que no es.
+    Arreglo: portada, título y fecha de devolución.
+
+    3. "¿Procesar?" no dice qué va a pasar ni con qué libro (2). Gravedad 3: se contesta a ciegas. Arreglo:
+    "¿Devolver El camino?", con "Devolver" y "Cancelar".
+
+    4. No se puede deshacer (3). Gravedad 3, y bajaría a 2 con los arreglos anteriores. Arreglo: "Deshacer"
+    durante un minuto.
+
+    5. Número de 14 cifras (6). Gravedad 2: cuesta, pero va escrito en el carné. Arreglo: dejar entrar
+    con el correo y recordar el número en ese aparato.
+
+    Funciona bien: son pocos pasos, y conviene que siga así.
+
+    Lo ha mirado una sola persona, en un móvil, sin conexión lenta ni lector de pantalla. Haría falta
+    que lo repitieran otras dos y probarlo después con cuatro o cinco socios.'
+  en: 'Summary: a book cannot be returned with confidence. The first thing is for the screen to say which
+    book it is and that it has been returned.
+
+    1. At the end, the list is unchanged (heuristic 1). Severity 4: nobody knows whether they have returned
+    it, it always happens, and they may end up paying a fine. Fix: "Returned: The Road", and the book
+    disappears from the list or moves to "Returned".
+
+    2. The list shows codes instead of titles (6 and 2). Severity 4: the wrong one can be returned. Fix:
+    cover, title and due date.
+
+    3. "Process?" does not say what will happen or to which book (2). Severity 3: you answer blindly.
+    Fix: "Return The Road?", with "Return" and "Cancel".
+
+    4. It cannot be undone (3). Severity 3, and it would drop to 2 with the earlier fixes. Fix: "Undo"
+    for a minute.
+
+    5. 14-digit number (6). Severity 2: it is hard, but it is written on the card. Fix: allow signing
+    in with an email and remember the number on that device.
+
+    What works: there are few steps, and it should stay that way.
+
+    It was looked at by only one person, on a phone, with no slow connection or screen reader. Two others
+    should repeat it, and then it should be tested with four or five members.'
+pistas:
+- es: ¿Sabes al final si lo has devuelto?
+  en: Do you know at the end whether you have returned it?
+explicacion:
+  es: El resumen dice lo que hay que saber aunque no se lea más.
+  en: The summary says what you need to know even if you read no further.

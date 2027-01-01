@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- heuristicas-1-5
+enunciado:
+  es: ¿Qué heurística incumple cada caso?
+  en: Which heuristic does each case break?
+grupos:
+- id: dos
+  nombre:
+    es: 2 Mundo real
+    en: 2 Real world
+- id: tres
+  nombre:
+    es: 3 Control y libertad
+    en: 3 Control and freedom
+- id: cuatro
+  nombre:
+    es: 4 Consistencia
+    en: 4 Consistency
+elementos:
+- texto:
+    es: La papelera borra en una pantalla y archiva en otra
+    en: The bin deletes on one screen and archives on another
+  grupo: cuatro
+  porque:
+    es: Lo mismo hace dos cosas.
+    en: The same thing does two different things.
+- texto:
+    es: Las fechas salen como "2027-03-09T08:30"
+    en: Dates appear as "2027-03-09T08:30"
+  grupo: dos
+  porque:
+    es: Así las escribe una máquina.
+    en: That is how a machine writes them.
+- texto:
+    es: '"Abono del importe del acto médico" en vez de "Pagar la consulta"'
+    en: '"Settlement of the medical act" instead of "Pay for the visit"'
+  grupo: dos
+  porque:
+    es: Nadie habla así.
+    en: Nobody talks like that.
+- texto:
+    es: Un vídeo que no se puede parar
+    en: A video that cannot be stopped
+  grupo: tres
+  porque:
+    es: Manda él.
+    en: It is in charge.
+- texto:
+    es: Un asistente de seis pasos sin "Atrás" ni "Salir"
+    en: A six-step wizard with no "Back" or "Exit"
+  grupo: tres
+  porque:
+    es: No hay salida.
+    en: There is no way out.
+pistas:
+- es: ¿Palabras, salida o dos maneras distintas?
+  en: Words, a way out or two different ways?
+explicacion:
+  es: Tres de las [[heuristicas-1-5|cinco primeras]].
+  en: Three of the [[heuristicas-1-5|first five]].
